@@ -572,7 +572,8 @@ const MODELS={
 const des={az:.4,el:.55,dist:8,tgt:new V3(0,.5,0)},cam_={az:.4,el:.2,dist:14,tgt:new V3(0,.5,0)};
 let fit=8,idle=99,focused=-1;const vo={x:0,y:0,set:0};if(A.debug)window._des=des;
 function resize(){const w=innerWidth,h=innerHeight;cam.aspect=w/h;cam.updateProjectionMatrix();renderer.setSize(w,h);if(comp){comp.setPixelRatio(PR);comp.setSize(w,h)}
- const vf=cam.fov*PI/360,hf=Math.atan(Math.tan(vf)*cam.aspect);fit=Math.max(3.45/Math.tan(hf),2.7/Math.tan(vf));if(focused<0)des.dist=fit;checkFold()}
+ checkFold()}
+function fitNow(){const vf=cam.fov*PI/360,hf=Math.atan(Math.tan(vf)*cam.aspect);fit=Math.max(3.45/Math.tan(hf),2.7/(Math.tan(vf)*(Z.free||1)))*(typeof H!='undefined'&&H.on?1.32:1);if(focused<0)des.dist=fit}
 const ptr=new Map();let pin0=0,dist0=0;
 cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,{x:e.clientX,y:e.clientY,sx:e.clientX,sy:e.clientY});idle=0;if(ptr.size==2){const[a,b]=[...ptr.values()];pin0=Math.hypot(a.x-b.x,a.y-b.y);dist0=des.dist}});
 cv.addEventListener('pointermove',e=>{const p=ptr.get(e.pointerId);if(!p)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;idle=0;
@@ -583,7 +584,7 @@ cv.addEventListener('contextmenu',e=>e.preventDefault());
 const up=e=>{ptr.delete(e.pointerId);if(H.drag){H.drag=0;H.tx=H.ty=0}};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
 cv.addEventListener('wheel',e=>{e.preventDefault();idle=0;seen('zoom');des.dist=clamp(des.dist*(1+e.deltaY*.0012),.018,18)},{passive:false});
 /* ---------- hologram: head-coupled off-axis view ---------- */
-const H={z:1,on:0,x:0,y:0,tx:0,ty:0,hov:-99,tilt:-99,tx0:0,ty0:0,box:null};
+const H={pop:1.45,z:1,on:0,x:0,y:0,tx:0,ty:0,hov:-99,tilt:-99,tx0:0,ty0:0,box:null};
 try{H.on=localStorage.getItem(A.key+'-holo')==='1'?1:0}catch(e){}if(A.debug)window._H=H;
 addEventListener('pointermove',e=>{if(!H.on||e.pointerType!='mouse'||e.buttons)return;H.tx=clamp((e.clientX/innerWidth-.5)*2.2,-1,1);H.ty=clamp(-(e.clientY/innerHeight-.5)*2.2,-1,1);H.hov=performance.now()});
 addEventListener('deviceorientation',e=>{if(!H.on||e.gamma==null)return;if(H.tilt<0){H.b0=e.beta}H.tilt=performance.now();H.tx=clamp(e.gamma/22,-1,1);H.ty=clamp((e.beta-H.b0)/-22,-1,1)});
@@ -600,7 +601,7 @@ function holoUI(){const b=$('#holo');if(b){b.setAttribute('aria-pressed',!!H.on)
 /* ---------- HUD ---------- */
 const lbl=$('#labels'),card=$('#card');let marks=[],lbEls=[];
 const G=id=>A.groups.find(g=>g.views.includes(id));
-function hud(id){const v=V(id),g=G(id);$('#ttl').textContent=v.name;$('#sub').textContent=v.sub;if(v.acc)document.documentElement.style.setProperty('--acc',v.acc);
+function hud(id){requestAnimationFrame(()=>requestAnimationFrame(zones));const v=V(id),g=G(id);$('#ttl').textContent=v.name;$('#sub').textContent=v.sub;if(v.acc)document.documentElement.style.setProperty('--acc',v.acc);
  $('#dest').querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.g==g.id));
  $('#places').innerHTML=g.views.map(x=>`<button data-k="${x}" aria-current="${x==id}">${V(x).nav}</button>`).join('');
  const cb=$('#places').querySelector('[aria-current=true]');if(cb)cb.scrollIntoView({block:'nearest',inline:'center',behavior:reduce?'auto':'smooth'});tick()}
@@ -633,9 +634,9 @@ $('#tod').onclick=()=>{todMode=TODS[(TODS.indexOf(todMode)+1)%4];try{localStorag
 try{const t=localStorage.getItem(A.key+'-tod');if(t&&(t=='live'||TOD[t]))todMode=t}catch(e){}todUI();
 let exT=1;const exB=$('#exag');exB.onclick=()=>{const on=exT<1.01;exT=on?act.meta.exag:1;exB.setAttribute('aria-pressed',on);exB.textContent=on?`Relief ×${act.meta.exag}`:'True relief';toast(on?`Heights stretched ×${act.meta.exag} to show the relief`:'True-scale heights');ping(520)};
 {const hb=$('#holo');if(hb)hb.onclick=()=>{H.on=H.on?0:1;try{localStorage.setItem(A.key+'-holo',H.on?'1':'0')}catch(_){}holoUI();ping(H.on?760:420);
- if(H.on)faceOn();else{faceOff();toast('Hologram off')}};holoUI();if(H.on)faceOn(true)}
+ if(H.on)faceOn();else{faceOff();toast('Hologram off')}fitNow()};holoUI();if(H.on)faceOn(true)}
 function longToast(t,ms){toast(t);const e=$('#toast');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),ms||4500)}
-async function faceOn(quiet){const FT=window.FaceTrack,fc=$('#fcam');if(!FT)return;if(!quiet)longToast('Hologram on · starting the front camera for face tracking…',3000);
+async function faceOn(quiet){const FT=window.FaceTrack,fc=$('#fcam');if(!quiet){try{const D=window.DeviceOrientationEvent;if(D&&D.requestPermission)D.requestPermission().catch(()=>{})}catch(e){}}if(!FT)return;if(!quiet)longToast('Hologram on · starting the front camera for face tracking…',3000);
  const ok=await FT.start();if(!H.on){FT.stop();return}
  if(ok){fc.hidden=false;FT.attach(fc.querySelector('canvas'));longToast('Face tracking on · move your head to look around the map. Tap the camera preview to switch cameras',4500)}
  else{fc.hidden=true;const inFrame=window.top!==window;
@@ -690,7 +691,15 @@ function startPop(){P.mode='pop';P.t=reduce?3:0;whoosh();lbEls.forEach(e=>e.styl
 function collapse(cb){P.mode='collapse';P.t=0;P.from=Math.min(U.uReveal.value,3.9);P.cb=cb;lbEls.forEach(e=>e.style.opacity=0)}
 /* folded = compact phone layout (the model stays live); unfolding replays the rise-up */
 let wasOpen=null;
-function checkFold(){const o=isOpen();document.body.classList.toggle('folded',!o);if(!cur){wasOpen=o;return}
+const Z={top:60,bot:1e9,tl:1e9,tb:0,free:1,cy:0};
+function zones(){const B=document.body,w=innerWidth,h=innerHeight;B.classList.toggle('compact',B.classList.contains('folded')||h<600||w<480);B.classList.toggle('short',h<520&&w>h);
+ const st=$('#style').getBoundingClientRect(),tl=document.querySelector('#hud .tools').getBoundingClientRect(),bt=$('#bottom').getBoundingClientRect(),ti=$('#ttl').getBoundingClientRect();
+ const bh=Math.max(0,h-bt.top);document.documentElement.style.setProperty('--bh',Math.round(bh-((parseFloat(getComputedStyle(B).getPropertyValue('--sb'))||0)+8))+'px');
+ Z.top=Math.max(st.bottom,ti.bottom)+6;Z.bot=bt.top-6;Z.tl=tl.left-6;Z.tb=tl.bottom+6;
+ const top=Math.max(st.bottom,B.classList.contains('short')?tl.bottom:0)+4;const hb=B.classList.contains('compact')&&!B.classList.contains('short')?36:0;Z.free=Math.max(.35,Math.min(1,(bt.top-hb-top)/h));Z.cy=(top+bt.top-hb)/2-h/2;
+ if(typeof fitNow=='function')fitNow()}
+addEventListener('resize',()=>requestAnimationFrame(zones));
+function checkFold(){const o=isOpen();document.body.classList.toggle('folded',!o);requestAnimationFrame(zones);if(!cur){wasOpen=o;return}
  if(opened===null){opened=true;wasOpen=o;return}if(o===wasOpen)return;const grew=o&&wasOpen===false;wasOpen=o;
  if(grew&&act&&P.mode=='live'&&focused<0)startPop()}
 let pend=null;
@@ -722,22 +731,22 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
  cam.position.set(cam_.tgt.x+Math.sin(cam_.az)*Math.cos(cam_.el)*cam_.dist,cam_.tgt.y+Math.sin(cam_.el)*cam_.dist,cam_.tgt.z+Math.cos(cam_.az)*Math.cos(cam_.el)*cam_.dist);cam.lookAt(cam_.tgt);
  const nr=clamp(cam_.dist*.012,.0012,.05);if(Math.abs(cam.near-nr)>nr*.2){cam.near=nr;cam.updateProjectionMatrix()}
  if(act)for(const f of act.ticks)f(time);
- {const on=card.classList.contains('on'),fd=document.body.classList.contains('folded');const tx=on&&!fd?(card.offsetWidth+16)/2:0,ty=on&&fd?Math.min(card.offsetHeight,innerHeight*.6)*.33:0;
+ {const on=card.classList.contains('on'),fd=document.body.classList.contains('folded')&&!document.body.classList.contains('short');const tx=on&&!fd?(card.offsetWidth+16)/2:0,ty=on&&fd?Math.min(card.offsetHeight,innerHeight*.6)*.33:-(Z.cy||0);
   vo.x+=(tx-vo.x)*Math.min(1,dt*5);vo.y+=(ty-vo.y)*Math.min(1,dt*5);const w=innerWidth,h=innerHeight;
   if(Math.abs(vo.x)>.5||Math.abs(vo.y)>.5){cam.setViewOffset(w,h,vo.x,vo.y,w,h);vo.set=1}else if(vo.set){cam.clearViewOffset();vo.set=0}}
  {const now=performance.now(),k=1-Math.exp(-dt*6);
   const FT=window.FaceTrack,rdt=Math.min(1,(now-(H.pt||now))/1000);H.pt=now;const face=H.on&&FT&&FT.live&&now-FT.last<Math.max(1200,rdt*2500);H.face=face;
-  if(face&&!H.drag){H.tx=clamp(FT.x,-1.2,1.2);H.ty=clamp(FT.y,-1.2,1.2);const kf=1-Math.exp(-rdt*12);H.x+=(H.tx-H.x)*kf;H.y+=(H.ty-H.y)*kf}
+  if(face&&!H.drag){const tx_=Math.tan(cam.fov*PI/360)*cam.aspect,ty_=Math.tan(cam.fov*PI/360);H.tx=clamp(FT.ax/(.55*tx_)*.8,-1.1,1.1);H.ty=clamp(FT.ay/(.55*ty_)*.8,-1.1,1.1);const kf=1-Math.exp(-rdt*12);H.x+=(H.tx-H.x)*kf;H.y+=(H.ty-H.y)*kf}
   H.z+=(((face?clamp(FT.z,.7,1.4):1))-H.z)*(face?1-Math.exp(-rdt*8):k);
   if(H.on&&!H.drag&&!face&&now-H.hov>2500&&now-H.tilt>1500){const t=time;H.tx=Math.sin(t*.55)*.62;H.ty=Math.sin(t*.37+.8)*.32}
-  H.x+=((H.on?H.tx:0)-H.x)*k;H.y+=((H.on?H.ty:0)-H.y)*k;
+  H.amt=(H.amt||0)+((H.on?1:0)-(H.amt||0))*k;  H.x+=((H.on?H.tx:0)-H.x)*k;H.y+=((H.on?H.ty:0)-H.y)*k;
   if(H.on&&!H.box)H.box=holoBox();
   if(H.box){const bm=H.box.material;bm.opacity+=((H.on?(style==2?.22:.34):0)-bm.opacity)*k;H.box.visible=bm.opacity>.01}
-  if(H.on||Math.abs(H.x)+Math.abs(H.y)>.002){const w=innerWidth,h=innerHeight,d=cam_.dist,hs=d*Math.tan(cam.fov*PI/360),ws=hs*cam.aspect;
-   const ex=H.x*ws*.85,ey=H.y*hs*.85;cam.updateMatrixWorld();const R=new V3().setFromMatrixColumn(cam.matrixWorld,0),Up=new V3().setFromMatrixColumn(cam.matrixWorld,1);
-   if(H.box&&H.box.visible){H.box.position.copy(cam_.tgt);H.box.quaternion.copy(cam.quaternion);H.box.scale.set(ws,hs,d*.9)}
-   const D=d*H.z,Bk=new V3().setFromMatrixColumn(cam.matrixWorld,2);
-   cam.position.addScaledVector(R,ex).addScaledVector(Up,ey).addScaledVector(Bk,D-d);cam.updateMatrixWorld();
+  if(H.on||Math.abs(H.x)+Math.abs(H.y)>.002){const w=innerWidth,h=innerHeight,d=cam_.dist,Pp=d*(1+(H.pop-1)*H.amt),hs=Pp*Math.tan(cam.fov*PI/360),ws=hs*cam.aspect;
+   const ex=H.x*ws*.55,ey=H.y*hs*.55;cam.updateMatrixWorld();const R=new V3().setFromMatrixColumn(cam.matrixWorld,0),Up=new V3().setFromMatrixColumn(cam.matrixWorld,1);
+   if(H.box&&H.box.visible){const bk=new V3().setFromMatrixColumn(cam.matrixWorld,2);H.box.position.copy(cam_.tgt).addScaledVector(bk,d-Pp);H.box.quaternion.copy(cam.quaternion);H.box.scale.set(ws,hs,Pp*.7)}
+   const D=Pp*H.z,Bk=new V3().setFromMatrixColumn(cam.matrixWorld,2);
+   cam.position.addScaledVector(R,ex).addScaledVector(Up,ey).addScaledVector(Bk,D-Pp);cam.updateMatrixWorld();
    const n=cam.near/D,sx=vo.x/w*2*ws,sy=vo.y/h*2*hs;
    cam.projectionMatrix.makePerspective((-ws-ex+sx)*n,(ws-ex+sx)*n,(hs-ey-sy)*n,(-hs-ey-sy)*n,cam.near,cam.far);cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();H.dirty=1}
   else if(H.dirty){H.dirty=0;cam.updateProjectionMatrix()}}
@@ -745,7 +754,7 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
  if(act&&P.mode!='cover'&&P.mode!='off'){const w=innerWidth,h=innerHeight,ey=U.uExag.value/(act.ex||1),L=[];
   const tq=y=>{const q=y/U.uTerr.value;return U.uTerr.value*(Math.floor(q)+(f=>f<.78?0:f>=1?1:((f-.78)/.22)**2*(3-2*(f-.78)/.22))(q-Math.floor(q)))};
   marks.forEach((m,i)=>{let y=m.p[1]*(m.k=='peak'||!act.meta.nb?ey:1);if(style==2&&m.gy>0)y+=(tq(m.gy/(act.ex||1))*(act.ex||1)-m.gy)*(m.k=='peak'||!act.meta.nb?ey:1);pv.set(m.p[0],y+root.position.y,m.p[2]).project(cam);const e=lbEls[i];if(!e)return;
-   const X=(pv.x*.5+.5)*w,Y=(-pv.y*.5+.5)*h,ok=pv.z<1&&U.uReveal.value>y-.1&&X>-40&&X<w+40&&Y>60&&Y<h-140;e.style.transform=`translate(${X}px,${Y}px)`;e.style.zIndex=Math.round((1-pv.z)*1e5);L.push({e,i,X,Y,ok,p:(i===focused?9:m.pri),z:pv.z})});
+   const X=(pv.x*.5+.5)*w,Y=(-pv.y*.5+.5)*h,ok=pv.z<1&&U.uReveal.value>y-.1&&X>-40&&X<w+40&&Y>Z.top+14&&Y<Z.bot&&!(X>Z.tl-40&&Y<Z.tb+14);e.style.transform=`translate(${X}px,${Y}px)`;e.style.zIndex=Math.round((1-pv.z)*1e5);L.push({e,i,X,Y,ok,p:(i===focused?9:m.pri),z:pv.z})});
   L.sort((a,b)=>b.p-a.p||a.z-b.z);const taken=[];
   for(const l of L){let vis=l.ok;const lift=l.e.classList.contains('area')?0:44,r={x0:l.X-l.e._w/2-4,x1:l.X+l.e._w/2+4,y0:l.Y-lift-28,y1:l.Y-lift+2};
    if(vis)for(const t of taken)if(r.x0<t.x1&&r.x1>t.x0&&r.y0<t.y1&&r.y1>t.y0){vis=false;break}
