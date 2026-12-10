@@ -35,8 +35,34 @@
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-recioto-di-gambellara.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.37159,
+   45.45975
+  ],
+  "bbox": [
+   11.31813,
+   45.41625,
+   11.42614,
+   45.50312
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-10",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
  }
 }

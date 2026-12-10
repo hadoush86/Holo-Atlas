@@ -42,9 +42,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-northland.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   173.8061,
+   -35.39478
+  ],
+  "bbox": [
+   172.63525,
+   -36.39632,
+   174.78349,
+   -34.3928
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1884/Northland-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Northland (IP 1022)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

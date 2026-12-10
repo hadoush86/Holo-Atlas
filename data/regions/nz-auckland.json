@@ -6,7 +6,11 @@
  },
  "country": "NZ",
  "parent": null,
- "children": [],
+ "children": [
+  "nz-kumeu",
+  "nz-matakana",
+  "nz-waiheke-island"
+ ],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
   "level": "Registered GI",
@@ -42,9 +46,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-auckland.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   174.54796,
+   -36.70487
+  ],
+  "bbox": [
+   174.16212,
+   -37.29246,
+   175.55101,
+   -35.89897
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1872/Auckland-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Auckland (IP 1018)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

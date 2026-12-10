@@ -42,9 +42,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-nelson.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   172.91,
+   -41.40166
+  ],
+  "bbox": [
+   172.05059,
+   -42.30557,
+   173.59872,
+   -40.49801
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1836/Nelson-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Nelson (IP 1006)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

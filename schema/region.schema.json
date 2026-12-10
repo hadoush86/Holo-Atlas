@@ -38,7 +38,10 @@
       "required": ["sources"],
       "properties": {
         "boundary_file": {"type": ["string", "null"]},
-        "boundary_source_tier": {"enum": ["official", "osm_wikidata", "approx"]},
+        "boundary_source_tier": {"enum": ["official", "scholarly_municipal", "osm_wikidata", "approx"],
+          "description": "official = register geodata; scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
+        "resolution": {"enum": ["parcel", "municipality", "register_polygon", "approx"]},
+        "boundary_note": {"type": "string"},
         "approx": {"type": "boolean"},
         "centroid": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
         "bbox": {"$ref": "common.schema.json#/$defs/bbox"},

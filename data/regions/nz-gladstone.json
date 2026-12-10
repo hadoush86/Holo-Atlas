@@ -5,7 +5,7 @@
   "en": "Gladstone"
  },
  "country": "NZ",
- "parent": null,
+ "parent": "nz-wairarapa",
  "children": [],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
@@ -27,7 +27,8 @@
    ],
    "note": "Year of registration under the 2006 Act"
   },
-  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-wairarapa)."
  },
  "identity_sources": [
   {
@@ -42,9 +43,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-gladstone.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   175.62838,
+   -41.07137
+  ],
+  "bbox": [
+   175.47517,
+   -41.21782,
+   175.77725,
+   -40.92459
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1860/Gladstone-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Gladstone (IP 1014)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

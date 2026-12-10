@@ -5,7 +5,7 @@
   "en": "Matakana"
  },
  "country": "NZ",
- "parent": null,
+ "parent": "nz-auckland",
  "children": [],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
@@ -27,7 +27,8 @@
    ],
    "note": "Year of registration under the 2006 Act"
   },
-  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-auckland)."
  },
  "identity_sources": [
   {
@@ -42,9 +43,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-matakana.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   174.66964,
+   -36.39341
+  ],
+  "bbox": [
+   174.60219,
+   -36.51804,
+   174.86794,
+   -36.26879
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1881/Matakana-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Matakana (IP 1021)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

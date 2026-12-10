@@ -108,8 +108,53 @@ def main():
     linked = sum(1 for r in regions if r.get("grapes"))
     report.append(f"[crosslink] regions with grape lists: {linked} (filled in Phase 4); broken links: {len(missing_g) + len(missing_back)}")
 
-    # 4. boundaries
-    report.append("[boundary] not yet applicable: no boundaries baked (Phase 2)")
+    # 4. boundaries: region inside its country (Natural Earth 10m, 0.02 deg tolerance), child inside parent
+    from shapely.geometry import shape
+    # Country polygons: Eurostat GISCO CNTR_RG_01M_2024 (official EU 1:1 million, global coverage incl. small islands).
+    gisco = json.loads((ROOT / "pipeline" / "raw" / "gisco" / "CNTR_RG_01M_2024_4326.geojson").read_text())
+    cpoly = {}
+    for ft in gisco["features"]:
+        iso = {"EL": "GR", "UK": "GB"}.get(ft["properties"]["CNTR_ID"], ft["properties"]["CNTR_ID"])
+        g = shape(ft["geometry"]).buffer(0)
+        cpoly[iso] = cpoly[iso].union(g) if iso in cpoly else g
+    craw = cpoly
+    # neighbours shrunk by ~1 km so generalised Natural Earth borders vs municipal outlines do not count as overlap
+    cshrunk = {k: v.buffer(-0.01) for k, v in cpoly.items()}
+    geoms, outside, notin_parent = {}, [], []
+    for r in regions:
+        bf = r.get("location", {}).get("boundary_file")
+        if not bf:
+            continue
+        fc = json.loads((DATA / bf).read_text())
+        g = shape(fc["features"][0]["geometry"])
+        if not g.is_valid:
+            fails.append(f"invalid geometry: {bf}")
+            g = g.buffer(0)
+        geoms[r["id"]] = g
+        if r["country"] not in cpoly:
+            outside.append((r["id"], "no country polygon"))
+            continue
+        own = {r["country"], *r["classification"].get("cross_border", [])}
+        # (a) must not substantially overlap another country; (b) nearest country must be its own.
+        # Robust to small islands missing from Natural Earth 10 m (e.g. Capri, Santorini).
+        other = 0.0
+        for iso, cp in cshrunk.items():
+            if iso not in own and not cp.is_empty and cp.intersects(g):
+                other += g.intersection(cp).area
+        c = g.representative_point()
+        nearest = min(craw, key=lambda k: craw[k].distance(c))
+        if other / g.area > 0.05 or (nearest not in own and craw[nearest].distance(c) < min(craw[o].distance(c) for o in own if o in craw)):
+            outside.append((r["id"], round(other / g.area, 3), nearest))
+    for r in regions:
+        if r.get("parent") and r["id"] in geoms and r["parent"] in geoms:
+            g, pg = geoms[r["id"]], geoms[r["parent"]].buffer(0.005)
+            frac = g.intersection(pg).area / g.area
+            if frac < 0.90:
+                notin_parent.append((r["id"], r["parent"], round(frac, 3)))
+    if outside or notin_parent:
+        fails.append(f"boundary containment: outside country {outside[:20]}; outside parent {notin_parent[:20]}")
+    report.append(f"[boundary] {len(geoms)} boundaries checked; overlapping another country (>5 %) or nearer another country: {len(outside)}; "
+                  f"child outside parent (<90 %): {len(notin_parent)}")
 
     print("\n".join(report))
     if fails:

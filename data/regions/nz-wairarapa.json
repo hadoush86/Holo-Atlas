@@ -6,7 +6,10 @@
  },
  "country": "NZ",
  "parent": null,
- "children": [],
+ "children": [
+  "nz-gladstone",
+  "nz-martinborough"
+ ],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
   "level": "Registered GI",
@@ -42,9 +45,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-wairarapa.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   175.62591,
+   -41.14348
+  ],
+  "bbox": [
+   174.95865,
+   -41.61353,
+   176.27157,
+   -40.67292
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1851/Wairarapa-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Wairarapa (IP 1012)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

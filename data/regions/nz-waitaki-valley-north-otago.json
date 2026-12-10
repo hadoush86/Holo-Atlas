@@ -45,9 +45,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-waitaki-valley-north-otago.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   170.43709,
+   -44.73288
+  ],
+  "bbox": [
+   169.86267,
+   -45.00599,
+   170.69816,
+   -44.45976
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1875/Waitaki-Valley-North-Otago-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Waitaki Valley North Otago / Waitaki Valley (IP 1019)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

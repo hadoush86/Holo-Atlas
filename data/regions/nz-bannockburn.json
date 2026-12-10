@@ -5,7 +5,7 @@
   "en": "Bannockburn"
  },
  "country": "NZ",
- "parent": null,
+ "parent": "nz-central-otago",
  "children": [],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
@@ -27,7 +27,8 @@
    ],
    "note": "Year of registration under the 2006 Act"
   },
-  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-central-otago)."
  },
  "identity_sources": [
   {
@@ -42,9 +43,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-bannockburn.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   169.16916,
+   -45.10949
+  ],
+  "bbox": [
+   169.09094,
+   -45.16854,
+   169.21604,
+   -45.05056
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/2926/Bannockburn-GI-boundary-v2.zip",
+    "title": "IPONZ GI boundary data, Bannockburn (IP 1028)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

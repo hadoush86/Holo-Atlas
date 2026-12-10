@@ -9,7 +9,9 @@
  },
  "country": "NZ",
  "parent": null,
- "children": [],
+ "children": [
+  "nz-central-hawke-s-bay"
+ ],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
   "level": "Registered GI",
@@ -45,9 +47,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-hawke-s-bay.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   176.55616,
+   -39.5079
+  ],
+  "bbox": [
+   176.04295,
+   -40.43129,
+   178.00167,
+   -38.58392
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1833/Hawkes-Bay-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Hawke’s Bay / Hawkes Bay (IP 1005)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

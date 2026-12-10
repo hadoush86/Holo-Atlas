@@ -6,7 +6,9 @@
  },
  "country": "NZ",
  "parent": null,
- "children": [],
+ "children": [
+  "nz-north-canterbury"
+ ],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
   "level": "Registered GI",
@@ -42,9 +44,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-canterbury.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   171.50008,
+   -43.51282
+  ],
+  "bbox": [
+   169.5425,
+   -44.9376,
+   173.46528,
+   -42.08785
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1869/Canterbury-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Canterbury (IP 1017)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }

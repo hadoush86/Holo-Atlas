@@ -8,7 +8,7 @@
   ]
  },
  "country": "NZ",
- "parent": null,
+ "parent": "nz-hawke-s-bay",
  "children": [],
  "classification": {
   "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
@@ -30,7 +30,8 @@
    ],
    "note": "Year of registration under the 2006 Act"
   },
-  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-hawke-s-bay)."
  },
  "identity_sources": [
   {
@@ -45,9 +46,32 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "hierarchy (derive from official boundaries in Phase 2)",
-   "boundary",
    "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-central-hawke-s-bay.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   176.57182,
+   -40.05571
+  ],
+  "bbox": [
+   176.09383,
+   -40.43129,
+   176.96732,
+   -39.68006
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1878/Central-Hawkes-Bay-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Central Hawke's Bay / Central Hawkes Bay (IP 1020)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
   ]
  }
 }
