@@ -33,6 +33,22 @@ def species_class(sp):
     return "non_vinifera"
 
 
+def _keys(name):
+    """Comparable forms: unaccented upper case, and German-style transliteration (ü -> UE)."""
+    up = name.upper()
+    de = up.replace("Ü", "UE").replace("Ö", "OE").replace("Ä", "AE").replace("ß", "SS")
+    return {re.sub(r"[^A-Z0-9]", "", unidecode(x)) for x in (up, de)}
+
+
+def display_name(wd_label, prime, syn):
+    """Use the Wikidata label only when VIVC itself knows that name (prime or synonym); else VIVC prime in title case."""
+    base = re.sub(r"\s+(WEISS|BLANC|NOIR|ROUGE|GRIS|TINTO|TINTA|BRANCO|BIANCO|NERO|GRUEN|ROT|BLAU|GRAU|BELI|CRNI|FEHER|KEK)$", "", prime)
+    known = set().union(*[_keys(x) for x in [prime, base] + syn])
+    if wd_label and not re.fullmatch(r"Q\d+", wd_label) and _keys(wd_label) & known:
+        return wd_label, "wikidata label matching a VIVC name"
+    return prime.title(), "VIVC prime name"
+
+
 def synonym(s, vid, own):
     other = [v for v in own.get(s.upper(), []) if v != vid]
     if other:
@@ -62,7 +78,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob("*.json"):
         f.unlink()
-    index, ids = [], set()
+    index, ids, skipped = [], set(), []
     for f in sorted((RAW / "vivc").glob("*.json"), key=lambda p: int(p.stem)):
         rec = json.loads(f.read_text())
         p = rec.get("passport")
@@ -79,7 +95,15 @@ def main():
         if gid in ids:
             gid = f"{gid}-{vid}"
         ids.add(gid)
-        syn = p.get("synonyms", [])[: p.get("synonym_count", 0)]
+        raw_syn = p.get("synonyms", [])
+        syn = raw_syn[: p.get("synonym_count", 0)]
+        util = None
+        if "Utilization" in raw_syn:
+            util = raw_syn[raw_syn.index("Utilization") + 1] if raw_syn.index("Utilization") + 1 < len(raw_syn) else None
+        wild_species = p["Prime name"].startswith("VITIS ")
+        if (util is not None and "WINE" not in util.upper()) or wild_species:
+            skipped.append((vid, p["Prime name"], util or ("wild Vitis species" if wild_species else None)))
+            continue
         confirmed = p.get("Pedigree confirmed by markers")
         parents = []
         if confirmed:
@@ -87,9 +111,10 @@ def main():
         year = p.get("Year of crossing")
         g = {
             "id": gid, "prime_name": p["Prime name"],
-            "display_name": wd["label"] if wd and not re.fullmatch(r"Q\d+", wd["label"]) else p["Prime name"].title(),
+            "display_name": display_name(wd["label"] if wd else None, p["Prime name"], syn)[0],
             "vivc": vid, **({"wikidata": wd["wikidata"]} if wd else {}),
             "berry_colour": COLOUR.get((p.get("Color of berry skin") or "").upper()),
+            "utilization": util,
             "species": p.get("Species"), "species_class": species_class(p.get("Species")), "piwi": None,
             "synonyms": [synonym(s, vid, own) for s in syn],
             "origin": {"country": p.get("Country or region of origin of the variety"),
@@ -101,7 +126,7 @@ def main():
                        "sources": [src]},
             "identity_sources": [src] + ([wd_src] if wd_src else []),
             "regions": [],
-            "inclusion": {"reasons": ["wikidata_vivc_candidate"]},
+            "inclusion": {"reasons": ["wikidata_vivc_candidate"] + ([] if util else ["utilization_unknown"])},
             "completeness": {"phase": "index", "expert_reviewed": False,
                              "missing": ["commercial-use filter (VIVC area table / national catalogues)", "synonym curation",
                                          "viticulture", "wine", "regions", "area_by_country", "sommelier"]},
@@ -111,7 +136,9 @@ def main():
                       "colour": g["berry_colour"], "origin": g["origin"]["country"], "species": g["species_class"],
                       "syn": [s["name"] for s in g["synonyms"] if s["search"]]})
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
-    print("grapes:", len(index))
+    (ROOT / "pipeline" / "grapes_excluded_non_wine.json").write_text(json.dumps(
+        [{"vivc": v, "prime": n, "vivc_utilization": u} for v, n, u in skipped], ensure_ascii=False, indent=0))
+    print("grapes:", len(index), "| excluded (VIVC utilization not wine / unknown):", len(skipped))
 
 
 if __name__ == "__main__":

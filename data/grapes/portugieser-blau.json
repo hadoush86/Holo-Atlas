@@ -5,6 +5,7 @@
  "vivc": 9620,
  "wikidata": "Q646799",
  "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
  "species_class": "vinifera",
  "piwi": null,
@@ -210,8 +211,9 @@
   {
    "name": "KRALJEVINA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 24904",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "KRALJLVINA",

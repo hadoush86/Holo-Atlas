@@ -5,6 +5,7 @@
  "vivc": 1546,
  "wikidata": "Q892254",
  "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
  "species_class": "vinifera",
  "piwi": null,
@@ -24,8 +25,9 @@
   {
    "name": "BONDA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 26780",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BONDOLA NERA",
@@ -72,8 +74,9 @@
   {
    "name": "MOHRENKOENIG",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 26375",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   }
  ],
  "origin": {

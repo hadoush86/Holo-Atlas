@@ -5,6 +5,7 @@
  "vivc": 8075,
  "wikidata": "Q3649252",
  "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
  "species_class": "vinifera",
  "piwi": null,
@@ -313,8 +314,9 @@
   {
    "name": "PASSERINA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 26004",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "PAUZONE",

@@ -5,6 +5,7 @@
  "vivc": 1114,
  "wikidata": "Q816029",
  "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
  "species_class": "vinifera",
  "piwi": null,
@@ -96,8 +97,9 @@
   {
    "name": "PAMPANARO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 23184",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "PAMPANONE",
