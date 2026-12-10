@@ -284,6 +284,7 @@ const BOAT=(()=>{const h=new T.BufferGeometry(),P=[-.028,0,-.009,.028,0,-.009,.0
 
 const smooth=x=>{x=clamp(x);return x*x*(3-2*x)};
 /* ---------- terrain material: the satellite photo draped on real elevation ---------- */
+const WG={uShal:{value:C(0x5ee8dc)},uMid:{value:C(0x0e9cc4)},uDeep2:{value:C(0x0a3a78)},uClear:{value:1},uCaus:{value:1},uFoam:{value:.5},uFloor:{value:0}};
 const TM={uImg:{value:null},uWater:{value:null},uLights:{value:null},uHasL:{value:0},uAlb:{value:.7},uDeep:{value:C(0x0a2a3a)},uWL:{value:new T.Vector2(.05,.1)}};
 const terrMat=patch(new T.MeshStandardMaterial({roughness:.93,metalness:0}),{EXAG:'',TERR:''});
 {const ob=terrMat.onBeforeCompile;terrMat.onBeforeCompile=s=>{ob(s);s.uniforms.uImg=TM.uImg;s.uniforms.uLights=TM.uLights;s.uniforms.uHasL=TM.uHasL;s.uniforms.uAlb=TM.uAlb;
@@ -295,9 +296,9 @@ const terrMat=patch(new T.MeshStandardMaterial({roughness:.93,metalness:0}),{EXA
 
 /* ---------- water: the real sea colour from the satellite photo, with waves, sky reflection and sun glint ---------- */
 const W={uSunDir:{value:new V3(0,1,0)},uSunCol:{value:C(0xffffff)},uSkyTop:{value:C(0)},uSkyHor:{value:C(0)},uAmb:{value:C(0)}};
-const waterMat=new T.ShaderMaterial({uniforms:{...U,...W,uImg:TM.uImg,uMask:TM.uWater,uDeep:TM.uDeep,uWL:TM.uWL},transparent:true,extensions:{derivatives:true},
+const waterMat=new T.ShaderMaterial({uniforms:{...U,...W,...WG,uImg:TM.uImg,uMask:TM.uWater,uDeep:TM.uDeep,uWL:TM.uWL},transparent:true,extensions:{derivatives:true},
  vertexShader:`varying vec3 vW;varying vec2 vUv;void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
- fragmentShader:`uniform sampler2D uImg,uMask;uniform vec3 uDeep;uniform vec2 uWL;uniform vec3 uSunDir,uSunCol,uSkyTop,uSkyHor,uAmb,uHoloCol;uniform float uTime,uReveal,uRad,uMs,uNight,uStyle;varying vec3 vW;varying vec2 vUv;
+ fragmentShader:`uniform sampler2D uImg,uMask;uniform vec3 uDeep,uShal,uMid,uDeep2;uniform float uClear,uCaus,uFoam,uFloor;uniform vec2 uWL;uniform vec3 uSunDir,uSunCol,uSkyTop,uSkyHor,uAmb,uHoloCol;uniform float uTime,uReveal,uRad,uMs,uNight,uStyle;varying vec3 vW;varying vec2 vUv;
 float hn2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);vec2 k=vec2(127.1,311.7);float a=fract(sin(dot(i,k))*43758.5),b=fract(sin(dot(i+vec2(1.,0.),k))*43758.5),c=fract(sin(dot(i+vec2(0.,1.),k))*43758.5),d=fract(sin(dot(i+vec2(1.,1.),k))*43758.5);return mix(mix(a,b,f.x),mix(c,d,f.x),f.y);}
 float wv(vec2 p){p*=.0012;return sin(dot(p,vec2(.83,.55))*31.+uTime*.7)*.5+sin(dot(p,vec2(-.38,.92))*43.-uTime*.6)*.4+sin(dot(p,vec2(.97,-.24))*67.+uTime*1.1)*.25+sin(dot(p,vec2(-.71,-.7))*97.-uTime*1.5)*.15;}
 void main(){if(vW.y>uReveal||length(vW.xz)>uRad)discard;vec4 mk=texture2D(uMask,vUv);float m=mk.r;if(m<.5)discard;
@@ -322,10 +323,22 @@ if(uStyle>1.5){/* paper sea: layered sheets of blue card following the coast, wi
 #include <encodings_fragment>
  return;}
 vec2 q=vW.xz*1500.;float e=1.5,h0=wv(q);float fw=clamp(1.-length(fwidth(q))/8.,0.,1.)*.4;vec3 n=normalize(vec3(-(wv(q+vec2(e,0.))-h0)/e*.45*fw,1.,-(wv(q+vec2(0.,e))-h0)/e*.45*fw));
-vec3 v=normalize(cameraPosition-vW);vec3 im=texture2D(uImg,vUv).rgb;float il=dot(im,vec3(.3,.59,.11));vec3 base=pow(mix(uDeep,im,smoothstep(uWL.x,uWL.y,il)),vec3(2.2))*.95;float foam=0.;
+vec3 v=normalize(cameraPosition-vW);vec3 im=texture2D(uImg,vUv).rgb;float il=dot(im,vec3(.3,.59,.11));
+/* reclaimed islands, sandbanks and beaches the coastline data still counts as sea: warm, bright pixels in the photo are land, not lagoon */
+float land=smoothstep(.02,.06,im.r-im.b)*smoothstep(.2,.32,il)*smoothstep(uWL.y*1.5,uWL.y*2.6,il);
+/* graded sea: depth from the satellite's brightness and the distance to shore, then a per-region colour ramp */
+float ilb=dot(texture2D(uImg,vUv,3.).rgb,vec3(.3,.59,.11)),shore=smoothstep(.02,.5,1.-mk.g),sImg=smoothstep(uWL.x*.95,uWL.y*1.6,mix(ilb,il,.35)),sh=clamp(max(sImg,shore*.8*uClear),0.,1.);sh=uFloor+(1.-uFloor)*sh;
+vec3 ramp=sh<.5?mix(uDeep2,uMid,smoothstep(0.,.5,sh)):mix(uMid,uShal,smoothstep(.5,1.,sh));
+float dl=max(dot(uDeep,vec3(.3,.59,.11)),.02),det=clamp(il/dl,.55,2.6);ramp*=mix(1.,.72+.28*det,.55-uClear*.15);
+vec3 bed=pow(clamp(im*vec3(.92,1.04,1.06)*1.25,0.,1.),vec3(.9));ramp=mix(ramp,bed,sh*sh*.32*uClear);
+vec3 base=pow(ramp,vec3(2.2));
+/* sunlight ripples on the sand in shallow water */
+{vec2 cp=vW.xz*uMs*.06;float t=uTime*.6,c=0.;vec2 p2=cp;for(int i=0;i<3;i++){p2+=vec2(sin(p2.y*1.3+t),cos(p2.x*1.1-t*.8))*.55;c+=.012/(abs(sin(p2.x)*sin(p2.y))+.012);}c=clamp(c/3.-.15,0.,1.);
+ float fwC=clamp(1.-length(fwidth(cp))*2.5,0.,1.);base+=base*c*uCaus*sh*(1.-sh*.35)*fwC*max(uSunDir.y,0.)*.9;}
+float foam=uFoam*smoothstep(.6,.92,1.-mk.b)*(.55+.45*sin(uTime*1.3+vW.x*uMs*.02+vW.z*uMs*.017));
 
-vec3 lit=base*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1);vec3 r=reflect(-v,n);vec3 sky=mix(uSkyHor,uSkyTop,clamp(r.y,0.,1.));
-float fr=.02+.98*pow(1.-max(dot(n,v),0.),5.);vec3 col=mix(lit,sky,fr*.7)+uSunCol*pow(max(dot(r,uSunDir),0.),600.)*.22;col=mix(col,vec3(.92,.9,.85)*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1),clamp(foam,0.,1.)*.85);
+foam*=1.-land;vec3 lit=base*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1);lit=mix(lit,pow(im,vec3(2.2))*(uAmb*1.8+uSunCol*max(uSunDir.y,0.)*1.05),land);vec3 r=reflect(-v,n);vec3 sky=mix(uSkyHor,uSkyTop,clamp(r.y,0.,1.));
+float fr=.02+.98*pow(1.-max(dot(n,v),0.),5.);fr*=1.-land;vec3 col=mix(lit,sky,fr*.7)+uSunCol*pow(max(dot(r,uSunDir),0.),600.)*.22;col=mix(col,vec3(.92,.9,.85)*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1),clamp(foam,0.,1.)*.85);
 col+=uHoloCol*smoothstep(.06,0.,uReveal-vW.y)*2.;
 gl_FragColor=vec4(col,smoothstep(.5,.62,m));
 #include <tonemapping_fragment>
@@ -696,7 +709,7 @@ function zones(){const B=document.body,w=innerWidth,h=innerHeight;B.classList.to
  const st=$('#style').getBoundingClientRect(),tl=document.querySelector('#hud .tools').getBoundingClientRect(),bt=$('#bottom').getBoundingClientRect(),ti=$('#ttl').getBoundingClientRect();
  const bh=Math.max(0,h-bt.top);document.documentElement.style.setProperty('--bh',Math.round(bh-((parseFloat(getComputedStyle(B).getPropertyValue('--sb'))||0)+8))+'px');
  Z.top=Math.max(st.bottom,ti.bottom)+6;Z.bot=bt.top-6;Z.tl=tl.left-6;Z.tb=tl.bottom+6;
- const top=Math.max(st.bottom,B.classList.contains('short')?tl.bottom:0)+4;const hb=B.classList.contains('compact')&&!B.classList.contains('short')?36:0;Z.free=Math.max(.35,Math.min(1,(bt.top-hb-top)/h));Z.cy=(top+bt.top-hb)/2-h/2;
+ const top=Math.max(st.bottom,B.classList.contains('short')?tl.bottom:0)+4;const cmp=B.classList.contains('compact'),hb=cmp&&!B.classList.contains('short')?36:0;Z.free=cmp?Math.max(.35,Math.min(1,(bt.top-hb-top)/h)):1;Z.cy=cmp?(top+bt.top-hb)/2-h/2:0;
  if(typeof fitNow=='function')fitNow()}
 addEventListener('resize',()=>requestAnimationFrame(zones));
 function checkFold(){const o=isOpen();document.body.classList.toggle('folded',!o);requestAnimationFrame(zones);if(!cur){wasOpen=o;return}
@@ -708,7 +721,7 @@ async function go(id){if(busy){if(id!==cur){pend=id;hud(id)}return}if(id===cur)r
  let data;try{const [d]=await Promise.all([load(id),new Promise(r=>{if(first||!(P.mode=='pop'||P.mode=='live'))r();else collapse(r)})]);data=d}
  catch(e){console.error(e);$('#load').textContent='Could not load this place. Tap it again to retry.';busy=false;delete cache[id];cur=prevId;if(prevId)hud(prevId);return}
  $('#load').classList.remove('on');
- if(act)root.remove(act.g);act=data;root.add(act.g);TM.uImg.value=act.tex;TM.uAlb.value=V(id).alb||.7;if(act.deep){TM.uDeep.value.copy(act.deep);TM.uWL.value.set(act.wl[0],act.wl[1])}TM.uLights.value=act.lights||act.tex;TM.uHasL.value=act.lights?1:0;TM.uWater.value=act.mask;waterMat.uniforms.uImg.value=act.tex;waterMat.uniforms.uMask.value=act.mask;
+ if(act)root.remove(act.g);act=data;root.add(act.g);TM.uImg.value=act.tex;TM.uAlb.value=V(id).alb||.7;if(act.deep){TM.uDeep.value.copy(act.deep);TM.uWL.value.set(act.wl[0],act.wl[1])}{const g=G(id).id,P={sey:[0x6ff2e2,0x14b4d2,0x1a62b0,1,1,.45,0],dxb:[0x7fdccb,0x2aa6b4,0x1f7c9a,.7,.5,.35,.42],cape:[0x4fae9f,0x24788a,0x1d5a7e,.35,.18,.8,.22]}[g]||[0x5ee8dc,0x0e9cc4,0x0a3a78,.7,.6,.5,0];WG.uShal.value.set(P[0]);WG.uMid.value.set(P[1]);WG.uDeep2.value.set(P[2]);WG.uClear.value=P[3];WG.uCaus.value=P[4];WG.uFoam.value=P[5];WG.uFloor.value=P[6]}TM.uLights.value=act.lights||act.tex;TM.uHasL.value=act.lights?1:0;TM.uWater.value=act.mask;waterMat.uniforms.uImg.value=act.tex;waterMat.uniforms.uMask.value=act.mask;
  U.uMs.value=1/act.k;U.uTerr.value=Math.max(act.meta.maxh/10,8)*act.k;U.uEx.value=act.ex||1;const vv=V(id);act.az0=vv.az!==undefined?vv.az:PI;act.el0=vv.el||.55;act.azSet=0;exT=act.meta.exag||1;U.uExag.value=exT;
  const v=V(id);U.uHoloCol.value.set(v.acc||'#5ff7e4');rimM.color.set(v.acc||'#5ff7e4').multiplyScalar(2);setMarks();applyTod();unfocus();busy=false;touchView(id);
  if(pend&&pend!==id){const n=pend;pend=null;go(n);return}
