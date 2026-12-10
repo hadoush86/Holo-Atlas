@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/sommelier.schema.json",
+  "title": "Sommelier layer (WSET L4 SAT / CMS deductive grid)",
+  "description": "Describes the TYPICAL wine of a region or grape, not a single bottle. All parts carry sources; text is expert-reviewed before completeness=complete.",
+  "type": "object",
+  "required": ["sources"],
+  "properties": {
+    "tasting": {
+      "type": "object",
+      "properties": {
+        "appearance": {"type": "object", "properties": {"intensity": {"enum": ["pale", "medium", "deep"]}, "colour": {"type": "string"}}},
+        "nose": {"type": "object", "properties": {"intensity": {"enum": ["light", "medium-", "medium", "medium+", "pronounced"]}, "primary": {"type": "array", "items": {"type": "string"}}, "secondary": {"type": "array", "items": {"type": "string"}}, "tertiary": {"type": "array", "items": {"type": "string"}}}},
+        "palate": {"type": "object", "properties": {
+          "sweetness": {"enum": ["dry", "off-dry", "medium-dry", "medium-sweet", "sweet", "luscious"]},
+          "acidity": {"enum": ["low", "medium-", "medium", "medium+", "high"]},
+          "tannin": {"enum": ["low", "medium-", "medium", "medium+", "high", null]},
+          "alcohol": {"enum": ["low", "medium", "high"]},
+          "body": {"enum": ["light", "medium-", "medium", "medium+", "full"]},
+          "finish": {"enum": ["short", "medium-", "medium", "medium+", "long"]}}},
+        "quality_readiness": {"type": "string"}
+      }
+    },
+    "blind_markers": {"type": "array", "items": {"type": "object", "required": ["vs", "clues"], "properties": {"vs": {"type": "string"}, "clues": {"type": "array", "items": {"type": "string"}}}}},
+    "service": {"type": "object", "properties": {"temp_c": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2}, "glass": {"type": "string"}, "decant_minutes": {"type": ["integer", "null"]}, "windows": {"type": "array", "items": {"type": "object", "required": ["tier", "years"], "properties": {"tier": {"enum": ["entry", "village_regional", "premier_grand_top"]}, "years": {"type": "string"}}}}}},
+    "vintages": {"type": "array", "items": {"type": "object", "required": ["year", "rating", "source"], "properties": {"year": {"type": "integer"}, "rating": {"type": "string"}, "note": {"type": "string"}, "source": {"$ref": "common.schema.json#/$defs/source"}}}},
+    "label_terms": {"type": "array", "items": {"type": "object", "required": ["term", "en", "meaning"], "properties": {"term": {"type": "string"}, "lang": {"type": "string"}, "en": {"type": "string"}, "meaning": {"type": "string"}, "legal_basis": {"type": "string"}}}},
+    "winemaking": {"type": "array", "items": {"type": "object", "required": ["method", "note"], "properties": {"method": {"type": "string"}, "tradition": {"enum": ["traditional", "modern", "both"]}, "note": {"type": "string"}}}},
+    "pairings": {"type": "array", "items": {"type": "object", "required": ["dish", "why"], "properties": {"dish": {"type": "string"}, "cuisine": {"enum": ["local", "international"]}, "why": {"type": "string"}, "mechanism": {"type": "array", "items": {"enum": ["acid", "tannin", "fat", "salt", "sweetness", "umami", "spice", "weight", "aroma"]}}}}},
+    "note": {"type": "object", "properties": {"beginner": {"type": "string"}, "expert": {"type": "string"}}},
+    "sources": {"$ref": "common.schema.json#/$defs/sources"}
+  }
+}

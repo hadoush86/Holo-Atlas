@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/tile-meta.schema.json",
+  "title": "Baked terrain tile meta.json",
+  "type": "object",
+  "required": ["region", "bounds", "exaggeration", "sea_level_dm", "dem", "imagery", "baked_at", "sources"],
+  "properties": {
+    "region": {"type": "string"},
+    "bounds": {"$ref": "common.schema.json#/$defs/bbox"},
+    "margin_deg": {"type": "number"},
+    "grid": {"type": "object", "properties": {"width": {"type": "integer"}, "height": {"type": "integer"}, "res_m": {"type": "number"}}},
+    "exaggeration": {"type": "number", "minimum": 1},
+    "sea_level_dm": {"type": "integer"},
+    "elevation_encoding": {"const": "int16-decimetres"},
+    "dem": {"type": "object", "required": ["product"], "properties": {"product": {"enum": ["Copernicus GLO-30", "Copernicus GLO-90"]}, "tiles": {"type": "array", "items": {"type": "string"}}}},
+    "imagery": {"type": "object", "required": ["product"], "properties": {"product": {"const": "Sentinel-2 L2A"}, "scenes": {"type": "array", "items": {"type": "string"}}, "date_range": {"type": "string"}, "composite": {"type": "string"}, "max_cloud_pct": {"type": "number"}}},
+    "soil": {"type": "object"},
+    "climate": {"type": "object"},
+    "elevation_stats": {"type": "object"},
+    "baked_at": {"type": "string", "format": "date-time"},
+    "sources": {"$ref": "common.schema.json#/$defs/sources"}
+  }
+}

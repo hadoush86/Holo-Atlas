@@ -1,0 +1,124 @@
+# Country configuration for Terroir Atlas.
+# Hard rule: the United States (US), Spain (ES) and Australia (AU), including all their territories, are excluded.
+
+excluded:
+  US: "Excluded by project rule (United States, incl. all states and territories)"
+  ES: "Excluded by project rule (Spain, incl. Canary Islands, Balearics, Ceuta, Melilla)"
+  AU: "Excluded by project rule (Australia, incl. all states, GI zones/regions/subregions and external territories)"
+# US/ES territories that OIV or Natural Earth may list separately (also excluded):
+excluded_territories: [PR, GU, VI, AS, MP, UM, NF, CX, CC, HM]
+
+# OIV database country names -> ISO 3166-1 alpha-2 (for names that do not match Natural Earth/Wikidata directly).
+# Aggregates and dissolved entities map to null (handled in oiv_aggregates).
+oiv_name_map:
+  "Bolivia": BO
+  "Cabo Verde": CV
+  "China, Hong Kong SAR": HK
+  "China, Macao SAR": MO
+  "China, Taiwan Province of": TW
+  "Congo": CG
+  "Congo (the Democratic Republic of the)": CD
+  "Czech Republic": CZ
+  "Côte d'Ivoire": CI
+  "Iran": IR
+  "Korea (the Democratic People's Republic of)": KP
+  "Korea (the Republic of)": KR
+  "Lao People's Democratic Republic": LA
+  "Luxemburg": LU
+  "Micronesia": FM
+  "Moldova": MD
+  "People's Republic of China": CN
+  "Republic of North Macedonia": MK
+  "Republic of Türkiye": TR
+  "Reunion island": RE
+  "Russia": RU
+  "Saint Pierre And Miquelon": PM
+  "State of Palestine": PS
+  "Syrian Arab Republic": SY
+  "Tanzania, the United Republic of": TZ
+  "United Kingdom": GB
+  "United States of America": US
+  "Venezuela": VE
+  "Vietnam": VN
+  "Virgin Islands": VI
+  "Brunei Darussalam": BN
+  "Eswatini": SZ
+  "Saint Helena": SH
+  "Netherlands Antilles": null
+  "Belgium and Luxemburg": null
+  "Serbia And Montenegro": null
+  "Global": null
+
+oiv_aggregates:
+  "Global": "World total, not a country"
+  "Belgium and Luxemburg": "Historical OIV aggregate; covered by BE and LU individually"
+  "Serbia And Montenegro": "State union dissolved 2006; covered by RS and ME individually"
+  "Netherlands Antilles": "Dissolved 2010; no wine or vineyard values recorded by OIV"
+
+# Territories shown with a parent country (labelled 'overseas').
+overseas:
+  RE: {parent: FR, note: "Réunion, French overseas department; shown with France, labelled overseas"}
+  PF: {parent: FR, note: "French Polynesia, French overseas collectivity; shown with France, labelled overseas"}
+
+# Neutral political notes (no position taken).
+political_notes:
+  IL: "The Galilee/Golan Heights wine area appears in Israeli wine regulations and is administered by Israel. Under international law the Golan Heights are generally regarded as Syrian territory occupied since 1967; Israel's 1981 annexation is recognised by very few states. The app records this note and takes no position."
+  PS: "State of Palestine; OIV lists it as 'State of Palestine'. Viticulture in Bethlehem governorate (Cremisan) and Ramallah governorate (Taybeh)."
+  XK: "Kosovo declared independence in 2008; recognised by many but not all UN member states. Not listed separately in OIV statistics."
+  TW: "Listed by OIV as 'China, Taiwan Province of'. Shown under the code TW without a position on status."
+
+# Minimum list from the project brief (section 3). Union with OIV is the coverage target.
+brief_minimum:
+  europe: [FR, IT, PT, DE, AT, CH, LU, BE, NL, GB, IE, DK, SE, "NO", PL, CZ, SK, HU, SI, HR, RS, BA, ME, MK, AL, XK, RO, BG, MD, UA, RU, BY, LT, LV, EE, GR, CY, MT, TR, LI, SM]
+  caucasus_middle_east: [GE, AM, AZ, LB, IL, PS, SY, JO, IQ, IR, EG]
+  africa: [ZA, MA, DZ, TN, NA, ZW, ET, KE, TZ, MG, CV, RE]
+  asia: [CN, JP, IN, TH, VN, MM, KH, ID, PH, KR, TW, KZ, UZ, TJ, TM, KG]
+  oceania: [NZ, PF]
+  americas: [CA, MX, AR, CL, BR, UY, PE, BO, PY, CO, VE, EC, CU, DO, GT]
+
+historical_wine_only:
+  IR: "Brief: historical viticulture only. OIV records a large vineyard area (table and dried grapes); commercial wine production is prohibited under current law."
+
+# Old World / New World convention used by the filter (a cultural-historical convention, not a legal category):
+# Old World = Europe, the Caucasus, the Middle East/Levant and Mediterranean North Africa (Egypt-Morocco).
+# Everything else = New World.
+old_world_extra: [GE, AM, AZ, LB, IL, PS, SY, JO, IQ, IR, EG, MA, DZ, TN, LY, TR, CY]
+
+# Region-register plan per country: official source to load in Phase 1 (loaded) or Phase 4 (pending).
+registers:
+  EU: "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+  NZ: "IPONZ Geographical Indications register - https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
+  pending:
+    GB: "UK GI register (DEFRA, post-Brexit UK GI scheme); eAmbrosia still lists pre-2021 UK registrations"
+    CH: "OFAG/BLW Swiss AOC register (cantonal AOC lists)"
+    ZA: "Wine of Origin scheme, Wine and Spirit Board / SAWIS (sawis.co.za currently unreachable from this environment)"
+    CA: "VQA Ontario Regulation 406/00 (DVAs), BC Wine Authority (GIs and sub-GIs), Nova Scotia, Québec IGP"
+    AR: "INV (Instituto Nacional de Vitivinicultura) IG/DOC register"
+    CL: "SAG / Decreto 464 (1994) and amendments, DO regions, sub-regions, zones and areas"
+    GE: "Sakpatenti register of appellations of origin (wine)"
+    MD: "ONVV / AGEPI PGI register (Codru, Ștefan Vodă, Valul lui Traian, Divin)"
+    "*": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+
+# Display order of official-language names for multilingual states (labels themselves come from Wikidata).
+# If a state has more than 3 distinct official-language labels, only the languages listed here are shown.
+name_language_order:
+  BE: [nl, fr, de]
+  CH: [de, fr, it, rm]
+  LU: [lb, fr, de]
+  XK: [sq, sr]
+  CY: [el, tr]
+  BO: [es]
+  ZA: [en, af]
+  ZW: [en]
+  TW: [zh-tw]
+  IN: [hi, en]
+  CA: [en, fr]
+  MT: [mt, en]
+  PH: [fil, en]
+  AF: [ps, fa]
+
+# Corrections where the Wikidata official-language label is outdated (each with its own source).
+local_name_overrides:
+  MK:
+    local: "Северна Македонија / Maqedonia e Veriut"
+    source: {url: "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280514bb9", title: "Final Agreement for the settlement of the differences ... (Prespa Agreement), in force 12 Feb 2019", publisher: "United Nations Treaty Collection", tier: official}

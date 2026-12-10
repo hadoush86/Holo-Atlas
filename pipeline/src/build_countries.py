@@ -1,0 +1,249 @@
+"""Build data/countries.json and pipeline/coverage_report.md from OIV statistics + the project brief.
+
+Coverage target = every country with a positive OIV value for wine production or vineyard surface area
+(1995-2025), united with the brief's minimum list. Only the USA, Spain and Australia may be excluded.
+Exit code 1 if any required country is missing (used by the build).
+"""
+import json
+import pathlib
+import sys
+import time
+
+import openpyxl
+import shapefile
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+PIPE = ROOT / "pipeline"
+RAW = PIPE / "raw"
+DATA = ROOT / "data"
+CFG = yaml.safe_load((PIPE / "config" / "countries.yaml").read_text())
+OIV_META = json.loads((RAW / "oiv_wine_vineyard.meta.json").read_text())
+WD_NAMES = json.loads((RAW / "wikidata_country_names.json").read_text())
+EAMB = json.loads((RAW / "eambrosia_wine.json").read_text())
+
+OIV_SRC = {"url": OIV_META["source"], "title": "OIV Statistical Database (wine production, vineyard surface area)",
+           "publisher": "International Organisation of Vine and Wine (OIV)", "accessed": OIV_META["accessed"],
+           "tier": "official"}
+WD_SRC = {"url": "https://www.wikidata.org/wiki/Property:P1705", "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+          "publisher": "Wikidata", "accessed": WD_NAMES["accessed"], "tier": "secondary",
+          "note": "Used only for the endonym display name"}
+EAMB_SRC = {"url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+            "title": "eAmbrosia - EU geographical indications register (wine)", "publisher": "European Commission, DG AGRI",
+            "accessed": EAMB["accessed"], "tier": "official"}
+EU = {"AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT",
+      "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"}
+EUROPE = set(CFG["brief_minimum"]["europe"])
+
+
+def ne_names():
+    r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
+    m = {}
+    for rec in r.records():
+        d = rec.as_dict()
+        iso = d["ISO_A2_EH"] if d["ISO_A2_EH"] not in ("-99", None) else d["ISO_A2"]
+        if iso in ("-99", None):
+            continue
+        for k in ("NAME", "NAME_LONG", "ADMIN", "NAME_SORT", "FORMAL_EN"):
+            if d.get(k):
+                m.setdefault(d[k].lower(), iso)
+    for iso, v in WD_NAMES["countries"].items():
+        m.setdefault(v["en"].lower(), iso)
+    return m
+
+
+def ne_short():
+    r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
+    out = {}
+    for rec in r.records():
+        d = rec.as_dict()
+        iso = d["ISO_A2_EH"] if d["ISO_A2_EH"] not in ("-99", None) else d["ISO_A2"]
+        if iso not in ("-99", None):
+            out.setdefault(iso, d["NAME_LONG"])
+    return out
+
+
+NE_SHORT = ne_short()
+
+
+def read_oiv():
+    ws = openpyxl.load_workbook(RAW / "oiv_wine_vineyard.xlsx").active
+    rows = list(ws.iter_rows(min_row=4, values_only=True))
+    names = ne_names()
+    by_iso, unmatched, aggregates, empty_names = {}, [], set(), []
+    allnames = sorted({r[1] for r in rows})
+    for n in allnames:
+        if n in CFG["oiv_name_map"]:
+            iso = CFG["oiv_name_map"][n]
+        else:
+            iso = names.get(n.lower())
+        if iso is None:
+            if n in CFG["oiv_aggregates"]:
+                aggregates.add(n)
+            else:
+                unmatched.append(n)
+            continue
+        by_iso.setdefault(iso, {"oiv_name": n, "wine": {}, "vine": {}})
+    for cont, n, prod, var, year, unit, q, flag in rows:
+        iso = CFG["oiv_name_map"].get(n, names.get(n.lower())) if n not in CFG["oiv_name_map"] else CFG["oiv_name_map"][n]
+        if iso is None or q is None or q <= 0:
+            continue
+        key = "wine" if prod == "Wine" else "vine"
+        by_iso[iso][key][int(year)] = float(q)
+    for iso, v in by_iso.items():
+        if not v["wine"] and not v["vine"]:
+            empty_names.append(v["oiv_name"])
+    if unmatched:
+        sys.exit(f"Unmapped OIV names: {unmatched}")
+    return by_iso, aggregates, sorted(empty_names)
+
+
+def latest(d, unit):
+    if not d:
+        return {"value": None, "note": "No positive value in the OIV database 1995-2025"}
+    y = max(d)
+    return {"value": d[y], "unit": unit, "year": y, "sources": [OIV_SRC]}
+
+
+def endonym(iso):
+    v = WD_NAMES["countries"].get(iso)
+    if not v:
+        return None, None
+    labels = v["official_labels"]
+    order = CFG.get("name_language_order", {}).get(iso)
+    if order:
+        labels = sorted([x for x in labels if x["lang"] in order], key=lambda x: order.index(x["lang"]))
+    names = []
+    for x in labels:
+        if x["name"] not in names:
+            names.append(x["name"])
+    if len(names) > (4 if order else 3):
+        sys.exit(f"{iso}: {len(names)} official-language names; add name_language_order")
+    return (" / ".join(names) if names else v["en"]), NE_SHORT.get(iso, v["en"])
+
+
+def main():
+    oiv, aggregates, oiv_empty = read_oiv()
+    excluded = set(CFG["excluded"]) | set(CFG["excluded_territories"])
+    brief = {iso for lst in CFG["brief_minimum"].values() for iso in lst}
+    oiv_positive = {iso for iso, v in oiv.items() if v["wine"] or v["vine"]}
+    target = (brief | oiv_positive) - excluded
+    eamb_count = {}
+    for r in EAMB["results"]:
+        if r["status"] == "Registered":
+            for c in (r["countryId"] or "").split(","):
+                eamb_count[c.strip().upper()] = eamb_count.get(c.strip().upper(), 0) + 1
+    countries = []
+    for iso in sorted(target):
+        o = oiv.get(iso, {"oiv_name": None, "wine": {}, "vine": {}})
+        local, en = endonym(iso)
+        ov = CFG.get("local_name_overrides", {}).get(iso)
+        if local is None:
+            sys.exit(f"No name for {iso}")
+        recent_wine = any(y >= 2015 for y in o["wine"])
+        if iso in CFG["historical_wine_only"]:
+            status, note = "historical_wine", CFG["historical_wine_only"][iso]
+        elif o["wine"]:
+            status = "wine"
+            note = None if recent_wine else f"OIV wine production last recorded {max(o['wine'])}"
+        elif iso in brief:
+            status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+        else:
+            status, note = "viticulture_only", "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+        reg = CFG["registers"]
+        if iso in EU and not eamb_count.get(iso):
+            rr = {"status": "none_exists", "registers": [reg["EU"]],
+                  "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."}
+        elif iso in EU or (iso == "GB" and eamb_count.get(iso)):
+            rr = {"status": "official_loaded" if iso in EU else "official_partial", "registers": [reg["EU"]]}
+            if iso in reg["pending"]:
+                rr["note"] = reg["pending"][iso]
+        elif iso == "NZ":
+            rr = {"status": "official_loaded", "registers": [reg[iso]]}
+        elif status == "viticulture_only":
+            rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
+        else:
+            rr = {"status": "pending", "note": reg["pending"].get(iso, reg["pending"]["*"])}
+            if eamb_count.get(iso):
+                rr["status"] = "official_partial"
+                rr["registers"] = [reg["EU"]]
+                rr["note"] += f" (eAmbrosia already lists {eamb_count[iso]} of its wine GIs protected in the EU)"
+        rec = {
+            "id": iso.lower(), "iso2": iso, "name": {"local": ov["local"] if ov else local, "en": en},
+            "status": status,
+            "world": "old" if (iso in EUROPE or iso in CFG["old_world_extra"]) else "new",
+            "oiv": {"listed": bool(o["oiv_name"]), **({"oiv_name": o["oiv_name"]} if o["oiv_name"] else {}),
+                    "wine_production_khl": latest(o["wine"], "1000 hl"),
+                    "vineyard_area_ha": latest(o["vine"], "ha")},
+            "region_register": rr,
+            "sources": [OIV_SRC, WD_SRC] + ([EAMB_SRC] if eamb_count.get(iso) else [])
+                       + ([dict(ov["source"], accessed=time.strftime("%Y-%m-%d"))] if ov else []),
+        }
+        if note:
+            rec["status_note"] = note
+        if iso in CFG["political_notes"]:
+            rec["political_note"] = CFG["political_notes"][iso]
+        if iso in CFG["overseas"]:
+            rec["overseas_of"] = CFG["overseas"][iso]["parent"]
+        countries.append(rec)
+
+    DATA.mkdir(exist_ok=True)
+    (DATA / "countries.json").write_text(json.dumps(countries, ensure_ascii=False, indent=1))
+
+    # ---- coverage check ----
+    have = {c["iso2"] for c in countries}
+    missing = sorted(target - have)
+    forbidden = sorted(have & excluded)
+    write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_empty, missing, forbidden)
+    print(f"countries: {len(countries)}  missing: {missing}  forbidden: {forbidden}")
+    if missing or forbidden:
+        sys.exit(1)
+
+
+def fmt(m, unit=""):
+    return "—" if m.get("value") is None else f"{m['value']:,.0f}{unit} ({m['year']})"
+
+
+def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_empty, missing, forbidden):
+    L = ["# Coverage report", "",
+         f"Generated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} by `pipeline/src/build_countries.py`.", "",
+         "## Method", "",
+         f"- **OIV basis:** OIV Statistical Database, *Wine — Production* and *Vineyard — Surface Area*, all countries, 1995–2025, "
+         f"exported {OIV_META['accessed']} from {OIV_META['source']} (Power BI *Export data*). A country is in scope if OIV records a "
+         "positive value for either variable in any year.",
+         "- **Brief minimum list** (section 3) is added on top. **Only the USA, Spain and Australia (and their territories) may be excluded.** "
+         "The build fails if any other in-scope country is missing, or if a US/ES/AU record exists.",
+         "- OIV *vineyard surface area* includes table-grape and drying-grape vineyards. Countries with vineyard area but no wine "
+         "production are kept as `viticulture_only`: listed and shown, without wine regions.",
+         "- **Status values:** `wine` (OIV wine production recorded) · `wine_unverified` (named in the brief, OIV shows no wine "
+         "production; national source to attach) · `viticulture_only` · `historical_wine` (Iran).", "",
+         "## Result", "",
+         f"- In-scope countries: **{len(countries)}** · missing: **{len(missing)}** {missing or ''} · US/ES/AU records present: **{len(forbidden)}** {forbidden or ''}",
+         f"- OIV countries with positive values: {len(oiv_positive)} (incl. excluded: {sorted(oiv_positive & excluded)})",
+         f"- **Check: {'PASS' if not missing and not forbidden else 'FAIL'}**", ""]
+    by = {}
+    for c in countries:
+        by.setdefault(c["status"], []).append(c)
+    L += ["| Status | Count |", "|---|---|"] + [f"| `{k}` | {len(v)} |" for k, v in sorted(by.items())] + [""]
+    L += ["## Countries", "",
+          "| ISO | Country | Local name | Status | OIV wine prod. (1000 hl) | OIV vineyard (ha) | In brief | Region register | Notes |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for c in sorted(countries, key=lambda c: c["name"]["en"]):
+        o = c["oiv"]
+        notes = "; ".join(x for x in [c.get("status_note"), ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
+                                      "political note" if c.get("political_note") else None] if x)
+        L.append(f"| {c['iso2']} | {c['name']['en']} | {c['name']['local']} | `{c['status']}` | {fmt(o['wine_production_khl'])} | "
+                 f"{fmt(o['vineyard_area_ha'])} | {'yes' if c['iso2'] in brief else 'no (added from OIV)'} | "
+                 f"`{c['region_register']['status']}` | {notes} |")
+    L += ["", "## Excluded (project rule)", "", "| ISO | Reason | OIV wine prod. (1000 hl) | OIV vineyard (ha) |", "|---|---|---|---|"]
+    for iso in CFG["excluded"]:
+        o = oiv.get(iso, {"wine": {}, "vine": {}})
+        L.append(f"| {iso} | {CFG['excluded'][iso]} | {fmt(latest(o['wine'], ''))} | {fmt(latest(o['vine'], ''))} |")
+    L += ["", "## OIV names not treated as countries", ""] + [f"- **{a}**: {CFG['oiv_aggregates'][a]}" for a in sorted(aggregates)]
+    L += ["", "## OIV names with no positive wine or vineyard value (out of scope)", "",
+          ", ".join(oiv_empty) + ".", ""]
+    (PIPE / "coverage_report.md").write_text("\n".join(L))
+
+
+if __name__ == "__main__":
+    main()

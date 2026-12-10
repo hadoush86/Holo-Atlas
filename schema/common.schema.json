@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/common.schema.json",
+  "title": "Terroir Atlas shared definitions",
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["url", "publisher", "accessed", "tier"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {"type": "string", "format": "uri"},
+        "title": {"type": "string"},
+        "publisher": {"type": "string"},
+        "accessed": {"type": "string", "format": "date"},
+        "tier": {
+          "enum": ["official", "scholarly", "reference", "secondary"],
+          "description": "official = legal register / regulator / statistical body; scholarly = peer-reviewed or VIVC-type scientific database; reference = recognised reference work (e.g. Oxford Companion, Wine Grapes); secondary = encyclopedia / trade body, used only until an official source is found"
+        },
+        "note": {"type": "string"}
+      }
+    },
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
+    "unknown": {
+      "description": "A value we could not source. Never guessed.",
+      "type": "object",
+      "required": ["value", "note"],
+      "additionalProperties": false,
+      "properties": {"value": {"type": "null"}, "note": {"type": "string", "minLength": 3}}
+    },
+    "localizedName": {
+      "type": "object",
+      "required": ["local"],
+      "additionalProperties": false,
+      "properties": {
+        "local": {"type": "string", "description": "Official spelling in the local language/script, with accents"},
+        "en": {"type": "string"},
+        "translit": {"type": "string", "description": "Latin transliteration for non-Latin scripts"},
+        "alt": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "measured": {
+      "description": "A numeric fact with year and source, or an explicit unknown",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["value", "unit", "sources"],
+          "additionalProperties": false,
+          "properties": {
+            "value": {"type": "number"},
+            "unit": {"type": "string"},
+            "year": {"type": "integer"},
+            "sources": {"$ref": "#/$defs/sources"},
+            "note": {"type": "string"}
+          }
+        },
+        {"$ref": "#/$defs/unknown"}
+      ]
+    },
+    "factGroup": {
+      "description": "Any block of facts; must carry its own sources",
+      "type": "object",
+      "required": ["sources"],
+      "properties": {"sources": {"$ref": "#/$defs/sources"}}
+    },
+    "isoCountry": {"type": "string", "pattern": "^[A-Z]{2}$|^XK$|^PS$", "not": {"enum": ["US", "ES", "AU"]}},
+    "bbox": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4, "description": "[west, south, east, north] in EPSG:4326"}
+  }
+}

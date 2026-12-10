@@ -1,0 +1,2802 @@
+{
+ "source": "https://query.wikidata.org/sparql",
+ "query": "SELECT ?iso ?en ?code ?label WHERE {\n  ?c wdt:P297 ?iso . ?c rdfs:label ?en FILTER(lang(?en)=\"en\")\n  OPTIONAL { ?c wdt:P37 ?lang . ?lang wdt:P424 ?code . ?c rdfs:label ?label FILTER(lang(?label)=?code) } }",
+ "accessed": "2026-12-10",
+ "countries": {
+  "DO": {
+   "en": "Dominican Republic",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "República Dominicana"
+    }
+   ]
+  },
+  "HT": {
+   "en": "Haiti",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Haïti"
+    },
+    {
+     "lang": "ht",
+     "name": "Ayiti"
+    }
+   ]
+  },
+  "CA": {
+   "en": "Canada",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Canada"
+    },
+    {
+     "lang": "fr",
+     "name": "Canada"
+    }
+   ]
+  },
+  "ZA": {
+   "en": "South Africa",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "South Africa"
+    },
+    {
+     "lang": "af",
+     "name": "Suid-Afrika"
+    },
+    {
+     "lang": "nr",
+     "name": "Isewula Afrika"
+    },
+    {
+     "lang": "nso",
+     "name": "Afrika Borwa"
+    },
+    {
+     "lang": "ss",
+     "name": "IRiphabhulikhi yeNingizimu Afrika"
+    },
+    {
+     "lang": "tn",
+     "name": "Aferika Borwa"
+    },
+    {
+     "lang": "st",
+     "name": "Afrika Borwa"
+    },
+    {
+     "lang": "zu",
+     "name": "IRiphabliki yaseNingizimu Afrika"
+    },
+    {
+     "lang": "xh",
+     "name": "UMzantsi Afrika"
+    },
+    {
+     "lang": "ts",
+     "name": "Afrika-Dzonga"
+    },
+    {
+     "lang": "ve",
+     "name": "Afurika Tshipembe"
+    }
+   ]
+  },
+  "SV": {
+   "en": "El Salvador",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "El Salvador"
+    }
+   ]
+  },
+  "JP": {
+   "en": "Japan",
+   "official_labels": [
+    {
+     "lang": "ja",
+     "name": "日本"
+    }
+   ]
+  },
+  "NO": {
+   "en": "Norway",
+   "official_labels": [
+    {
+     "lang": "nn",
+     "name": "Noreg"
+    },
+    {
+     "lang": "nb",
+     "name": "Norge"
+    }
+   ]
+  },
+  "IQ": {
+   "en": "Iraq",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "العراق"
+    },
+    {
+     "lang": "ku",
+     "name": "Iraq"
+    }
+   ]
+  },
+  "IE": {
+   "en": "Ireland",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Ireland"
+    },
+    {
+     "lang": "ga",
+     "name": "Éire"
+    }
+   ]
+  },
+  "IR": {
+   "en": "Iran",
+   "official_labels": [
+    {
+     "lang": "fa",
+     "name": "ایران"
+    }
+   ]
+  },
+  "MA": {
+   "en": "Morocco",
+   "official_labels": [
+    {
+     "lang": "zgh",
+     "name": "ⵍⵎⵖⵔⵉⴱ"
+    },
+    {
+     "lang": "ar",
+     "name": "المغرب"
+    }
+   ]
+  },
+  "ES": {
+   "en": "Spain",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "España"
+    }
+   ]
+  },
+  "CR": {
+   "en": "Costa Rica",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Costa Rica"
+    }
+   ]
+  },
+  "MZ": {
+   "en": "Mozambique",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Moçambique"
+    }
+   ]
+  },
+  "NA": {
+   "en": "Namibia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Namibia"
+    }
+   ]
+  },
+  "PA": {
+   "en": "Panama",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Panamá"
+    }
+   ]
+  },
+  "YE": {
+   "en": "Yemen",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "اليمن"
+    }
+   ]
+  },
+  "PL": {
+   "en": "Poland",
+   "official_labels": [
+    {
+     "lang": "pl",
+     "name": "Polska"
+    }
+   ]
+  },
+  "US": {
+   "en": "United States",
+   "official_labels": [
+    {
+     "lang": "ch",
+     "name": "Estados Unidus"
+    },
+    {
+     "lang": "es",
+     "name": "Estados Unidos"
+    },
+    {
+     "lang": "haw",
+     "name": "‘Amelika Hui Pū ‘ia"
+    },
+    {
+     "lang": "sm",
+     "name": "Iunaite Sitete o Amerika"
+    }
+   ]
+  },
+  "IL": {
+   "en": "Israel",
+   "official_labels": [
+    {
+     "lang": "he",
+     "name": "ישראל"
+    }
+   ]
+  },
+  "LT": {
+   "en": "Lithuania",
+   "official_labels": [
+    {
+     "lang": "lt",
+     "name": "Lietuva"
+    }
+   ]
+  },
+  "HU": {
+   "en": "Hungary",
+   "official_labels": [
+    {
+     "lang": "hu",
+     "name": "Magyarország"
+    }
+   ]
+  },
+  "NE": {
+   "en": "Niger",
+   "official_labels": [
+    {
+     "lang": "ha",
+     "name": "Nijar"
+    }
+   ]
+  },
+  "KG": {
+   "en": "Kyrgyzstan",
+   "official_labels": [
+    {
+     "lang": "ky",
+     "name": "Кыргызстан"
+    }
+   ]
+  },
+  "NG": {
+   "en": "Nigeria",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Nigeria"
+    }
+   ]
+  },
+  "JO": {
+   "en": "Jordan",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "الأردن"
+    }
+   ]
+  },
+  "NI": {
+   "en": "Nicaragua",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Nicaragua"
+    }
+   ]
+  },
+  "UG": {
+   "en": "Uganda",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Uganda"
+    },
+    {
+     "lang": "sw",
+     "name": "Uganda"
+    }
+   ]
+  },
+  "RW": {
+   "en": "Rwanda",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Rwanda"
+    },
+    {
+     "lang": "en",
+     "name": "Rwanda"
+    },
+    {
+     "lang": "rw",
+     "name": "Rwanda"
+    },
+    {
+     "lang": "sw",
+     "name": "Rwanda"
+    }
+   ]
+  },
+  "GR": {
+   "en": "Greece",
+   "official_labels": [
+    {
+     "lang": "el",
+     "name": "Ελλάδα"
+    }
+   ]
+  },
+  "AT": {
+   "en": "Austria",
+   "official_labels": [
+    {
+     "lang": "de",
+     "name": "Österreich"
+    }
+   ]
+  },
+  "LA": {
+   "en": "Laos",
+   "official_labels": [
+    {
+     "lang": "lo",
+     "name": "ປະເທດລາວ"
+    }
+   ]
+  },
+  "LB": {
+   "en": "Lebanon",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "لبنان"
+    }
+   ]
+  },
+  "PT": {
+   "en": "Portugal",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Portugal"
+    }
+   ]
+  },
+  "CL": {
+   "en": "Chile",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Chile"
+    }
+   ]
+  },
+  "BE": {
+   "en": "Belgium",
+   "official_labels": [
+    {
+     "lang": "nl",
+     "name": "België"
+    },
+    {
+     "lang": "fr",
+     "name": "Belgique"
+    },
+    {
+     "lang": "de",
+     "name": "Belgien"
+    }
+   ]
+  },
+  "TR": {
+   "en": "Turkey",
+   "official_labels": [
+    {
+     "lang": "tr",
+     "name": "Türkiye"
+    }
+   ]
+  },
+  "KW": {
+   "en": "Kuwait",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "الكويت"
+    }
+   ]
+  },
+  "UZ": {
+   "en": "Uzbekistan",
+   "official_labels": [
+    {
+     "lang": "uz",
+     "name": "Oʻzbekiston"
+    }
+   ]
+  },
+  "ST": {
+   "en": "São Tomé and Príncipe",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "São Tomé e Príncipe"
+    }
+   ]
+  },
+  "MV": {
+   "en": "Maldives",
+   "official_labels": [
+    {
+     "lang": "dv",
+     "name": "ދިވެހިރާއްޖެ"
+    }
+   ]
+  },
+  "MY": {
+   "en": "Malaysia",
+   "official_labels": [
+    {
+     "lang": "ms",
+     "name": "Malaysia"
+    }
+   ]
+  },
+  "EG": {
+   "en": "Egypt",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "مصر"
+    }
+   ]
+  },
+  "SN": {
+   "en": "Senegal",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Sénégal"
+    },
+    {
+     "lang": "wo",
+     "name": "Senegaal"
+    }
+   ]
+  },
+  "MM": {
+   "en": "Myanmar",
+   "official_labels": [
+    {
+     "lang": "my",
+     "name": "မြန်မာ"
+    }
+   ]
+  },
+  "SG": {
+   "en": "Singapore",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Singapore"
+    },
+    {
+     "lang": "ms",
+     "name": "Singapura"
+    },
+    {
+     "lang": "ta",
+     "name": "சிங்கப்பூர்"
+    }
+   ]
+  },
+  "SC": {
+   "en": "Seychelles",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Seychelles"
+    },
+    {
+     "lang": "en",
+     "name": "Seychelles"
+    }
+   ]
+  },
+  "MX": {
+   "en": "Mexico",
+   "official_labels": [
+    {
+     "lang": "nah",
+     "name": "Mexko"
+    },
+    {
+     "lang": "yua",
+     "name": "Meejikoo"
+    },
+    {
+     "lang": "es",
+     "name": "México"
+    }
+   ]
+  },
+  "NP": {
+   "en": "Nepal",
+   "official_labels": [
+    {
+     "lang": "ne",
+     "name": "नेपाल"
+    }
+   ]
+  },
+  "LU": {
+   "en": "Luxembourg",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Luxembourg"
+    },
+    {
+     "lang": "de",
+     "name": "Luxemburg"
+    },
+    {
+     "lang": "lb",
+     "name": "Lëtzebuerg"
+    }
+   ]
+  },
+  "DZ": {
+   "en": "Algeria",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "الجزائر"
+    }
+   ]
+  },
+  "LI": {
+   "en": "Liechtenstein",
+   "official_labels": [
+    {
+     "lang": "de",
+     "name": "Liechtenstein"
+    }
+   ]
+  },
+  "KE": {
+   "en": "Kenya",
+   "official_labels": [
+    {
+     "lang": "sw",
+     "name": "Kenya"
+    },
+    {
+     "lang": "en",
+     "name": "Kenya"
+    }
+   ]
+  },
+  "FI": {
+   "en": "Finland",
+   "official_labels": [
+    {
+     "lang": "sv",
+     "name": "Finland"
+    },
+    {
+     "lang": "fi",
+     "name": "Suomi"
+    }
+   ]
+  },
+  "OM": {
+   "en": "Oman",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "سلطنة عمان"
+    }
+   ]
+  },
+  "ET": {
+   "en": "Ethiopia",
+   "official_labels": [
+    {
+     "lang": "am",
+     "name": "ኢትዮጵያ"
+    }
+   ]
+  },
+  "BH": {
+   "en": "Bahrain",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "البحرين"
+    }
+   ]
+  },
+  "DK": {
+   "en": "Denmark",
+   "official_labels": [
+    {
+     "lang": "da",
+     "name": "Danmark"
+    }
+   ]
+  },
+  "SE": {
+   "en": "Sweden",
+   "official_labels": [
+    {
+     "lang": "sv",
+     "name": "Sverige"
+    }
+   ]
+  },
+  "PK": {
+   "en": "Pakistan",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Pakistan"
+    },
+    {
+     "lang": "ur",
+     "name": "پاکستان"
+    }
+   ]
+  },
+  "AM": {
+   "en": "Armenia",
+   "official_labels": [
+    {
+     "lang": "hy",
+     "name": "Հայաստան"
+    }
+   ]
+  },
+  "SL": {
+   "en": "Sierra Leone",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Sierra Leone"
+    }
+   ]
+  },
+  "GH": {
+   "en": "Ghana",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Ghana"
+    }
+   ]
+  },
+  "RS": {
+   "en": "Serbia",
+   "official_labels": [
+    {
+     "lang": "sr",
+     "name": "Србија"
+    }
+   ]
+  },
+  "SO": {
+   "en": "Somalia",
+   "official_labels": [
+    {
+     "lang": "so",
+     "name": "Soomaaliya"
+    },
+    {
+     "lang": "ar",
+     "name": "الصومال"
+    }
+   ]
+  },
+  "CH": {
+   "en": "Switzerland",
+   "official_labels": [
+    {
+     "lang": "it",
+     "name": "Svizzera"
+    },
+    {
+     "lang": "fr",
+     "name": "Suisse"
+    },
+    {
+     "lang": "de",
+     "name": "Schweiz"
+    },
+    {
+     "lang": "rm",
+     "name": "Svizra"
+    }
+   ]
+  },
+  "SA": {
+   "en": "Saudi Arabia",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "السعودية"
+    }
+   ]
+  },
+  "QA": {
+   "en": "Qatar",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "قطر"
+    }
+   ]
+  },
+  "IT": {
+   "en": "Italy",
+   "official_labels": [
+    {
+     "lang": "it",
+     "name": "Italia"
+    }
+   ]
+  },
+  "FR": {
+   "en": "France",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "France"
+    }
+   ]
+  },
+  "CN": {
+   "en": "People's Republic of China",
+   "official_labels": [
+    {
+     "lang": "zh-cn",
+     "name": "中华人民共和国"
+    }
+   ]
+  },
+  "AR": {
+   "en": "Argentina",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Argentina"
+    }
+   ]
+  },
+  "SD": {
+   "en": "Sudan",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Sudan"
+    },
+    {
+     "lang": "ar",
+     "name": "السودان"
+    }
+   ]
+  },
+  "LK": {
+   "en": "Sri Lanka",
+   "official_labels": [
+    {
+     "lang": "ta",
+     "name": "இலங்கை"
+    },
+    {
+     "lang": "si",
+     "name": "ශ්රී ලංකාව"
+    }
+   ]
+  },
+  "AU": {
+   "en": "Australia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Australia"
+    }
+   ]
+  },
+  "BR": {
+   "en": "Brazil",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Brasil"
+    }
+   ]
+  },
+  "GB": {
+   "en": "United Kingdom",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "United Kingdom"
+    }
+   ]
+  },
+  "SZ": {
+   "en": "Eswatini",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Eswatini"
+    },
+    {
+     "lang": "ss",
+     "name": "Umbuso weSwatini"
+    }
+   ]
+  },
+  "RU": {
+   "en": "Russia",
+   "official_labels": [
+    {
+     "lang": "ru",
+     "name": "Россия"
+    }
+   ]
+  },
+  "CF": {
+   "en": "Central African Republic",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "République centrafricaine"
+    },
+    {
+     "lang": "sg",
+     "name": "Ködörösêse tî Bêafrîka"
+    }
+   ]
+  },
+  "TJ": {
+   "en": "Tajikistan",
+   "official_labels": [
+    {
+     "lang": "tg",
+     "name": "Тоҷикистон"
+    }
+   ]
+  },
+  "PE": {
+   "en": "Peru",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Perú"
+    },
+    {
+     "lang": "ay",
+     "name": "Piruw"
+    },
+    {
+     "lang": "qu",
+     "name": "Piruw"
+    }
+   ]
+  },
+  "DE": {
+   "en": "Germany",
+   "official_labels": [
+    {
+     "lang": "de",
+     "name": "Deutschland"
+    }
+   ]
+  },
+  "SY": {
+   "en": "Syria",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "سوريا"
+    }
+   ]
+  },
+  "PH": {
+   "en": "Philippines",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Philippines"
+    }
+   ]
+  },
+  "PR": {
+   "en": "Puerto Rico",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Puerto Rico"
+    },
+    {
+     "lang": "es",
+     "name": "Puerto Rico"
+    }
+   ]
+  },
+  "TG": {
+   "en": "Togo",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Togo"
+    }
+   ]
+  },
+  "TW": {
+   "en": "Taiwan",
+   "official_labels": [
+    {
+     "lang": "zh-tw",
+     "name": "中華民國"
+    },
+    {
+     "lang": "szy",
+     "name": "Taywan"
+    },
+    {
+     "lang": "tay",
+     "name": "Taywan"
+    },
+    {
+     "lang": "trv",
+     "name": "Taiwan"
+    },
+    {
+     "lang": "ami",
+     "name": "Taywan"
+    },
+    {
+     "lang": "pwn",
+     "name": "Taiwan"
+    }
+   ]
+  },
+  "GI": {
+   "en": "Gibraltar",
+   "official_labels": [
+    {
+     "lang": "en-gb",
+     "name": "Gibraltar"
+    }
+   ]
+  },
+  "TN": {
+   "en": "Tunisia",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "تونس"
+    }
+   ]
+  },
+  "KH": {
+   "en": "Cambodia",
+   "official_labels": [
+    {
+     "lang": "km",
+     "name": "កម្ពុជា"
+    }
+   ]
+  },
+  "TL": {
+   "en": "Timor-Leste",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Timor-Leste"
+    },
+    {
+     "lang": "tet",
+     "name": "Timor-Leste"
+    }
+   ]
+  },
+  "TD": {
+   "en": "Chad",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "تشاد"
+    },
+    {
+     "lang": "fr",
+     "name": "Tchad"
+    }
+   ]
+  },
+  "KP": {
+   "en": "North Korea",
+   "official_labels": [
+    {
+     "lang": "ko-kp",
+     "name": "조선민주주의인민공화국"
+    },
+    {
+     "lang": "ko",
+     "name": "조선민주주의인민공화국"
+    }
+   ]
+  },
+  "BY": {
+   "en": "Belarus",
+   "official_labels": [
+    {
+     "lang": "be",
+     "name": "Беларусь"
+    },
+    {
+     "lang": "ru",
+     "name": "Беларусь"
+    }
+   ]
+  },
+  "GF": {
+   "en": "French Guiana",
+   "official_labels": [
+    {
+     "lang": "gcr",
+     "name": "Lagwiyann"
+    },
+    {
+     "lang": "fr",
+     "name": "Guyane"
+    }
+   ]
+  },
+  "XK": {
+   "en": "Kosovo",
+   "official_labels": [
+    {
+     "lang": "sr",
+     "name": "Косово"
+    },
+    {
+     "lang": "sq",
+     "name": "Kosovë"
+    }
+   ]
+  },
+  "LV": {
+   "en": "Latvia",
+   "official_labels": [
+    {
+     "lang": "lv",
+     "name": "Latvija"
+    }
+   ]
+  },
+  "ZM": {
+   "en": "Zambia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Zambia"
+    }
+   ]
+  },
+  "ZW": {
+   "en": "Zimbabwe",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Zimbabwe"
+    },
+    {
+     "lang": "sn",
+     "name": "Zimbabwe"
+    },
+    {
+     "lang": "st",
+     "name": "Zimbabwe"
+    },
+    {
+     "lang": "ny",
+     "name": "Zimbabwe"
+    },
+    {
+     "lang": "ve",
+     "name": "Zimbagwe"
+    },
+    {
+     "lang": "xh",
+     "name": "IZimbabwe"
+    },
+    {
+     "lang": "tn",
+     "name": "Zimbabwe"
+    },
+    {
+     "lang": "ts",
+     "name": "Zimbabwe"
+    }
+   ]
+  },
+  "EH": {
+   "en": "Western Sahara",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "الصحراء الغربية"
+    }
+   ]
+  },
+  "AX": {
+   "en": "Åland",
+   "official_labels": [
+    {
+     "lang": "sv",
+     "name": "Åland"
+    }
+   ]
+  },
+  "KY": {
+   "en": "Cayman Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Cayman Islands"
+    }
+   ]
+  },
+  "FO": {
+   "en": "Faroe Islands",
+   "official_labels": [
+    {
+     "lang": "fo",
+     "name": "Føroyar"
+    },
+    {
+     "lang": "da",
+     "name": "Færøerne"
+    }
+   ]
+  },
+  "IS": {
+   "en": "Iceland",
+   "official_labels": [
+    {
+     "lang": "is",
+     "name": "Ísland"
+    }
+   ]
+  },
+  "EE": {
+   "en": "Estonia",
+   "official_labels": [
+    {
+     "lang": "et",
+     "name": "Eesti"
+    }
+   ]
+  },
+  "IN": {
+   "en": "India",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "India"
+    },
+    {
+     "lang": "hi",
+     "name": "भारत"
+    }
+   ]
+  },
+  "UA": {
+   "en": "Ukraine",
+   "official_labels": [
+    {
+     "lang": "uk",
+     "name": "Україна"
+    }
+   ]
+  },
+  "FK": {
+   "en": "Falkland Islands",
+   "official_labels": [
+    {
+     "lang": "en-gb",
+     "name": "Falkland Islands"
+    }
+   ]
+  },
+  "MS": {
+   "en": "Montserrat",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Montserrat"
+    }
+   ]
+  },
+  "NZ": {
+   "en": "New Zealand",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "New Zealand"
+    },
+    {
+     "lang": "mi",
+     "name": "Aotearoa"
+    }
+   ]
+  },
+  "MO": {
+   "en": "Macau",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Macau"
+    },
+    {
+     "lang": "yue",
+     "name": "澳門"
+    }
+   ]
+  },
+  "TH": {
+   "en": "Thailand",
+   "official_labels": [
+    {
+     "lang": "th",
+     "name": "ประเทศไทย"
+    }
+   ]
+  },
+  "VI": {
+   "en": "United States Virgin Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "United States Virgin Islands"
+    }
+   ]
+  },
+  "IM": {
+   "en": "Isle of Man",
+   "official_labels": [
+    {
+     "lang": "gv",
+     "name": "Mannin"
+    },
+    {
+     "lang": "en",
+     "name": "Isle of Man"
+    }
+   ]
+  },
+  "BJ": {
+   "en": "Benin",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Bénin"
+    }
+   ]
+  },
+  "SK": {
+   "en": "Slovakia",
+   "official_labels": [
+    {
+     "lang": "sk",
+     "name": "Slovensko"
+    }
+   ]
+  },
+  "CZ": {
+   "en": "Czech Republic",
+   "official_labels": [
+    {
+     "lang": "cs",
+     "name": "Česko"
+    }
+   ]
+  },
+  "AE": {
+   "en": "United Arab Emirates",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "الإمارات العربية المتحدة"
+    }
+   ]
+  },
+  "TM": {
+   "en": "Turkmenistan",
+   "official_labels": [
+    {
+     "lang": "tk",
+     "name": "Türkmenistan"
+    }
+   ]
+  },
+  "SS": {
+   "en": "South Sudan",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "South Sudan"
+    }
+   ]
+  },
+  "TV": {
+   "en": "Tuvalu",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Tuvalu"
+    }
+   ]
+  },
+  "BI": {
+   "en": "Burundi",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Burundi"
+    },
+    {
+     "lang": "en",
+     "name": "Burundi"
+    },
+    {
+     "lang": "rn",
+     "name": "Uburundi"
+    }
+   ]
+  },
+  "GU": {
+   "en": "Guam",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Guam"
+    },
+    {
+     "lang": "ch",
+     "name": "Guåhan"
+    }
+   ]
+  },
+  "SU": {
+   "en": "Soviet Union",
+   "official_labels": [
+    {
+     "lang": "ru",
+     "name": "СССР"
+    },
+    {
+     "lang": "uk",
+     "name": "Союз Радянських Соціалістичних Республік"
+    },
+    {
+     "lang": "be",
+     "name": "СССР"
+    }
+   ]
+  },
+  "WS": {
+   "en": "Samoa",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Samoa"
+    },
+    {
+     "lang": "sm",
+     "name": "Sāmoa"
+    }
+   ]
+  },
+  "BW": {
+   "en": "Botswana",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Botswana"
+    }
+   ]
+  },
+  "BF": {
+   "en": "Burkina Faso",
+   "official_labels": [
+    {
+     "lang": "mos",
+     "name": "Burkina Faso"
+    }
+   ]
+  },
+  "TO": {
+   "en": "Tonga",
+   "official_labels": [
+    {
+     "lang": "to",
+     "name": "Tonga"
+    },
+    {
+     "lang": "en",
+     "name": "Tonga"
+    }
+   ]
+  },
+  "AS": {
+   "en": "American Samoa",
+   "official_labels": [
+    {
+     "lang": "sm",
+     "name": "Amerika Sāmoa"
+    },
+    {
+     "lang": "en",
+     "name": "American Samoa"
+    }
+   ]
+  },
+  "VN": {
+   "en": "Vietnam",
+   "official_labels": [
+    {
+     "lang": "vi",
+     "name": "Việt Nam"
+    }
+   ]
+  },
+  "MP": {
+   "en": "Northern Mariana Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Northern Mariana Islands"
+    },
+    {
+     "lang": "ch",
+     "name": "Notte Mariånas"
+    }
+   ]
+  },
+  "MD": {
+   "en": "Moldova",
+   "official_labels": [
+    {
+     "lang": "ro",
+     "name": "Republica Moldova"
+    }
+   ]
+  },
+  "KR": {
+   "en": "South Korea",
+   "official_labels": [
+    {
+     "lang": "ko",
+     "name": "대한민국"
+    }
+   ]
+  },
+  "KM": {
+   "en": "Comoros",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "جزر القمر"
+    },
+    {
+     "lang": "fr",
+     "name": "Comores"
+    }
+   ]
+  },
+  "SI": {
+   "en": "Slovenia",
+   "official_labels": [
+    {
+     "lang": "sl",
+     "name": "Slovenija"
+    }
+   ]
+  },
+  "VU": {
+   "en": "Vanuatu",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Vanuatu"
+    },
+    {
+     "lang": "en",
+     "name": "Vanuatu"
+    },
+    {
+     "lang": "bi",
+     "name": "Vanuatu"
+    }
+   ]
+  },
+  "RO": {
+   "en": "Romania",
+   "official_labels": [
+    {
+     "lang": "ro",
+     "name": "România"
+    }
+   ]
+  },
+  "GQ": {
+   "en": "Equatorial Guinea",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Guinée équatoriale"
+    },
+    {
+     "lang": "es",
+     "name": "Guinea Ecuatorial"
+    },
+    {
+     "lang": "pt",
+     "name": "Guiné Equatorial"
+    }
+   ]
+  },
+  "DJ": {
+   "en": "Djibouti",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Djibouti"
+    },
+    {
+     "lang": "ar",
+     "name": "جيبوتي"
+    }
+   ]
+  },
+  "DD": {
+   "en": "East Germany",
+   "official_labels": [
+    {
+     "lang": "de",
+     "name": "Deutsche Demokratische Republik"
+    }
+   ]
+  },
+  "UM": {
+   "en": "United States Minor Outlying Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "United States Minor Outlying Islands"
+    }
+   ]
+  },
+  "CG": {
+   "en": "Republic of the Congo",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "République du Congo"
+    }
+   ]
+  },
+  "CD": {
+   "en": "Democratic Republic of the Congo",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "République démocratique du Congo"
+    }
+   ]
+  },
+  "PG": {
+   "en": "Papua New Guinea",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Papua New Guinea"
+    },
+    {
+     "lang": "tpi",
+     "name": "Papua Niugini"
+    }
+   ]
+  },
+  "MK": {
+   "en": "North Macedonia",
+   "official_labels": [
+    {
+     "lang": "mk",
+     "name": "Македонија"
+    },
+    {
+     "lang": "sq",
+     "name": "Maqedonia e Veriut"
+    }
+   ]
+  },
+  "NR": {
+   "en": "Nauru",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Nauru"
+    },
+    {
+     "lang": "na",
+     "name": "Naoero"
+    }
+   ]
+  },
+  "YT": {
+   "en": "Mayotte",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Mayotte"
+    }
+   ]
+  },
+  "SB": {
+   "en": "Solomon Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Solomon Islands"
+    }
+   ]
+  },
+  "PW": {
+   "en": "Palau",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Palau"
+    },
+    {
+     "lang": "ja",
+     "name": "パラオ"
+    }
+   ]
+  },
+  "BG": {
+   "en": "Bulgaria",
+   "official_labels": [
+    {
+     "lang": "bg",
+     "name": "България"
+    }
+   ]
+  },
+  "ER": {
+   "en": "Eritrea",
+   "official_labels": [
+    {
+     "lang": "ti",
+     "name": "ኤርትራ"
+    },
+    {
+     "lang": "ar",
+     "name": "إرتريا"
+    },
+    {
+     "lang": "en",
+     "name": "Eritrea"
+    }
+   ]
+  },
+  "AF": {
+   "en": "Afghanistan",
+   "official_labels": [
+    {
+     "lang": "tk",
+     "name": "Owganystan"
+    },
+    {
+     "lang": "ps",
+     "name": "افغانستان"
+    },
+    {
+     "lang": "uz",
+     "name": "Afgʻoniston"
+    },
+    {
+     "lang": "ar",
+     "name": "أفغانستان"
+    }
+   ]
+  },
+  "RE": {
+   "en": "Réunion",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "La Réunion"
+    }
+   ]
+  },
+  "GL": {
+   "en": "Greenland",
+   "official_labels": [
+    {
+     "lang": "kl",
+     "name": "Kalaallit Nunaat"
+    }
+   ]
+  },
+  "BM": {
+   "en": "Bermuda",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Bermuda"
+    }
+   ]
+  },
+  "BD": {
+   "en": "Bangladesh",
+   "official_labels": [
+    {
+     "lang": "bn",
+     "name": "বাংলাদেশ"
+    }
+   ]
+  },
+  "AL": {
+   "en": "Albania",
+   "official_labels": [
+    {
+     "lang": "sq",
+     "name": "Shqipëria"
+    }
+   ]
+  },
+  "TC": {
+   "en": "Turks and Caicos Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Turks and Caicos Islands"
+    }
+   ]
+  },
+  "MH": {
+   "en": "Marshall Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Marshall Islands"
+    },
+    {
+     "lang": "mh",
+     "name": "M̧ajeļ"
+    }
+   ]
+  },
+  "AW": {
+   "en": "Aruba",
+   "official_labels": [
+    {
+     "lang": "nl",
+     "name": "Aruba"
+    },
+    {
+     "lang": "pap",
+     "name": "Aruba"
+    }
+   ]
+  },
+  "GM": {
+   "en": "The Gambia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "The Gambia"
+    }
+   ]
+  },
+  "GA": {
+   "en": "Gabon",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Gabon"
+    }
+   ]
+  },
+  "MN": {
+   "en": "Mongolia",
+   "official_labels": [
+    {
+     "lang": "mn",
+     "name": "Монгол Улс"
+    }
+   ]
+  },
+  "GN": {
+   "en": "Guinea",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Guinée"
+    }
+   ]
+  },
+  "BA": {
+   "en": "Bosnia and Herzegovina",
+   "official_labels": [
+    {
+     "lang": "sr",
+     "name": "Босна и Херцеговина"
+    },
+    {
+     "lang": "bs",
+     "name": "Bosna i Hercegovina"
+    },
+    {
+     "lang": "hr",
+     "name": "Bosna i Hercegovina"
+    }
+   ]
+  },
+  "GW": {
+   "en": "Guinea-Bissau",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Guiné-Bissau"
+    }
+   ]
+  },
+  "KI": {
+   "en": "Kiribati",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Kiribati"
+    }
+   ]
+  },
+  "AN": {
+   "en": "Netherlands Antilles",
+   "official_labels": [
+    {
+     "lang": "nl",
+     "name": "Nederlandse Antillen"
+    },
+    {
+     "lang": "pap",
+     "name": "Antias Hulandes"
+    },
+    {
+     "lang": "en",
+     "name": "Netherlands Antilles"
+    }
+   ]
+  },
+  "HR": {
+   "en": "Croatia",
+   "official_labels": [
+    {
+     "lang": "hr",
+     "name": "Hrvatska"
+    }
+   ]
+  },
+  "FM": {
+   "en": "Federated States of Micronesia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Federated States of Micronesia"
+    }
+   ]
+  },
+  "FJ": {
+   "en": "Fiji",
+   "official_labels": [
+    {
+     "lang": "hif",
+     "name": "Fiji"
+    },
+    {
+     "lang": "en",
+     "name": "Fiji"
+    },
+    {
+     "lang": "fj",
+     "name": "Viti"
+    }
+   ]
+  },
+  "ML": {
+   "en": "Mali",
+   "official_labels": [
+    {
+     "lang": "bm",
+     "name": "Mali"
+    },
+    {
+     "lang": "ff",
+     "name": "Maali"
+    }
+   ]
+  },
+  "AI": {
+   "en": "Anguilla",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Anguilla"
+    }
+   ]
+  },
+  "GG": {
+   "en": "Guernsey",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Guernsey"
+    },
+    {
+     "lang": "fr",
+     "name": "Guernesey"
+    }
+   ]
+  },
+  "CI": {
+   "en": "Ivory Coast",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Côte d'Ivoire"
+    }
+   ]
+  },
+  "AZ": {
+   "en": "Azerbaijan",
+   "official_labels": [
+    {
+     "lang": "az",
+     "name": "Azərbaycan"
+    }
+   ]
+  },
+  "BN": {
+   "en": "Brunei",
+   "official_labels": [
+    {
+     "lang": "en-gb",
+     "name": "Brunei"
+    },
+    {
+     "lang": "ms",
+     "name": "Brunei"
+    }
+   ]
+  },
+  "CM": {
+   "en": "Cameroon",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Cameroun"
+    },
+    {
+     "lang": "en",
+     "name": "Cameroon"
+    }
+   ]
+  },
+  "VE": {
+   "en": "Venezuela",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Venezuela"
+    }
+   ]
+  },
+  "CV": {
+   "en": "Cape Verde",
+   "official_labels": [
+    {
+     "lang": "pt",
+     "name": "Cabo Verde"
+    },
+    {
+     "lang": "kea",
+     "name": "Kabu Verdi"
+    }
+   ]
+  },
+  "PY": {
+   "en": "Paraguay",
+   "official_labels": [
+    {
+     "lang": "gn",
+     "name": "Paraguái"
+    },
+    {
+     "lang": "es",
+     "name": "Paraguay"
+    }
+   ]
+  },
+  "AD": {
+   "en": "Andorra",
+   "official_labels": [
+    {
+     "lang": "ca",
+     "name": "Andorra"
+    }
+   ]
+  },
+  "CW": {
+   "en": "Curaçao",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Curaçao"
+    },
+    {
+     "lang": "nl",
+     "name": "Curaçao"
+    },
+    {
+     "lang": "pap",
+     "name": "Kòrsou"
+    }
+   ]
+  },
+  "CY": {
+   "en": "Cyprus",
+   "official_labels": [
+    {
+     "lang": "tr",
+     "name": "Kıbrıs"
+    },
+    {
+     "lang": "el",
+     "name": "Κύπρος"
+    }
+   ]
+  },
+  "BT": {
+   "en": "Bhutan",
+   "official_labels": [
+    {
+     "lang": "dz",
+     "name": "འབྲུག་ཡུལ་"
+    }
+   ]
+  },
+  "LS": {
+   "en": "Lesotho",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Lesotho"
+    },
+    {
+     "lang": "st",
+     "name": "Lesotho"
+    }
+   ]
+  },
+  "TZ": {
+   "en": "Tanzania",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Tanzania"
+    },
+    {
+     "lang": "sw",
+     "name": "Tanzania"
+    }
+   ]
+  },
+  "GE": {
+   "en": "Georgia",
+   "official_labels": [
+    {
+     "lang": "ka",
+     "name": "საქართველო"
+    }
+   ]
+  },
+  "SH": {
+   "en": "Saint Helena, Ascension and Tristan da Cunha",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Saint Helena, Ascension and Tristan da Cunha"
+    }
+   ]
+  },
+  "MF": {
+   "en": "Saint-Martin",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Saint-Martin"
+    }
+   ]
+  },
+  "SR": {
+   "en": "Suriname",
+   "official_labels": [
+    {
+     "lang": "nl",
+     "name": "Suriname"
+    }
+   ]
+  },
+  "EC": {
+   "en": "Ecuador",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Ecuador"
+    },
+    {
+     "lang": "qug",
+     "name": "Ecuador"
+    }
+   ]
+  },
+  "KZ": {
+   "en": "Kazakhstan",
+   "official_labels": [
+    {
+     "lang": "kk",
+     "name": "Қазақстан"
+    },
+    {
+     "lang": "ru",
+     "name": "Казахстан"
+    }
+   ]
+  },
+  "TF": {
+   "en": "French Southern and Antarctic Lands",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Terres australes et antarctiques françaises"
+    }
+   ]
+  },
+  "GY": {
+   "en": "Guyana",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Guyana"
+    }
+   ]
+  },
+  "VG": {
+   "en": "British Virgin Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "British Virgin Islands"
+    }
+   ]
+  },
+  "LY": {
+   "en": "Libya",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "ليبيا"
+    }
+   ]
+  },
+  "BQ": {
+   "en": "Caribbean Netherlands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Caribbean Netherlands"
+    },
+    {
+     "lang": "nl",
+     "name": "Caribisch Nederland"
+    },
+    {
+     "lang": "pap",
+     "name": "Hulanda Karibense"
+    }
+   ]
+  },
+  "BL": {
+   "en": "Saint Barthélemy",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Saint-Barthélemy"
+    }
+   ]
+  },
+  "LR": {
+   "en": "Liberia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Liberia"
+    }
+   ]
+  },
+  "SX": {
+   "en": "Sint Maarten",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Sint Maarten"
+    },
+    {
+     "lang": "nl",
+     "name": "Sint Maarten"
+    }
+   ]
+  },
+  "HM": {
+   "en": "Heard Island and McDonald Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Heard Island and McDonald Islands"
+    }
+   ]
+  },
+  "MG": {
+   "en": "Madagascar",
+   "official_labels": [
+    {
+     "lang": "mg",
+     "name": "Madagasikara"
+    },
+    {
+     "lang": "fr",
+     "name": "Madagascar"
+    }
+   ]
+  },
+  "MT": {
+   "en": "Malta",
+   "official_labels": [
+    {
+     "lang": "mt",
+     "name": "Malta"
+    },
+    {
+     "lang": "en",
+     "name": "Malta"
+    }
+   ]
+  },
+  "CK": {
+   "en": "Cook Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Cook Islands"
+    }
+   ]
+  },
+  "CQ": {
+   "en": "Sark",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Sercq"
+    },
+    {
+     "lang": "en",
+     "name": "Sark"
+    }
+   ]
+  },
+  "AC": {
+   "en": "Ascension",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Ascension"
+    }
+   ]
+  },
+  "MW": {
+   "en": "Malawi",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Malawi"
+    },
+    {
+     "lang": "ny",
+     "name": "Malaŵi"
+    },
+    {
+     "lang": "tum",
+     "name": "Malaŵi"
+    }
+   ]
+  },
+  "CO": {
+   "en": "Colombia",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Colombia"
+    }
+   ]
+  },
+  "MR": {
+   "en": "Mauritania",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Mauritanie"
+    },
+    {
+     "lang": "ar",
+     "name": "موريتانيا"
+    }
+   ]
+  },
+  "PS": {
+   "en": "Palestine",
+   "official_labels": [
+    {
+     "lang": "ar",
+     "name": "دولة فلسطين"
+    }
+   ]
+  },
+  "CX": {
+   "en": "Christmas Island",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Christmas Island"
+    }
+   ]
+  },
+  "BO": {
+   "en": "Bolivia",
+   "official_labels": [
+    {
+     "lang": "gn",
+     "name": "Volívia"
+    },
+    {
+     "lang": "qu",
+     "name": "Wuliwya"
+    },
+    {
+     "lang": "ay",
+     "name": "Wuliwya"
+    },
+    {
+     "lang": "es",
+     "name": "Bolivia"
+    }
+   ]
+  },
+  "PF": {
+   "en": "French Polynesia",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Polynésie française"
+    }
+   ]
+  },
+  "MC": {
+   "en": "Monaco",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Monaco"
+    }
+   ]
+  },
+  "VA": {
+   "en": "Vatican City",
+   "official_labels": [
+    {
+     "lang": "it",
+     "name": "Città del Vaticano"
+    },
+    {
+     "lang": "la",
+     "name": "Civitas Vaticana"
+    }
+   ]
+  },
+  "LC": {
+   "en": "Saint Lucia",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Saint Lucia"
+    }
+   ]
+  },
+  "NF": {
+   "en": "Norfolk Island",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Norfolk Island"
+    }
+   ]
+  },
+  "JM": {
+   "en": "Jamaica",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Jamaica"
+    },
+    {
+     "lang": "jam",
+     "name": "Jumieka"
+    }
+   ]
+  },
+  "NL": {
+   "en": "Kingdom of the Netherlands",
+   "official_labels": [
+    {
+     "lang": "nl",
+     "name": "Koninkrijk der Nederlanden"
+    }
+   ]
+  },
+  "VC": {
+   "en": "Saint Vincent and the Grenadines",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Saint Vincent and the Grenadines"
+    }
+   ]
+  },
+  "MU": {
+   "en": "Mauritius",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Maurice"
+    },
+    {
+     "lang": "en",
+     "name": "Mauritius"
+    }
+   ]
+  },
+  "KN": {
+   "en": "Saint Kitts and Nevis",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Saint Kitts and Nevis"
+    }
+   ]
+  },
+  "GD": {
+   "en": "Grenada",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Grenada"
+    }
+   ]
+  },
+  "TT": {
+   "en": "Trinidad and Tobago",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Trinidad and Tobago"
+    }
+   ]
+  },
+  "CU": {
+   "en": "Cuba",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Cuba"
+    }
+   ]
+  },
+  "BB": {
+   "en": "Barbados",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Barbados"
+    }
+   ]
+  },
+  "ID": {
+   "en": "Indonesia",
+   "official_labels": [
+    {
+     "lang": "id",
+     "name": "Indonesia"
+    }
+   ]
+  },
+  "HN": {
+   "en": "Honduras",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Honduras"
+    }
+   ]
+  },
+  "AG": {
+   "en": "Antigua and Barbuda",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Antigua y Barbuda"
+    },
+    {
+     "lang": "en",
+     "name": "Antigua and Barbuda"
+    }
+   ]
+  },
+  "GT": {
+   "en": "Guatemala",
+   "official_labels": [
+    {
+     "lang": "es",
+     "name": "Guatemala"
+    }
+   ]
+  },
+  "NC": {
+   "en": "New Caledonia",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Nouvelle-Calédonie"
+    }
+   ]
+  },
+  "BZ": {
+   "en": "Belize",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Belize"
+    }
+   ]
+  },
+  "BS": {
+   "en": "The Bahamas",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "The Bahamas"
+    }
+   ]
+  },
+  "DM": {
+   "en": "Dominica",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Dominica"
+    }
+   ]
+  },
+  "PM": {
+   "en": "Saint Pierre and Miquelon",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Saint-Pierre-et-Miquelon"
+    }
+   ]
+  },
+  "SM": {
+   "en": "San Marino",
+   "official_labels": [
+    {
+     "lang": "it",
+     "name": "San Marino"
+    }
+   ]
+  },
+  "PN": {
+   "en": "Pitcairn Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Pitcairn Islands"
+    },
+    {
+     "lang": "pih",
+     "name": "Pitkern Ailen"
+    }
+   ]
+  },
+  "NU": {
+   "en": "Niue",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Niue"
+    }
+   ]
+  },
+  "GS": {
+   "en": "South Georgia and the South Sandwich Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "South Georgia and the South Sandwich Islands"
+    }
+   ]
+  },
+  "WF": {
+   "en": "Wallis and Futuna",
+   "official_labels": [
+    {
+     "lang": "fr",
+     "name": "Wallis-et-Futuna"
+    }
+   ]
+  },
+  "CC": {
+   "en": "Cocos (Keeling) Islands",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Cocos (Keeling) Islands"
+    }
+   ]
+  },
+  "JE": {
+   "en": "Jersey",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Jersey"
+    }
+   ]
+  },
+  "YU": {
+   "en": "Yugoslavia",
+   "official_labels": [
+    {
+     "lang": "sh",
+     "name": "Jugoslavija"
+    }
+   ]
+  },
+  "TK": {
+   "en": "Tokelau",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "Tokelau"
+    }
+   ]
+  },
+  "IO": {
+   "en": "British Indian Ocean Territory",
+   "official_labels": [
+    {
+     "lang": "en",
+     "name": "British Indian Ocean Territory"
+    }
+   ]
+  },
+  "PC": {
+   "en": "Trust Territory of the Pacific Islands",
+   "official_labels": []
+  },
+  "CP": {
+   "en": "Clipperton Island",
+   "official_labels": []
+  },
+  "SJ": {
+   "en": "Svalbard and Jan Mayen",
+   "official_labels": []
+  },
+  "TA": {
+   "en": "Tristan da Cunha",
+   "official_labels": []
+  },
+  "HK": {
+   "en": "Hong Kong",
+   "official_labels": []
+  },
+  "GP": {
+   "en": "Guadeloupe",
+   "official_labels": []
+  },
+  "MQ": {
+   "en": "Martinique",
+   "official_labels": []
+  },
+  "BV": {
+   "en": "Bouvet Island",
+   "official_labels": []
+  },
+  "AQ": {
+   "en": "Antarctica",
+   "official_labels": []
+  },
+  "UY": {
+   "en": "Uruguay",
+   "official_labels": []
+  },
+  "ME": {
+   "en": "Montenegro",
+   "official_labels": []
+  }
+ }
+}
