@@ -1,0 +1,756 @@
+{
+ "id": "graciano",
+ "prime_name": "GRACIANO",
+ "display_name": "Graciano",
+ "vivc": 4935,
+ "wikidata": "Q119794",
+ "berry_colour": "noir",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "ALICANTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BARBERA SARDA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 976",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "BASTARDO NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOIS DUR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORDELAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALE MANNU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALE PICCOLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALE PITICCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALEDDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALEDDU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALEDDU BIANEA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALI MANNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALI MANNU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOVALIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BUALEDDU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CADELANISCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGLIUNARI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNIULARI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNOLARI NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNONALE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNORALI NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNOVALI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNOVALI NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNULARI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNULARI BASTARDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNULARI SARDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CAGNULATU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CALDA REIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CALDAREDDHU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CALDAREDDU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CALDARELLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARDINISSIA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARGO MUOL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARRIXA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CASCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CENDRON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHARGE MULET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "COUROUILLADE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "COUTHURIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "COUTURIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DRUG",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ENFARINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRACIANA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRACIANO 15-5",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRACIANO DE HARO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRACIANO TINTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROS NEGRETTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROSSE NEGRETTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "HIMRISNKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "JERUSANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KARIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MARASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MARISTEDDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MATAROU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MATEROU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MINOSTELLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MINUSTELLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MINUSTELLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MINUSTILLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONASTEOU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONASTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONASTRELL MENUDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONASTRELL VERDADERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONESTAOU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MONESTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORAIOLA MINORE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORASTELL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORESTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORISTELL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORRASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORRASTEL TANTOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOURA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOURASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOUROUSTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOURRASTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MURASTELLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MURISTEDDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MURISTEDDU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MURISTELLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MUSTINELLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRETTE DE MONTAUBAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRETTE DE PAYS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NIEDDU PRUNIZZA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PERPIGNAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PERPIGNANOU BOIS DUR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PERPIGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE LEDENON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TANAT GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TANNAT BORDELAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TANNAT GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DE FONTES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DO PADRE ANTONIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA FONTES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MENCIDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MENUDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MIUDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILHO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILLA DE ROTA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILLO ALICANTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTILLU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO MENUDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TORRENTES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "UVA CAGNELATA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERDADERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "XERES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "XEREZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ZINZILLOSA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "SPAIN",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4935",
+    "title": "VIVC passport 4935 — GRACIANO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4935",
+   "title": "VIVC passport 4935 — GRACIANO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q119794",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}
