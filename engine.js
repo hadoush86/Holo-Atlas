@@ -13,14 +13,14 @@ if(T.ColorManagement&&'legacyMode'in T.ColorManagement)T.ColorManagement.legacyM
 const RAD=2.985;
 
 /* ---------- shared uniforms + projected-material patch ---------- */
-const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uPT:{value:[0,1,2,3,4,5,6,7].map(()=>new T.Vector3())},uPB:{value:[0,1,2,3,4,5].map(()=>new T.Vector3())},uPR:{value:[0,1,2,3].map(()=>new T.Vector3())},uTerr:{value:.05},uEx:{value:1},uFold:{value:0}};
+const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uPT:{value:[0,1,2,3,4,5,6,7].map(()=>new T.Vector3())},uPB:{value:[0,1,2,3,4,5].map(()=>new T.Vector3())},uPR:{value:[0,1,2,3].map(()=>new T.Vector3())},uTerr:{value:.05},uEx:{value:1},uFold:{value:0},uHB:{value:1}};
 const PU={uPR:{value:1}};
 function patch(mat,defs={}){
  mat.defines=Object.assign(mat.defines||{},defs);
  mat.onBeforeCompile=s=>{
   for(const k in U)s.uniforms[k]=U[k];
   s.vertexShader=s.vertexShader.replace('#include <common>',`#include <common>
-attribute float aDelay;attribute float aBase;uniform float uPop,uTime,uGlitch,uExag,uStyle,uTerr,uEx,uFold;varying vec3 vWp;varying float vB;
+attribute float aDelay;attribute float aBase;uniform float uPop,uTime,uGlitch,uExag,uStyle,uTerr,uEx,uFold,uHB;varying vec3 vWp;varying float vB;
 #ifdef TERR
 attribute float aSm;
 #endif
@@ -48,7 +48,11 @@ if(aG>0.)snapL=terr(aG/uEx)*uEx-aBase;
 #else
 if(y0>0.)snapL=(terr(y0/uEx)*uEx-y0)/max(sy,1e-6);
 #endif
-transformed.y+=snapL;}
+transformed.y+=snapL;
+#ifdef WIN
+{float bb=aBase+snapL;transformed.y=bb+(transformed.y-bb)*uHB;}
+#endif
+}
 #endif
 #if defined(TREE)
 if(uStyle>1.5&&(length(position.xz)>.15||position.y>.5)){float t=clamp((position.y-.07)/1.1,0.,1.);transformed.xz*=(1.-t)*1.25;transformed.y=.38+t*1.55;}
@@ -62,7 +66,7 @@ b*=uExag;
 #endif
 transformed.y=b+(transformed.y-b)*e;vB=aBase;
 #ifdef WIN
-vH=aH;vId=aId;
+vH=aH*(uStyle>1.5?uHB:1.);vId=aId;
 #endif
 vec4 hw=modelMatrix*
 #ifdef USE_INSTANCING
@@ -104,7 +108,8 @@ if(uStyle>.5){vec3 im0=uStyle>1.5?texture2D(uImg,vTU,3.).rgb:texture2D(uImg,vTU)
   c*=mod(lay,2.)<.5?1.:.95;
   float riser=1.-smoothstep(.45,.75,fn.y);
   float ply=fract(lq*3.);vec3 core=mix(vec3(.96,.94,.89),vec3(.80,.77,.70),smoothstep(.75,.95,ply)+(1.-smoothstep(.0,.12,ply))*.6);
-  c=mix(c,mix(core,c,.25),riser);
+  float rq=fract(lq);vec3 rc=mix(c*.8,core,.2)*mix(.68,1.,smoothstep(.0,.5,rq));rc=mix(rc,core,smoothstep(.9,.99,rq)*.8);
+  c=mix(c,rc,riser);
   c=pow(c,vec3(2.2));
   float fib=hn(vWp.xz*900.)*.6+hn(vWp.xz*240.)*.4;c*=.96+.06*fib;diffuseColor.rgb=c*.58;}
 }
@@ -286,6 +291,8 @@ const PAPER={
 function setPaper(grp){const P=PAPER[grp]||PAPER.sey,put=(a,v)=>a.forEach((h,i)=>{const n=parseInt(h.slice(1),16);v[i].set((n>>16&255)/255,(n>>8&255)/255,(n&255)/255)});
  put(P.t,U.uPT.value);put(P.b,U.uPB.value);put(P.r,U.uPR.value)}
 setPaper('sey');
+/* Paper pops: stretched relief, taller buildings and a lower, stronger sun for long crisp shadows */
+const PAPX=1.45,PAPB=1.6;
 function applyStyle(st){style=st;U.uStyle.value=st==3?0:st;U.uFan.value=st==3?1:0;if(window.FANTASY&&FANTASY.show)FANTASY.show(st==3);const c=STY[st];scene.background=st==0?(realSky||C(c.bg)):st==3?C(c.bg):SKY[st];todKey='';applyTod();table.material.color.set(c.bg==0x04060a?0x0c1118:c.tb);table.material.metalness=c.tm;
  boatMat.color.set(st==1?0x9a6b4a:0xef7d62);document.body.dataset.style=['real','water','paper','fantasy'][st];if(act){fanVis();if(focused>=0)unfocus();setMarks()}
  document.querySelectorAll('#style button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===st));huntUI()}
@@ -383,6 +390,7 @@ function applyTod(){if(!cur)return;let p,k=todMode,hr;const south=V(cur).lat<0;
  if(k=='live'){hr=localHour();if(hr>=7.2&&hr<17.6){p={...TOD.day,e:20+40*Math.sin(PI*(hr-6.5)/12)};k='day'}else if(hr>=5.4&&hr<19.4){p={...TOD.sunset};k='sunset'}else{p={...TOD.night};k='night';hr=22}}
  else{p={...TOD[k]};hr=k=='day'?10.5:k=='sunset'?18.6:22}
  if(typeof style!='undefined'&&style==3){p={...TOD.fan};k='fan';hr=17.2}
+ if(typeof style!='undefined'&&style==2&&k!='night'){p.si*=1.22;p.hi*=.7;p.e=Math.min(p.e,32)}
  /* compass azimuth of the sun: east in the morning, north at noon south of the equator (south in the north), west in the evening */
  const az=(90+(south?-1:1)*(hr-6)/12*180)*PI/180,el=p.e*PI/180;
  const dir=new V3(Math.sin(az)*Math.cos(el),Math.sin(el),-Math.cos(az)*Math.cos(el));
@@ -809,7 +817,7 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
  else if(P.mode=='cover'){E.uOn.value=.22+.08*Math.sin(time*2.2);U.uReveal.value=-1;U.uPop.value=0;E.uPulse.value=9}
  else if(P.mode=='live')E.uOn.value=1;
  E.uOn.value*=STY[style].on;SL.value+=((P.mode=='live'?1:0)-SL.value)*Math.min(1,dt*1.5);decoTick(time,P.mode=='live'||P.mode=='pop'&&P.t>2.5);
- U.uExag.value+=(exT-U.uExag.value)*(1-Math.exp(-dt*4));
+ {const pp=style==2,kk=1-Math.exp(-dt*4);U.uExag.value+=(exT*(pp?PAPX:1)-U.uExag.value)*kk;U.uHB.value+=((pp?PAPB:1)-U.uHB.value)*kk}
  U.uGlitch.value=0;
  if(idle>6&&focused<0&&!reduce)des.az+=dt*(P.mode=='cover'?.12:.04);
  const k=1-Math.exp(-dt*(P.mode=='pop'?2.5:5));cam_.az+=(des.az-cam_.az)*k;cam_.el+=(des.el-cam_.el)*k;cam_.dist+=(des.dist-cam_.dist)*k;cam_.tgt.lerp(des.tgt,k);
