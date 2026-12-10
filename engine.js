@@ -216,7 +216,7 @@ const TREE=(()=>{const c=new T.IcosahedronGeometry(1,1).scale(1,.55,1).translate
 const BOX=new T.BoxGeometry(1,1,1).translate(0,.5,0),CYL=new T.CylinderGeometry(.5,.5,1,20).translate(0,.5,0),SPH=new T.SphereGeometry(.5,16,10,0,PI*2,0,PI/2);
 
 /* ---------- renderer, room, table ---------- */
-const cv=$('#c'),renderer=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
+const cv=$('#c');let renderer;try{renderer=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'})}catch(err){$('#boot').textContent='This device could not start 3D graphics. On iPhone, turn off Lockdown Mode for this site or close other tabs, then reload.';return}
 cv.addEventListener('webglcontextlost',e=>{e.preventDefault();const l=$('#load');l.textContent='Graphics memory was reset. Reloading…';l.classList.add('on');setTimeout(()=>location.reload(),1200)});
 let PR=Math.min(devicePixelRatio,2.5);renderer.setPixelRatio(PR);PU.uPR.value=PR;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
 const scene=new T.Scene();scene.background=C(0x04060a);
@@ -281,7 +281,7 @@ let style=0;try{style=+(localStorage.getItem(A.key+'-style')||0)||0}catch(e){}if
 function fanVis(){if(!act)return;for(const o of act.g.children)if(!o.userData.base&&!o.userData.fanKeep){if(style==3){if(o.userData.vis0===undefined)o.userData.vis0=o.visible;o.visible=false}else if(o.userData.vis0!==undefined){o.visible=o.userData.vis0;delete o.userData.vis0}}}
 function applyStyle(st){style=st;U.uStyle.value=st==3?0:st;U.uFan.value=st==3?1:0;if(window.FANTASY&&FANTASY.show)FANTASY.show(st==3);const c=STY[st];scene.background=st==0?(realSky||C(c.bg)):st==3?C(c.bg):SKY[st];todKey='';applyTod();table.material.color.set(c.bg==0x04060a?0x0c1118:c.tb);table.material.metalness=c.tm;
  boatMat.color.set(st==1?0x9a6b4a:0xef7d62);document.body.dataset.style=['real','water','paper','fantasy'][st];if(act){fanVis();if(focused>=0)unfocus();setMarks()}
- document.querySelectorAll('#style button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===st))}
+ document.querySelectorAll('#style button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===st));huntUI()}
 const boatMat=new T.MeshStandardMaterial({color:0xef7d62,roughness:.9,side:T.DoubleSide});
 const BOAT=(()=>{const h=new T.BufferGeometry(),P=[-.028,0,-.009,.028,0,-.009,.036,.012,-.013,-.036,.012,-.013, -.028,0,.009,.028,0,.009,.036,.012,.013,-.036,.012,.013];
  h.setAttribute('position',new T.Float32BufferAttribute(P,3));h.setIndex([0,1,2,0,2,3,4,6,5,4,7,6,0,4,5,0,5,1,0,3,7,0,7,4,1,5,6,1,6,2]);h.computeVertexNormals();
@@ -659,7 +659,7 @@ function setMarks(){const src=style==3&&window.FANTASY&&FANTASY.marks?FANTASY.ma
  const ex=$('#exag');ex.hidden=!(act.meta.exag>1);ex.setAttribute('aria-pressed',exT>1);ex.textContent=exT>1?`Relief ×${act.meta.exag}`:'True relief'}
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function focus(i){const m=marks[i];if(!m||m.k=='area')return;if(i===focused){unfocus();return}
- focused=i;if(m.cre){des.tgt.set(m.p[0],root.position.y+m.p[1]-.05,m.p[2]);des.dist=Math.max(m.zd*1.6,fit*.18);des.el=Math.max(des.el,.3);idle=0;fillCard(m);$('#cgo').hidden=true;card.classList.add('on');document.body.classList.add('carded');card.querySelector('.cbd').scrollTop=0;mark();ping(660);return}
+ focused=i;if(m.cre){huntFound(m);des.tgt.set(m.p[0],root.position.y+(m.fly?m.p[1]*.5:m.p[1]-.05),m.p[2]);des.dist=Math.max(m.zd*(m.fly?2.6:2),fit*.3);des.el=Math.max(des.el,.42);idle=0;fillCard(m);$('#cgo').hidden=true;card.classList.add('on');document.body.classList.add('carded');card.querySelector('.cbd').scrollTop=0;mark();ping(660);return}
  des.tgt.set(m.p[0],root.position.y+m.p[1]-(m.k=='peak'?.012:.02)+(m.zoom?m.zoom*act.k*.08:.01),m.p[2]);{const d0=Math.max(.03,(m.zoom||Math.min(700,act.meta.size*.09))*act.k);des.dist=document.body.classList.contains('folded')?Math.max(d0*1.6,fit*.42):Math.max(d0*1.15,fit*.22)}des.el=Math.max(des.el,.35);idle=0;
  fillCard(m);
  const gb=$('#cgo');gb.hidden=!m.go;if(m.go)gb.textContent='Open '+V(m.go).nav+' in 3D';gb.onclick=()=>go(m.go);
@@ -699,8 +699,19 @@ $('#compass').onclick=()=>{des.az=0;unfocus();des.az=0;toast('North up');ping(60
 const STN=['Real terrain','','Paper town','Fantasy world'];
 $('#style').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const st=+b.dataset.s;if(st===style)return;try{localStorage.setItem(A.key+'-style',st)}catch(_){}toast(STN[st]);ping(560+st*120);
  if(!busy&&act&&(P.mode=='live'||P.mode=='pop'))collapse(()=>{applyStyle(st);startPop()});else applyStyle(st)});
+const HUDR=[$('#style'),$('#hunt')];let hudR=[],hudT=-9;
+let tt=0;function toast(t,ms=1600){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),ms)}
+/* creature hunt: find all twelve across the three destinations; progress stays on this device */
+const HUNT={sey:['serpent','kraken','megalodon','aepyornis'],cape:['dragon','adamastor','dutchman','massospondylus'],dxb:['roc','djinn','bahamut','stego']},HUNTN={sey:'the Seychelles',cape:'Cape Town',dxb:'Dubai'},HUNT_ALL=Object.values(HUNT).flat();
+let found=new Set();try{found=new Set(JSON.parse(localStorage.getItem('atlas-found')||'[]').filter(k=>HUNT_ALL.includes(k)))}catch(e){}
+function huntUI(){const h=$('#hunt');if(!h)return;hudT=-9;h.hidden=style!=3;h.querySelector('b').textContent=found.size;h.classList.toggle('all',found.size==HUNT_ALL.length)}
+function huntFound(m){if(found.has(m.cre))return;found.add(m.cre);try{localStorage.setItem('atlas-found',JSON.stringify([...found]))}catch(e){}
+ const h=$('#hunt');huntUI();h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop');
+ if(found.size==HUNT_ALL.length){toast('All 12 creatures found. You are a Legend of the Atlas!',4200);[523,659,784,1047].forEach((f,i)=>setTimeout(()=>ping(f),i*170))}
+ else{toast(`New creature found: ${m.t} · ${found.size} of ${HUNT_ALL.length}`,2600);setTimeout(()=>ping(988),120);setTimeout(()=>ping(1319),260)}}
+$('#hunt').onclick=()=>{const left=Object.entries(HUNT).map(([g,a])=>[g,a.filter(k=>!found.has(k)).length]).filter(x=>x[1]);
+ toast(left.length?'Still hiding: '+left.map(([g,n])=>`${n} in ${HUNTN[g]}`).join(' · ')+'. Tap a creature to find it.':'All 12 found. Every legend of the Atlas is yours.',3600)};
 applyStyle(style);
-let tt=0;function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1600)}
 /* info sheet */
 $('#info').onclick=()=>{const m=act.meta,sc=(m.scenes||[]).map(d=>d.slice(0,4)+'-'+d.slice(4,6)).filter((x,i,a)=>a.indexOf(x)==i);
  $('#iv').textContent=`${V(cur).name}: ${Math.round(m.size/1000)} km across. ${m.exag>1?`Relief can be stretched ×${m.exag}. `:'Heights are true to scale. '}Satellite passes: ${sc.slice(0,4).join(', ')||'n/a'}.${m.nb?` ${m.nb.toLocaleString()} mapped buildings.`:''}`;
@@ -783,7 +794,7 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
  cam.position.set(cam_.tgt.x+Math.sin(cam_.az)*Math.cos(cam_.el)*cam_.dist,cam_.tgt.y+Math.sin(cam_.el)*cam_.dist,cam_.tgt.z+Math.cos(cam_.az)*Math.cos(cam_.el)*cam_.dist);cam.lookAt(cam_.tgt);
  const nr=clamp(cam_.dist*.012,.0012,.05);if(Math.abs(cam.near-nr)>nr*.2){cam.near=nr;cam.updateProjectionMatrix()}
  if(act)for(const f of act.ticks)f(time);
- if(window.FANTASY&&FANTASY.tick){FANTASY.tick(time,dt,P.mode=='live',cam);if(focused>=0&&marks[focused]&&marks[focused].cre){const m=marks[focused];if(m.p[0]<1e3)des.tgt.lerp(pv.set(m.p[0],root.position.y+m.p[1]-.05,m.p[2]),Math.min(1,dt*3))}}
+ if(window.FANTASY&&FANTASY.tick){FANTASY.tick(time,dt,P.mode=='live',cam);if(focused>=0&&marks[focused]&&marks[focused].cre){const m=marks[focused];if(m.p[0]<1e3)des.tgt.lerp(pv.set(m.p[0],root.position.y+(m.fly?m.p[1]*.5:m.p[1]-.05),m.p[2]),Math.min(1,dt*3))}}
  {const on=card.classList.contains('on'),fd=document.body.classList.contains('folded')&&!document.body.classList.contains('short');const tx=on&&!fd?(card.offsetWidth+16)/2:0,ty=on&&fd?Math.min(card.offsetHeight,innerHeight*.6)*.33:-(Z.cy||0);
   vo.x+=(tx-vo.x)*Math.min(1,dt*5);vo.y+=(ty-vo.y)*Math.min(1,dt*5);const w=innerWidth,h=innerHeight;
   if(Math.abs(vo.x)>.5||Math.abs(vo.y)>.5){cam.setViewOffset(w,h,vo.x,vo.y,w,h);vo.set=1}else if(vo.set){cam.clearViewOffset();vo.set=0}}
@@ -804,11 +815,11 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
    cam.projectionMatrix.makePerspective((-ws-ex+sx)*n,(ws-ex+sx)*n,(hs-ey-sy)*n,(-hs-ey-sy)*n,cam.near,cam.far);cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();H.dirty=1}
   else if(H.dirty){H.dirty=0;cam.updateProjectionMatrix()}}
  if(comp)comp.render();else renderer.render(scene,cam);
- if(act&&P.mode!='cover'&&P.mode!='off'){const w=innerWidth,h=innerHeight,ey=U.uExag.value/(act.ex||1),L=[];
+ if(act&&P.mode!='cover'&&P.mode!='off'){if(time-hudT>.5){hudT=time;hudR=[];for(const hb of HUDR){if(hb.hidden)continue;const q=hb.getBoundingClientRect();if(q.width)hudR.push({x0:q.left-6,x1:q.right+6,y0:q.top-6,y1:q.bottom+6})}}const w=innerWidth,h=innerHeight,ey=U.uExag.value/(act.ex||1),L=[];
   const tq=y=>{const q=y/U.uTerr.value;return U.uTerr.value*(Math.floor(q)+(f=>f<.78?0:f>=1?1:((f-.78)/.22)**2*(3-2*(f-.78)/.22))(q-Math.floor(q)))};
   marks.forEach((m,i)=>{let y=m.cre?m.p[1]:m.p[1]*(m.k=='peak'||!act.meta.nb?ey:1);if(style==2&&m.gy>0)y+=(tq(m.gy/(act.ex||1))*(act.ex||1)-m.gy)*(m.k=='peak'||!act.meta.nb?ey:1);pv.set(m.p[0],y+root.position.y,m.p[2]).project(cam);const e=lbEls[i];if(!e)return;
    const X=(pv.x*.5+.5)*w,Y=(-pv.y*.5+.5)*h,ok=pv.z<1&&U.uReveal.value>y-.1&&X>-40&&X<w+40&&Y>Z.top+14&&Y<Z.bot&&!(X>Z.tl-40&&Y<Z.tb+14);e.style.transform=`translate(${X}px,${Y}px)`;e.style.zIndex=Math.round((1-pv.z)*1e5);L.push({e,i,X,Y,ok,p:(i===focused?9:m.pri),z:pv.z})});
-  L.sort((a,b)=>b.p-a.p||a.z-b.z);const taken=[];
+  L.sort((a,b)=>b.p-a.p||a.z-b.z);const taken=hudR.slice();
   for(const l of L){let vis=l.ok;const lift=l.e.classList.contains('area')?0:44,r={x0:l.X-l.e._w/2-4,x1:l.X+l.e._w/2+4,y0:l.Y-lift-28,y1:l.Y-lift+2};
    if(vis)for(const t of taken)if(r.x0<t.x1&&r.x1>t.x0&&r.y0<t.y1&&r.y1>t.y0){vis=false;break}
    if(vis)taken.push(r);l.e.classList.toggle('hid',!vis)}}

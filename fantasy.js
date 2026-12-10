@@ -423,7 +423,7 @@ F.META=META;F._fg=()=>FG;F.hash=hash;
 F.info=()=>{const o={};for(const k in META){const m=META[k];o[m.t]={t:m.t,x:m.x,p:'photos/cre-'+k+'.jpg',own:1}}return o};
 F.desc=()=>{const o={};for(const k in META)o[META[k].t]=META[k].d;return o};
 let FM=[];
-F.marks=()=>{FM=crs.map(c=>{const m=META[c.name]||{t:c.name};return{t:m.t,s:m.s,k:'pin',cre:c.name,zd:m.zd||.8,p:[1e4,1e4,1e4],g:0}});return FM};
+F.marks=()=>{FM=crs.map(c=>{const m=META[c.name]||{t:c.name};return{t:m.t,s:m.s,k:'pin',cre:c.name,fly:m.fly?1:0,zd:m.zd||.8,p:[1e4,1e4,1e4],g:0}});return FM};
 function anchorOf(c){if(c.anchor)return c.anchor();const t=c.obj.children.find(m=>m.F);return t?t.F[Math.floor(t.ns*.6)].p:null}
 
 /* ---------- the land itself: ancient forests and crystal outcrops instead of towns ---------- */
@@ -447,8 +447,9 @@ const MAKE={serpent:()=>serpent({x:0,z:0,r:.9},1),kraken:()=>kraken({x:0,z:0,r:.
  dragon:()=>dragon({x:0,z:0},1),adamastor:()=>adamastor({x:0,z:0,r:1},1),dutchman:()=>dutchman({x:0,z:0,r:.7},1.4),massospondylus:()=>massospondylus({x:0,z:0,r:.6},1.3,0),
  roc:()=>roc({x:0,z:0},1),djinn:()=>djinn({x:0,y:0,z:0},.3,1.2),bahamut:()=>bahamut({x:0,z:0,r:1.4},1),stego:()=>stego({x:0,z:0,r:.6},1.3,0)};
 const STUB={n:2,S:1,k:1,ex:1,sea:new Uint8Array(4),maxY:0,marks:[],gy:()=>0};
-F.figure=(nm,cv,opt={})=>{if(FG){cancelAnimationFrame(FG.raf);FG.c.obj.traverse(o=>{if(o.geometry)o.geometry.dispose()});FG.r.dispose();FG.off();FG=null}if(!nm||!MAKE[nm]||!cv)return;
- const r=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(Math.min(2,devicePixelRatio||1));r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.9;r.shadowMap.enabled=true;
+F.figure=(nm,cv,opt={})=>{if(FG){cancelAnimationFrame(FG.raf);FG.sc.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{if(m.map)m.map.dispose();if(m.alphaMap)m.alphaMap.dispose();m.dispose()})});FG.r.renderLists.dispose();FG.off();FG=null}if(!nm||!MAKE[nm]||!cv)return;
+ /* one renderer per canvas for the page's lifetime: iOS Safari allows only a few WebGL contexts */
+ const r=cv._fr||(cv._fr=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,preserveDrawingBuffer:true}));r.setPixelRatio(Math.min(2,devicePixelRatio||1));r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.9;r.shadowMap.enabled=true;
  const sc=new T.Scene(),M=META[nm]||{};sc.add(new T.HemisphereLight(0xc6ccf0,0x2a2040,.5));const key=new T.DirectionalLight(0xffe6c4,1.15);key.position.set(2,3.2,1.6);key.castShadow=true;sc.add(key);const rim=new T.DirectionalLight(0x8fd0ff,.9);rim.position.set(-2.5,1.2,-2);sc.add(rim);
  const saved=info;info=STUB;let c;try{c=MAKE[nm]()}finally{info=saved}sc.add(c.obj);
  const fc=document.createElement('canvas');fc.width=fc.height=128;{const g=fc.getContext('2d'),gr=g.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'#fff');gr.addColorStop(.45,'#fff');gr.addColorStop(1,'#000');g.fillStyle=gr;g.fillRect(0,0,128,128)}const fade=new T.CanvasTexture(fc);
@@ -459,7 +460,7 @@ F.figure=(nm,cv,opt={})=>{if(FG){cancelAnimationFrame(FG.raf);FG.c.obj.traverse(
  cv.addEventListener('pointerdown',down);cv.addEventListener('pointermove',move);cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
  const loop=now=>{FG.raf=requestAnimationFrame(loop);const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;if(cv.width!==Math.round(w*r.getPixelRatio())){r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
   const dt=Math.min(.05,(now-last)/1000);last=now;const t=opt.hold??(t0+(now/1000-t0));if(!drag&&!opt.still)az+=dt*.12;
-  info=STUB;try{c.tick(t,opt.still?1e-4:dt)}finally{info=saved}const a=anchorOf(c);if(a){if(first){ctr.copy(a);first=false}else ctr.lerp(a,Math.min(1,dt*4))}
+  info=STUB;try{c.tick(t,opt.still?1e-4:dt)}finally{info=saved}const a=anchorOf(c);if(a){ctr.copy(a);first=false}
   if(gnd&&M.sea){gnd.position.x=ctr.x;gnd.position.z=ctr.z}else if(gnd){gnd.position.x=ctr.x;gnd.position.z=ctr.z}
   cam.position.set(ctr.x+Math.sin(az)*Math.cos(el)*sz,ctr.y+Math.sin(el)*sz,ctr.z+Math.cos(az)*Math.cos(el)*sz);cam.lookAt(ctr);key.position.copy(ctr).add(V(2,3.2,1.6));key.target.position.copy(ctr);key.target.updateMatrixWorld();r.render(sc,cam)};
  FG={r,c,cam,sc,raf:requestAnimationFrame(loop),off:()=>{cv.removeEventListener('pointerdown',down);cv.removeEventListener('pointermove',move);cv.removeEventListener('pointerup',up);cv.removeEventListener('pointercancel',up)}}};

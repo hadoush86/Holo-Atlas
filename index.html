@@ -8,6 +8,12 @@
 <meta name="theme-color" content="#05070b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Holo Atlas">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -46,6 +52,11 @@ button.gl:active,.gl button:active{transform:scale(.92)}
 .brand i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);transition:background .6s}
 h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.7)}
 #sub{color:var(--dim);font-size:14px;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+#hunt{display:flex;margin-top:8px;min-height:36px;padding:0 13px 0 11px;border-radius:18px;font-size:12.5px;color:var(--dim);align-items:center;gap:6px;pointer-events:auto}
+#hunt[hidden]{display:none}#hunt span{color:#d9c4ff}#hunt b{color:#fff;font-weight:600}#hunt em{font-style:normal}
+#hunt.pop{animation:huntpop 1s ease-out}#hunt.all{color:#ffe6a8;box-shadow:0 0 0 1px rgba(255,214,140,.45),0 0 22px rgba(255,200,120,.25)}
+@keyframes huntpop{0%{transform:scale(1)}25%{transform:scale(1.16);box-shadow:0 0 26px rgba(200,170,255,.8)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#hunt.pop{animation:none}}
 #style{position:relative;display:inline-flex;margin-top:12px;padding:3px;border-radius:22px;gap:2px;pointer-events:auto}
 #style button{min-height:40px;padding:0 13px 0 10px;border-radius:19px;font-size:13px;color:var(--dim);display:flex;align-items:center;gap:6px;transition:background .3s,color .3s}
 #style svg{width:18px;height:18px}
@@ -121,7 +132,7 @@ body.carded:not(.folded) #places{max-width:calc(100vw - min(380px,40vw) - 60px);
 body.folded #card{top:auto;left:0;right:0;bottom:0;width:auto;max-height:min(56%,560px);border-radius:32px 32px 0 0;transform:translateY(40px);padding-bottom:var(--sb)}
 body.folded #card.on{transform:none}
 body.folded #cph{aspect-ratio:2/1}
-body.folded.carded #bottom,body.folded.carded #hint{opacity:0;pointer-events:none}
+body.folded.carded #bottom,body.carded #hint{opacity:0;pointer-events:none}
 body.folded.carded #bottom *{pointer-events:none}
 
 body.folded .grab{display:block}
@@ -237,6 +248,7 @@ body.coaching #hint{opacity:0}
    <button data-s="2" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 9l6-4 6 4 6-4v10l-6 4-6-4-6 4z"/><path d="M9 5v10M15 9v10"/></svg>Paper</button>
    <button data-s="3" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="M5 16l.6 1.4L7 18l-1.4.6L5 20l-.6-1.4L3 18l1.4-.6z"/></svg>Fantasy</button>
   </div>
+  <button id="hunt" class="gl" hidden aria-label="Creature hunt: how many creatures you have found"><span aria-hidden="true">✦</span><b>0</b><em>/ 12 creatures found</em></button>
  </div>
  <div class="tools">
   <button class="ib gl" id="tod" data-t="live" aria-label="Lighting">
@@ -264,7 +276,8 @@ body.coaching #hint{opacity:0}
 <div id="infoS" class="sheet gl" role="dialog" aria-label="About the data"><button class="x" id="ix" aria-label="Close">×</button>
  <h3>Built from real data</h3><p id="iv"></p>
  <h4>Face tracking</h4><p>Hologram mode uses the front camera to follow your eyes and redraws the map from where your head is, so it looks like it sits inside the phone. The video never leaves your phone. The Claude app blocks the camera for pages, so open the map on its own page in Safari: <a id="facelink" href="#" target="_blank" rel="noopener">Open for face tracking</a>.</p>
- <h4>Sources</h4><ul><li>Satellite: Copernicus Sentinel‑2, cloud‑free passes 2023–2025 (ESA / EU)</li><li>Elevation: Copernicus GLO‑30</li><li>Buildings and Dubai roads: © Overture Maps Foundation and OpenStreetMap contributors (ODbL)</li><li>Victoria aerial: World Bank Drone4Development via OpenAerialMap (CC BY 4.0)</li><li>Landmark text: Wikipedia (CC BY‑SA 4.0), quoted in short extracts</li><li>Landmark photos: Wikimedia Commons; each photographer and licence is shown under the photo</li></ul>
+ <h4>Sources</h4><ul><li>Satellite: Copernicus Sentinel‑2, cloud‑free passes 2023–2025 (ESA / EU)</li><li>Elevation: Copernicus GLO‑30</li><li>Buildings and Dubai roads: © Overture Maps Foundation and OpenStreetMap contributors (ODbL)</li><li>Victoria aerial: World Bank Drone4Development via OpenAerialMap (CC BY 4.0)</li><li>Landmark text: Wikipedia (CC BY‑SA 4.0), quoted in short extracts</li><li>Landmark photos: Wikimedia Commons; each photographer and licence is shown under the photo</li><li>Landmark positions checked against Overture Maps places (CDLA Permissive 2.0) and the elevation model</li><li>Fantasy world: original creatures and 3D models made for this app; legends retold in our own words</li></ul>
+ <h4>Privacy</h4><p>No account, no ads and no tracking. Your settings and your creature collection are saved only on this device. The camera is used only in Hologram mode, and the video stays on your phone.</p>
  <h4>What is approximate</h4><ul><li>Satellite detail is 10 m everywhere except central Victoria, which uses a 2018 drone survey (shown here at about 1.2 m, eight times sharper); fine ground texture and trees are added where the photo shows canopy, so they are placed from real data but drawn generically.</li><li>Small houses get pitched roofs in their real colours; roof shapes are generalised.</li><li>Hand-modelled from published sizes: cable car (cabin shown 3× larger), Cape Point and Green Point lighthouses, Huguenot Monument (size approximate), Burj Al Arab sail (curve approximate), Museum of the Future, Ain Dubai.</li><li>Paper is an artistic papercraft look built on the same real elevation and buildings; its terraces, cone trees, clouds, birds and boats are decorative.</li><li>Dubai imagery is rebuilt from raw Sentinel‑2 bands (still 10 m) with Overture Maps road lines drawn on top; the sea uses the earlier true‑colour image.</li><li>Hologram mode changes only the camera: it does not track your face, because the Claude viewer blocks the camera.</li><li>Cape Town Stadium is a solid 50 m drum; Bo‑Kaap colours are typical, not house by house.</li></ul></div>
 <div id="toast" class="gl" role="status"></div>
 <button id="fcam" class="gl" hidden aria-label="Face camera: tap to switch camera"><canvas width="128" height="96"></canvas><span>Tracking</span></button>
