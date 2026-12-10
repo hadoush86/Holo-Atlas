@@ -325,9 +325,9 @@ if(uStyle>1.5){/* paper sea: layered sheets of blue card following the coast, wi
 vec2 q=vW.xz*1500.;float e=1.5,h0=wv(q);float fw=clamp(1.-length(fwidth(q))/8.,0.,1.)*.4;vec3 n=normalize(vec3(-(wv(q+vec2(e,0.))-h0)/e*.45*fw,1.,-(wv(q+vec2(0.,e))-h0)/e*.45*fw));
 vec3 v=normalize(cameraPosition-vW);vec3 im=texture2D(uImg,vUv).rgb;float il=dot(im,vec3(.3,.59,.11));
 /* reclaimed islands, sandbanks and beaches the coastline data still counts as sea: warm, bright pixels in the photo are land, not lagoon */
-float land=smoothstep(.02,.06,im.r-im.b)*smoothstep(.2,.32,il)*smoothstep(uWL.y*1.5,uWL.y*2.6,il);
+vec3 imb=texture2D(uImg,vUv,1.).rgb;float ib=dot(imb,vec3(.3,.59,.11));float land=(1.-smoothstep(.9,.97,mk.g))*smoothstep(-.025,.015,imb.r-imb.b)*smoothstep(.15,.24,ib)*smoothstep(uWL.y*1.5,uWL.y*2.6,ib);land=max(land,smoothstep(.02,.06,im.r-im.b)*smoothstep(.2,.32,il)*smoothstep(uWL.y*1.5,uWL.y*2.6,il));
 /* graded sea: depth from the satellite's brightness and the distance to shore, then a per-region colour ramp */
-float ilb=dot(texture2D(uImg,vUv,3.).rgb,vec3(.3,.59,.11)),shore=smoothstep(.02,.5,1.-mk.g),sImg=smoothstep(uWL.x*.95,uWL.y*1.6,mix(ilb,il,.35)),sh=clamp(max(sImg,shore*.8*uClear),0.,1.);sh=uFloor+(1.-uFloor)*sh;
+float ilb=dot(texture2D(uImg,vUv,3.).rgb,vec3(.3,.59,.11)),shore=smoothstep(.02,.5,1.-mk.g),sImg=smoothstep(uWL.x*.95,uWL.y*1.6,mix(ilb,il,.35)),sh=clamp(max(sImg*(.35+.65*uClear),shore*.8*uClear),0.,1.);sh=uFloor+(1.-uFloor)*sh;
 vec3 ramp=sh<.5?mix(uDeep2,uMid,smoothstep(0.,.5,sh)):mix(uMid,uShal,smoothstep(.5,1.,sh));
 float dl=max(dot(uDeep,vec3(.3,.59,.11)),.02),det=clamp(il/dl,.55,2.6);ramp*=mix(1.,.72+.28*det,.55-uClear*.15);
 vec3 bed=pow(clamp(im*vec3(.92,1.04,1.06)*1.25,0.,1.),vec3(.9));ramp=mix(ramp,bed,sh*sh*.32*uClear);
@@ -340,7 +340,7 @@ float foam=uFoam*smoothstep(.6,.92,1.-mk.b)*(.55+.45*sin(uTime*1.3+vW.x*uMs*.02+
 foam*=1.-land;vec3 lit=base*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1);lit=mix(lit,pow(im,vec3(2.2))*(uAmb*1.8+uSunCol*max(uSunDir.y,0.)*1.05),land);vec3 r=reflect(-v,n);vec3 sky=mix(uSkyHor,uSkyTop,clamp(r.y,0.,1.));
 float fr=.02+.98*pow(1.-max(dot(n,v),0.),5.);fr*=1.-land;vec3 col=mix(lit,sky,fr*.7)+uSunCol*pow(max(dot(r,uSunDir),0.),600.)*.22;col=mix(col,vec3(.92,.9,.85)*(uAmb*1.6+uSunCol*max(uSunDir.y,0.)*1.1),clamp(foam,0.,1.)*.85);
 col+=uHoloCol*smoothstep(.06,0.,uReveal-vW.y)*2.;
-gl_FragColor=vec4(col,smoothstep(.5,.62,m));
+gl_FragColor=vec4(col,smoothstep(.5,.62,m)*(1.-land));
 #include <tonemapping_fragment>
 #include <encodings_fragment>
 }`});
@@ -411,7 +411,22 @@ async function load(id){const VV=V(id);
   sg.computeVertexNormals();sg.setAttribute('color',new T.Float32BufferAttribute(cs,3));sg.setAttribute('aBase',new T.BufferAttribute(new Float32Array(sp.count),1));sg.setAttribute('aDelay',new T.BufferAttribute(new Float32Array(sp.count).fill(.3),1));
   const sm=new T.Mesh(sg,patch(new T.MeshStandardMaterial({vertexColors:true,roughness:.9}),{EXAG:'',EDGE:''}));sm.frustumCulled=false;g.add(sm)}
  /* sea mask: where the real elevation is at sea level */
- const md=new Uint8Array(n*n*4);for(let i=0;i<n*n;i++){const h=dem[i]/10;md[i*4]=h<=.4?255:0;md[i*4+3]=255}
+ const md=new Uint8Array(n*n*4);
+ {/* low ground only counts as sea where the photo also looks like water: reclaimed land, roads and plots at sea level stay land */
+  const cw=document.createElement('canvas');cw.width=cw.height=n;const xw=cw.getContext('2d');xw.drawImage(img,0,0,n,n);const pw=xw.getImageData(0,0,n,n).data;
+  const low=new Float32Array(n*n);for(let i=0;i<n*n;i++)low[i]=dem[i]/10<=.4?1:0;
+  const bl=(src,rr)=>{const t=new Float32Array(n*n),o=new Float32Array(n*n);for(let y=0;y<n;y++){let a=0;for(let x=-rr;x<=rr;x++)a+=src[y*n+clamp(x,0,n-1)];for(let x=0;x<n;x++){t[y*n+x]=a/(2*rr+1);a+=src[y*n+Math.min(n-1,x+rr+1)]-src[y*n+Math.max(0,x-rr)]}}
+   for(let x=0;x<n;x++){let a=0;for(let y=-rr;y<=rr;y++)a+=t[clamp(y,0,n-1)*n+x];for(let y=0;y<n;y++){o[y*n+x]=a/(2*rr+1);a+=t[Math.min(n-1,y+rr+1)*n+x]-t[Math.max(0,y-rr)*n+x]}}return o};
+  /* open sea: low ground with almost nothing but low ground around it is water whatever colour the photo has there */
+  const open=bl(low,Math.max(3,Math.round(n/40)));
+  const wet=new Float32Array(n*n);for(let i=0;i<n*n;i++){if(!low[i])continue;if(open[i]>.93){wet[i]=1;continue}const r=pw[i*4]/255,g=pw[i*4+1]/255,b=pw[i*4+2]/255,mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=r*.3+g*.59+b*.11;
+   wet[i]=(b-r>.025&&mx-mn>.05)||(l<.16&&b>=r-.01)||(b-r>.0&&g-r>.04)?1:0}
+  /* majority filter, then drop tiny wet specks that are not part of a real body of water */
+  const sm=new Float32Array(n*n);for(let y=0;y<n;y++)for(let x=0;x<n;x++){let a=0,c=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const yy=y+dy,xx=x+dx;if(yy<0||xx<0||yy>=n||xx>=n)continue;a+=wet[yy*n+xx];c++}sm[y*n+x]=a/c>=.5?1:0}
+  const lab=new Int32Array(n*n).fill(-1),minA=Math.max(12,n*n*.0004),st=[];
+  for(let i=0;i<n*n;i++){if(!sm[i]||lab[i]>=0)continue;const comp=[];st.push(i);lab[i]=i;while(st.length){const j=st.pop();comp.push(j);const y=(j/n)|0,x=j%n;for(const k2 of [x>0?j-1:-1,x<n-1?j+1:-1,y>0?j-n:-1,y<n-1?j+n:-1])if(k2>=0&&sm[k2]&&lab[k2]<0){lab[k2]=i;st.push(k2)}}
+   const edge=comp.some(j=>{const y=(j/n)|0,x=j%n;return x==0||y==0||x==n-1||y==n-1});if(comp.length<minA&&!edge)for(const j of comp)sm[j]=0}
+  for(let i=0;i<n*n;i++){md[i*4]=sm[i]?255:0;md[i*4+3]=255}}
  {/* blurred copies of the sea mask = distance from the shore, used by the Sand and Paper seas */
   const box=(src,r)=>{const t=new Float32Array(n*n),o=new Float32Array(n*n);for(let y=0;y<n;y++){let a=0;for(let x=-r;x<=r;x++)a+=src[y*n+clamp(x,0,n-1)];for(let x=0;x<n;x++){t[y*n+x]=a/(2*r+1);a+=src[y*n+Math.min(n-1,x+r+1)]-src[y*n+Math.max(0,x-r)]}}
    for(let x=0;x<n;x++){let a=0;for(let y=-r;y<=r;y++)a+=t[clamp(y,0,n-1)*n+x];for(let y=0;y<n;y++){o[y*n+x]=a/(2*r+1);a+=t[Math.min(n-1,y+r+1)*n+x]-t[Math.max(0,y-r)*n+x]}}return o};
