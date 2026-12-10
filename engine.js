@@ -13,7 +13,7 @@ if(T.ColorManagement&&'legacyMode'in T.ColorManagement)T.ColorManagement.legacyM
 const RAD=2.985;
 
 /* ---------- shared uniforms + projected-material patch ---------- */
-const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uTerr:{value:.05},uEx:{value:1},uFold:{value:0}};
+const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uPT:{value:[0,1,2,3,4,5,6,7].map(()=>new T.Vector3())},uPB:{value:[0,1,2,3,4,5].map(()=>new T.Vector3())},uPR:{value:[0,1,2,3].map(()=>new T.Vector3())},uTerr:{value:.05},uEx:{value:1},uFold:{value:0}};
 const PU={uPR:{value:1}};
 function patch(mat,defs={}){
  mat.defines=Object.assign(mat.defines||{},defs);
@@ -75,7 +75,7 @@ mvPosition=instanceMatrix*mvPosition;
 #endif
 mvPosition=viewMatrix*(modelMatrix*mvPosition);gl_Position=projectionMatrix*mvPosition;`);
   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
-uniform float uReveal,uTime,uRad,uNight,uMs,uStyle,uTerr,uExag,uFan,uFanDesert;uniform vec3 uHoloCol,uFanRoof;varying vec3 vWp;varying float vB;
+uniform float uReveal,uTime,uRad,uNight,uMs,uStyle,uTerr,uExag,uFan,uFanDesert;uniform vec3 uHoloCol,uFanRoof;uniform vec3 uPT[8];uniform vec3 uPB[6];uniform vec3 uPR[4];varying vec3 vWp;varying float vB;
 #ifdef WIN
 varying float vH;varying float vId;
 #endif
@@ -95,18 +95,18 @@ if(uStyle>.5){vec3 im0=uStyle>1.5?texture2D(uImg,vTU,3.).rgb:texture2D(uImg,vTU)
   c*=.93+.07*hn(vWp.xz*3200.);diffuseColor.rgb=c;
  }else{
   float lq=(vWp.y-.06)/(uTerr*max(uExag,.01)),lay=floor(lq+.03),t=clamp(lay/9.,0.,1.);
-  /* construction paper, picked per layer from a craft palette and nudged by what the satellite sees */
-  vec3 c=t<.12?vec3(.47,.74,.30):t<.3?vec3(.29,.60,.32):t<.5?vec3(.62,.70,.28):t<.68?vec3(.88,.67,.30):t<.85?vec3(.80,.47,.32):vec3(.97,.95,.91);
-  float sat=max(max(im0.r,im0.g),im0.b)-min(min(im0.r,im0.g),im0.b),lum0=dot(im0,vec3(.3,.59,.11));
-  c=mix(c,vec3(.93,.83,.62),smoothstep(.34,.5,lum0)*(1.-smoothstep(.07,.17,sat))*.6);
-  c=mix(c,vec3(.98,.86,.52),smoothstep(.5,.66,lum0)*step(lay,.5)*.7);
-  c=mix(c,vec3(.96,.85,.60),smoothstep(.04,.1,im0.r-im0.g)*smoothstep(.34,.46,lum0)*.9);
+  /* construction paper: each destination has its own bright craft pack (uPT: lowland, park, beach, town, hills, high, rock, summit); the satellite decides where parks, beaches and town go */
+  vec3 sr=texture2D(uImg,vTU,4.).rgb;float sat=max(max(im0.r,im0.g),im0.b)-min(min(im0.r,im0.g),im0.b),lum0=dot(im0,vec3(.3,.59,.11));
+  float veg=smoothstep(-.005,.045,sr.g-max(sr.r,sr.b)*.97),snd=smoothstep(.03,.1,sr.r-sr.b)*smoothstep(.38,.52,lum0)*(1.-veg)*(1.-smoothstep(1.5,3.5,hm)),urb=(1.-veg)*(1.-snd)*(1.-smoothstep(.16,.3,sat))*smoothstep(.16,.3,lum0);
+  vec3 c=t<.12?uPT[0]:t<.3?uPT[4]:t<.55?uPT[5]:t<.8?uPT[6]:uPT[7];
+  if(lay<.5){c=mix(c,uPT[3],urb*.9);c=mix(c,uPT[2],snd*.95);}
+  c=mix(c,uPT[1],veg*(t<.3?.9:t<.55?.55:.2));
   c*=mod(lay,2.)<.5?1.:.95;
   float riser=1.-smoothstep(.45,.75,fn.y);
   float ply=fract(lq*3.);vec3 core=mix(vec3(.96,.94,.89),vec3(.80,.77,.70),smoothstep(.75,.95,ply)+(1.-smoothstep(.0,.12,ply))*.6);
   c=mix(c,mix(core,c,.25),riser);
   c=pow(c,vec3(2.2));
-  float fib=hn(vWp.xz*900.)*.6+hn(vWp.xz*240.)*.4;c*=.96+.06*fib;diffuseColor.rgb=c*.9;}
+  float fib=hn(vWp.xz*900.)*.6+hn(vWp.xz*240.)*.4;c*=.96+.06*fib;diffuseColor.rgb=c*.58;}
 }
 #elif defined(EDGE)
 if(uStyle>.5){float y=vWp.y-.06;
@@ -126,8 +126,7 @@ if(uStyle>.5){vec3 fn=normalize(cross(dFdx(vWp),dFdy(vWp)));vec3 oc=diffuseColor
 #else
  float hh=20.;
 #endif
- vec3 P0=vec3(1.,.42,.40),P1=vec3(.26,.66,1.),P2=vec3(1.,.80,.18),P3=vec3(.24,.84,.56),P4=vec3(.66,.45,1.),P5=vec3(1.,.56,.24);
- vec3 tn=bh<.17?P0:bh<.33?P1:bh<.5?P2:bh<.67?P3:bh<.83?P4:P5;float hm=(vWp.y-vB)*uMs;
+ vec3 tn=bh<.17?uPB[0]:bh<.33?uPB[1]:bh<.5?uPB[2]:bh<.67?uPB[3]:bh<.83?uPB[4]:uPB[5];float hm=(vWp.y-vB)*uMs;
  if(uStyle<1.5){vec3 pw=vec3(.92,.88,.80),c;
 #ifdef WIN
   /* watercolour buildings: paper-white walls, roofs washed in their real colour, sepia ink at eaves and base */
@@ -140,9 +139,9 @@ if(uStyle>.5){vec3 fn=normalize(cross(dFdx(vWp),dFdy(vWp)));vec3 oc=diffuseColor
   c=mix(pw,oc,.55);
 #endif
   c*=.93+.07*hn(vWp.xz*uMs*2.+vWp.y*uMs*2.);diffuseColor.rgb=c;
- }else{vec3 pw=vec3(.98,.95,.89);vec3 c=mix(pw,tn,hh<9.?(bh2<.3?.42:.06):.55);
-  vec3 rf=bh2<.4?vec3(.86,.40,.28):bh2<.6?vec3(.30,.58,.60):bh2<.8?vec3(.46,.56,.78):vec3(.92,.68,.34);
-  if(fn.y>.3&&fn.y<.97)c=rf;else if(fn.y>=.97)c=mix(pw,tn,hh<9.?.1:.2);
+ }else{vec3 pw=vec3(.98,.95,.89);vec3 c=mix(pw,tn,hh<9.?.62:.78);
+  vec3 rf=bh2<.3?uPR[0]:bh2<.55?uPR[1]:bh2<.8?uPR[2]:uPR[3];
+  if(fn.y>.3&&fn.y<.97)c=rf;else if(fn.y>=.97)c=mix(rf,tn,.35);
 #ifdef TREE
   c=bh<.1?vec3(1.,.45,.68):bh<.16?vec3(1.,.78,.2):mix(vec3(.10,.62,.28),vec3(.55,.90,.22),clamp(ol*5.,0.,1.));
 #elif !defined(WIN)
@@ -151,7 +150,7 @@ if(uStyle>.5){vec3 fn=normalize(cross(dFdx(vWp),dFdy(vWp)));vec3 oc=diffuseColor
 #ifdef WIN
   {float fh=fwidth(hm)*1.4+.08;float eave=(1.-smoothstep(0.,fh,abs(hm-vH)))*(1.-step(.5,fn.y));c=mix(c,c*.55,eave*.8);c=mix(c,vec3(1.),(1.-smoothstep(0.,fh,hm))*.6);}
 #endif
-  c=pow(c,vec3(2.2))*.9;c*=1.+(hn(vWp.xz*uMs*3.+vWp.y*uMs*3.)-.5)*.07;diffuseColor.rgb=c;}}
+  c=pow(c,vec3(2.2))*.6;c*=1.+(hn(vWp.xz*uMs*3.+vWp.y*uMs*3.)-.5)*.07;diffuseColor.rgb=c;}}
 #endif
 
 #ifdef WIN
@@ -279,6 +278,14 @@ function decoTick(t,live){balloons.visible=U.uStyle.value>1.5&&live;if(balloons.
  for(const b of birds){const u=b.userData,a=t*u.sp+u.ph;b.position.set(Math.cos(a)*u.R,u.y+Math.sin(t*.8+u.ph)*.06,Math.sin(a)*u.R);b.rotation.y=-a+(u.sp>0?0:PI);const f=Math.sin(t*u.f+u.ph)*.7;u.l.rotation.z=f;u.r.rotation.z=-f}}
 let style=0;try{style=+(localStorage.getItem(A.key+'-style')||0)||0}catch(e){}if(style==1)style=0;
 function fanVis(){if(!act)return;for(const o of act.g.children)if(!o.userData.base&&!o.userData.fanKeep){if(style==3){if(o.userData.vis0===undefined)o.userData.vis0=o.visible;o.visible=false}else if(o.userData.vis0!==undefined){o.visible=o.userData.vis0;delete o.userData.vis0}}}
+/* Paper craft packs per destination: terrain [lowland, park, beach, town, hills, high, rock, summit], walls x6, roofs x4 */
+const PAPER={
+ sey:{t:['#2fc983','#12b05a','#ffd84d','#ff8a73','#17a889','#0e8a7a','#7d6bff','#c8a8ff'],b:['#ff6f61','#ffd23f','#3ec1d3','#ff9ff3','#7bed9f','#a29bfe'],r:['#ff4757','#ff7f50','#1e90ff','#ffb142']},
+ cape:{t:['#a5d63f','#35c25a','#ffc94a','#f4845f','#f2b134','#e05780','#6c5ce7','#fbf7ff'],b:['#f25f5c','#ffe066','#247ba0','#70c1b3','#c38dff','#ff9f1c'],r:['#d1495b','#edae49','#00798c','#30638e']},
+ dxb:{t:['#ff9433','#3ddc84','#ffd166','#ff7eb3','#ff9248','#f25c7a','#9b5de5','#fff6e5'],b:['#00bbf9','#f15bb5','#fee440','#00f5d4','#9b5de5','#ff8c42'],r:['#f15bb5','#00bbf9','#fee440','#ff595e']}};
+function setPaper(grp){const P=PAPER[grp]||PAPER.sey,put=(a,v)=>a.forEach((h,i)=>{const n=parseInt(h.slice(1),16);v[i].set((n>>16&255)/255,(n>>8&255)/255,(n&255)/255)});
+ put(P.t,U.uPT.value);put(P.b,U.uPB.value);put(P.r,U.uPR.value)}
+setPaper('sey');
 function applyStyle(st){style=st;U.uStyle.value=st==3?0:st;U.uFan.value=st==3?1:0;if(window.FANTASY&&FANTASY.show)FANTASY.show(st==3);const c=STY[st];scene.background=st==0?(realSky||C(c.bg)):st==3?C(c.bg):SKY[st];todKey='';applyTod();table.material.color.set(c.bg==0x04060a?0x0c1118:c.tb);table.material.metalness=c.tm;
  boatMat.color.set(st==1?0x9a6b4a:0xef7d62);document.body.dataset.style=['real','water','paper','fantasy'][st];if(act){fanVis();if(focused>=0)unfocus();setMarks()}
  document.querySelectorAll('#style button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===st));huntUI()}
@@ -654,7 +661,7 @@ function hud(id){requestAnimationFrame(()=>requestAnimationFrame(zones));const v
  $('#places').innerHTML=g.views.map(x=>`<button data-k="${x}" aria-current="${x==id}">${V(x).nav}</button>`).join('');
  const cb=$('#places').querySelector('[aria-current=true]');if(cb)cb.scrollIntoView({block:'nearest',inline:'center',behavior:reduce?'auto':'smooth'});tick()}
 function setMarks(){const src=style==3&&window.FANTASY&&FANTASY.marks?FANTASY.marks():act.marks;marks=src.map((m,i)=>({...m,pri:m.cre?3:m.k=='pin'?3-(i>5?1:0):m.k=='peak'?1:0}));
- lbl.innerHTML=marks.map((m,i)=>`<div class="lb ${m.k||'pin'}${m.cre?' cre':''}"><i></i><button data-i="${i}" ${m.k=='area'?'tabindex="-1"':''}>${esc(m.t)}${m.go?' <span aria-hidden="true">›</span>':''}</button></div>`).join('');lbEls=[...lbl.children];
+ lbl.innerHTML=marks.map((m,i)=>{const E=m.cre&&window.FANTASY&&FANTASY.EL&&FANTASY.EL[m.el];return `<div class="lb ${m.k||'pin'}${m.cre?' cre':''}"${E?` style="--e1:${E.a};--e2:${E.b}"`:''}><i></i><button data-i="${i}" ${m.k=='area'?'tabindex="-1"':''}${E?` aria-label="${esc(m.t)}, ${E.n} creature card, ${m.hp} HP"`:''}>${E?eIcon(E):''}${esc(m.t)}${E?`<span class="lhp" aria-hidden="true">HP ${m.hp}</span>`:''}${m.go?' <span aria-hidden="true">›</span>':''}</button></div>`}).join('');lbEls=[...lbl.children];
  lbEls.forEach(e=>e._w=e.querySelector('button').offsetWidth||e.textContent.length*7+24);
  const ex=$('#exag');ex.hidden=!(act.meta.exag>1);ex.setAttribute('aria-pressed',exT>1);ex.textContent=exT>1?`Relief ×${act.meta.exag}`:'True relief'}
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -664,13 +671,28 @@ function focus(i){const m=marks[i];if(!m||m.k=='area')return;if(i===focused){unf
  fillCard(m);
  const gb=$('#cgo');gb.hidden=!m.go;if(m.go)gb.textContent='Open '+V(m.go).nav+' in 3D';gb.onclick=()=>go(m.go);
  card.classList.add('on');document.body.classList.add('carded');card.querySelector('.cbd').scrollTop=0;mark();ping(660);seen('tap')}
+function eIcon(E){return `<i class="eic" style="--a:${E.a};--b:${E.b}" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${E.p}"/></svg></i>`}
+function tradingCard(m,inf){const F=window.FANTASY,c=F&&F.TC&&F.TC[m.cre];if(!c)return '';const E=F.EL[c.e],W=F.EL[c.w],R=F.EL[c.rs];
+ const stage=c.r==3?'Legendary':c.r==2?'Rare':'Common',ic=eIcon(E);
+ return `<div class="tc${c.r==3?' r3':''}" style="--e1:${E.a};--e2:${E.b}" role="group" aria-label="${esc(m.t)} card">
+ <div class="tci"><div class="tch"><span class="stg">${stage}</span><h3 id="tcn"${m.t.length>13?' class="long"':''}>${esc(m.t)}</h3><span class="hp"><small>HP</small>${c.hp}</span>${ic}</div>
+ <div class="tca"><img src="${inf.p||''}" alt="${esc(m.t)} portrait"><i class="foil"></i></div>
+ <p class="tcl">${esc(E.n)}-type · ${esc(m.s||'')}</p>
+ ${c.m.map(([n,k,dm,tx])=>`<div class="mv"><span class="cost" aria-label="Costs ${k} ${esc(E.n)} energy">${ic.repeat(k)}</span><b>${esc(n)}</b><em>${dm}</em>${tx?`<p>${esc(tx)}</p>`:''}</div>`).join('')}
+ <div class="tcw"><span>Weakness<span class="val">${eIcon(W)}×2</span></span><span>Resistance<span class="val">${eIcon(R)}−30</span></span><span>Rarity<span class="val st" aria-label="${c.r} of 3 stars">${'★'.repeat(c.r)}${'☆'.repeat(3-c.r)}</span></span></div>
+ <p class="tcf">${esc(inf.x||'')}</p>
+ <div class="tcn"><span>Holo Atlas Legends</span><span>${String(c.no).padStart(3,'0')}/012 · ${esc(c.reg)}</span></div></div></div>
+ <p class="tcd"><b>Did you know?</b> ${esc((window.FANTASY.desc&&FANTASY.desc()[m.t])||'')}</p>`}
+function tiltCard(el){const tc=el.querySelector('.tc');if(!tc||reduce)return;const mv=e=>{const q=tc.getBoundingClientRect(),x=(e.clientX-q.left)/q.width-.5,y=(e.clientY-q.top)/q.height-.5;tc.classList.add('tilt');tc.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`;tc.style.setProperty('--fx',(50+x*90)+'%');tc.style.setProperty('--fy',(50+y*90)+'%')},lv=()=>{tc.classList.remove('tilt');tc.style.transform=''};
+ tc.addEventListener('pointermove',mv);tc.addEventListener('pointerleave',lv);tc.addEventListener('pointerup',lv)}
 function fillCard(m){const inf=(A.info&&A.info[m.t])||{},d=(A.desc&&A.desc[m.t])||'',im=$('#cimg'),ph=$('#cph');
  $('#cn').textContent=m.t;$('#ck').textContent=m.s||'';
  $('#cw').textContent=inf.x||d;const fk=$('#cfk');fk.hidden=!(inf.x&&d);$('#cd').textContent=d;
  im.classList.remove('ok');im.onload=()=>im.classList.add('ok');im.onerror=()=>{ph.hidden=true};
  if(inf.p){ph.hidden=false;im.alt='Photo of '+m.t;if(im.getAttribute('src')!==inf.p)im.src=inf.p;else if(im.complete)im.classList.add('ok');$('#ccr').textContent='Photo: '+(inf.c||'Wikimedia Commons')+(inf.l?' · '+inf.l:'')+' · Wikimedia Commons'}else{ph.hidden=true;im.removeAttribute('src')}
  $('#csrc').textContent=inf.own?'':inf.x?'Text: Wikipedia, “'+inf.t+'” (CC BY-SA 4.0)':'';
- if(inf.own)$('#ccr').textContent='Portrait rendered from this map’s own 3D model';
+ if(inf.own)$('#ccr').textContent='Portrait rendered from this map’s own 3D model';if(inf.cap)$('#ccr').textContent=inf.cap;
+ const tcd=$('#tcard'),cb=card.querySelector('.cbd');card.classList.toggle('tcm',!!m.cre);tcd.hidden=!m.cre;if(m.cre){tcd.innerHTML=tradingCard(m,inf);tiltCard(tcd);$('#cfk').hidden=true;$('#csrc').textContent='';const f=$('#c3d');if(f&&f.parentNode!==cb)cb.insertBefore(f,tcd.nextSibling)}else tcd.innerHTML='';
  const f3=$('#c3d');if(f3){f3.hidden=!m.cre;if(window.FANTASY&&FANTASY.figure)FANTASY.figure(m.cre||null,f3.querySelector('canvas'))}}
 function unfocus(){focused=-1;if(window.FANTASY&&FANTASY.figure)FANTASY.figure(null);if(act&&act.az0!==undefined&&!act.azSet){des.az=act.az0;des.el=act.el0;act.azSet=1}des.tgt.set(0,act?Math.min(.5,act.maxY*.35):.4,0);des.dist=fit;card.classList.remove('on');document.body.classList.remove('carded');mark()}
 function mark(){lbEls.forEach((e,i)=>e.classList.toggle('act',i===focused))}
@@ -771,7 +793,7 @@ async function go(id){if(busy){if(id!==cur){pend=id;hud(id)}return}if(id===cur)r
  catch(e){console.error(e);$('#load').textContent='Could not load this place. Tap it again to retry.';busy=false;delete cache[id];cur=prevId;if(prevId)hud(prevId);return}
  $('#load').classList.remove('on');
  if(act)root.remove(act.g);act=data;root.add(act.g);TM.uImg.value=act.tex;TM.uAlb.value=V(id).alb||.7;if(act.deep){TM.uDeep.value.copy(act.deep);TM.uWL.value.set(act.wl[0],act.wl[1])}{const g=G(id).id,P={sey:[0x6ff2e2,0x14b4d2,0x1a62b0,1,1,.45,0],dxb:[0x7fdccb,0x2aa6b4,0x1f7c9a,.7,.5,.35,.42],cape:[0x4fae9f,0x24788a,0x1d5a7e,.35,.18,.8,.22]}[g]||[0x5ee8dc,0x0e9cc4,0x0a3a78,.7,.6,.5,0];WG.uShal.value.set(P[0]);WG.uMid.value.set(P[1]);WG.uDeep2.value.set(P[2]);WG.uClear.value=P[3];WG.uCaus.value=P[4];WG.uFoam.value=P[5];WG.uFloor.value=P[6]}TM.uLights.value=act.lights||act.tex;TM.uHasL.value=act.lights?1:0;TM.uWater.value=act.mask;waterMat.uniforms.uImg.value=act.tex;waterMat.uniforms.uMask.value=act.mask;
- if(window.FANTASY&&FANTASY.setView){const a=act;try{FANTASY.setView(G(id).id,id,{img:a.imgS,n:a.n,S:a.S,k:a.k,ex:a.ex,sea:a.sea,mask:a.mask,maxY:a.maxY,marks:a.marks,roofU:U.uFanRoof,gy:(x,z)=>Math.max(0,a.ground(x/a.k,z/a.k))*a.k*U.uExag.value})}catch(e){console.warn(e)}}
+ if(window.FANTASY&&FANTASY.setView){const a=act;try{setPaper(G(id).id);FANTASY.setView(G(id).id,id,{img:a.imgS,n:a.n,S:a.S,k:a.k,ex:a.ex,sea:a.sea,mask:a.mask,maxY:a.maxY,marks:a.marks,roofU:U.uFanRoof,gy:(x,z)=>Math.max(0,a.ground(x/a.k,z/a.k))*a.k*U.uExag.value})}catch(e){console.warn(e)}}
  U.uMs.value=1/act.k;U.uTerr.value=Math.max(act.meta.maxh/10,8)*act.k;U.uEx.value=act.ex||1;const vv=V(id);act.az0=vv.az!==undefined?vv.az:PI;act.el0=vv.el||.55;act.azSet=0;exT=act.meta.exag||1;U.uExag.value=exT;
  const v=V(id);U.uHoloCol.value.set(v.acc||'#5ff7e4');rimM.color.set(v.acc||'#5ff7e4').multiplyScalar(2);setMarks();applyTod();unfocus();busy=false;touchView(id);
  if(pend&&pend!==id){const n=pend;pend=null;go(n);return}

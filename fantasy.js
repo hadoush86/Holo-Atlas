@@ -419,11 +419,37 @@ const META={
  stego:{t:'Stegotetrabelodon',s:'Prehistoric · Abu Dhabi, about 7 million years ago',zd:.6,
   x:'A relative of elephants with four tusks, two above and two below. At Mleisa in Abu Dhabi, a 7-million-year-old trackway records a whole herd walking together, thought to be left by Stegotetrabelodon.',
   d:'Real. Fossils come from the Baynunah Formation of the UAE.'}};
+
+/* collectible cards: original design for this app (elements, HP, moves, rarity) */
+const EL={
+ tide:{n:'Tide',a:'#36d1ff',b:'#0b5ed7',p:'M12 3C9 8 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 8 12 3z'},
+ abyss:{n:'Abyss',a:'#a78bfa',b:'#2a145e',p:'M15 3a9 9 0 1 0 6 13A7 7 0 0 1 15 3z'},
+ wild:{n:'Wild',a:'#8ee28f',b:'#1f7a4d',p:'M5 19C5 9 11 4 20 4c0 9-5 15-15 15zm0 0l8-8'},
+ flame:{n:'Flame',a:'#ffb347',b:'#c0122e',p:'M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 1-6 1-9z'},
+ storm:{n:'Storm',a:'#f9e45b',b:'#3f3a8f',p:'M13 2L4 14h7l-2 8 9-12h-7z'},
+ spirit:{n:'Spirit',a:'#b9f6ff',b:'#2f5f80',p:'M6 20V10a6 6 0 0 1 12 0v10l-2-2-2 2-2-2-2 2-2-2z'},
+ sky:{n:'Sky',a:'#ffe8a3',b:'#d4781c',p:'M20 4C12 4 6 9 4 20c3-4 6-6 10-7-3 0-5-1-6-2 5 0 9-2 12-7z'},
+ mirage:{n:'Mirage',a:'#ff9ce0',b:'#6d28b5',p:'M12 2l2.6 6.9 7.4.4-5.6 4.6 1.9 7.1L12 17l-6.3 4 1.9-7.1L2 9.3l7.4-.4z'},
+ sand:{n:'Sand',a:'#ffd08a',b:'#a0522d',p:'M2 19c3-4 6-6 10-6s7 2 10 6zM6 12c2-3 4-4 7-4s5 1 7 3'}};
+const TC={
+ serpent:{no:1,reg:'Seychelles',e:'tide',hp:120,r:2,w:'storm',rs:'flame',m:[['Coil Wave',1,40,''],['Lagoon Lash',3,90,'Three bright arches burst from the lagoon at once.']]},
+ kraken:{no:2,reg:'Seychelles',e:'abyss',hp:220,r:3,w:'storm',rs:'tide',m:[['Ink Cloud',1,30,'The foe’s next attack misses on a coin flip.'],['Whirlpool Crush',4,150,'']]},
+ megalodon:{no:3,reg:'Seychelles',e:'tide',hp:190,r:2,w:'wild',rs:'sand',m:[['Reef Ambush',2,60,''],['Breach Bite',3,130,'Leaps clear of the water before it strikes.']]},
+ aepyornis:{no:4,reg:'Seychelles',e:'wild',hp:140,r:1,w:'flame',rs:'tide',m:[['Giant Egg Guard',1,20,'Heal 30 damage from this creature.'],['Stampede Kick',2,70,'']]},
+ dragon:{no:5,reg:'Cape Town',e:'flame',hp:210,r:3,w:'tide',rs:'wild',m:[['Tablecloth Smoke',2,50,'Covers the mountain: the foe can’t see this turn.'],['Devil’s Peak Inferno',4,160,'']]},
+ adamastor:{no:6,reg:'Cape Town',e:'storm',hp:250,r:3,w:'wild',rs:'tide',m:[['Cape of Storms',2,80,''],['Titan’s Wrath',4,180,'Lightning splits the sky over the point.']]},
+ dutchman:{no:7,reg:'Cape Town',e:'spirit',hp:130,r:2,w:'sky',rs:'tide',m:[['Phantom Sail',1,40,'Glides through any wall of fog.'],['Cursed Voyage',3,110,'']]},
+ massospondylus:{no:8,reg:'Cape Town',e:'wild',hp:150,r:1,w:'flame',rs:'sand',m:[['Long-Neck Graze',1,30,''],['Tail Sweep',2,80,'Hits every foe on the bench for 10.']]},
+ roc:{no:9,reg:'Dubai',e:'sky',hp:200,r:3,w:'storm',rs:'sand',m:[['Sun Shadow',2,60,''],['Elephant Lift',4,140,'Carries the foe away over the Gulf.']]},
+ djinn:{no:10,reg:'Dubai',e:'mirage',hp:170,r:2,w:'spirit',rs:'sand',m:[['Three Wishes',1,50,'Draw three cards and keep one.'],['Sandstorm Mirage',3,120,'']]},
+ bahamut:{no:11,reg:'Dubai',e:'abyss',hp:240,r:3,w:'storm',rs:'flame',m:[['Deep Current',2,70,''],['World Bearer',4,170,'Carries the whole world on its back.']]},
+ stego:{no:12,reg:'Dubai',e:'sand',hp:180,r:2,w:'tide',rs:'flame',m:[['Four-Tusk Charge',2,60,''],['Desert Trumpet',3,100,'Scares away every foe with less than 60 HP.']]}};
+F.EL=EL;F.TC=TC;
 F.META=META;F._fg=()=>FG;F.hash=hash;
 F.info=()=>{const o={};for(const k in META){const m=META[k];o[m.t]={t:m.t,x:m.x,p:'photos/cre-'+k+'.jpg',own:1}}return o};
 F.desc=()=>{const o={};for(const k in META)o[META[k].t]=META[k].d;return o};
 let FM=[];
-F.marks=()=>{FM=crs.map(c=>{const m=META[c.name]||{t:c.name};return{t:m.t,s:m.s,k:'pin',cre:c.name,fly:m.fly?1:0,zd:m.zd||.8,p:[1e4,1e4,1e4],g:0}});return FM};
+F.marks=()=>{FM=crs.map(c=>{const m=META[c.name]||{t:c.name};const tc=TC[c.name]||{};return{t:m.t,s:m.s,k:'pin',cre:c.name,el:tc.e,hp:tc.hp,fly:m.fly?1:0,zd:m.zd||.8,p:[1e4,1e4,1e4],g:0}});return FM};
 function anchorOf(c){if(c.anchor)return c.anchor();const t=c.obj.children.find(m=>m.F);return t?t.F[Math.floor(t.ns*.6)].p:null}
 
 /* ---------- the land itself: ancient forests and crystal outcrops instead of towns ---------- */

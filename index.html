@@ -52,6 +52,46 @@ button.gl:active,.gl button:active{transform:scale(.92)}
 .brand i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);transition:background .6s}
 h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.7)}
 #sub{color:var(--dim);font-size:14px;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+
+/* collectible creature cards (original design) */
+#card.tcm #cph,#card.tcm #cn,#card.tcm #ck,#card.tcm #cw{display:none}
+#tcard{perspective:900px;margin:2px 0 12px}
+.tc{--e1:#8b5cf6;--e2:#2a145e;position:relative;border-radius:16px;padding:7px;background:linear-gradient(145deg,#ffe9a8,#d9a63a 30%,#fff3c4 52%,#b8862a 75%,#ffe39a);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.25);transform-style:preserve-3d;transition:transform .25s ease-out;color:#1a1530;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.tc.r3{background:linear-gradient(145deg,#fff,#c9b8ff 18%,#8ff3ff 36%,#fff2a8 54%,#ffb3e6 72%,#b8f5c9 90%);background-size:200% 200%;animation:rim 6s linear infinite}
+@keyframes rim{to{background-position:200% 200%}}
+.tci{position:relative;border-radius:11px;padding:9px 10px 8px;background:linear-gradient(172deg,var(--e2) 0%,color-mix(in srgb,var(--e1) 62%,var(--e2)) 42%,var(--e2) 100%);overflow:hidden}
+.tci::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(60deg,rgba(255,255,255,.06) 0 2px,transparent 2px 9px);pointer-events:none}
+.tch{display:flex;align-items:center;gap:6px;position:relative}
+.tch .stg{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:8px;background:rgba(255,255,255,.75);color:var(--e2)}
+.tch h3{flex:1;margin:0;font:700 17px/1.15 Sora,Inter,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tch h3.long{font-size:14px;white-space:normal;line-height:1.1}
+.tch .hp{font:800 20px/1 Sora,Inter,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}.tch .hp small{font-size:10px;margin-right:2px;font-weight:700}
+.eic{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--a) 70%);box-shadow:0 1px 3px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.8);flex:none}
+.eic svg{width:14px;height:14px;fill:var(--b);stroke:var(--b);stroke-width:.6;stroke-linejoin:round}
+.tca{position:relative;margin:7px 0 4px;border-radius:6px;overflow:hidden;aspect-ratio:3/2;border:3px solid #e8c766;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.35);background:#0b0a1c}
+.tca img{width:100%;height:100%;object-fit:cover;display:block}
+.tca .foil{position:absolute;inset:0;background:linear-gradient(115deg,transparent 22%,rgba(255,255,255,.55) 38%,rgba(255,160,240,.45) 45%,rgba(120,240,255,.45) 52%,rgba(255,250,170,.4) 59%,transparent 74%);background-size:260% 260%;background-position:var(--fx,30%) var(--fy,30%);mix-blend-mode:color-dodge;opacity:.5;pointer-events:none;animation:foil 5s ease-in-out infinite alternate}
+.tc.tilt .foil{animation:none}
+@keyframes foil{from{background-position:0% 0%}to{background-position:100% 100%}}
+.tcl{margin:0 0 6px;font-size:10.5px;font-style:italic;text-align:center;color:rgba(255,255,255,.92);background:linear-gradient(90deg,transparent,rgba(0,0,0,.28),transparent);padding:2px 0}
+.mv{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 8px;padding:6px 2px;border-top:1px solid rgba(255,255,255,.28);position:relative}
+.mv .cost{display:flex;gap:2px}.mv .cost .eic{width:17px;height:17px}.mv .cost .eic svg{width:11px;height:11px}
+.mv b{font:700 14.5px/1.2 Sora,Inter,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.mv em{font:800 19px/1 Sora,Inter,sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.mv p{grid-column:1/-1;margin:0;font-size:11.5px;line-height:1.35;color:rgba(255,255,255,.9)}
+.tcw{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-top:4px;padding:6px 4px;border-radius:8px;background:rgba(255,255,255,.82);color:#2a2340;font-size:9.5px;text-align:center;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.tcw span{display:flex;flex-direction:column;align-items:center;gap:3px}.tcw .eic{width:18px;height:18px}.tcw .eic svg{width:11px;height:11px}
+.tcw .val{font-size:12px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:3px}
+.tcw .st{color:#d4a017;font-size:14px;letter-spacing:1px;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.tcf{margin:7px 2px 4px;padding:6px 8px;border-radius:6px;border:1px solid rgba(255,255,255,.45);font-size:11.5px;line-height:1.45;font-style:italic;color:#fff;background:rgba(0,0,0,.18)}
+.tcn{display:flex;justify-content:space-between;font-size:9.5px;color:rgba(255,255,255,.85);margin-top:4px;letter-spacing:.03em}
+.tcd{font-size:12.5px;color:var(--dim);margin:12px 2px 0}.tcd b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.tca .foil,.tc.r3{animation:none}}
+/* map labels as mini cards */
+.lb.cre button{display:flex;align-items:center;gap:6px;padding:3px 9px 3px 4px;border-radius:9px;border:2px solid #f2cf63;background:linear-gradient(135deg,var(--e1,#7c5cff),var(--e2,#2a145e));box-shadow:0 0 14px color-mix(in srgb,var(--e1,#7c5cff) 70%,transparent),0 3px 10px rgba(0,0,0,.4);font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.lb.cre button .eic{width:20px;height:20px}.lb.cre button .eic svg{width:12px;height:12px}
+.lb.cre button .lhp{font:800 10.5px/1 Sora,Inter,sans-serif;padding:3px 5px;border-radius:6px;background:rgba(255,255,255,.88);color:#2a1d4d;text-shadow:none}
+.lb.cre>i{background:var(--e1,#c9a8ff);box-shadow:0 0 10px var(--e1,#b48cff)}
 #hunt{display:flex;margin-top:8px;min-height:36px;padding:0 13px 0 11px;border-radius:18px;font-size:12.5px;color:var(--dim);align-items:center;gap:6px;pointer-events:auto}
 #hunt[hidden]{display:none}#hunt span{color:#d9c4ff}#hunt b{color:#fff;font-weight:600}#hunt em{font-style:normal}
 #hunt.pop{animation:huntpop 1s ease-out}#hunt.all{color:#ffe6a8;box-shadow:0 0 0 1px rgba(255,214,140,.45),0 0 22px rgba(255,200,120,.25)}
@@ -84,13 +124,13 @@ h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-
 .lb{position:absolute;left:0;top:0;width:0;height:0;opacity:0;transition:opacity .45s}
 .lb.hid{opacity:0!important;pointer-events:none}.lb.hid button{pointer-events:none}
 .lb::before{content:"";position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--acc),0 0 10px var(--acc)}
-.lb i{position:absolute;left:0;bottom:4px;width:1.5px;height:30px;background:linear-gradient(to top,var(--acc),rgba(255,255,255,.7))}
+.lb>i{position:absolute;left:0;bottom:4px;width:1.5px;height:30px;background:linear-gradient(to top,var(--acc),rgba(255,255,255,.7))}
 .lb button{position:absolute;bottom:34px;left:0;transform:translateX(-50%);min-height:30px;padding:4px 12px;border-radius:16px;font-size:13px;font-weight:500;white-space:nowrap;background:linear-gradient(165deg,rgba(255,255,255,.24),rgba(255,255,255,.05) 55%,rgba(255,255,255,.1)),rgba(10,15,21,.46);border:0;box-shadow:inset 0 1px .5px rgba(255,255,255,.7),inset 0 0 0 .5px rgba(255,255,255,.3),0 4px 12px rgba(0,0,0,.3);pointer-events:auto;backdrop-filter:blur(8px) saturate(1.9);-webkit-backdrop-filter:blur(8px) saturate(1.9)}
 .lb button::after{content:"";position:absolute;inset:-8px -4px}
 .lb button span{color:var(--acc)}
 .lb.peak::before{width:6px;height:6px;left:-3px;top:-3px;background:var(--acc);box-shadow:none}
-.lb.peak i{height:18px}.lb.peak button{bottom:22px;background:rgba(10,15,21,.5);font-weight:400;font-size:12px}
-.lb.area::before,.lb.area i{display:none}.lb.area button{bottom:-12px;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:rgba(241,246,248,.75);font:400 13px Sora,sans-serif;letter-spacing:.08em;text-shadow:0 1px 6px #000;pointer-events:none}
+.lb.peak>i{height:18px}.lb.peak button{bottom:22px;background:rgba(10,15,21,.5);font-weight:400;font-size:12px}
+.lb.area::before,.lb.area>i{display:none}.lb.area button{bottom:-12px;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:rgba(241,246,248,.75);font:400 13px Sora,sans-serif;letter-spacing:.08em;text-shadow:0 1px 6px #000;pointer-events:none}
 .lb.act button{border-color:var(--acc);color:var(--acc)}
 .sheet{position:fixed;z-index:5;left:50%;bottom:calc(var(--sb) + 128px);width:min(420px,calc(100vw - 28px));transform:translate(-50%,24px) scale(.94);padding:20px 20px 18px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .3s,transform .6s cubic-bezier(.3,1.4,.45,1)}
 .sheet.gl{background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05) 45%,rgba(255,255,255,.08)),rgba(10,16,24,.52);backdrop-filter:blur(22px) saturate(2) brightness(1.05);-webkit-backdrop-filter:blur(22px) saturate(2) brightness(1.05)}
@@ -117,8 +157,8 @@ h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-
 #c3d canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 #c3d span{position:absolute;left:12px;bottom:9px;font-size:11px;color:rgba(255,255,255,.7);pointer-events:none}
 body.folded.short #c3d{height:150px}
-.lb.cre button{background:linear-gradient(135deg,rgba(120,80,255,.55),rgba(40,20,90,.55));border-color:rgba(200,170,255,.6);box-shadow:0 0 14px rgba(160,120,255,.55)}
-.lb.cre i{background:#c9a8ff;box-shadow:0 0 10px #b48cff}
+
+
 #card h3{font:500 23px/1.15 Sora,sans-serif;margin:0 0 3px}
 #card .k{color:var(--acc);font-size:13px;margin:0 0 10px}
 #cw{margin:0;font-size:15px;line-height:1.55;color:#e1eaee}
@@ -272,7 +312,7 @@ body.coaching #hint{opacity:0}
  <nav id="dest" class="gl" aria-label="Destinations"></nav>
 </div>
 <div id="parrow" aria-hidden="true"><svg viewBox="0 0 44 60"><path d="M22 4v44" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M8 38l14 16 14-16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div id="card" class="gl" role="dialog" aria-live="polite" aria-labelledby="cn"><i class="grab"></i><button class="x" id="x" aria-label="Close">×</button><figure id="cph"><img id="cimg" alt="" decoding="async"><figcaption id="ccr"></figcaption></figure><div id="c3d" hidden><canvas aria-label="3D figure of the creature: drag to turn"></canvas><span>Live 3D figure · drag to turn</span></div><div class="cbd"><h3 id="cn"></h3><p class="k" id="ck"></p><p id="cw"></p><div id="cfk"><h4>Key facts</h4><p id="cd"></p></div><p class="src" id="csrc"></p><button class="pbtn" id="cgo" hidden></button></div></div>
+<div id="card" class="gl" role="dialog" aria-live="polite" aria-labelledby="cn"><i class="grab"></i><button class="x" id="x" aria-label="Close">×</button><figure id="cph"><img id="cimg" alt="" decoding="async"><figcaption id="ccr"></figcaption></figure><div id="c3d" hidden><canvas aria-label="3D figure of the creature: drag to turn"></canvas><span>Live 3D figure · drag to turn</span></div><div class="cbd"><div id="tcard" hidden></div><h3 id="cn"></h3><p class="k" id="ck"></p><p id="cw"></p><div id="cfk"><h4>Key facts</h4><p id="cd"></p></div><p class="src" id="csrc"></p><button class="pbtn" id="cgo" hidden></button></div></div>
 <div id="infoS" class="sheet gl" role="dialog" aria-label="About the data"><button class="x" id="ix" aria-label="Close">×</button>
  <h3>Built from real data</h3><p id="iv"></p>
  <h4>Face tracking</h4><p>Hologram mode uses the front camera to follow your eyes and redraws the map from where your head is, so it looks like it sits inside the phone. The video never leaves your phone. The Claude app blocks the camera for pages, so open the map on its own page in Safari: <a id="facelink" href="#" target="_blank" rel="noopener">Open for face tracking</a>.</p>
@@ -294,9 +334,10 @@ body.coaching #hint{opacity:0}
 
 <script>
 window.ATLAS={key:'atlas',start:'sey',wall:0xece6da,
-groups:[{id:'sey',name:'Seychelles',views:['sey','victoria','praslin','ladigue']},{id:'cape',name:'Cape Town & Winelands',views:['city','peninsula','capepoint','boulders','constantia','stellenbosch','franschhoek']},{id:'dxb',name:'Dubai',views:['dxb','downtown']}],
+groups:[{id:'sey',name:'Seychelles',views:['sey','mahe','praslin','ladigue']},{id:'cape',name:'Cape Town & Winelands',views:['city','peninsula','capepoint','boulders','constantia','stellenbosch','franschhoek']},{id:'dxb',name:'Dubai',views:['dxb','downtown']}],
 views:[
  {id:'sey',nav:'Islands',name:'Seychelles',sub:'Mahé, Praslin & La Digue',tz:'Indian/Mahe',lat:-4.55,acc:'#5ff7e4',cover:'#0d4d52',az:5.38,el:.62,roofs:1},
+ {id:'mahe',nav:'Mahé',name:'Mahé',sub:'Victoria, Beau Vallon & Morne Seychellois',tz:'Indian/Mahe',lat:-4.68,acc:'#5ff7e4',cover:'#0d4d52',az:5.9,el:.6,roofs:1},
  {id:'victoria',nav:'Victoria',name:'Victoria',sub:'Capital of the Seychelles · Mahé',tz:'Indian/Mahe',lat:-4.62,acc:'#5ff7e4',cover:'#0d4d52',az:2.4,el:.5,roofs:1},
  {id:'praslin',nav:'Praslin',name:'Praslin',sub:'Vallée de Mai, Anse Lazio & Curieuse',tz:'Indian/Mahe',lat:-4.32,acc:'#5ff7e4',cover:'#0d4d52',az:5.6,el:.55,roofs:1},
  {id:'ladigue',nav:'La Digue',name:'La Digue',sub:'Anse Source d’Argent',tz:'Indian/Mahe',lat:-4.36,acc:'#5ff7e4',cover:'#0d4d52',az:2.2,el:.55,roofs:1},
@@ -354,6 +395,15 @@ desc:{
  'Clock Tower':'“Little Ben”, put up in 1903 in memory of Queen Victoria and modelled on a clock in London.',
  "St Paul's Cathedral":'The Anglican cathedral in the centre of Victoria.',
  'Vallée de Mai':'A UNESCO World Heritage palm forest, the natural home of the coco de mer, whose seed is the largest in the plant kingdom, and of the rare Seychelles black parrot.',
+ 'Beau Vallon':'Mahé’s best-loved beach: a long sweep of soft sand on the north-west coast with calm water, sunset fish barbecues and dive boats heading out to the reefs.',
+ 'Anse Major':'A wild cove reached only by a coastal trail or by boat, where smooth granite slabs drop into clear turquoise water inside Morne Seychellois National Park.',
+ 'Port Launay':'A marine national park on the west coast: a sheltered bay of turquoise water, coral gardens and green turtles, backed by mangroves and steep forest.',
+ 'Mission Ruins':'The ruins of an 1870s school for freed children, set among giant sandragon trees high in the hills at Sans Souci, with one of the finest views on the island.',
+ 'Sauzier Waterfall':'A short rainforest walk near Port Glaud leads to this waterfall tumbling over granite into a cool pool, a favourite swimming spot after the beach.',
+ 'Eden Island':'A modern island built on reclaimed land beside Victoria, with a marina, canals and houses on the water, linked to Mahé by a short causeway.',
+ 'Sainte Anne Marine Park':'Six small islands off Victoria protected as the first marine park in the Indian Ocean, with coral reefs, sea turtles and glass-bottom boat trips.',
+ 'Anse Royale':'A long east-coast beach sheltered by a reef, with calm, shallow water for snorkelling and the little island of Ile Souris just offshore.',
+ 'Anse Intendance':'A wild, curving beach in the far south where big waves roll in during the south-east trade winds and hawksbill turtles come ashore to nest.',
  'Anse Lazio':'Often listed among the world’s most beautiful beaches: a curve of white sand framed by granite boulders at the north-west tip of Praslin.',
  'Anse Georgette':'A small, secluded cove of white sand and clear water, reached through the grounds of the Constance Lémuria resort.',
  "Côte d'Or":'Also called Anse Volbert: Praslin’s longest beach, a sheltered sweep of sand facing Curieuse and the islet of St Pierre.',
@@ -386,6 +436,8 @@ desc:{
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
 <script src="face.js"></script><script src="info.js"></script>
 <script>ATLAS.info=window.ATLAS_INFO||{};</script>
+<script>/* sites without a licensed photo yet: an aerial view rendered in this app from the real satellite imagery and elevation */
+(()=>{const cap='Aerial view rendered in this app from Sentinel‑2 satellite imagery and real elevation',A={"Anse Lazio": "aer-anse-lazio.jpg", "Anse Georgette": "aer-anse-georgette.jpg", "Côte d'Or": "aer-cote-d-or.jpg", "Curieuse Island": "aer-curieuse-island.jpg", "Fond Ferdinand": "aer-fond-ferdinand.jpg", "Grand Anse": "aer-grand-anse.jpg", "Baie Ste Anne": "aer-baie-ste-anne.jpg", "Beau Vallon": "aer-beau-vallon.jpg", "Anse Major": "aer-anse-major.jpg", "Port Launay": "aer-port-launay.jpg", "Mission Ruins": "aer-mission-ruins.jpg", "Sauzier Waterfall": "aer-sauzier-waterfall.jpg", "Eden Island": "aer-eden-island.jpg", "Sainte Anne Marine Park": "aer-sainte-anne-marine-park.jpg", "Anse Royale": "aer-anse-royale.jpg", "Anse Intendance": "aer-anse-intendance.jpg"};for(const k in A)if(!(ATLAS.info[k]&&ATLAS.info[k].p))ATLAS.info[k]=Object.assign({},ATLAS.info[k],{p:'photos/'+A[k],cap})})();</script>
 <script src="fantasy.js"></script>
 <script src="engine.js"></script>
 <script>
