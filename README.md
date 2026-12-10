@@ -30,6 +30,22 @@ NODE_PATH=$(npm root -g) node pipeline/src/fetch_oiv.js      # OIV export via he
 ```
 Natural Earth admin-0 (10m) must be unzipped into `pipeline/raw/ne/` for `build_countries.py`.
 
+## Boundaries and terrain bake (Phase 2)
+```
+.venv/bin/python pipeline/src/build_boundaries.py           # EU PDOs (Candiago et al. 2022) + NZ (IPONZ official)
+.venv/bin/python pipeline/src/bake.py de-mosel               # one region tile -> data/tiles/<id>/
+.venv/bin/python pipeline/src/preview.py de-mosel            # QA preview images
+```
+Tile files: `height.png` (16-bit, decimetres above `base_dm`), `image.jpg` (Sentinel-2 L2A median composite),
+`soil.png` (SoilGrids WRB), `mask.png` (appellation), `meta.json` (bounds, CRS, stats, climate, sources).
+Stages are cached in `pipeline/raw/bakecache/<id>/`; `--redo imagery,climate` recomputes selected stages.
+
 ## Data credits
-OIV statistical database; European Commission eAmbrosia; IPONZ (NZ GI register); VIVC (JKI Geilweilerhof);
-Wikidata (CC0); Natural Earth (public domain). Terrain/imagery/soil/climate credits are added with the Phase 2 bake.
+- OIV statistical database; European Commission eAmbrosia; IPONZ (NZ GI register and boundary data); VIVC (JKI Geilweilerhof).
+- EU wine PDO boundaries: Candiago, Tscholl, Bassani, Fraga & Egarter Vigl (2022), *Sci Data* 9:394, figshare CC0.
+- Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under
+  COPERNICUS by the European Union and ESA (AWS Open Data).
+- Contains modified Copernicus Sentinel data (Sentinel-2 L2A, Earth Search STAC by Element 84).
+- ISRIC SoilGrids 2.0 (CC BY 4.0), Poggio et al. 2021.
+- Climate: ERA5-Land and ERA5 (Copernicus Climate Change Service) via Open-Meteo.com (CC BY 4.0).
+- Eurostat GISCO country boundaries (© EuroGeographics for administrative boundaries); Wikidata (CC0); Natural Earth.

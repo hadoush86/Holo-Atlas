@@ -75,6 +75,21 @@ def main():
                 fails.append(f"grape {f.name}: {e.message[:200]} at {list(e.path)}")
     report.append(f"[schema] grapes: {len(grapes)} records, {n_err} errors")
 
+    tv = validator("tile-meta.schema.json")
+    tiles, n_err = 0, 0
+    for f in sorted((DATA / "tiles").glob("*/meta.json")) if (DATA / "tiles").exists() else []:
+        tiles += 1
+        m = json.loads(f.read_text())
+        for e in tv.iter_errors(m):
+            n_err += 1
+            fails.append(f"tile {f.parent.name}: {e.message[:200]} at {list(e.path)}")
+        for k, fn in m.get("files", {}).items():
+            if not (f.parent / fn).exists():
+                fails.append(f"tile {f.parent.name}: missing {fn}")
+        if m.get("region") not in {r["id"] for r in regions}:
+            fails.append(f"tile {f.parent.name}: unknown region")
+    report.append(f"[schema] tiles: {tiles} meta.json, {n_err} errors")
+
     # 2. coverage / exclusions
     bad = [c["iso2"] for c in countries if c["iso2"] in EXCLUDED]
     bad += [r["id"] for r in regions if r["country"] in EXCLUDED or set(r["classification"].get("cross_border", [])) & EXCLUDED]

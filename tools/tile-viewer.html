@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terroir Atlas: tile viewer (QA)</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1117; color: #e6edf3; font: 14px/1.4 system-ui, sans-serif; }
+  canvas { display: block; }
+  #hud { position: absolute; left: 12px; bottom: 12px; right: 12px; background: rgba(13,17,23,.78); padding: 10px 12px;
+         border-radius: 10px; max-width: 900px; }
+  #hud b { color: #f2cc60; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js",
+  "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="hud">Loading…</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const q = new URLSearchParams(location.search);
+const id = q.get('tile') || 'de-mosel';
+const layer = q.get('layer') || 'image';
+const base = `/data/tiles/${id}/`;
+const meta = await (await fetch(base + 'meta.json')).json();
+const region = await (await fetch(`/data/regions/${id}.json`)).json();
+const W = meta.grid.width, H = meta.grid.height, res = meta.grid.res_m, ex = meta.exaggeration;
+const raw = new Uint16Array(await (await fetch(base + meta.files.height_raw)).arrayBuffer());
+
+// mesh: downsample to <= 512 segments per side
+const step = Math.max(1, Math.ceil(Math.max(W, H) / 512));
+const sx = Math.floor((W - 1) / step), sy = Math.floor((H - 1) / step);
+const geo = new THREE.PlaneGeometry(W * res, H * res, sx, sy);
+const pos = geo.attributes.position;
+for (let j = 0; j <= sy; j++) for (let i = 0; i <= sx; i++) {
+  const v = raw[(j * step) * W + i * step];
+  pos.setZ(j * (sx + 1) + i, ((v + meta.base_dm) / 10) * ex);
+}
+geo.computeVertexNormals();
+
+// texture: imagery (or soil) with the area outside the appellation softly dimmed, plus boundary line
+async function img(src) { const i = new Image(); i.src = src; await i.decode(); return i; }
+const [im, mask] = await Promise.all([img(base + meta.files.image), img(base + meta.files.mask)]);
+const cv = document.createElement('canvas'); cv.width = im.width; cv.height = im.height;
+const g = cv.getContext('2d');
+g.drawImage(im, 0, 0);
+if (layer === 'soil') { g.globalAlpha = .7; g.drawImage(await img(base + meta.files.soil), 0, 0, cv.width, cv.height); g.globalAlpha = 1; }
+const mc = document.createElement('canvas'); mc.width = cv.width; mc.height = cv.height;
+const mg = mc.getContext('2d'); mg.drawImage(mask, 0, 0, cv.width, cv.height);
+const md = mg.getImageData(0, 0, cv.width, cv.height).data, id2 = g.getImageData(0, 0, cv.width, cv.height), d = id2.data;
+const inside = (x, y) => md[(y * cv.width + x) * 4] > 127;
+for (let y = 1; y < cv.height - 1; y++) for (let x = 1; x < cv.width - 1; x++) {
+  const k = (y * cv.width + x) * 4, a = inside(x, y);
+  const edge = a && (!inside(x + 2 > cv.width - 1 ? x : x + 2, y) || !inside(x - 2 < 0 ? x : x - 2, y) ||
+                     !inside(x, y + 2 > cv.height - 1 ? y : y + 2) || !inside(x, y - 2 < 0 ? y : y - 2));
+  if (edge) { d[k] = 242; d[k + 1] = 204; d[k + 2] = 96; }
+  else if (!a) { d[k] *= .55; d[k + 1] *= .55; d[k + 2] *= .58; }
+}
+g.putImageData(id2, 0, 0);
+const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0d1117);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x404040, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(-1, 1.2, 1.6); scene.add(sun);
+const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: 1, metalness: 0 }));
+mesh.rotation.x = -Math.PI / 2; scene.add(mesh);
+const span = Math.max(W, H) * res;
+const cam = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, span / 1000, span * 10);
+const zc = ((meta.z_range_m[0] + meta.z_range_m[1]) / 2) * ex;
+cam.position.set(-span * 0.18, span * 0.55, span * 0.72);
+const ctl = new OrbitControls(cam, renderer.domElement); ctl.target.set(0, zc, 0); ctl.update();
+const c = meta.climate, s = meta.elevation_stats, n = region.name.translit || region.name.local;
+document.getElementById('hud').innerHTML =
+  `<b>${n}</b> · ${region.classification.level} · Copernicus ${meta.dem.product.split(' ')[1]} + Sentinel-2 L2A · ` +
+  `vertical ×${ex}${layer === 'soil' ? ' · SoilGrids WRB overlay' : ''}<br>` +
+  `Altitude ${s.alt_min_m}–${s.alt_max_m} m · slope ${s.slope_mean_deg}° · aspect ${s.aspect_main} · ` +
+  `GST ${c.gst_c} °C · Winkler ${c.gdd_winkler} · Huglin ${c.huglin} · ${c.rain_annual_mm} mm · Köppen ${c.koppen}`;
+function loop() { renderer.render(scene, cam); requestAnimationFrame(loop); }
+loop();
+addEventListener('resize', () => { cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+window.__ready = true;
+</script>
+</body>
+</html>
