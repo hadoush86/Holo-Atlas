@@ -102,6 +102,12 @@ h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-
 #cimg.ok{opacity:1;transform:none}
 #ccr{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 7px;font-size:10.5px;line-height:1.3;color:rgba(255,255,255,.8);background:linear-gradient(transparent,rgba(0,0,0,.6));text-shadow:0 1px 3px #000}
 .cbd{padding:14px 20px 18px;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;flex:1}
+#c3d{position:relative;margin:12px 16px 0;height:210px;border-radius:20px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#3a2f6e 0%,#161233 60%,#0b0a1c 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+#c3d canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c3d span{position:absolute;left:12px;bottom:9px;font-size:11px;color:rgba(255,255,255,.7);pointer-events:none}
+body.folded.short #c3d{height:150px}
+.lb.cre button{background:linear-gradient(135deg,rgba(120,80,255,.55),rgba(40,20,90,.55));border-color:rgba(200,170,255,.6);box-shadow:0 0 14px rgba(160,120,255,.55)}
+.lb.cre i{background:#c9a8ff;box-shadow:0 0 10px #b48cff}
 #card h3{font:500 23px/1.15 Sora,sans-serif;margin:0 0 3px}
 #card .k{color:var(--acc);font-size:13px;margin:0 0 10px}
 #cw{margin:0;font-size:15px;line-height:1.55;color:#e1eaee}
@@ -229,6 +235,7 @@ body.coaching #hint{opacity:0}
   <div id="style" class="gl" role="group" aria-label="Look">
    <button data-s="0" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l5-8 4 5 3-4 6 7z"/><circle cx="16.5" cy="6.5" r="1.8"/></svg>Real</button>
    <button data-s="2" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 9l6-4 6 4 6-4v10l-6 4-6-4-6 4z"/><path d="M9 5v10M15 9v10"/></svg>Paper</button>
+   <button data-s="3" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="M5 16l.6 1.4L7 18l-1.4.6L5 20l-.6-1.4L3 18l1.4-.6z"/></svg>Fantasy</button>
   </div>
  </div>
  <div class="tools">
@@ -253,7 +260,7 @@ body.coaching #hint{opacity:0}
  <nav id="dest" class="gl" aria-label="Destinations"></nav>
 </div>
 <div id="parrow" aria-hidden="true"><svg viewBox="0 0 44 60"><path d="M22 4v44" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M8 38l14 16 14-16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div id="card" class="gl" role="dialog" aria-live="polite" aria-labelledby="cn"><i class="grab"></i><button class="x" id="x" aria-label="Close">×</button><figure id="cph"><img id="cimg" alt="" decoding="async"><figcaption id="ccr"></figcaption></figure><div class="cbd"><h3 id="cn"></h3><p class="k" id="ck"></p><p id="cw"></p><div id="cfk"><h4>Key facts</h4><p id="cd"></p></div><p class="src" id="csrc"></p><button class="pbtn" id="cgo" hidden></button></div></div>
+<div id="card" class="gl" role="dialog" aria-live="polite" aria-labelledby="cn"><i class="grab"></i><button class="x" id="x" aria-label="Close">×</button><figure id="cph"><img id="cimg" alt="" decoding="async"><figcaption id="ccr"></figcaption></figure><div id="c3d" hidden><canvas aria-label="3D figure of the creature: drag to turn"></canvas><span>Live 3D figure · drag to turn</span></div><div class="cbd"><h3 id="cn"></h3><p class="k" id="ck"></p><p id="cw"></p><div id="cfk"><h4>Key facts</h4><p id="cd"></p></div><p class="src" id="csrc"></p><button class="pbtn" id="cgo" hidden></button></div></div>
 <div id="infoS" class="sheet gl" role="dialog" aria-label="About the data"><button class="x" id="ix" aria-label="Close">×</button>
  <h3>Built from real data</h3><p id="iv"></p>
  <h4>Face tracking</h4><p>Hologram mode uses the front camera to follow your eyes and redraws the map from where your head is, so it looks like it sits inside the phone. The video never leaves your phone. The Claude app blocks the camera for pages, so open the map on its own page in Safari: <a id="facelink" href="#" target="_blank" rel="noopener">Open for face tracking</a>.</p>
@@ -274,10 +281,11 @@ body.coaching #hint{opacity:0}
 
 <script>
 window.ATLAS={key:'atlas',start:'sey',wall:0xece6da,
-groups:[{id:'sey',name:'Seychelles',views:['sey','victoria','ladigue']},{id:'cape',name:'Cape Town & Winelands',views:['city','peninsula','capepoint','boulders','constantia','stellenbosch','franschhoek']},{id:'dxb',name:'Dubai',views:['dxb','downtown']}],
+groups:[{id:'sey',name:'Seychelles',views:['sey','victoria','praslin','ladigue']},{id:'cape',name:'Cape Town & Winelands',views:['city','peninsula','capepoint','boulders','constantia','stellenbosch','franschhoek']},{id:'dxb',name:'Dubai',views:['dxb','downtown']}],
 views:[
  {id:'sey',nav:'Islands',name:'Seychelles',sub:'Mahé, Praslin & La Digue',tz:'Indian/Mahe',lat:-4.55,acc:'#5ff7e4',cover:'#0d4d52',az:5.38,el:.62,roofs:1},
  {id:'victoria',nav:'Victoria',name:'Victoria',sub:'Capital of the Seychelles · Mahé',tz:'Indian/Mahe',lat:-4.62,acc:'#5ff7e4',cover:'#0d4d52',az:2.4,el:.5,roofs:1},
+ {id:'praslin',nav:'Praslin',name:'Praslin',sub:'Vallée de Mai, Anse Lazio & Curieuse',tz:'Indian/Mahe',lat:-4.32,acc:'#5ff7e4',cover:'#0d4d52',az:5.6,el:.55,roofs:1},
  {id:'ladigue',nav:'La Digue',name:'La Digue',sub:'Anse Source d’Argent',tz:'Indian/Mahe',lat:-4.36,acc:'#5ff7e4',cover:'#0d4d52',az:2.2,el:.55,roofs:1},
  {id:'city',nav:'Cape Town',name:'Cape Town',sub:'Table Mountain, City Bowl & Waterfront',tz:'Africa/Johannesburg',lat:-33.93,acc:'#7fe9ff',cover:'#5b1d2b',az:2.75,el:.5,roofs:1},
  {id:'peninsula',nav:'Peninsula',name:'Cape Peninsula & Winelands',sub:'Robben Island to Cape Point and Franschhoek',tz:'Africa/Johannesburg',lat:-34.03,acc:'#8fd6ff',cover:'#5b1d2b',az:2.6,el:.6},
@@ -332,6 +340,14 @@ desc:{
  'Mahé':'The largest island, home to Victoria and most of the population.',
  'Clock Tower':'“Little Ben”, put up in 1903 in memory of Queen Victoria and modelled on a clock in London.',
  "St Paul's Cathedral":'The Anglican cathedral in the centre of Victoria.',
+ 'Vallée de Mai':'A UNESCO World Heritage palm forest, the natural home of the coco de mer, whose seed is the largest in the plant kingdom, and of the rare Seychelles black parrot.',
+ 'Anse Lazio':'Often listed among the world’s most beautiful beaches: a curve of white sand framed by granite boulders at the north-west tip of Praslin.',
+ 'Anse Georgette':'A small, secluded cove of white sand and clear water, reached through the grounds of the Constance Lémuria resort.',
+ "Côte d'Or":'Also called Anse Volbert: Praslin’s longest beach, a sheltered sweep of sand facing Curieuse and the islet of St Pierre.',
+ 'Curieuse Island':'A marine park island with free-roaming Aldabra giant tortoises, red mangroves and the ruins of a former leper colony.',
+ 'Fond Ferdinand':'A nature reserve on the slopes above Baie Ste Anne with coco de mer palms and views across to La Digue.',
+ 'Grand Anse':'The main village on Praslin’s west coast, with a long beach and the island’s airport nearby.',
+ 'Baie Ste Anne':'Praslin’s ferry port, linking the island to Mahé and La Digue.',
  "Anse Source d'Argent":'A beach of shallow turquoise water between huge pink-grey granite boulders.',
  'La Passe':'La Digue’s harbour, where the ferries come in.',
  'Helshoogte Pass':'The road over the mountains between Stellenbosch and Franschhoek.',
@@ -357,6 +373,7 @@ desc:{
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
 <script src="face.js"></script><script src="info.js"></script>
 <script>ATLAS.info=window.ATLAS_INFO||{};</script>
+<script src="fantasy.js"></script>
 <script src="engine.js"></script>
 <script>
 /* Liquid Glass: a light that follows tilt (or the finger), and glass pills that spring to the selected option */
