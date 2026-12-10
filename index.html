@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Holo Atlas</title>
+<meta name="claude:search" content="A 3D hologram atlas for foldable phones built from real data: satellite imagery draped on real elevation, real building footprints with pitched roofs, and trees placed where the satellite sees canopy. Switch between the Seychelles, Cape Town and the Winelands, and Dubai; switch between the real terrain and a papercraft town; orbit, pinch and tap landmarks such as Table Mountain, Burj Khalifa or Anse Source d'Argent. A hologram mode redraws the view from where your head is, following your face with the front camera where the browser allows it. An animated gesture guide, compass and day, sunset and night lighting. Like a 3D map app projected from a sci-fi table.">
+<meta name="theme-color" content="#05070b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, quietly futuristic — a first-party maps app with a hologram soul.
+   IDEA: a light-field table; unfolding the phone switches on the projector.
+   PICTURE: the real place in 3D, edge to edge; chrome recedes into glass.
+   COLOUR and TYPE: near-black room, one accent per destination (lagoon, rosé, desert gold); Sora + Inter.
+   LAYOUT: title top-left, round tools top-right, places and destinations bottom; sheets slide up. */
+:root{color-scheme:dark;--bg:#05070b;--ink:#f1f6f8;--dim:#9db0b9;--acc:#7fe9ff;--glass:rgba(14,20,27,.2);--line:rgba(200,235,255,.13);
+--st:env(safe-area-inset-top);--sb:env(safe-area-inset-bottom);--sl:max(env(safe-area-inset-left),18px);--sr:max(env(safe-area-inset-right),18px)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+.vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(130% 100% at 50% 45%,transparent 60%,rgba(0,0,0,.55))}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:14px}
+.gl{position:relative;isolation:isolate;border:0;
+ background:linear-gradient(160deg,rgba(255,255,255,.20) 0%,rgba(255,255,255,.06) 42%,rgba(255,255,255,.03) 60%,rgba(255,255,255,.10) 100%),rgba(12,18,26,.20);
+ backdrop-filter:blur(10px) saturate(2.1) brightness(1.06) contrast(1.05);-webkit-backdrop-filter:blur(10px) saturate(2.1) brightness(1.06) contrast(1.05);
+ box-shadow:inset 0 1px .5px rgba(255,255,255,.62),inset 0 -1px 1px rgba(255,255,255,.16),inset 1px 0 .5px rgba(255,255,255,.14),inset -1px 0 .5px rgba(255,255,255,.10),inset 0 0 0 .5px rgba(255,255,255,.22),inset 0 -10px 20px -14px rgba(255,255,255,.35),0 10px 30px rgba(0,0,0,.28),0 1px 3px rgba(0,0,0,.25)}
+/* specular rim that follows the light (device tilt or finger) */
+.gl::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+ background:radial-gradient(90% 70% at var(--lx,25%) var(--ly,0%),rgba(255,255,255,.34),rgba(255,255,255,0) 55%),radial-gradient(70% 60% at calc(100% - var(--lx,25%)) calc(100% - var(--ly,0%)),rgba(255,255,255,.12),rgba(255,255,255,0) 60%);
+ mix-blend-mode:screen;opacity:.85}
+.gl::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;padding:1px;
+ background:conic-gradient(from calc(var(--la,200deg)) at 50% 50%,rgba(255,255,255,.75),rgba(255,255,255,.08) 22%,rgba(255,255,255,.04) 45%,rgba(255,255,255,.55) 52%,rgba(255,255,255,.06) 70%,rgba(255,255,255,.75));
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.8}
+button.gl,.gl button{transition:transform .45s cubic-bezier(.3,1.6,.45,1),background .3s,color .3s}
+button.gl:active,.gl button:active{transform:scale(.92)}
+.pill{position:absolute;z-index:-1;left:0;top:0;border-radius:22px;pointer-events:none;transition:transform .55s cubic-bezier(.3,1.35,.45,1),width .55s cubic-bezier(.3,1.35,.45,1),height .45s,opacity .3s;
+ background:linear-gradient(165deg,rgba(255,255,255,.55),rgba(255,255,255,.18) 55%,rgba(255,255,255,.32));
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.9),inset 0 -1px 2px rgba(255,255,255,.35),inset 0 0 0 .5px rgba(255,255,255,.5),0 4px 14px rgba(0,0,0,.22);backdrop-filter:blur(2px) saturate(1.6);-webkit-backdrop-filter:blur(2px) saturate(1.6)}
+.pill.acc{background:linear-gradient(165deg,color-mix(in srgb,var(--acc) 85%,#fff),color-mix(in srgb,var(--acc) 55%,transparent) 60%,color-mix(in srgb,var(--acc) 75%,#fff))}
+#hud{position:fixed;top:0;left:0;right:0;padding:calc(var(--st) + 16px) var(--sr) 0 var(--sl);display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none;z-index:3}
+.brand{font:500 12px Sora,sans-serif;color:var(--dim);display:flex;align-items:center;gap:7px;letter-spacing:.01em}
+.brand i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);transition:background .6s}
+h1{font:300 clamp(28px,4.4vw,44px)/1.05 Sora,sans-serif;margin:4px 0 2px;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+#sub{color:var(--dim);font-size:14px;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+#style{position:relative;display:inline-flex;margin-top:12px;padding:3px;border-radius:22px;gap:2px;pointer-events:auto}
+#style button{min-height:40px;padding:0 13px 0 10px;border-radius:19px;font-size:13px;color:var(--dim);display:flex;align-items:center;gap:6px;transition:background .3s,color .3s}
+#style svg{width:18px;height:18px}
+#style button[aria-pressed=true]{color:#fff;font-weight:600}
+.tools{display:flex;gap:8px;pointer-events:auto;flex-wrap:wrap;justify-content:flex-end}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
+.ib svg{width:22px;height:22px}
+#tod{width:auto;padding:0 14px 0 11px;border-radius:22px;display:flex;gap:7px;align-items:center;font-size:13px}
+#tod .s,#tod .m,#tod .h{display:none}#tod[data-t=day] .s,#tod[data-t=live] .s,#tod[data-t=night] .m,#tod[data-t=sunset] .h{display:block}
+#snd[aria-pressed=false] .on,#snd[aria-pressed=true] .off{display:none}
+#compass svg{transition:transform .1s linear}
+#bottom{position:fixed;z-index:3;left:0;right:0;bottom:calc(var(--sb) + 14px);display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+.row{display:flex;gap:8px;align-items:center;max-width:calc(100vw - 24px);pointer-events:auto}
+#places{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:2px;max-width:min(820px,calc(100vw - 150px))}
+#places::-webkit-scrollbar{display:none}
+#places button{flex:none;padding:0 14px;border-radius:22px;font-size:14px;color:var(--ink);white-space:nowrap;scroll-snap-align:center;transition:background .25s,color .25s}
+#places button[aria-current=true]{color:#fff;font-weight:600}
+#exag{flex:none;padding:0 14px;border-radius:22px;font-size:13px;color:var(--dim);white-space:nowrap}
+#exag[aria-pressed=true]{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 50%,transparent)}
+#exag[hidden]{display:none}
+#dest{position:relative;display:flex;padding:4px;border-radius:26px;gap:2px;pointer-events:auto}
+#dest button{padding:0 18px;border-radius:22px;font-size:14px;color:#dfe8ec;white-space:nowrap;transition:color .3s,background .3s}
+#dest button[aria-current=true]{color:#03161a;font-weight:600;text-shadow:none}
+#labels{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.lb{position:absolute;left:0;top:0;width:0;height:0;opacity:0;transition:opacity .45s}
+.lb.hid{opacity:0!important;pointer-events:none}.lb.hid button{pointer-events:none}
+.lb::before{content:"";position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--acc),0 0 10px var(--acc)}
+.lb i{position:absolute;left:0;bottom:4px;width:1.5px;height:30px;background:linear-gradient(to top,var(--acc),rgba(255,255,255,.7))}
+.lb button{position:absolute;bottom:34px;left:0;transform:translateX(-50%);min-height:30px;padding:4px 12px;border-radius:16px;font-size:13px;font-weight:500;white-space:nowrap;background:linear-gradient(165deg,rgba(255,255,255,.24),rgba(255,255,255,.05) 55%,rgba(255,255,255,.1)),rgba(10,15,21,.46);border:0;box-shadow:inset 0 1px .5px rgba(255,255,255,.7),inset 0 0 0 .5px rgba(255,255,255,.3),0 4px 12px rgba(0,0,0,.3);pointer-events:auto;backdrop-filter:blur(8px) saturate(1.9);-webkit-backdrop-filter:blur(8px) saturate(1.9)}
+.lb button::after{content:"";position:absolute;inset:-8px -4px}
+.lb button span{color:var(--acc)}
+.lb.peak::before{width:6px;height:6px;left:-3px;top:-3px;background:var(--acc);box-shadow:none}
+.lb.peak i{height:18px}.lb.peak button{bottom:22px;background:rgba(10,15,21,.5);font-weight:400;font-size:12px}
+.lb.area::before,.lb.area i{display:none}.lb.area button{bottom:-12px;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:rgba(241,246,248,.75);font:400 13px Sora,sans-serif;letter-spacing:.08em;text-shadow:0 1px 6px #000;pointer-events:none}
+.lb.act button{border-color:var(--acc);color:var(--acc)}
+.sheet{position:fixed;z-index:5;left:50%;bottom:calc(var(--sb) + 128px);width:min(420px,calc(100vw - 28px));transform:translate(-50%,24px) scale(.94);padding:20px 20px 18px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .3s,transform .6s cubic-bezier(.3,1.4,.45,1)}
+.sheet.gl{background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05) 45%,rgba(255,255,255,.08)),rgba(10,16,24,.52);backdrop-filter:blur(22px) saturate(2) brightness(1.05);-webkit-backdrop-filter:blur(22px) saturate(2) brightness(1.05)}
+.sheet.on{opacity:1;transform:translate(-50%,0) scale(1);pointer-events:auto}
+.sheet h3{font:500 22px/1.15 Sora,sans-serif;margin:0 44px 3px 0}
+.sheet .k{color:var(--acc);font-size:13px;margin:0 0 8px}
+.sheet p{margin:0;font-size:15px;color:#d2dde2}
+.x{position:absolute;top:8px;right:8px;width:40px;height:40px;min-height:40px;border-radius:50%;font-size:20px;color:var(--dim)}
+.pbtn{margin-top:14px;padding:0 18px;border-radius:22px;background:var(--acc);color:#061014;font-weight:600}
+.pbtn[hidden]{display:none}
+/* landmark panel: a glass side panel when unfolded, a bottom sheet when folded */
+#card{position:fixed;z-index:5;top:calc(var(--st) + 84px);right:var(--sr);max-height:calc(100% - var(--st) - var(--sb) - 100px);width:min(380px,40vw);border-radius:32px;overflow:hidden;display:flex;flex-direction:column;
+ opacity:0;transform:translateX(30px) scale(.97);pointer-events:none;transition:opacity .3s,transform .6s cubic-bezier(.3,1.3,.45,1);
+ background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05) 45%,rgba(255,255,255,.08)),rgba(10,16,24,.58);backdrop-filter:blur(24px) saturate(2) brightness(1.05);-webkit-backdrop-filter:blur(24px) saturate(2) brightness(1.05)}
+#card.on{opacity:1;transform:none;pointer-events:auto}
+#card .x{z-index:2;background:rgba(0,0,0,.35);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#cph{margin:8px 8px 0;position:relative;flex:none;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:rgba(255,255,255,.06)}
+#cph[hidden]{display:none}
+#cimg{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transform:scale(1.04);transition:opacity .5s,transform 1.2s cubic-bezier(.2,.8,.3,1)}
+#cimg.ok{opacity:1;transform:none}
+#ccr{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 7px;font-size:10.5px;line-height:1.3;color:rgba(255,255,255,.8);background:linear-gradient(transparent,rgba(0,0,0,.6));text-shadow:0 1px 3px #000}
+.cbd{padding:14px 20px 18px;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;flex:1}
+#card h3{font:500 23px/1.15 Sora,sans-serif;margin:0 0 3px}
+#card .k{color:var(--acc);font-size:13px;margin:0 0 10px}
+#cw{margin:0;font-size:15px;line-height:1.55;color:#e1eaee}
+#cfk{margin-top:14px;padding:11px 14px;border-radius:18px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.14)}
+#cfk h4{margin:0 0 3px;font:600 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+#cfk p{margin:0;font-size:14px;color:#cdd9de}
+#cfk[hidden]{display:none}
+.src{margin:12px 0 0;font-size:11.5px;color:var(--dim)}
+body.carded #bottom{right:calc(min(380px,40vw) + var(--sr) + 10px)}
+body.carded:not(.folded) #places{max-width:calc(100vw - min(380px,40vw) - 60px);flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 88%,transparent)}
+body.folded #card{top:auto;left:0;right:0;bottom:0;width:auto;max-height:min(56%,560px);border-radius:32px 32px 0 0;transform:translateY(40px);padding-bottom:var(--sb)}
+body.folded #card.on{transform:none}
+body.folded #cph{aspect-ratio:2/1}
+body.folded #hint{top:calc(var(--st) + 178px)}
+body.folded.carded #bottom,body.folded.carded #hint{opacity:0;pointer-events:none}
+body.folded.carded #bottom *{pointer-events:none}
+
+body.folded .grab{display:block}
+.grab{display:none;position:absolute;z-index:3;top:6px;left:50%;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:rgba(255,255,255,.55)}
+/* folded: compact header */
+body.folded h1{font-size:26px}
+body.folded #style button{padding:0 10px 0 8px;font-size:12px}
+body.folded .tools{flex-direction:column;gap:6px}
+body.folded #tod{width:44px;padding:0;justify-content:center}body.folded #todL{display:none}
+#infoS{bottom:auto;top:50%;transform:translate(-50%,-46%);width:min(520px,calc(100vw - 28px));max-height:80vh;overflow:auto}
+#infoS.on{transform:translate(-50%,-50%) scale(1)}
+#infoS h4{font:500 13px Inter;color:var(--dim);margin:16px 0 4px}
+#infoS ul{margin:0;padding-left:18px;font-size:14px;color:#c9d6dc}
+#holo.on{color:#7fe9ff;box-shadow:0 0 0 1px rgba(127,233,255,.55),0 0 18px rgba(127,233,255,.45)}
+#holo.on svg{filter:drop-shadow(0 0 4px #7fe9ff)}
+#fcam{position:fixed;z-index:5;right:16px;top:calc(var(--st) + 84px);padding:4px;border-radius:18px;border:0;color:#7fe9ff;font:600 11px/1 inherit;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer}#fcam[hidden]{display:none}#fcam canvas{width:96px;height:72px;border-radius:14px;display:block;background:#000}
+body.folded #fcam{top:auto;bottom:calc(var(--sb,0px) + 150px)}
+#toast{max-width:min(92vw,520px);text-align:center;position:fixed;z-index:6;left:50%;top:calc(var(--st) + 84px);transform:translate(-50%,-8px);padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#hint{position:fixed;z-index:3;left:50%;top:calc(var(--st) + 128px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:24px;font-size:14px;opacity:0;transition:opacity .4s;pointer-events:none}
+#hint.on{opacity:1}
+#hint svg{width:30px;height:30px;flex:none}
+#hint .g{display:none}#hint.orbit .g1,#hint.zoom .g2,#hint.tap .g3{display:block}
+/* gesture guide */
+#coach{position:fixed;inset:0;z-index:8;display:none;align-items:center;justify-content:center;background:rgba(3,5,8,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#coach.on{display:flex}
+.cbox{width:min(380px,calc(100vw - 32px));border-radius:34px;padding:22px 22px 18px;text-align:center}
+.cbox.gl{background:linear-gradient(160deg,rgba(255,255,255,.2),rgba(255,255,255,.05) 45%,rgba(255,255,255,.1)),rgba(10,16,24,.5);backdrop-filter:blur(24px) saturate(2);-webkit-backdrop-filter:blur(24px) saturate(2)}
+.cbox svg.big{width:170px;height:140px;display:block;margin:0 auto 8px}
+.cbox h2{font:500 22px Sora,sans-serif;margin:4px 0 6px}
+.cbox p{margin:0 auto;color:var(--dim);font-size:15px;max-width:30ch}
+.dots{display:flex;gap:6px;justify-content:center;margin:16px 0 12px}.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25)}.dots i.on{background:var(--acc);width:20px;border-radius:4px}
+.cact{display:flex;justify-content:space-between;align-items:center}
+#cskip{color:var(--dim);padding:0 12px;font-size:14px}
+#cnext{padding:0 22px;border-radius:22px;background:var(--acc);color:#061014;font-weight:600}
+.hand{fill:#f1f6f8}
+.arc{fill:none;stroke:var(--acc);stroke-width:3;stroke-linecap:round}
+.ah{fill:var(--acc)}
+@keyframes swing{0%,100%{transform:translateX(-26px)}50%{transform:translateX(26px)}}
+@keyframes pinchA{0%,100%{transform:translate(0,0)}50%{transform:translate(-18px,14px)}}
+@keyframes pinchB{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}
+@keyframes slide{0%,100%{transform:translate(-20px,8px)}50%{transform:translate(20px,-8px)}}
+@keyframes tapk{0%,60%,100%{transform:scale(1)}30%{transform:scale(.88)}}
+@keyframes ripple{0%{r:4;opacity:.9}100%{r:26;opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.a-swing{animation:swing 2.2s ease-in-out infinite;transform-box:fill-box}
+.a-pa{animation:pinchA 2s ease-in-out infinite}.a-pb{animation:pinchB 2s ease-in-out infinite}
+.a-slide{animation:slide 2.2s ease-in-out infinite}
+.a-tap{animation:tapk 1.6s ease-in-out infinite;transform-origin:50% 80%;transform-box:fill-box}
+.rip{fill:none;stroke:var(--acc);stroke-width:2;animation:ripple 1.6s ease-out infinite}
+#parrow{position:fixed;z-index:9;left:50%;bottom:calc(var(--sb) + 116px);transform:translateX(-50%);display:none;color:var(--acc);pointer-events:none}
+#parrow svg{width:44px;height:60px;animation:bob 1.1s ease-in-out infinite}
+body.point-places #parrow{display:block}
+body.point-places #bottom,body.coaching #bottom,body.coaching #hud{z-index:9}
+body.coaching #hud .tools{opacity:0;pointer-events:none}body.coaching #hud .tools *{pointer-events:none}
+body.coaching #hint{opacity:0}
+#coach{box-sizing:border-box;padding:var(--ct,90px) 12px var(--cb,150px)}
+#coach .cbox{max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.cbox svg.big{height:min(140px,16vh);width:auto;max-width:170px}
+#boot{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:var(--bg);font:300 17px Sora,sans-serif;color:var(--dim);transition:opacity .8s}
+#boot.gone{opacity:0;pointer-events:none}
+#load{position:fixed;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 18px;border-radius:20px;font-size:14px;color:var(--dim);opacity:0;transition:opacity .3s;pointer-events:none}
+#load.on{opacity:1}
+@media (max-width:640px){#places{max-width:calc(100vw - 24px)}#places button{padding:0 11px;font-size:13px}.row{flex-wrap:wrap;justify-content:center}#dest button{padding:0 12px;font-size:13px}#tod{padding:0;width:44px;justify-content:center}#todL{display:none}h1{font-size:28px}}
+/* iPhone Duo / dual-screen: keep the hinge clear — sheets move to the right screen */
+@media (horizontal-viewport-segments:2){
+ #card{right:var(--sr);width:min(380px,calc(env(viewport-segment-width 1 0) - 36px))}
+ .sheet,#infoS{left:calc(env(viewport-segment-left 1 0) + (env(viewport-segment-width 1 0) / 2))}
+ #bottom{left:env(viewport-segment-left 1 0);right:0}
+ #places{max-width:calc(env(viewport-segment-width 1 0) - 24px)}
+}
+@media (prefers-reduced-motion:reduce){.a-swing,.a-pa,.a-pb,.a-slide,.a-tap,.rip,#parrow svg{animation:none}}
+</style>
+</head>
+<body>
+<div id="boot">Loading satellite, elevation and building data…</div>
+<canvas id="c" tabindex="0" aria-label="3D model of the selected place. Drag to turn, pinch to zoom, drag with two fingers to move."></canvas>
+<div class="vig"></div>
+<div id="labels"></div>
+<header id="hud">
+ <div>
+  <div class="brand"><i></i>Holo Atlas</div>
+  <h1 id="ttl"> </h1>
+  <p id="sub"></p>
+  <div id="style" class="gl" role="group" aria-label="Look">
+   <button data-s="0" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l5-8 4 5 3-4 6 7z"/><circle cx="16.5" cy="6.5" r="1.8"/></svg>Real</button>
+   <button data-s="2" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 9l6-4 6 4 6-4v10l-6 4-6-4-6 4z"/><path d="M9 5v10M15 9v10"/></svg>Paper</button>
+  </div>
+ </div>
+ <div class="tools">
+  <button class="ib gl" id="tod" data-t="live" aria-label="Lighting">
+   <svg class="s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+   <svg class="h" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 17h18M6 17a6 6 0 0 1 12 0M12 5v2.5M4.6 9.6l1.7 1.3M19.4 9.6l-1.7 1.3M8 21h8"/></svg>
+   <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></svg>
+   <span id="todL">Live light</span></button>
+  <button class="ib gl" id="holo" aria-pressed="false" aria-label="Hologram view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/><path d="M1.5 12c0-2 1-3.5 2.5-4.5M22.5 12c0-2-1-3.5-2.5-4.5" opacity=".6"/></svg></button>
+  <button class="ib gl" id="compass" aria-label="Compass: tap for north up"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="rgba(255,255,255,.25)"/><path d="M12 3.5l3 8.5h-6z" fill="#ff5a4f"/><path d="M12 20.5l-3-8.5h6z" fill="#e9f1f4"/><text x="12" y="2.8" font-size="0" fill="none">N</text></svg></button>
+  <button class="ib gl" id="snd" aria-pressed="true" aria-label="Sound on"><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+  <button class="ib gl" id="help" aria-label="How to use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M9.4 9.3a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2 1-1.2 1.9v.6"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg></button>
+  <button class="ib gl" id="info" aria-label="About the data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".7" fill="currentColor"/></svg></button>
+ </div>
+</header>
+<div id="hint" class="gl" aria-live="polite"><svg viewBox="0 0 40 40" aria-hidden="true">
+ <g class="g g1"><path class="arc" d="M8 14c6-6 18-6 24 0"/><path class="ah" d="M32 14l-1-6-5 3z"/><g class="a-swing"><circle class="hand" cx="20" cy="26" r="5"/></g></g>
+ <g class="g g2"><g class="a-pa"><circle class="hand" cx="15" cy="24" r="4"/></g><g class="a-pb"><circle class="hand" cx="25" cy="16" r="4"/></g></g>
+ <g class="g g3"><circle class="rip" cx="20" cy="20" r="4"/><circle class="hand" cx="20" cy="20" r="4"/></g></svg><span></span></div>
+<div id="bottom">
+ <div class="row"><div id="places" class="gl" style="border-radius:26px;padding:4px" aria-label="Places"></div><button id="exag" class="gl" aria-pressed="true" hidden>Relief</button></div>
+ <nav id="dest" class="gl" aria-label="Destinations"></nav>
+</div>
+<div id="parrow" aria-hidden="true"><svg viewBox="0 0 44 60"><path d="M22 4v44" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M8 38l14 16 14-16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div id="card" class="gl" role="dialog" aria-live="polite" aria-labelledby="cn"><i class="grab"></i><button class="x" id="x" aria-label="Close">×</button><figure id="cph"><img id="cimg" alt="" decoding="async"><figcaption id="ccr"></figcaption></figure><div class="cbd"><h3 id="cn"></h3><p class="k" id="ck"></p><p id="cw"></p><div id="cfk"><h4>Key facts</h4><p id="cd"></p></div><p class="src" id="csrc"></p><button class="pbtn" id="cgo" hidden></button></div></div>
+<div id="infoS" class="sheet gl" role="dialog" aria-label="About the data"><button class="x" id="ix" aria-label="Close">×</button>
+ <h3>Built from real data</h3><p id="iv"></p>
+ <h4>Face tracking</h4><p>Hologram mode uses the front camera to follow your eyes and redraws the map from where your head is, so it looks like it sits inside the phone. The video never leaves your phone. The Claude app blocks the camera for pages, so open the map on its own page in Safari: <a id="facelink" href="#" target="_blank" rel="noopener">Open for face tracking</a>.</p>
+ <h4>Sources</h4><ul><li>Satellite: Copernicus Sentinel‑2, cloud‑free passes 2023–2025 (ESA / EU)</li><li>Elevation: Copernicus GLO‑30</li><li>Buildings and Dubai roads: © Overture Maps Foundation and OpenStreetMap contributors (ODbL)</li><li>Victoria aerial: World Bank Drone4Development via OpenAerialMap (CC BY 4.0)</li><li>Landmark text: Wikipedia (CC BY‑SA 4.0), quoted in short extracts</li><li>Landmark photos: Wikimedia Commons; each photographer and licence is shown under the photo</li></ul>
+ <h4>What is approximate</h4><ul><li>Satellite detail is 10 m everywhere except central Victoria, which uses a 2018 drone survey (shown here at about 1.2 m, eight times sharper); fine ground texture and trees are added where the photo shows canopy, so they are placed from real data but drawn generically.</li><li>Small houses get pitched roofs in their real colours; roof shapes are generalised.</li><li>Hand-modelled from published sizes: cable car (cabin shown 3× larger), Cape Point and Green Point lighthouses, Huguenot Monument (size approximate), Burj Al Arab sail (curve approximate), Museum of the Future, Ain Dubai.</li><li>Paper is an artistic papercraft look built on the same real elevation and buildings; its terraces, cone trees, clouds, birds and boats are decorative.</li><li>Dubai imagery is rebuilt from raw Sentinel‑2 bands (still 10 m) with Overture Maps road lines drawn on top; the sea uses the earlier true‑colour image.</li><li>Hologram mode changes only the camera: it does not track your face, because the Claude viewer blocks the camera.</li><li>Cape Town Stadium is a solid 50 m drum; Bo‑Kaap colours are typical, not house by house.</li></ul></div>
+<div id="toast" class="gl" role="status"></div>
+<button id="fcam" class="gl" hidden aria-label="Face camera: tap to switch camera"><canvas width="128" height="96"></canvas><span>Tracking</span></button>
+<div id="load" class="gl">Loading…</div>
+<div id="coach" role="dialog" aria-label="How to use"><div class="cbox gl">
+ <div class="step" data-k="orbit"><svg class="big" viewBox="0 0 170 140" aria-hidden="true"><path class="arc" d="M30 52c30-26 80-26 110 0"/><path class="ah" d="M142 54l-2-14-11 8z"/><path class="ah" d="M28 54l2-14 11 8z"/><g class="a-swing"><circle class="hand" cx="85" cy="92" r="14"/><circle cx="85" cy="92" r="22" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="2"/></g></svg><h2>Drag to turn</h2><p>Slide one finger to spin the model and tilt it.</p></div>
+ <div class="step" data-k="zoom" hidden><svg class="big" viewBox="0 0 170 140" aria-hidden="true"><path class="arc" d="M60 92L36 112M110 52l24-20"/><path class="ah" d="M30 118l14-2-6-10zM140 26l-14 2 6 10z"/><g class="a-pa"><circle class="hand" cx="70" cy="84" r="12"/></g><g class="a-pb"><circle class="hand" cx="100" cy="58" r="12"/></g></svg><h2>Pinch to zoom</h2><p>Spread two fingers to fly down to street level.</p></div>
+ <div class="step" data-k="move" hidden><svg class="big" viewBox="0 0 170 140" aria-hidden="true"><path class="arc" d="M40 104L130 40"/><path class="ah" d="M138 34l-14 2 6 11z"/><g class="a-slide"><circle class="hand" cx="76" cy="76" r="11"/><circle class="hand" cx="98" cy="68" r="11"/></g></svg><h2>Two fingers to move</h2><p>Drag with two fingers to slide across the map.</p></div>
+ <div class="step" data-k="tap" hidden><svg class="big" viewBox="0 0 170 140" aria-hidden="true"><rect x="45" y="26" width="80" height="28" rx="14" fill="rgba(255,255,255,.12)" stroke="var(--acc)"/><text x="85" y="45" text-anchor="middle" fill="#fff" font-size="13" font-family="Inter">Landmark</text><path d="M85 54v26" stroke="var(--acc)" stroke-width="2"/><circle class="rip" cx="85" cy="40" r="4"/><g class="a-tap"><circle class="hand" cx="96" cy="92" r="13"/></g></svg><h2>Tap a label</h2><p>The camera flies there and shows the story behind it.</p></div>
+ <div class="step" data-k="places" hidden><svg class="big" viewBox="0 0 170 140" aria-hidden="true"><rect x="20" y="88" width="130" height="30" rx="15" fill="rgba(255,255,255,.12)" stroke="var(--line)"/><rect x="26" y="93" width="44" height="20" rx="10" fill="#fff"/><rect x="76" y="93" width="34" height="20" rx="10" fill="rgba(255,255,255,.3)"/><rect x="114" y="93" width="30" height="20" rx="10" fill="rgba(255,255,255,.3)"/><path class="arc" d="M85 20v52"/><path class="ah" d="M75 64l10 14 10-14z"/></svg><h2>Switch places and looks</h2><p>Pick a destination below, then a place. Under the title, switch the real terrain to a paper town.</p></div>
+ <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+ <div class="cact"><button id="cskip">Skip</button><button id="cnext">Next</button></div>
+</div></div>
+
+<script>
+window.ATLAS={key:'atlas',start:'sey',wall:0xece6da,
+groups:[{id:'sey',name:'Seychelles',views:['sey','victoria','ladigue']},{id:'cape',name:'Cape Town & Winelands',views:['city','peninsula','capepoint','boulders','constantia','stellenbosch','franschhoek']},{id:'dxb',name:'Dubai',views:['dxb','downtown']}],
+views:[
+ {id:'sey',nav:'Islands',name:'Seychelles',sub:'Mahé, Praslin & La Digue',tz:'Indian/Mahe',lat:-4.55,acc:'#5ff7e4',cover:'#0d4d52',az:5.38,el:.62,roofs:1},
+ {id:'victoria',nav:'Victoria',name:'Victoria',sub:'Capital of the Seychelles · Mahé',tz:'Indian/Mahe',lat:-4.62,acc:'#5ff7e4',cover:'#0d4d52',az:2.4,el:.5,roofs:1},
+ {id:'ladigue',nav:'La Digue',name:'La Digue',sub:'Anse Source d’Argent',tz:'Indian/Mahe',lat:-4.36,acc:'#5ff7e4',cover:'#0d4d52',az:2.2,el:.55,roofs:1},
+ {id:'city',nav:'Cape Town',name:'Cape Town',sub:'Table Mountain, City Bowl & Waterfront',tz:'Africa/Johannesburg',lat:-33.93,acc:'#7fe9ff',cover:'#5b1d2b',az:2.75,el:.5,roofs:1},
+ {id:'peninsula',nav:'Peninsula',name:'Cape Peninsula & Winelands',sub:'Robben Island to Cape Point and Franschhoek',tz:'Africa/Johannesburg',lat:-34.03,acc:'#8fd6ff',cover:'#5b1d2b',az:2.6,el:.6},
+ {id:'capepoint',nav:'Cape Point',name:'Cape Point',sub:'Lighthouses of 1860 and 1919',tz:'Africa/Johannesburg',lat:-34.35,acc:'#9fe3ff',cover:'#5b1d2b',roofs:1},
+ {id:'boulders',nav:'Boulders',name:'Boulders Beach',sub:'Penguin colony · Simon’s Town',tz:'Africa/Johannesburg',lat:-34.19,acc:'#9ff5e0',cover:'#5b1d2b',roofs:1},
+ {id:'constantia',nav:'Constantia',name:'Kirstenbosch & Constantia',sub:'Botanical garden and the oldest wine estate',tz:'Africa/Johannesburg',lat:-34.0,acc:'#c6f29a',cover:'#5b1d2b',roofs:1},
+ {id:'stellenbosch',nav:'Stellenbosch',name:'Stellenbosch',sub:'Historic centre, founded 1679',tz:'Africa/Johannesburg',lat:-33.94,acc:'#ffb4cb',cover:'#5b1d2b',roofs:1},
+ {id:'franschhoek',nav:'Franschhoek',name:'Franschhoek',sub:'Huguenot valley · monument of 1948',tz:'Africa/Johannesburg',lat:-33.91,acc:'#ffc9a0',cover:'#5b1d2b',roofs:1},
+ {id:'dxb',nav:'Coast',name:'Dubai',sub:'From Palm Jumeirah to Downtown',tz:'Asia/Dubai',lat:25.15,acc:'#ffcf7d',cover:'#172a52',az:4.2,el:.5,alb:.55},
+ {id:'downtown',nav:'Downtown',name:'Downtown Dubai',sub:'Burj Khalifa & Sheikh Zayed Road',tz:'Asia/Dubai',lat:25.2,acc:'#ffcf7d',cover:'#172a52',az:3.9,el:.45,alb:.55}
+],
+desc:{
+ 'Table Mountain':'Flat-topped sandstone massif above the city. Its highest point is Maclear’s Beacon at 1,086 m. The cableway climbs from 363 m to 1,067 m.',
+ "Lion's Head":'A 669 m peak between the City Bowl and Camps Bay, a popular sunrise hike.',
+ 'Signal Hill':'The hill above Green Point and Sea Point. The Noon Gun is fired from its slopes.',
+ "Devil's Peak":'About 1,000 m high, the eastern end of the Table Mountain front.',
+ 'Upper Cable Station':'Top of the Table Mountain Aerial Cableway at 1,067 m. Its Rotair cabins turn a full circle on the way up. The cabin here is drawn three times larger so you can see it.',
+ 'V&A Waterfront':'Working harbour and waterfront. The Victorian Clock Tower dates from 1882.',
+ 'Zeitz MOCAA':'A museum of contemporary African art inside a 1920s grain silo, opened in 2017.',
+ 'Cape Town Stadium':'Built for the 2010 FIFA World Cup, about 50 m tall. It is shown here as a solid drum.',
+ 'Green Point Lighthouse':'South Africa’s oldest lighthouse, first lit in 1824. It is a 16 m square tower in red and white diagonal bands.',
+ 'Bo-Kaap':'A historic Cape Malay quarter on the slopes of Signal Hill, known for its brightly painted houses. Auwal Masjid (1794), the oldest mosque in South Africa, is here. The colours on the model are typical, not matched house by house.',
+ 'Castle of Good Hope':'A five-pointed star fort built between 1666 and 1679. It is the oldest surviving colonial building in South Africa.',
+ 'Cape Point':'The tip of the peninsula, with lighthouses from 1860 and 1919.',
+ 'Old Lighthouse':'Lit in 1860 about 238 m above the sea, so cloud and fog often hid it.',
+ 'New Lighthouse':'Built in 1919 lower down, at 87 m, so cloud would not hide it. It is the most powerful light on the South African coast.',
+ 'Flying Dutchman funicular':'A funicular carrying visitors from the car park up towards the old lighthouse.',
+ 'Cape of Good Hope':'The rocky headland at the south-western tip of the peninsula.',
+ 'Boulders Beach':'A colony of endangered African penguins that began with two breeding pairs in 1982.',
+ 'Penguin colony':'A colony of endangered African penguins that began with two breeding pairs in 1982. Boardwalks lead to Foxy Beach.',
+ 'Constantia':'The Constantia valley wine estates, the oldest in the country.',
+ 'Groot Constantia':'South Africa’s oldest wine estate, founded in 1685 by Simon van der Stel. Its Cape Dutch manor house is on the estate.',
+ 'Kirstenbosch':'National botanical garden, founded in 1913 on the eastern slopes of Table Mountain.',
+ 'Stellenbosch':'Founded in 1679, the second-oldest town in South Africa, known for its oak-lined streets and university.',
+ 'Franschhoek':'The valley where French Huguenot refugees settled from 1688.',
+ 'Paarl':'A wine town on the Berg River, below the granite domes of Paarl Mountain.',
+ 'Simonsberg':'A 1,390 m peak between Stellenbosch and Paarl, with vineyards on its slopes.',
+ 'Robben Island':'The prison island where Nelson Mandela was held for 18 years. It is a UNESCO World Heritage Site.',
+ 'False Bay':'A large bay between Cape Point and Cape Hangklip.',
+ 'Moederkerk':'The Dutch Reformed Mother Church. Its present neo-Gothic building and spire date from 1863.',
+ 'Village Museum':'Restored houses and gardens from different periods of the town’s history.',
+ 'Rhenish Church':'Built in 1823 for the Rhenish Mission, on the Braak.',
+ 'Die Burgerhuis':'A Cape Dutch town house of 1797 on the Braak, the old village green.',
+ 'University':'Stellenbosch University, which grew out of Victoria College.',
+ 'Huguenot Monument':'Inaugurated on 17 April 1948. Architect J.C. Jongens, sculptor Coert Steynberg. The three arches stand for the Trinity, under the sun of righteousness and a cross. The woman holds a Bible and a broken chain for religious freedom, and the pool stands for peace. No published dimensions exist, so the model’s size is approximate.',
+ 'Huguenot Memorial Museum':'Tells the story of the French Huguenots who settled the valley from 1688.',
+ 'Morne Seychellois':'At 905 m, the highest point in the Seychelles, inside a national park on Mahé.',
+ 'Victoria':'The capital, one of the smallest in the world.',
+ 'Vallée de Mai':'A UNESCO World Heritage palm forest on Praslin, where the coco de mer grows. Its seed is the largest in the plant kingdom.',
+ 'La Digue':'A small granite island known for Anse Source d’Argent.',
+ 'Praslin':'The second-largest island of the Seychelles.',
+ 'Mahé':'The largest island, home to Victoria and most of the population.',
+ 'Clock Tower':'“Little Ben”, put up in 1903 in memory of Queen Victoria and modelled on a clock in London.',
+ "St Paul's Cathedral":'The Anglican cathedral in the centre of Victoria.',
+ "Anse Source d'Argent":'A beach of shallow turquoise water between huge pink-grey granite boulders.',
+ 'La Passe':'La Digue’s harbour, where the ferries come in.',
+ 'Helshoogte Pass':'The road over the mountains between Stellenbosch and Franschhoek.',
+ 'Burj Khalifa':'At 828 m, the tallest building in the world since 2010. It is built here from its 51 mapped building parts, so the setbacks are real.',
+ 'Burj Al Arab':'A 321 m hotel on its own artificial island, opened in 1999. The helipad is at 210 m. The sail shape is modelled by hand on the real footprint, and its curve is approximate.',
+ 'Jumeirah Beach Hotel':'A 104 m wave-shaped hotel next to the Burj Al Arab.',
+ 'Palm Jumeirah':'An artificial palm-shaped island built out into the Gulf, with Atlantis The Palm on its outer crescent.',
+ 'Atlantis The Royal':'A resort of stacked blocks on the Palm’s crescent, opened in 2023.',
+ 'Ain Dubai':'An observation wheel about 250 m tall on Bluewaters Island, with 48 cabins. Its orientation and span come from the mapped footprint.',
+ 'Museum of the Future':'A 77 m stainless-steel torus with no internal columns, opened in 2022. It is modelled by hand along its mapped footprint.',
+ 'Emirates Towers':'The twin towers on Sheikh Zayed Road. The office tower is 355 m.',
+ 'Dubai Frame':'A 150 m tall, 95 m wide picture frame, built from its mapped building parts.'
+}};
+{const h=location.hash.slice(1);if(window.ATLAS.views.some(v=>v.id==h))window.ATLAS.start=h}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/utils/BufferGeometryUtils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="face.js"></script><script src="info.js"></script>
+<script>ATLAS.info=window.ATLAS_INFO||{};</script>
+<script src="engine.js"></script>
+<script>
+/* Liquid Glass: a light that follows tilt (or the finger), and glass pills that spring to the selected option */
+(()=>{const r=document.documentElement.style;let tx=25,ty=0,cx=25,cy=0;
+ const set=(x,y)=>{tx=Math.max(0,Math.min(100,x));ty=Math.max(0,Math.min(100,y))};
+ addEventListener('deviceorientation',e=>{if(e.gamma==null)return;set(50+e.gamma*1.6,(e.beta-35)*1.4)});
+ addEventListener('pointermove',e=>{if(e.pointerType=='mouse')set(e.clientX/innerWidth*100,e.clientY/innerHeight*60)},{passive:true});
+ let asked=false;addEventListener('pointerdown',()=>{if(asked)return;asked=true;try{if(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission)DeviceOrientationEvent.requestPermission().catch(()=>{})}catch(e){}},{capture:true});
+ (function loop(){cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;r.setProperty('--lx',cx.toFixed(1)+'%');r.setProperty('--ly',cy.toFixed(1)+'%');r.setProperty('--la',(200+(cx-50)*1.2).toFixed(0)+'deg');requestAnimationFrame(loop)})();
+ const groups=[['#dest','[aria-current=true]','pill acc'],['#places','[aria-current=true]','pill'],['#style','[aria-pressed=true]','pill']];
+ const pills={};const place=([sel,on,cls])=>{const c=document.querySelector(sel);if(!c)return;let p=pills[sel];if(!p){p=pills[sel]=document.createElement('span');p.className=cls;p.style.transition='none';requestAnimationFrame(()=>requestAnimationFrame(()=>p.style.transition=''))}if(p.parentNode!==c)c.prepend(p);
+  const b=c.querySelector('button'+on);if(!b){p.style.opacity=0;return}p.style.opacity=1;p.style.width=b.offsetWidth+'px';p.style.height=b.offsetHeight+'px';p.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`};
+ const all=()=>groups.forEach(place);const mo=new MutationObserver(()=>requestAnimationFrame(all));
+ groups.forEach(([sel])=>{const c=document.querySelector(sel);if(c)mo.observe(c,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-current','aria-pressed']})});
+ addEventListener('resize',all);setTimeout(all,300);document.fonts&&document.fonts.ready.then(all)})();
+</script>
+</body>
+</html>
