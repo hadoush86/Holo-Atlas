@@ -146,6 +146,25 @@ def refresh_vineyards(tid):
     return True, vy_info.get("features")
 
 
+def redo_imagery(tid, img_px):
+    """Rebuild only the Sentinel-2 composite of a baked tile (grid restored from meta.json)."""
+    from rasterio.transform import from_origin
+    from pyproj import CRS
+    d = WEB / tid
+    meta = json.loads((d / "meta.json").read_text())
+    x0, y0, x1, y1 = meta["bounds_utm"]
+    W, H, res = meta["grid"]["width"], meta["grid"]["height"], meta["grid"]["res_m"]
+    grid = {"crs": CRS.from_string(meta["crs"]), "transform": from_origin(x0, y1, res, res), "width": W, "height": H, "res": res,
+            "bounds_ll": tuple(meta["bounds"]), "bounds_utm": (x0, y0, x1, y1)}
+    lat = (meta["bounds"][1] + meta["bounds"][3]) / 2
+    img, imeta = B.bake_imagery(grid, lat, img_px, per_tile_n=6)
+    Image.fromarray(img).save(d / "image.webp", quality=74, method=6)
+    meta["imagery"] = {"product": "Sentinel-2 L2A", **{k: imeta[k] for k in ("date_range", "n_used", "mgrs_tiles", "holes_pct")},
+                       "composite": "per-pixel median of SCL-masked TCI scenes, common percentile stretch",
+                       "rebuilt_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+
+
 def bake_tile(t, max_px, img_px):
     t0 = time.time()
     tid = t["id"]
@@ -230,8 +249,19 @@ def main():
     ap.add_argument("--skip-country", nargs="*", default=[])
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
+    ap.add_argument("--redo-imagery", nargs="*", help="rebuild the imagery of these baked tiles (or all batch tiles if none given)")
     ap.add_argument("--shard", default="0/1", help="i/n: bake only every n-th tile starting at i (parallel workers)")
     a = ap.parse_args()
+    if a.redo_imagery is not None:
+        ids = a.redo_imagery or sorted(p.name for p in WEB.iterdir() if p.name.startswith("t-") and not p.name.endswith(".partial")
+                                       and (p / "meta.json").exists() and "rebuilt_at" not in json.loads((p / "meta.json").read_text())["imagery"])
+        for tid in ids:
+            try:
+                redo_imagery(tid, a.img_px)
+                print("imagery rebuilt", tid, flush=True)
+            except Exception as e:
+                print("imagery FAILED", tid, type(e).__name__, e, flush=True)
+        return
     if a.refresh_vineyards:
         for d in sorted(WEB.iterdir()):
             mf = d / "meta.json"

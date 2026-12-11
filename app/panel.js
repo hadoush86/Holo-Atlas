@@ -110,7 +110,7 @@ function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
   if (!g && !st) return `<h2>Grapes, styles and rules</h2>${PENDING}`;
   const ru = st?.rules || {};
-  return `<h2>Permitted grapes${g?.permitted ? ` (${g.permitted.length})` : ''}</h2>
+  return `${g ? `<h2>Permitted grapes${g.permitted ? ` (${g.permitted.length})` : ''}</h2>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, gn[x]?.[0] || x.replace(/-/g, ' ')]).sort((a, b) => a[1].localeCompare(b[1]))
       .map(([x, n]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>`).join(', ')}</p>` : ''}
     ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
@@ -121,6 +121,55 @@ function grapeBlock(r, gn = {}) {
       ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
       ${ru.irrigation ? `<dt>Irrigation</dt><dd>${esc(ru.irrigation)}</dd>` : ''}</dl>
     ${srcList((g?.sources || []).concat(st?.sources || []))}`;
+}
+
+function contentBlocks(r) {
+  const out = [];
+  const so = r.soil, cl = r.climate, tp = r.topography, hi = r.history, hl = r.highlights, sm = r.sommelier, ru = r.styles?.rules;
+  if (sm?.note) out.push(`<h2>Sommelier's note</h2><p class="beginner-only">${esc(sm.note.beginner)}</p><p class="expert-only">${esc(sm.note.expert)}</p>`);
+  if (so?.main) out.push(`<h2>Soils and geology</h2><ul class="list">${[...so.main, ...(so.secondary || [])].map(u =>
+      `<li><b>${esc(u.plain)}</b>${u.geological_age ? ` · ${esc(u.geological_age)}` : ''}${u.origin ? `<span class="expert-only">${esc(u.origin)}</span>` : ''}</li>`).join('')}</ul>
+      ${so.drainage_note ? `<p class="note">${esc(so.drainage_note)}</p>` : ''}${srcList(so.sources)}`);
+  if (cl?.official_reference) {
+    const o = cl.official_reference;
+    out.push(`<h2>Climate (official description)</h2><dl>
+      ${o.type ? `<dt>Type</dt><dd>${esc(o.type)}</dd>` : ''}
+      ${o.growing_season_mean_c != null ? `<dt>Growing-season mean</dt><dd>${o.growing_season_mean_c} °C</dd>` : ''}
+      ${o.annual_mean_c != null ? `<dt>Annual mean</dt><dd>${o.annual_mean_c} °C</dd>` : ''}
+      ${o.annual_mean_c_range ? `<dt>Annual mean</dt><dd>${o.annual_mean_c_range.join('–')} °C</dd>` : ''}
+      ${o.rain_annual_mm != null ? `<dt>Rain</dt><dd>${o.rain_annual_mm} mm</dd>` : ''}
+      ${o.rain_annual_mm_range ? `<dt>Rain</dt><dd>${o.rain_annual_mm_range.join('–')} mm (${esc(o.rain_note || '')})</dd>` : ''}
+      ${o.gdd_by_site ? `<dt>Degree-days</dt><dd>${Object.entries(o.gdd_by_site).map(([k, v]) => `${esc(k)} ${v}`).join(', ')}</dd>` : ''}</dl>
+      ${o.note ? `<p class="note">${esc(o.note)}</p>` : ''}${o.gdd_note ? `<p class="note">${esc(o.gdd_note)}</p>` : ''}
+      ${cl.influences?.length ? `<p>Influences: ${cl.influences.map(esc).join('; ')}</p>` : ''}
+      ${cl.review_note ? `<p class="flag expert-only">${esc(cl.review_note)}</p>` : ''}${srcList(cl.sources)}`);
+  }
+  if (tp && (tp.alt_min_m != null || tp.terracing || tp.units)) out.push(`<h2>Topography (official description)</h2>
+      ${tp.alt_min_m != null ? `<p>Vineyards at ${tp.alt_min_m}–${tp.alt_max_m} m${tp.alt_mean_m ? `, average ${tp.alt_mean_m} m` : ''}.</p>` : ''}
+      ${tp.aspect_note ? `<p>${esc(tp.aspect_note)}</p>` : ''}${tp.note ? `<p>${esc(tp.note)}</p>` : ''}
+      ${tp.units ? `<p class="expert-only">Landscape units: ${tp.units.map(esc).join('; ')}</p>` : ''}
+      ${tp.terracing ? `<ul class="list">${tp.terracing.map(x => `<li><b>${esc(x.name)}</b>: ${esc(x.note)}</li>`).join('')}</ul>` : ''}
+      ${tp.named_areas ? `<p class="expert-only">Named areas: ${tp.named_areas.map(esc).join(', ')}. ${esc(tp.named_areas_note || '')}</p>` : ''}${srcList(tp.sources)}`);
+  if (ru && (ru.must_weight || ru.ageing || ru.enrichment)) out.push(`<h2>Rules in detail</h2>
+      ${ru.must_weight ? `<dl>${ru.must_weight.map(m => `<dt>${esc(m.term)}</dt><dd>≥ ${m.value}° ${esc(m.unit)}</dd>`).join('')}</dl>` : ''}
+      ${ru.ageing ? `<dl>${ru.ageing.map(m => `<dt>${esc(m.term)}</dt><dd>${esc(m.rule)}</dd>`).join('')}</dl>` : ''}
+      ${[['enrichment', 'Enrichment'], ['sweetening', 'Sweetening'], ['prohibited_for_praedikat', 'Not allowed for Prädikatswein'],
+         ['blending', 'Blending'], ['min_alcohol_detail', 'Minimum alcohol'], ['note', 'Note']].filter(([k]) => ru[k])
+         .map(([k, lbl]) => `<p class="expert-only"><b>${lbl}:</b> ${esc(ru[k])}</p>`).join('')}`);
+  if (sm?.label_terms?.length) out.push(`<h2>Label decoder</h2><dl>${sm.label_terms.map(t => `<dt lang="${esc(t.lang || '')}">${esc(t.term)}</dt><dd>${t.en && t.en.toLowerCase() !== t.term.toLowerCase() ? esc(t.en) + ': ' : ''}${esc(t.meaning)}</dd>`).join('')}</dl>`);
+  if (sm?.tasting) {
+    const t = sm.tasting, nose = [...(t.nose?.primary || []), ...(t.nose?.tertiary || [])];
+    out.push(`<h2>Typical wine (official description)</h2>${nose.length ? `<p>${nose.map(esc).join('; ')}.</p>` : ''}${t.quality_readiness ? `<p>${esc(t.quality_readiness)}</p>` : ''}`);
+  }
+  if (sm?.winemaking?.length) out.push(`<h2>Winemaking</h2><ul class="list">${sm.winemaking.map(w => `<li><b>${esc(w.method)}</b>: ${esc(w.note)}</li>`).join('')}</ul>`);
+  if (sm) out.push(srcList(sm.sources));
+  if (hi) out.push(`<h2>History</h2><p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}
+      ${hi.expert_note ? `<p class="note expert-only">${esc(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
+  if (hl) out.push(`<h2>Highlights</h2><p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${esc(hl.note)}</p>` : ''}`);
+  if (!out.length) return `<h2>History, highlights and food</h2>${PENDING}<h2>Sommelier</h2>${PENDING}`;
+  const missing = r.completeness?.missing || [];
+  if (r.completeness?.expert_reviewed) out.push(`<p class="note">Reviewed by the lead wine authority on ${esc(r.completeness.reviewed_on)}. Still to add: ${missing.map(esc).join('; ')}.</p>`);
+  return out.join('');
 }
 
 export async function regionSheet(id, meta) {
@@ -143,8 +192,7 @@ export async function regionSheet(id, meta) {
     ${memberBlocks(id, meta)}
     ${grapeBlock(r, gn)}
 
-    <h2>History, highlights and food</h2>${PENDING}
-    <h2>Sommelier</h2>${PENDING}
+    ${contentBlocks(r)}
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
     ${meta ? srcList(meta.sources) : ''}
     <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;

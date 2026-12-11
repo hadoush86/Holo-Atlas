@@ -12,6 +12,7 @@ $PY pipeline/src/extract_specs.py          # sourced facts from product specific
 $PY pipeline/src/build_grapes.py
 $PY pipeline/src/link_eu_grapes.py --verify  # permitted grapes + rules (homonyms checked in VIVC, curated names applied)
 $PY pipeline/src/build_grapes.py           # again: adds region back-links and appellation-named grapes
+$PY pipeline/src/apply_content.py           # reviewed expert content (pipeline/content/*.json)
 $PY pipeline/src/plan_tiles.py
 $PY pipeline/src/build_web.py
 $PY pipeline/checks/run_checks.py

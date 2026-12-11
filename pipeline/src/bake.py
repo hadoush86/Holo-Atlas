@@ -176,7 +176,9 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
     # Stream each scene into an on-disk uint8 stack (0 = masked), then take the median strip by strip (low RAM).
     tmpdir = RAW / "bakecache" / "_s2tmp"
     tmpdir.mkdir(parents=True, exist_ok=True)
-    mm = np.lib.format.open_memmap(tmpdir / "stack.npy", mode="w+", dtype=np.uint8, shape=(len(chosen), 3, h, w))
+    import os
+    stack_f = tmpdir / f"stack_{os.getpid()}.npy"   # one file per process: parallel workers must never share it
+    mm = np.lib.format.open_memmap(stack_f, mode="w+", dtype=np.uint8, shape=(len(chosen), 3, h, w))
     n = 0
     with rasterio.Env(**ENV):
         for it in chosen:
@@ -227,7 +229,7 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
                 warnings.simplefilter("ignore", RuntimeWarning)
                 comp[:, y0:y0 + strip, :] = np.nanmedian(blk, axis=0)
     del mm
-    (tmpdir / "stack.npy").unlink(missing_ok=True)
+    stack_f.unlink(missing_ok=True)
     stack = range(n)
     holes = ~np.isfinite(comp).all(0)
     comp = np.nan_to_num(comp, nan=0.0)
