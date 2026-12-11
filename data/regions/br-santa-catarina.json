@@ -2,7 +2,9 @@
  "id": "br-santa-catarina",
  "name": {
   "local": "Vinhos de Altitude de Santa Catarina",
-  "display": "Santa Catarina (Vinhos de Altitude)"
+  "alt": [
+   "Santa Catarina"
+  ]
  },
  "country": "BR",
  "parent": null,
@@ -15,6 +17,14 @@
    "accessed": "2026-12-11",
    "tier": "official",
    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SantaCatarina.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SantaCatarina.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Santa Catarina",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
   }
  ],
  "completeness": {
@@ -49,12 +59,11 @@
   "governing_body": "INPI (register); the applicant association manages the specification",
   "status_note": "Granted 29/06/2021. Product: Vinhos: vinho fino, vinho nobre, vinho licoroso, espumante natural e vinho moscatel espumante; e o brandy."
  },
- "specification_url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SantaCatarina.pdf",
  "location": {
   "boundary_file": "boundaries/br/br-santa-catarina.geojson",
   "boundary_source_tier": "official",
   "approx": false,
-  "resolution": "municipal",
+  "resolution": "municipality",
   "centroid": [
    -50.74802,
    -27.5976

@@ -74,25 +74,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    400,
-    550
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/1027",
-     "title": "National Wine Agency of Georgia: product specification of Zegaani (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": null,
   "boundary_source_tier": "approx",
@@ -125,5 +106,19 @@
    }
   ],
   "boundary_note": "Centroid of the villages the specification lists (Zegaani). The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 550,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1027",
+    "title": "National Wine Agency of Georgia: product specification of Zegaani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

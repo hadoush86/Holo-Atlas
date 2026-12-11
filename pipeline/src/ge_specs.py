@@ -5,7 +5,7 @@ appellation page; English text). Adds to each ge-* region:
     else the centroid of the villages it lists (GeoNames gazetteer, CC BY 4.0); else its named village/municipality.
     Where the specification lists 3+ villages, an outline is drawn as the hull of those villages buffered 1.5 km,
     flagged approx (it is not the legal limit, which the specifications give as a description, not a map).
-  - viticulture.altitude_m: vineyard altitude range the specification sets
+  - topography.alt_min_m/alt_max_m: vineyard altitude range the specification sets
 Inputs: pipeline/raw/ge_nwa/spec_<page>.pdf (spec_text.json), ge_103x.txt (pages without a file), geonames/GE.txt
 Run: .venv/bin/python pipeline/src/ge_specs.py   (after ge_nwa.py; then build_web as usual)
 """
@@ -118,8 +118,8 @@ def georgian(places, grapes, f, page):
                        "rule_text": var[:600], "sources": [src]}
     m = re.search(r"(\d{2,4})\s*[-–]\s*(\d{2,4})\s*მ", area) or re.search(r"(\d{2,4})\s*[-–]\s*(\d{2,4})\s*მ", t)
     if m and int(m.group(2)) > int(m.group(1)):
-        r.setdefault("viticulture", {})["altitude_m"] = {"value": [int(m.group(1)), int(m.group(2))], "unit": "m", "sources": [src],
-                                                         "note": "Altitude range given in the specification."}
+        r["topography"] = {"alt_min_m": int(m.group(1)), "alt_max_m": int(m.group(2)), "sources": [src],
+                           "note": "Altitude range given in the specification."}
     muni = [lat for stem, lat in KA_MUNI.items() if re.search(r"(?<![\u10D0-\u10FF])" + stem + r"(?:ის|ი)(?![\u10D0-\u10FF])", area)]
     anchor = next((find(places, x) for x in muni if find(places, x)), None)
     pts, used = [], []
@@ -217,8 +217,8 @@ def main():
                            "rule_text": var[:600], "sources": [src]}
         alt = altitude(t)
         if alt:
-            r.setdefault("viticulture", {})["altitude_m"] = {"value": alt, "unit": "m", "sources": [src],
-                                                             "note": "Vineyard altitude range set by the specification."}
+            r["topography"] = {"alt_min_m": alt[0], "alt_max_m": alt[1], "sources": [src],
+                               "note": "Vineyard altitude range set by the specification."}
         # location
         vs = villages(area) or re.findall(r"[Vv]illage (?:of )?([A-Z][a-z]+)", area)[:1]
         c = coords(area or t)
@@ -296,7 +296,7 @@ def main():
             r["location"] = loc
         f.write_text(json.dumps(r, ensure_ascii=False, indent=1))
         report.append((page, r["id"], len((r.get("grapes") or {}).get("permitted", [])), (r.get("grapes") or {}).get("unresolved"),
-                       "villages %d/%s" % (len(pts), used[:4]), muni, (r.get("viticulture") or {}).get("altitude_m", {}).get("value")))
+                       "villages %d/%s" % (len(pts), used[:4]), muni, [(r.get("topography") or {}).get(k) for k in ("alt_min_m", "alt_max_m")]))
     for x in report:
         print(*x)
 

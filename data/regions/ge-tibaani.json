@@ -84,25 +84,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    350,
-    550
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/15",
-     "title": "National Wine Agency of Georgia: product specification of Tibaani (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-tibaani.geojson",
   "boundary_source_tier": "approx",
@@ -135,5 +116,19 @@
    }
   ],
   "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 3 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 550,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/15",
+    "title": "National Wine Agency of Georgia: product specification of Tibaani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

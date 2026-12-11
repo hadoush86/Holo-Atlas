@@ -79,25 +79,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    400,
-    800
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/1023",
-     "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-akhmeta.geojson",
   "boundary_source_tier": "approx",
@@ -130,5 +111,19 @@
    }
   ],
   "boundary_note": "Centroid of the villages the specification lists (Sakobiano, Matani, Kistauri, Arashenda, Akhshani, Akhshnisvelebi, Ingeti, Osiauri, Sachale, Ozhio, Alaverdi, Chabinaani, Khorkheli, Zemo Khodasheni, Atskuri, Akhaldaba, Charekauli, Zemo Alvani, Khorbalo, Kvemo Alvani, Maghraani, Pichkhovani, Argokhi). Outline: hull of the 23 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

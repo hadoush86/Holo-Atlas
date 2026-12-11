@@ -101,26 +101,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    120,
-    160
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
-     "title": "AGEPI: single document (Documentul unic) for ŞTEFAN VODĂ",
-     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
-     "accessed": "2026-12-11",
-     "tier": "official",
-     "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_mod_3210.pdf."
-    }
-   ],
-   "note": "Altitude of the area stated in the single document."
-  }
- },
  "location": {
   "boundary_file": "boundaries/md/md-stefan-voda.geojson",
   "boundary_source_tier": "approx",
@@ -154,5 +134,20 @@
    }
   ],
   "boundary_note": "Outline: the districts the register names (Ștefan Vodă, Causeni, Cimişlia, Basarabeasca), from Natural Earth admin-1. Approximate: the register defines the area as the localities of these districts set by Ministry order 105/2011, and the district lines are generalised. The register gives 10,000 ha, far less than these four districts, so the outline is the containing districts, not the legal area."
+ },
+ "topography": {
+  "alt_min_m": 120,
+  "alt_max_m": 160,
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+    "title": "AGEPI: single document (Documentul unic) for ŞTEFAN VODĂ",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_mod_3210.pdf."
+   }
+  ],
+  "note": "Altitude of the area stated in the single document."
  }
 }

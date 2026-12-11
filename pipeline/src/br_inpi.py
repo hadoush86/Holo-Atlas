@@ -173,11 +173,11 @@ def main():
             "id": e["id"], "name": {"local": s["name"]}, "country": "BR", "parent": None, "children": [], "identity_sources": [],
             "completeness": {"phase": "index", "expert_reviewed": False, "missing": ["all content groups", "grapes"]}}
         if e["id"] == "br-vale-dos-vinhedos-ip":
-            r["name"] = {"local": "Vale dos Vinhedos", "display": "Vale dos Vinhedos (IP)"}
+            r["name"] = {"local": "Vale dos Vinhedos", "alt": ["Vale dos Vinhedos (IP)"]}
         if e["id"] == "br-santa-catarina":
-            r["name"] = {"local": "Vinhos de Altitude de Santa Catarina", "display": "Santa Catarina (Vinhos de Altitude)"}
+            r["name"] = {"local": "Vinhos de Altitude de Santa Catarina", "alt": ["Santa Catarina"]}
         if e["id"] == "br-sul-de-minas":
-            r["name"] = {"local": "Vinhos de Inverno Sul de Minas", "display": "Sul de Minas (Vinhos de Inverno)"}
+            r["name"] = {"local": "Vinhos de Inverno Sul de Minas", "alt": ["Sul de Minas"]}
         eu = [x for x in r.get("identity_sources", []) if "eambrosia" in x["url"]]
         y = int(s["date"][-4:])
         r["classification"] = {
@@ -192,7 +192,8 @@ def main():
             r["classification"]["eu_protection_date"] = (r.get("classification") or {}).get("eu_protection_date", "2007-05-10")
         r["identity_sources"] = [src] + [x for x in r.get("identity_sources", []) if "gov.br/inpi" not in x["url"]]
         if s["caderno"]:
-            r["specification_url"] = s["caderno"]
+            r["identity_sources"].insert(1, dict(src, url=s["caderno"], title="INPI: Caderno de Especificações Técnicas of %s" % s["name"],
+                                                 note="Linked from the technical sheet; sets the permitted varieties and production rules."))
         # outline
         ufs = e["uf"] if isinstance(e["uf"], list) else [e["uf"]] * len(e["mun"])
         parts, missing = [], []
@@ -227,7 +228,7 @@ def main():
         if stated:
             note += " The sheet gives %s km²; this outline covers about %s km²." % (f"{stated:,.0f}", f"{km2:,.0f}")
         r["location"] = {"boundary_file": fnb, "boundary_source_tier": "approx" if approx else "official", "approx": approx,
-                         "resolution": "approx" if approx else "municipal", "centroid": [round(c.x, 5), round(c.y, 5)],
+                         "resolution": "approx" if approx else "municipality", "centroid": [round(c.x, 5), round(c.y, 5)],
                          "bbox": [round(v, 5) for v in geom.bounds], "sources": [src, IBGE_SRC], "boundary_note": note,
                          "area_text": (s["area"] or "")[:1200]}
         miss = r.get("completeness", {}).get("missing", [])

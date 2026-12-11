@@ -80,25 +80,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    500,
-    800
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/22",
-     "title": "National Wine Agency of Georgia: product specification of Bolnisi (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-bolnisi.geojson",
   "boundary_source_tier": "approx",
@@ -131,5 +112,19 @@
    }
   ],
   "boundary_note": "Centroid of the villages the specification lists (Ratevani, Khatisopeli, Rachisubani, Savaneti, Talaveri, Kvemo Arkevani, Samtredo, Chapala, Zvareti, Bolnisi, Kveshi, Mushevani, Akaurta, Disveli, Kvemo Bolnisi, Samtsevrisi, Nakhiduri, Tsurtavi, Parizi, Vanati, Kianeti, Mamkhuti). Outline: hull of the 22 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 500,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "National Wine Agency of Georgia: product specification of Bolnisi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

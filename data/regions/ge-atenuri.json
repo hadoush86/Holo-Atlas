@@ -84,25 +84,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    580,
-    750
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/3",
-     "title": "National Wine Agency of Georgia: product specification of Atenuri (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-atenuri.geojson",
   "boundary_source_tier": "approx",
@@ -135,5 +116,19 @@
    }
   ],
   "boundary_note": "Centroid of the villages the specification lists (Jebiri, Gardateni, Patara Ateni, Degeula, Chechelaantubani, Didi Ateni, Pukhaantubani). Outline: hull of the 7 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 580,
+  "alt_max_m": 750,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/3",
+    "title": "National Wine Agency of Georgia: product specification of Atenuri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

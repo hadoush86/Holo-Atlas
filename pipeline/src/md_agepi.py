@@ -23,7 +23,7 @@ Each record gets:
       * IGP named by districts (Ştefan Vodă, Valul lui Traian): union of those districts (Natural Earth admin-1, public domain)
       * DO named by villages: hull of the villages (GeoNames, CC BY 4.0) widened by 1.5 km; with fewer than 3, their centroid
       * Codru, named by its 15 wine centres: hull of those centres widened by 5 km
-  - viticulture.altitude_m where the single document states the vineyard altitude
+  - topography.alt_min_m/alt_max_m where the single document states the vineyard altitude
 
 Run after build_regions.py and build_grapes.py, then run build_grapes.py again (back-links) and build_web as usual:
   .venv/bin/python pipeline/src/md_agepi.py
@@ -243,7 +243,7 @@ def main():
                 report.append((e["id"], "VIVC ids without grape record", nolink))
             alt, anote = altitude(t)
             if alt:
-                r.setdefault("viticulture", {})["altitude_m"] = {"value": alt, "unit": "m", "sources": [du_src], "note": anote}
+                r["topography"] = {"alt_min_m": alt[0], "alt_max_m": alt[1], "sources": [du_src], "note": anote}
         # location
         geom, pts, used, note = None, [], [], ""
         if "districts" in e:
@@ -300,7 +300,7 @@ def main():
         f.write_text(json.dumps(r, ensure_ascii=False, indent=1))
         report.append((e["id"], d["reg_no"], d["reg_date"], len((r.get("grapes") or {}).get("permitted", [])),
                        (r.get("grapes") or {}).get("unresolved"), "outline" if geom is not None else ("point" if loc else "none"),
-                       "pts %d" % len(pts), (r.get("viticulture") or {}).get("altitude_m", {}).get("value")))
+                       "pts %d" % len(pts), [(r.get("topography") or {}).get(k) for k in ("alt_min_m", "alt_max_m")]))
     for x in report:
         print(*x)
 

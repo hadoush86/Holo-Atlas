@@ -84,25 +84,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    450,
-    650
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/19",
-     "title": "National Wine Agency of Georgia: product specification of Khvanchkara (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-khvanchkara.geojson",
   "boundary_source_tier": "approx",
@@ -135,5 +116,19 @@
    }
   ],
   "boundary_note": "Centroid of the villages the specification lists (Khvanchkara, Tsesi, Kvatskhuti, Sadmeli, Ghviara, Bostana, Didi Chorjo, Patara Chorjo, Meore Tola, Pirveli Tola, Chrebalo, Chkvishi, Kvishari, Bareuli, Ghadishi, Baji, Bugeuli, Saketsia, Jvarisa, Itsa, Krikhi, Akhalsopeli, Gori, Khimshi, Abanoeti, Dzirageuli, Alpana, Orbeli). Outline: hull of the 28 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 450,
+  "alt_max_m": 650,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/19",
+    "title": "National Wine Agency of Georgia: product specification of Khvanchkara (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

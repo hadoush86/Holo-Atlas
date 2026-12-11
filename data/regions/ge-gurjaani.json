@@ -83,25 +83,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    350,
-    700
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/5",
-     "title": "National Wine Agency of Georgia: product specification of Gurjaani (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-gurjaani.geojson",
   "boundary_source_tier": "approx",
@@ -134,5 +115,19 @@
    }
   ],
   "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 19 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 700,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/5",
+    "title": "National Wine Agency of Georgia: product specification of Gurjaani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

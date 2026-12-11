@@ -80,26 +80,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    450,
-    800
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/Ge/Wine/1033",
-     "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official",
-     "note": "Georgian text only; variety and place names transliterated for this app."
-    }
-   ],
-   "note": "Altitude range given in the specification."
-  }
- },
  "location": {
   "boundary_file": "boundaries/ge/ge-racha.geojson",
   "boundary_source_tier": "approx",
@@ -133,5 +113,20 @@
    }
   ],
   "boundary_note": "Outline: hull of the 31 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words)."
+ },
+ "topography": {
+  "alt_min_m": 450,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ],
+  "note": "Altitude range given in the specification."
  }
 }

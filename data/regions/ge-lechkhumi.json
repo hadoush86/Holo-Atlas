@@ -75,26 +75,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    400,
-    800
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/Ge/Wine/1032",
-     "title": "ღვინის ეროვნული სააგენტო: ლეჩხუმი, specification (Georgian; Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official",
-     "note": "Georgian text only; variety and place names transliterated for this app."
-    }
-   ],
-   "note": "Altitude range given in the specification."
-  }
- },
  "location": {
   "boundary_file": null,
   "boundary_source_tier": "approx",
@@ -128,5 +108,20 @@
    }
   ],
   "boundary_note": "Point at the centre of Tsageri municipality, which the specification names as the area. The specification describes the area in words, not as a map, so there is no legal outline here."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1032",
+    "title": "ღვინის ეროვნული სააგენტო: ლეჩხუმი, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ],
+  "note": "Altitude range given in the specification."
  }
 }

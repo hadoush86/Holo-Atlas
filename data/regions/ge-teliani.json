@@ -82,25 +82,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    350,
-    600
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://wine.gov.ge/En/Wine/7",
-     "title": "National Wine Agency of Georgia: product specification of Teliani (Download file)",
-     "publisher": "National Wine Agency of Georgia",
-     "accessed": "2026-12-11",
-     "tier": "official"
-    }
-   ],
-   "note": "Vineyard altitude range set by the specification."
-  }
- },
  "location": {
   "boundary_file": null,
   "boundary_source_tier": "approx",
@@ -133,5 +114,19 @@
    }
   ],
   "boundary_note": "Point at the coordinates the specification states. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 600,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/7",
+    "title": "National Wine Agency of Georgia: product specification of Teliani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
  }
 }

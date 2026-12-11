@@ -2,7 +2,9 @@
  "id": "br-sul-de-minas",
  "name": {
   "local": "Vinhos de Inverno Sul de Minas",
-  "display": "Sul de Minas (Vinhos de Inverno)"
+  "alt": [
+   "Sul de Minas"
+  ]
  },
  "country": "BR",
  "parent": null,
@@ -15,6 +17,14 @@
    "accessed": "2026-12-11",
    "tier": "official",
    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SuldeMinas.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SuldeMinas.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Sul de Minas",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
   }
  ],
  "completeness": {
@@ -50,7 +60,6 @@
   "governing_body": "INPI (register); the applicant association manages the specification",
   "status_note": "Granted 11/02/2025. Product: Vinhos de inverno elaborados a partir de uvas Vitis vinifera L.."
  },
- "specification_url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SuldeMinas.pdf",
  "location": {
   "boundary_file": "boundaries/br/br-sul-de-minas.geojson",
   "boundary_source_tier": "approx",

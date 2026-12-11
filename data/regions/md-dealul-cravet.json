@@ -97,26 +97,6 @@
    }
   ]
  },
- "viticulture": {
-  "altitude_m": {
-   "value": [
-    120,
-    210
-   ],
-   "unit": "m",
-   "sources": [
-    {
-     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3838",
-     "title": "AGEPI: single document (Documentul unic) for DEALUL CRAVEŢ",
-     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
-     "accessed": "2026-12-11",
-     "tier": "official",
-     "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_3838.pdf."
-    }
-   ],
-   "note": "Vineyard altitude stated in the single document."
-  }
- },
  "location": {
   "boundary_file": null,
   "boundary_source_tier": "approx",
@@ -150,5 +130,20 @@
    }
   ],
   "boundary_note": "Point: centroid of the villages the register names (Budăi, Crăsnăşeni). The register describes the area in words, not as a map."
+ },
+ "topography": {
+  "alt_min_m": 120,
+  "alt_max_m": 210,
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3838",
+    "title": "AGEPI: single document (Documentul unic) for DEALUL CRAVEŢ",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_3838.pdf."
+   }
+  ],
+  "note": "Vineyard altitude stated in the single document."
  }
 }
