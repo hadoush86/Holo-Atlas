@@ -13,7 +13,7 @@ if(T.ColorManagement&&'legacyMode'in T.ColorManagement)T.ColorManagement.legacyM
 const RAD=2.985;
 
 /* ---------- shared uniforms + projected-material patch ---------- */
-const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uPT:{value:[0,1,2,3,4,5,6,7].map(()=>new T.Vector3())},uPB:{value:[0,1,2,3,4,5].map(()=>new T.Vector3())},uPR:{value:[0,1,2,3].map(()=>new T.Vector3())},uTerr:{value:.05},uEx:{value:1},uFold:{value:0},uHB:{value:1}};
+const U={uTime:{value:0},uReveal:{value:-1},uPop:{value:0},uGlitch:{value:0},uNight:{value:0},uRad:{value:RAD},uHoloCol:{value:C(0x5ff7e4)},uMs:{value:1500},uExag:{value:1},uStyle:{value:0},uFan:{value:0},uFanDesert:{value:0},uFanRoof:{value:C(0xe0b04a)},uPT:{value:[0,1,2,3,4,5,6,7].map(()=>new T.Vector3())},uPB:{value:[0,1,2,3,4,5].map(()=>new T.Vector3())},uPR:{value:[0,1,2,3].map(()=>new T.Vector3())},uTerr:{value:.05},uEx:{value:1},uFold:{value:0},uHB:{value:1},uRR:{value:0}};
 const PU={uPR:{value:1}};
 function patch(mat,defs={}){
  mat.defines=Object.assign(mat.defines||{},defs);
@@ -79,7 +79,7 @@ mvPosition=instanceMatrix*mvPosition;
 #endif
 mvPosition=viewMatrix*(modelMatrix*mvPosition);gl_Position=projectionMatrix*mvPosition;`);
   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
-uniform float uReveal,uTime,uRad,uNight,uMs,uStyle,uTerr,uExag,uFan,uFanDesert;uniform vec3 uHoloCol,uFanRoof;uniform vec3 uPT[8];uniform vec3 uPB[6];uniform vec3 uPR[4];varying vec3 vWp;varying float vB;
+uniform float uReveal,uTime,uRad,uNight,uMs,uStyle,uTerr,uExag,uFan,uFanDesert,uRR;uniform vec3 uHoloCol,uFanRoof;uniform vec3 uPT[8];uniform vec3 uPB[6];uniform vec3 uPR[4];varying vec3 vWp;varying float vB;
 #ifdef WIN
 varying float vH;varying float vId;
 #endif
@@ -163,6 +163,11 @@ if(uStyle<.5){vec3 fn0=normalize(cross(dFdx(vWp),dFdy(vWp)));float b=vId,tw=smoo
  vec3 wall=b<.28?vec3(.94,.92,.88):b<.52?vec3(.89,.90,.92):b<.72?vec3(.95,.90,.82):b<.88?vec3(.86,.90,.95):vec3(.96,.94,.91);
  wall=mix(wall,vec3(.70,.79,.88),tw*.42);
  vec3 rc=pow(max(diffuseColor.rgb,0.),vec3(1./2.2));vec3 roof=mix(vec3(.97,.96,.94),rc,.28);
+ if(uRR>.5){/* photo-real roofs: terracotta where the photo is red, grey corrugated iron or slate otherwise, with whitewashed Cape walls */
+  float red=smoothstep(.03,.12,rc.r-max(rc.g,rc.b)),L=dot(rc,vec3(.3,.59,.11));
+  vec3 tc=mix(vec3(.62,.30,.20),vec3(.74,.44,.30),b),gr=mix(vec3(.38,.40,.43),vec3(.80,.80,.78),smoothstep(.3,.72,L))*(.94+.1*b);
+  roof=mix(mix(gr,tc,red),rc,.3);
+  wall=b<.45?vec3(.95,.94,.90):b<.7?vec3(.93,.89,.80):b<.85?vec3(.90,.88,.84):vec3(.86,.83,.76);wall=mix(wall,vec3(.66,.74,.80),tw*.5);}
  vec3 c=fn0.y>.5?roof:wall;if(uFan>.5){c=fn0.y>.5?uFanRoof*(.8+.35*b):mix(vec3(.97,.94,.88),vec3(.9,.87,.97),b)*(.92+.08*hn(vWp.xz*uMs*.3+vWp.y*uMs*.6));}float hm0=(vWp.y-vB)*uMs;c*=mix(.80,1.,smoothstep(0.,8.,hm0));
  float fh=fwidth(hm0)*1.2+.05;c*=1.-(1.-smoothstep(0.,fh,abs(hm0-vH)))*(1.-step(.5,fn0.y))*.18;
  diffuseColor.rgb=pow(c,vec3(2.2));}
@@ -689,7 +694,7 @@ function tradingCard(m,inf){const F=window.FANTASY,c=F&&F.TC&&F.TC[m.cre];if(!c)
  ${c.m.map(([n,k,dm,tx])=>`<div class="mv"><span class="cost" aria-label="Costs ${k} ${esc(E.n)} energy">${ic.repeat(k)}</span><b>${esc(n)}</b><em>${dm}</em>${tx?`<p>${esc(tx)}</p>`:''}</div>`).join('')}
  <div class="tcw"><span>Weakness<span class="val">${eIcon(W)}×2</span></span><span>Resistance<span class="val">${eIcon(R)}−30</span></span><span>Rarity<span class="val st" aria-label="${c.r} of 3 stars">${'★'.repeat(c.r)}${'☆'.repeat(3-c.r)}</span></span></div>
  <p class="tcf">${esc(inf.x||'')}</p>
- <div class="tcn"><span>Holo Atlas Legends</span><span>${String(c.no).padStart(3,'0')}/012 · ${esc(c.reg)}</span></div></div></div>
+ <div class="tcn"><span>Holo Atlas Legends</span><span>${String(c.no).padStart(3,'0')}/${String(Object.keys(F.TC).length).padStart(3,'0')} · ${esc(c.reg)}</span></div></div></div>
  <p class="tcd"><b>Did you know?</b> ${esc((window.FANTASY.desc&&FANTASY.desc()[m.t])||'')}</p>`}
 function tiltCard(el){const tc=el.querySelector('.tc');if(!tc||reduce)return;const mv=e=>{const q=tc.getBoundingClientRect(),x=(e.clientX-q.left)/q.width-.5,y=(e.clientY-q.top)/q.height-.5;tc.classList.add('tilt');tc.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`;tc.style.setProperty('--fx',(50+x*90)+'%');tc.style.setProperty('--fy',(50+y*90)+'%')},lv=()=>{tc.classList.remove('tilt');tc.style.transform=''};
  tc.addEventListener('pointermove',mv);tc.addEventListener('pointerleave',lv);tc.addEventListener('pointerup',lv)}
@@ -731,16 +736,16 @@ $('#style').addEventListener('click',e=>{const b=e.target.closest('button');if(!
  if(!busy&&act&&(P.mode=='live'||P.mode=='pop'))collapse(()=>{applyStyle(st);startPop()});else applyStyle(st)});
 const HUDR=[$('#style'),$('#hunt')];let hudR=[],hudT=-9;
 let tt=0;function toast(t,ms=1600){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),ms)}
-/* creature hunt: find all twelve across the three destinations; progress stays on this device */
-const HUNT={sey:['serpent','kraken','megalodon','aepyornis'],cape:['dragon','adamastor','dutchman','massospondylus'],dxb:['roc','djinn','bahamut','stego']},HUNTN={sey:'the Seychelles',cape:'Cape Town',dxb:'Dubai'},HUNT_ALL=Object.values(HUNT).flat();
+/* creature hunt: find all twenty across the three destinations; progress stays on this device */
+const HUNT=(window.FANTASY&&FANTASY.HUNT)||{sey:[],cape:[],dxb:[]},HUNTN={sey:'the Seychelles',cape:'Cape Town',dxb:'Dubai'},HUNT_ALL=Object.values(HUNT).flat();
 let found=new Set();try{found=new Set(JSON.parse(localStorage.getItem('atlas-found')||'[]').filter(k=>HUNT_ALL.includes(k)))}catch(e){}
 function huntUI(){const h=$('#hunt');if(!h)return;hudT=-9;h.hidden=style!=3;h.querySelector('b').textContent=found.size;h.classList.toggle('all',found.size==HUNT_ALL.length)}
 function huntFound(m){if(found.has(m.cre))return;found.add(m.cre);try{localStorage.setItem('atlas-found',JSON.stringify([...found]))}catch(e){}
  const h=$('#hunt');huntUI();h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop');
- if(found.size==HUNT_ALL.length){toast('All 12 creatures found. You are a Legend of the Atlas!',4200);[523,659,784,1047].forEach((f,i)=>setTimeout(()=>ping(f),i*170))}
+ if(found.size==HUNT_ALL.length){toast(`All ${HUNT_ALL.length} creatures found. You are a Legend of the Atlas!`,4200);[523,659,784,1047].forEach((f,i)=>setTimeout(()=>ping(f),i*170))}
  else{toast(`New creature found: ${m.t} · ${found.size} of ${HUNT_ALL.length}`,2600);setTimeout(()=>ping(988),120);setTimeout(()=>ping(1319),260)}}
 $('#hunt').onclick=()=>{const left=Object.entries(HUNT).map(([g,a])=>[g,a.filter(k=>!found.has(k)).length]).filter(x=>x[1]);
- toast(left.length?'Still hiding: '+left.map(([g,n])=>`${n} in ${HUNTN[g]}`).join(' · ')+'. Tap a creature to find it.':'All 12 found. Every legend of the Atlas is yours.',3600)};
+ toast(left.length?'Still hiding: '+left.map(([g,n])=>`${n} in ${HUNTN[g]}`).join(' · ')+'. Tap a creature to find it.':`All ${HUNT_ALL.length} found. Every legend of the Atlas is yours.`,3600)};
 applyStyle(style);
 /* info sheet */
 $('#info').onclick=()=>{const m=act.meta,sc=(m.scenes||[]).map(d=>d.slice(0,4)+'-'+d.slice(4,6)).filter((x,i,a)=>a.indexOf(x)==i);
@@ -802,7 +807,7 @@ async function go(id){if(busy){if(id!==cur){pend=id;hud(id)}return}if(id===cur)r
  $('#load').classList.remove('on');
  if(act)root.remove(act.g);act=data;root.add(act.g);TM.uImg.value=act.tex;TM.uAlb.value=V(id).alb||.7;if(act.deep){TM.uDeep.value.copy(act.deep);TM.uWL.value.set(act.wl[0],act.wl[1])}{const g=G(id).id,P={sey:[0x6ff2e2,0x14b4d2,0x1a62b0,1,1,.45,0],dxb:[0x7fdccb,0x2aa6b4,0x1f7c9a,.7,.5,.35,.42],cape:[0x4fae9f,0x24788a,0x1d5a7e,.35,.18,.8,.22]}[g]||[0x5ee8dc,0x0e9cc4,0x0a3a78,.7,.6,.5,0];WG.uShal.value.set(P[0]);WG.uMid.value.set(P[1]);WG.uDeep2.value.set(P[2]);WG.uClear.value=P[3];WG.uCaus.value=P[4];WG.uFoam.value=P[5];WG.uFloor.value=P[6]}TM.uLights.value=act.lights||act.tex;TM.uHasL.value=act.lights?1:0;TM.uWater.value=act.mask;waterMat.uniforms.uImg.value=act.tex;waterMat.uniforms.uMask.value=act.mask;
  if(window.FANTASY&&FANTASY.setView){const a=act;try{setPaper(G(id).id);FANTASY.setView(G(id).id,id,{img:a.imgS,n:a.n,S:a.S,k:a.k,ex:a.ex,sea:a.sea,mask:a.mask,maxY:a.maxY,marks:a.marks,roofU:U.uFanRoof,gy:(x,z)=>Math.max(0,a.ground(x/a.k,z/a.k))*a.k*U.uExag.value})}catch(e){console.warn(e)}}
- U.uMs.value=1/act.k;U.uTerr.value=Math.max(act.meta.maxh/10,8)*act.k;U.uEx.value=act.ex||1;const vv=V(id);act.az0=vv.az!==undefined?vv.az:PI;act.el0=vv.el||.55;act.azSet=0;exT=act.meta.exag||1;U.uExag.value=exT;
+ U.uMs.value=1/act.k;U.uTerr.value=Math.max(act.meta.maxh/10,8)*act.k;U.uEx.value=act.ex||1;const vv=V(id);act.az0=vv.az!==undefined?vv.az:PI;act.el0=vv.el||.55;act.azSet=0;exT=G(id).id=='cape'?1:(act.meta.exag||1);U.uExag.value=exT;U.uRR.value=G(id).id=='cape'?1:0;
  const v=V(id);U.uHoloCol.value.set(v.acc||'#5ff7e4');rimM.color.set(v.acc||'#5ff7e4').multiplyScalar(2);setMarks();applyTod();unfocus();busy=false;touchView(id);
  if(pend&&pend!==id){const n=pend;pend=null;go(n);return}
  opened=true;startPop()}

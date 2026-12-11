@@ -1,13 +1,8 @@
 /* Fantasy world: an imagined, enchanted version of each real map.
-   Every region gets its own creatures, chosen from the region's real prehistory and its own legends,
-   and no creature appears in more than one region:
-   Seychelles  - Megalodon and Aepyornis (elephant bird) | a lagoon sea serpent and the kraken of the deep
-   Cape Town   - Massospondylus (a South African dinosaur) | the Devil's Peak fire dragon, Adamastor the
-                 Titan of the Cape of Storms, and the Flying Dutchman
-   Dubai       - Stegotetrabelodon (the four-tusked elephant of the UAE fossil trackways) | the Roc of
-                 Sinbad's voyages, a djinn of smoke, and Bahamut, the colossal fish of Arabian cosmology
-   All creatures are modelled and animated here in code: bodies are tubes whose spines follow the
-   creature's own path, so serpents coil, dragons ripple and herds walk over the real terrain. */
+   Twenty original collectible creatures live here, each one unique and found in one region only, each inspired by a
+   real animal, plant or place of that region: seven in the Seychelles, seven around the Cape and six in Dubai.
+   They are built from parts in code (toon-shaded, with big blinking eyes) and every one carries visible magic:
+   a turning rune circle, an aura, orbiting sparkles and particles of its element. */
 (()=>{
 const F=window.FANTASY={};
 let T,root,scene,U,RAD,G,ENV,V,C,FL,on=false,info=null,crs=[],region='';
@@ -76,251 +71,302 @@ const col=h=>new T.Color(h);
 function spineFrom(path,t,P,span){const n=P.length-1;for(let i=0;i<=n;i++)path(t-(n-i)/n*span,P[i]);return P}
 function sideWiggle(P,amp,fn){const n=P.length-1,up=V(0,1,0),tg=V(),sd=V();for(let i=0;i<=n;i++){tg.subVectors(P[Math.min(n,i+1)],P[Math.max(0,i-1)]).normalize();sd.crossVectors(up,tg).normalize();P[i].addScaledVector(sd,amp*fn(i/n))}}
 
-/* Seychelles - a jade sea serpent coiling through the lagoon */
-function serpent(sp,sc){const g=new T.Group(),n=72,P=arr(n),R=[],SY=[];
- const back=col(0x0c8c78),belly=col(0xf0d58a),glint=col(0x3ff5dc);
- const body=tube(n,12,mstd({roughness:.3,metalness:.35,emissive:0x03231e}),(s,sn)=>{const c=back.clone().lerp(belly,clamp((-.15-sn)*1.6));c.multiplyScalar(.8+.3*(.5+.5*Math.sin(s*140)));if(sn>.55)c.lerp(glint,.35);return c});g.add(body);
- for(let i=0;i<=n;i++){const s=i/n;let r=.024*sc*(.12+.88*sm(0,.45,s));if(s>.9){const h=(s-.9)/.1;r=.024*sc*(1+.35*Math.sin(h*2.6))*(1-.8*h*h)+.002}R.push(r);SY.push(s>.9?.75:1)}
- const spM=new T.MeshStandardMaterial({color:0x2ff0d2,emissive:0x0b8a74,emissiveIntensity:1.2,roughness:.3}),spG=new T.ConeGeometry(.0055*sc,.032*sc,5).translate(0,.016*sc,0).rotateX(-.5),sps=[];
- for(let i=6;i<n-8;i+=3){const m=new T.Mesh(spG,spM);g.add(m);sps.push([i,m])}
- const head=new T.Group();g.add(head);const hm=new T.MeshStandardMaterial({color:0xf3dc90,roughness:.4,metalness:.4});
- for(const sx of [-1,1]){const h=new T.Mesh(new T.ConeGeometry(.005*sc,.06*sc,6).translate(0,.03*sc,0).rotateX(-1.05),hm);h.position.set(sx*.012*sc,.014*sc,-.012*sc);h.rotation.z=-sx*.25;head.add(h);
-  const e=new T.Mesh(new T.SphereGeometry(.0055*sc,8,6),glowM(0xffd54a,4));e.position.set(sx*.016*sc,.008*sc,.014*sc);head.add(e);
-  const w=new T.Mesh(new T.ConeGeometry(.0018*sc,.08*sc,4).translate(0,-.04*sc,0).rotateX(-1.25),hm);w.position.set(sx*.01*sc,-.004*sc,.04*sc);w.rotation.z=sx*.5;head.add(w)}
- const rr=Math.min(sp.r*.62,.6),path=loopPath(sp,rr,.12,hash(sp.x)*6,(t)=>.042*Math.sin(t*2.1)-.014);
- const spray=emitter(220,true,u=>[.75,1,.95,1+u*1.5,(1-u)*.5]);g.add(spray.obj);
- return{obj:g,tick(t,dt){spineFrom(path,t,P,8.5);for(let i=0;i<=n;i++){const s=i/n;P[i].y+=.06*sm(.86,1,s);if(s>.92)P[i].y=Math.max(P[i].y,.022)}
-  body.upd(P,R,null,SY);for(const [i,m] of sps)fix(m,body.F[i],0,R[i]*.92,0);fix(head,body.F[n-2]);
-  for(let i=4;i<n;i+=6){const a=P[i],b=P[i-1];if((a.y>0)!=(b.y>0)&&Math.random()<dt*14)spray.emit(V(a.x,0,a.z),V(0,.05,0),.8,.014*sc,.05)}spray.tick(dt,.08,.5)}}}
+/* ---------- creature kit: original collectible monsters, built from parts and toon-shaded ---------- */
+let GRAD=null,RUNE=null,GLOWT=null;
+function grad(){if(!GRAD){GRAD=new T.DataTexture(new Uint8Array([86,86,86,255,160,160,160,255,236,236,236,255]),3,1);GRAD.minFilter=GRAD.magFilter=T.NearestFilter;GRAD.needsUpdate=true}return GRAD}
+/* bright, slightly glossy vinyl-toy look that takes the scene's light like everything else */
+const tm=(c,o={})=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.5,metalness:0,emissive:c,emissiveIntensity:.07},o));
+const gw=c=>new T.MeshBasicMaterial({color:c,toneMapped:false});
+const tmd=(c,o={})=>tm(c,Object.assign({side:T.DoubleSide},o));
+function ell(p,m,rx,ry,rz,x=0,y=0,z=0,seg=18){const o=new T.Mesh(new T.SphereGeometry(1,seg,Math.max(8,seg*.6|0)),m);o.scale.set(rx,ry,rz);o.position.set(x,y,z);o.castShadow=true;p.add(o);return o}
+function cone(p,m,r,h,x=0,y=0,z=0,ax=0,ay=0,az=0,seg=10){const o=new T.Mesh(new T.ConeGeometry(r,h,seg).translate(0,h/2,0),m);o.position.set(x,y,z);o.rotation.set(ax,ay,az);o.castShadow=true;p.add(o);return o}
+function cyl(p,m,r0,r1,h,x=0,y=0,z=0,ax=0,ay=0,az=0){const o=new T.Mesh(new T.CylinderGeometry(r1,r0,h,10).translate(0,h/2,0),m);o.position.set(x,y,z);o.rotation.set(ax,ay,az);o.castShadow=true;p.add(o);return o}
+function piv(p,x=0,y=0,z=0){const g=new T.Group();g.position.set(x,y,z);p.add(g);return g}
+/* a leaf, petal, feather or fin pointing along dir from (x,y,z) */
+function leaf(p,m,len,wid,x,y,z,dir,th=.16){const o=new T.Mesh(new T.SphereGeometry(1,12,8).scale(wid,wid*th,len/2).translate(0,0,len/2),m);o.position.set(x,y,z);o.quaternion.setFromUnitVectors(V(0,0,1),dir.clone().normalize());o.castShadow=true;p.add(o);return o}
+function flat(p,m,pts,x=0,y=0,z=0){const o=poly(pts,m);o.position.set(x,y,z);p.add(o);return o}
+const mirror=pts=>pts.map(([x,z])=>[-x,z]).reverse();
+/* big glossy anime eyes: white, coloured iris, pupil and two highlights; they blink */
+const EB=()=>new T.MeshBasicMaterial({color:0x0b0b14}),SH=()=>new T.MeshBasicMaterial({color:0xffffff});
+function eye(p,x,y,z,r,iris,c){const e=new T.Group();e.position.set(x,y,z);e.quaternion.setFromUnitVectors(V(0,0,1),V(x-c.x,y-c.y,z-c.z).normalize());p.add(e);
+ ell(e,tm(0xffffff,{emissive:0x5a5a5a}),r,r*1.12,r*.55,0,0,0,16);ell(e,tm(iris,{emissive:iris,emissiveIntensity:.3}),r*.7,r*.8,r*.32,0,-r*.05,r*.34,14);
+ ell(e,EB(),r*.38,r*.46,r*.2,0,-r*.05,r*.5,12);ell(e,SH(),r*.21,r*.21,r*.1,r*.25,r*.3,r*.62,8);ell(e,SH(),r*.1,r*.1,r*.05,-r*.22,-r*.32,r*.6,6);return e}
+const pulse=(m,k)=>m.scale.copy(m.userData.s0||(m.userData.s0=m.scale.clone())).multiplyScalar(k);
+function blink(E,t,s){const k=((t*.23+s)%1)<.028?.12:1;for(const e of E)e.scale.y=k}
+const hop=(t,f)=>Math.abs(Math.sin(t*f));
+function glowTex(){if(GLOWT)return GLOWT;const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d'),r=g.createRadialGradient(64,64,0,64,64,64);
+ r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.3,'rgba(255,255,255,.5)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,128,128);return GLOWT=new T.CanvasTexture(c)}
+/* a summoning circle: rings, a hexagram and a band of glyphs */
+function runeTex(){if(RUNE)return RUNE;const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');g.translate(256,256);g.strokeStyle=g.fillStyle='#fff';g.shadowColor='#fff';g.shadowBlur=10;
+ const ring=(r,w)=>{g.lineWidth=w;g.beginPath();g.arc(0,0,r,0,TAU);g.stroke()};ring(238,7);ring(204,3);ring(118,3);ring(58,2);
+ const tri=a0=>{g.beginPath();for(let i=0;i<=3;i++){const a=a0+i*TAU/3;g[i?'lineTo':'moveTo'](Math.cos(a)*204,Math.sin(a)*204)}g.lineWidth=3;g.stroke()};tri(-PI/2);tri(PI/2);
+ for(let i=0;i<24;i++){g.save();g.rotate(i/24*TAU);g.translate(221,0);g.lineWidth=3;g.beginPath();const k=i%3;
+  if(k==0)g.arc(0,0,6,0,TAU);else if(k==1){g.moveTo(-8,0);g.lineTo(0,-7);g.lineTo(8,0);g.lineTo(0,7);g.closePath()}else{g.moveTo(-7,-6);g.lineTo(7,6);g.moveTo(-7,6);g.lineTo(7,-6)}g.stroke();g.restore()}
+ for(let i=0;i<6;i++){const a=i/6*TAU+PI/6;g.beginPath();g.arc(Math.cos(a)*150,Math.sin(a)*150,14,0,TAU);g.lineWidth=3;g.stroke()}
+ return RUNE=new T.CanvasTexture(c)}
+/* each element sheds its own particles: bubbles, embers, leaves, sparks, snow, sand... */
+const PFX={
+ tide:{c:u=>[.75,.97,1,1,(1-u)*.75],v:()=>V(0,.05,0),l:1.6,s:.26,sp:.03,g:0},
+ abyss:{c:u=>[.62,.42,1,1+u,(1-u)*.8],v:()=>V(0,.03,0),l:1.8,s:.3,sp:.03},
+ wild:{c:u=>[.55+.4*u,.95,.35,1,(1-u)*.85],v:()=>V(0,.035,0),l:2.2,s:.22,sp:.06,g:.012},
+ flame:{c:u=>[1,.75-.45*u,.25*(1-u),1-.4*u,1-u],v:()=>V(0,.09,0),l:1.1,s:.27,sp:.04},
+ storm:{c:u=>[1,1,.55+.45*(1-u),.8,1-u],v:()=>V(0,.02,0),l:.35,s:.2,sp:.35},
+ spirit:{c:u=>[.65,1,.95,1.3,Math.sin(u*PI)*.7],v:()=>V(0,.04,0),l:2.4,s:.3,sp:.03},
+ sky:{c:u=>[1,.96,.8,1,(1-u)*.6],v:()=>V(0,.01,0),l:1.4,s:.24,sp:.05},
+ mirage:{c:u=>{const h=u*6;return[.75+.25*Math.sin(h),.55+.4*Math.sin(h+2),1,1,Math.sin(u*PI)*.9]},v:()=>V(0,.03,0),l:1.6,s:.21,sp:.06},
+ star:{c:u=>[1,.93,.65,1+Math.sin(u*20)*.4,Math.sin(u*PI)],v:()=>V(0,.025,0),l:1.8,s:.24,sp:.05},
+ stone:{c:u=>[1,.78,.86,.9,Math.sin(u*PI)*.85],v:()=>V(0,.02,0),l:1.6,s:.21,sp:.05},
+ frost:{c:u=>[.85,.95,1,1,(1-u)*.9],v:()=>V(0,.02,0),l:2,s:.22,sp:.06,g:.025},
+ sand:{c:u=>[1,.84,.55,.9,(1-u)*.8],v:()=>V(0,.05,0),l:1,s:.22,sp:.08,g:.1}};
+function magic(g,el,u){const E=EL[el],ca=new T.Color(E.a),P=PFX[el]||PFX.star;
+ const ring=new T.Mesh(new T.PlaneGeometry(1,1).rotateX(-PI/2),new T.MeshBasicMaterial({map:runeTex(),color:ca,transparent:true,opacity:.8,blending:T.AdditiveBlending,depthWrite:false}));ring.renderOrder=5;g.add(ring);
+ const aura=new T.Sprite(new T.SpriteMaterial({map:glowTex(),color:ca,transparent:true,opacity:.3,blending:T.AdditiveBlending,depthWrite:false}));aura.scale.setScalar(u*3.2);g.add(aura);
+ const N=20,sg=ptsGeo(N),spk=new T.Points(sg,ptsMat(true));spk.frustumCulled=false;g.add(spk);
+ const em=emitter(56,true,P.c);g.add(em.obj);let acc=0;const vv=V(),pp=V();
+ return(t,dt,c,gy0,fly)=>{ring.position.set(c.x,fly?c.y-u*.5:gy0+.003,c.z);ring.scale.setScalar(u*(fly?3.4:4.6));ring.rotation.y=t*.45;ring.material.opacity=.5+.25*Math.sin(t*2.2);
+  aura.position.copy(c);aura.material.opacity=.1+.05*Math.sin(t*3);
+  const A=sg.attributes;for(let i=0;i<N;i++){const s0=hash(i*1.31+3),s1=hash(i*2.17+5),s2=hash(i*3.71+7),a=s0*TAU+t*(.7+s1*.8)*(i%2?1:-1),r=u*(1.6+s2*.9);
+   A.position.array[i*3]=c.x+Math.cos(a)*r;A.position.array[i*3+1]=c.y+u*(-.8+1.8*s1)+Math.sin(t*1.7+s0*9)*u*.3;A.position.array[i*3+2]=c.z+Math.sin(a)*r;
+   A.color.array[i*3]=.6+.4*ca.r;A.color.array[i*3+1]=.6+.4*ca.g;A.color.array[i*3+2]=.6+.4*ca.b;A.aSize.array[i]=u*(.3+.22*s2);A.aA.array[i]=.35+.65*Math.max(0,Math.sin(t*(2+s1*3)+s0*30))}
+  for(const k of ['position','color','aSize','aA'])A[k].needsUpdate=true;
+  acc+=Math.min(dt,.2);while(acc>.07){acc-=.07;pp.copy(c).add(V((Math.random()-.5)*u*1.6,(Math.random()-.5)*u*1.2,(Math.random()-.5)*u*1.6));vv.copy(P.v()).multiplyScalar(u*20);em.emit(pp,vv,P.l,P.s*u,P.sp*u*20)}
+  em.tick(dt,(P.g||0)*u*20,.3)}}
 
-/* Seychelles - the kraken rising from the deep blue */
-function kraken(sp,sc){const g=new T.Group(),arms=[],na=8,ns=28;
- const outer=col(0x6b1846),inner=col(0xf0a6b8),spot=col(0x2a0820);
- const mm=mstd({roughness:.45,metalness:.1,emissive:0x12020a});
- const mantle=new T.Mesh(new T.SphereGeometry(.11*sc,28,20),mm);{const p=mantle.geometry.attributes.position,c=[];for(let i=0;i<p.count;i++){const y=p.getY(i),x=p.getX(i),z=p.getZ(i);p.setY(i,y>0?y*1.7:y*.6);const q=outer.clone();if(hash(Math.floor(x*90)+Math.floor(y*90)*7+Math.floor(z*90)*13)>.8)q.lerp(spot,.7);c.push(q.r,q.g,q.b)}mantle.geometry.setAttribute('color',new T.Float32BufferAttribute(c,3));mantle.geometry.computeVertexNormals()}
- mantle.castShadow=true;g.add(mantle);
- const eyes=[];for(const sx of [-1,1]){const e=new T.Mesh(new T.SphereGeometry(.016*sc,10,8),glowM(0xffb21e,5));g.add(e);eyes.push([sx,e])}
- for(let k=0;k<na;k++){const a0=k/na*TAU+.2,out=V(Math.cos(a0),0,Math.sin(a0)),ref=V(-out.z,0,out.x);
-  const m=tube(ns,8,mm,(s,sn)=>{const c=outer.clone().lerp(inner,clamp(-sn*1.4));if(sn<-.3&&Math.sin(s*120)>.4)c.lerp(col(0xfff0f4),.5);return c},ref);g.add(m);
-  const R=[];for(let i=0;i<=ns;i++)R.push((.03*(1-i/ns)+.003)*sc);arms.push({m,out,ph:hash(k)*TAU,P:arr(ns),R,len:(.6+.25*hash(k+3))*sc})}
- const c=V(sp.x,0,sp.z),swirl=new T.Mesh(new T.RingGeometry(.16*sc,.42*sc,64,1).rotateX(-PI/2),new T.MeshBasicMaterial({color:0x9ff6ff,transparent:true,opacity:.18,blending:T.AdditiveBlending,depthWrite:false}));swirl.position.set(c.x,.004,c.z);g.add(swirl);
- return{obj:g,tick(t){const cyc=(t+hash(sp.z)*40)%34,rho=cyc<6?sm(0,6,cyc):cyc<22?1:cyc<28?1-sm(22,28,cyc):0;
-  mantle.position.set(c.x,-.2*sc+rho*.17*sc,c.z);mantle.rotation.y=t*.05;mantle.rotation.z=Math.sin(t*.4)*.06;
-  for(const [sx,e] of eyes)e.position.set(c.x+Math.cos(t*.05)*.09*sc+sx*Math.sin(t*.05)*.06*sc,mantle.position.y+.02*sc,c.z-Math.sin(t*.05)*.09*sc+sx*Math.cos(t*.05)*.06*sc);
-  swirl.rotation.y=-t*.3;swirl.material.opacity=.05+.2*rho;
-  for(const A of arms){const base=V(c.x,-.02,c.z).addScaledVector(A.out,.1*sc),up=V(0,1,0),ds=A.len/ns;let ph=1.35-.25*Math.sin(t*.7+A.ph);const curl=1.8+1.2*Math.sin(t*.5+A.ph*1.7);
-   const p=base.clone();p.y-=(1-rho)*.45*sc;A.P[0].copy(p);
-   for(let i=1;i<=ns;i++){const s=i/ns;ph-=(.3+s*s*curl*2.2)/ns*2.2;const sway=Math.sin(t*1.1+A.ph+s*4)*.35*s;
-    const d=A.out.clone().multiplyScalar(Math.cos(ph)).addScaledVector(up,Math.sin(ph)).addScaledVector(V(-A.out.z,0,A.out.x),sway).normalize();p.addScaledVector(d,ds);A.P[i].copy(p)}
-   A.m.upd(A.P,A.R);A.m.visible=rho>.01}
-  mantle.visible=rho>.01},anchor:()=>mantle.visible?mantle.position:null}}
+/* one creature: its model (built in body units, feet at y=0, facing +z), how it moves, and its magic */
+function critter(nm,sp,sc=1){const D=SPEC[nm],tc=TC[nm],u=D.u*sc,g=new T.Group(),b=new T.Group();b.rotation.order='YXZ';g.add(b);b.scale.setScalar(u);
+ const ctx={u,g,b,y:0,gy:0,mode:D.mode};const anim=D.build(b,ctx)||(()=>{});const mg=magic(g,tc.e,u);
+ const fly=D.mode=='fly',sea=D.mode=='sea',r=fly?(sp.R||Math.min(RAD*.5,1.2)):Math.max(.02,Math.min((sp.r||.3)*(sea?.55:.5),D.rmax||.3));
+ const path=loopPath(sp,r,D.v||.03,hash(tc.no*3.7)*TAU,()=>0,D.sq||.82),pa=V(),pb=V(),anc=V();let yaw=0,bank=0,first=true;ctx.path=(tt,o)=>sp.fig?o.set(sp.x,0,sp.z+(tt-ctx.t)*(D.v||.03)):path(tt,o);
+ const alt=fly?Math.max(info.maxY,.12)+(D.alt||.3):D.alt||0;
+ return{obj:g,anchor:()=>anc,tick(t,dt){ctx.t=t;if(sp.fig){pa.set(sp.x,0,sp.z);pb.set(sp.x,0,sp.z+1)}else{path(t,pa);path(t+.15,pb)}const g0=Math.max(gy(pa.x,pa.z),0),ty=Math.atan2(pb.x-pa.x,pb.z-pa.z);let d=ty-yaw;d=Math.atan2(Math.sin(d),Math.cos(d));
+  if(first){yaw=ty;d=0;first=false}yaw+=d*Math.min(1,dt*5);bank+=(clamp(-d*3,-.6,.6)-bank)*Math.min(1,dt*3);
+  const y=sea?0:fly?alt+Math.sin(t*.8+tc.no)*.04:g0+alt;ctx.y=y;ctx.gy=g0;
+  b.position.set(pa.x,y,pa.z);b.rotation.set(0,yaw,fly?bank:0);b.scale.setScalar(u);anim(t,dt,ctx);
+  anc.set(b.position.x,b.position.y+u*(D.ah||1),b.position.z);mg(t,dt,anc,sea?0:g0,fly)}}}
 
-/* Seychelles - megalodon patrolling the reef drop-off, breaching now and then */
-function megalodon(sp,sc){const g=new T.Group(),n=26,P=arr(n),R=[],SY=[],SX=[];
- const back=col(0x4d5d6c),belly=col(0xeef1f2);
- const body=tube(n,12,mstd({roughness:.5,metalness:.1}),(s,sn)=>back.clone().lerp(belly,sm(.05,-.2,sn)));g.add(body);
- for(let i=0;i<=n;i++){const s=i/n;R.push((.05*Math.pow(Math.sin(PI*Math.pow(s,.72)),.9)+.003)*sc);SY.push(1.25);SX.push(1)}
- const fm=new T.MeshStandardMaterial({color:0x4a5968,roughness:.5,side:T.DoubleSide});
- const dors=new T.Mesh(new T.BufferGeometry().setFromPoints([V(0,0,.035*sc),V(0,.085*sc,-.025*sc),V(0,0,-.05*sc)]),fm);g.add(dors);
- const tail=new T.Mesh(new T.BufferGeometry().setFromPoints([V(0,0,.01*sc),V(0,.09*sc,-.07*sc),V(0,0,-.03*sc),V(0,0,-.03*sc),V(0,-.06*sc,-.06*sc),V(0,0,.01*sc)]),fm);g.add(tail);
- const pecs=[];for(const sx of [-1,1]){const m=new T.Mesh(new T.BufferGeometry().setFromPoints([V(0,0,.02*sc),V(sx*.08*sc,-.03*sc,-.05*sc),V(0,0,-.025*sc)]),fm);g.add(m);pecs.push(m)}
- const eye=new T.Mesh(new T.SphereGeometry(.006*sc,6,5),new T.MeshStandardMaterial({color:0x050505,roughness:.1}));const e2=eye.clone();g.add(eye,e2);
- const rr=Math.min(sp.r*.6,.5),T0=hash(sp.x+1)*20,path=loopPath(sp,rr,.17,hash(sp.z)*6,t=>{const u=((t+T0)%28)/2.6;return -.016+(u<1?Math.sin(PI*u)*.24*sc:0)});
- [dors,tail,...pecs].forEach(m=>m.geometry.computeVertexNormals());
- const spray=emitter(260,false,u=>[.92,.98,1,1+u,(1-u)*.85]);g.add(spray.obj);let wasUp=false;
- return{obj:g,tick(t,dt){spineFrom(path,t,P,3);sideWiggle(P,.02*sc,s=>Math.sin(t*7-s*7)*Math.pow(1-s,1.5));body.upd(P,R,SX,SY);
-  fix(dors,body.F[Math.round(n*.55)],0,R[Math.round(n*.55)]*1.15,0);fix(tail,body.F[1]);fix(pecs[0],body.F[Math.round(n*.66)],0,-R[Math.round(n*.66)]*.6,0);fix(pecs[1],body.F[Math.round(n*.66)],0,-R[Math.round(n*.66)]*.6,0);
-  fix(eye,body.F[n-3],.028*sc,.012*sc,0);fix(e2,body.F[n-3],-.028*sc,.012*sc,0);
-  const up=P[Math.round(n*.5)].y>.02;if(up!=wasUp){const q=P[Math.round(n*.5)];for(let i=0;i<70;i++)spray.emit(V(q.x,0,q.z),V((Math.random()-.5)*.3,.25+Math.random()*.25,(Math.random()-.5)*.3),1.2,.02*sc,.05)}wasUp=up;spray.tick(dt,.5,.3)}}}
+/* the twenty: seven of the Seychelles, seven of the Cape, six of Dubai */
+const SPEC={
+/* Seychelles */
+cocobun:{u:.05,mode:'land',v:.022,ah:.9,build(b){const sh=tm(0x6e3c1e,{emissive:0x1c0b03}),dk=tm(0x2c160a),lf=tmd(0x45c459),pk=tm(0xff8fae);
+ ell(b,sh,.62,.8,.66,-.47,.82,0);ell(b,sh,.62,.8,.66,.47,.82,0);ell(b,dk,.07,.72,.6,0,.86,.03);
+ const E=[eye(b,-.4,1.0,.6,.2,0x2fd46b,V(-.47,.82,0)),eye(b,.4,1.0,.6,.2,0x2fd46b,V(.47,.82,0))];
+ ell(b,pk,.13,.07,.05,-.66,.7,.5);ell(b,pk,.13,.07,.05,.66,.7,.5);ell(b,dk,.09,.05,.04,0,.68,.6);
+ for(const s of [-1,1])ell(b,dk,.2,.09,.26,s*.36,.06,.12);
+ const top=piv(b,0,1.5,-.05),fr=[];for(let i=0;i<5;i++){const p=piv(top);p.rotation.y=i/5*TAU+.3;fr.push(leaf(p,lf,1.05,.22,0,0,0,V(0,.9,.55)))}
+ const orb=ell(b,gw(0x9dff7a),.1,.1,.1,0,2.25,0,10);
+ return(t,dt,c)=>{const h=hop(t,4.2);c.b.position.y+=h*.7*c.u;c.b.scale.set(c.u*(1+.08*(1-h)),c.u*(1-.1*(1-h)),c.u*(1+.08*(1-h)));
+  fr.forEach((f,i)=>f.parent.rotation.x=Math.sin(t*4.2+i)*.12-(1-h)*.15);orb.position.y=2.25+Math.sin(t*3)*.08;blink(E,t,.1)}}},
+tortelder:{u:.06,mode:'land',v:.009,ah:1.1,rmax:.18,build(b){const sh=tm(0x7a6040),rim=tm(0x4e3c27),moss=tm(0x58a83e),sk=tm(0x8d927f),wh=tm(0xf2f2ee);
+ const dome=new T.Mesh(new T.SphereGeometry(1,24,12,0,TAU,0,PI/2),sh);dome.scale.set(1.15,.85,1.3);dome.position.y=.42;dome.castShadow=true;b.add(dome);
+ const tr=new T.Mesh(new T.TorusGeometry(1,.09,8,32).rotateX(PI/2),rim);tr.scale.set(1.15,1,1.3);tr.position.y=.42;b.add(tr);
+ for(let i=0;i<6;i++){const a=i/6*TAU;ell(b,rim,.2,.06,.2,Math.cos(a)*.72,.98,Math.sin(a)*.8)}
+ ell(b,moss,.82,.26,.9,0,1.13,-.05);const L=[];for(let i=0;i<4;i++){const a=i/4*TAU+.5;L.push(ell(b,gw(0x8ff8ff),.09,.12,.09,Math.cos(a)*.45,1.4,Math.sin(a)*.5,10))}
+ cone(b,gw(0xc9a6ff),.09,.36,.15,1.3,.15,.2,0,-.2,6);
+ const legs=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.72,.5,z*.68);cyl(p,sk,.22,.2,.5,0,-.5,0);ell(p,sk,.24,.1,.26,0,-.5,.05);return p});
+ const hd=piv(b,0,.55,1.3);cyl(hd,sk,.2,.17,.45,0,0,-.1,PI/2-.4,0,0);ell(hd,sk,.36,.32,.4,0,.25,.32);ell(hd,wh,.16,.2,.1,0,.03,.6);
+ const E=[eye(hd,-.16,.35,.62,.11,0x7a4b1a,V(0,.25,.32)),eye(hd,.16,.35,.62,.11,0x7a4b1a,V(0,.25,.32))];ell(hd,wh,.1,.03,.06,-.16,.49,.58);ell(hd,wh,.1,.03,.06,.16,.49,.58);
+ cone(b,sk,.1,.3,0,.4,-1.3,-PI/2-.3,0,0);
+ return(t,dt,c)=>{legs.forEach((l,i)=>l.rotation.x=Math.sin(t*3+(i%2^(i>>1))*PI)*.3);hd.rotation.x=Math.sin(t*1.5)*.08;hd.rotation.y=Math.sin(t*.7)*.25;
+  L.forEach((l,i)=>pulse(l,.8+.3*Math.sin(t*2+i*1.7)));blink(E,t,.4)}}},
+glimmanta:{u:.07,mode:'sea',v:.05,ah:.4,rmax:.5,build(b){const nv=tmd(0x1d3f78),wh=tm(0xeef4fb),gl=gw(0x6ff4ff);
+ ell(b,nv,1.0,.22,.82,0,.2,0);ell(b,wh,.9,.15,.72,0,.12,0);
+ const W=[1,-1].map(s=>{const p=piv(b,s*.6,.2,0);const pts=[[0,.55],[1.95,-.05],[1.55,-.38],[0,-.6]];flat(p,nv,s>0?pts:mirror(pts));
+  for(let i=0;i<3;i++)ell(p,gl,.07,.03,.07,s*(.5+i*.42),.02,-.08-i*.06,8);return{p,s}});
+ for(const s of [-1,1]){cone(b,nv,.1,.5,s*.38,.18,.75,PI/2-.3,0,s*.3)}cyl(b,nv,.04,.01,1.4,0,.18,-.7,-PI/2,0,0);
+ for(let i=0;i<5;i++)ell(b,gl,.06,.03,.06,(hash(i*3)-.5)*.9,.42,(hash(i*7)-.5)*.8,8);
+ const E=[eye(b,-.62,.24,.5,.13,0x2a8cff,V(0,.2,0)),eye(b,.62,.24,.5,.13,0x2a8cff,V(0,.2,0))];
+ return(t,dt,c)=>{W.forEach(w=>w.p.rotation.z=w.s*Math.sin(t*2.4)*.45);const lp=(t/11+.3)%1;
+  if(lp<.12){const k=lp/.12;c.b.position.y=Math.sin(k*PI)*c.u*7;c.b.rotation.x=-(.6-k*1.2)}else{c.b.position.y=c.u*.02+Math.sin(t*1.3)*c.u*.06;c.b.rotation.x=0}blink(E,t,.7)}}},
+mangowing:{u:.045,mode:'fly',v:.16,alt:.28,ah:.4,build(b){const fu=tm(0xc4692c),be=tm(0xe9a65e),dk=tm(0x3a2112),mem=tmd(0x5c2c18,{transparent:true,opacity:.92});
+ ell(b,fu,.55,.62,.55);ell(b,be,.4,.45,.32,0,-.05,.3);const hd=piv(b,0,.72,.22);ell(hd,fu,.5,.46,.48);cone(hd,fu,.17,.34,0,-.06,.38,PI/2,0,0);ell(hd,dk,.07,.05,.05,0,-.06,.74);
+ for(const s of [-1,1]){cone(hd,dk,.13,.36,s*.3,.3,-.05,0,0,-s*.3);}const E=[eye(hd,-.2,.1,.38,.14,0x3b220c,V(0,0,0)),eye(hd,.2,.1,.38,.14,0x3b220c,V(0,0,0))];
+ const W=[1,-1].map(s=>{const p=piv(b,s*.42,.25,0);const pts=[[0,.35],[1.0,.62],[1.95,.2],[1.6,-.28],[1.22,-.06],[.86,-.46],[.46,-.16],[0,-.42]];flat(p,mem,s>0?pts:mirror(pts));return{p,s}});
+ const mg=ell(b,gw(0xffb21c),.22,.28,.22,0,-.78,.1,12);leaf(b,tmd(0x3fae4a),.3,.1,0,-.5,.1,V(.3,1,0));
+ return(t,dt,c)=>{W.forEach(w=>w.p.rotation.z=w.s*Math.sin(t*7)*.75);c.b.position.y+=Math.sin(t*7+1)*c.u*.25;mg.rotation.z=Math.sin(t*2)*.2;blink(E,t,.2)}}},
+mirabec:{u:.042,mode:'fly',v:.12,alt:.12,ah:.3,build(b){const bd=tm(0x3d3432),bk=tm(0xd9d0c6),dk=tm(0x221c1b);
+ ell(b,bd,.5,.55,.75);const hd=piv(b,0,.48,.55);ell(hd,bd,.45,.42,.45);cone(hd,bk,.16,.38,0,-.05,.36,PI/2+.55,0,0);
+ const E=[eye(hd,-.26,.1,.33,.13,0xffa92e,V(0,0,0)),eye(hd,.26,.1,.33,.13,0xffa92e,V(0,0,0))];
+ for(let i=0;i<3;i++)leaf(hd,bd,.4,.08,(i-1)*.1,.36,-.05,V((i-1)*.3,1,-.5));
+ const W=[1,-1].map(s=>{const p=piv(b,s*.4,.15,0);const pts=[[0,.4],[1.35,.1],[1.7,-.42],[1.0,-.55],[0,-.4]];flat(p,tmd(0x332b29),s>0?pts:mirror(pts));return{p,s}});
+ const TL=[];for(let i=0;i<5;i++){const m=tm(0xffffff,{emissive:0xff00ff,emissiveIntensity:.9});TL.push({m,l:leaf(b,m,1.3+(2-Math.abs(i-2))*.25,.1,(i-2)*.1,-.05,-.6,V((i-2)*.18,-.35,-1))})}
+ return(t,dt,c)=>{W.forEach(w=>w.p.rotation.z=w.s*Math.sin(t*6)*.6);TL.forEach((f,i)=>{f.m.emissive.setHSL((t*.15+i/5)%1,1,.5);f.m.color.setHSL((t*.15+i/5)%1,.7,.6)});blink(E,t,.5)}}},
+coralette:{u:.045,mode:'sea',v:.025,ah:1.2,rmax:.25,build(b){const sk=tm(0xff8a5c),be=tm(0xffd0a0),fin=tmd(0xff6fa8,{transparent:true,opacity:.8,emissive:0xff3f8a,emissiveIntensity:.4});
+ const hd=piv(b,0,1.4,.1);ell(hd,sk,.32,.3,.4);cyl(hd,sk,.12,.08,.4,0,-.05,.25,PI/2,0,0);
+ const E=[eye(hd,-.2,.08,.18,.11,0x5a2bd6,V(0,0,0)),eye(hd,.2,.08,.18,.11,0x5a2bd6,V(0,0,0))];
+ for(let i=0;i<3;i++){const p=piv(hd,(i-1)*.14,.25,-.05);cone(p,sk,.05,.38,0,0,0,(i-1)*.0,0,(i-1)*-.45);ell(p,gw(0xfff07a),.06,.06,.06,(i-1)*-.16,.4,0,8);cone(p,sk,.03,.18,0,.2,0,0,0,(1-i)*.8+.4)}
+ ell(b,sk,.38,.42,.36,0,1.0,0);ell(b,be,.26,.34,.2,0,.98,.2);ell(b,sk,.3,.32,.3,0,.62,-.05);
+ const tl=[];for(let i=0;i<8;i++){const p=piv(b,0,.38-i*.05,-.1-i*.02);tl.push(ell(p,sk,.22-i*.022,.22-i*.022,.22-i*.022))}
+ const df=leaf(b,fin,.5,.25,0,.95,-.3,V(0,.3,-1),.06);
+ return(t,dt,c)=>{c.b.position.y=-c.u*.12+Math.sin(t*1.6)*c.u*.1;tl.forEach((s,i)=>{const a=i*.55+Math.sin(t*2+i*.6)*.15;s.parent.position.set(0,.38-Math.sin(a)*.32,-.12-(1-Math.cos(a))*.32)});
+  df.rotation.z=Math.sin(t*14)*.4;hd.rotation.x=Math.sin(t*.9)*.12;blink(E,t,.9)}}},
+granibble:{u:.055,mode:'land',v:.012,ah:1.1,rmax:.2,build(b){const geo=new T.IcosahedronGeometry(1,2),p=geo.attributes.position,cl=[];
+ for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),n=1+.1*(hash(Math.round(x*4)*7+Math.round(y*4)*13+Math.round(z*4)*31)-.5);p.setXYZ(i,x*n,y*n,z*n);const s=hash(i*.37),k=s<.15?.55:s<.3?1.08:.9;cl.push(.86*k,.6*k,.55*k)}
+ geo.setAttribute('color',new T.Float32BufferAttribute(cl,3));geo.computeVertexNormals();const rk=new T.Mesh(geo,tm(0xffffff,{vertexColors:true}));rk.scale.set(1,.85,.95);rk.position.y=.85;rk.castShadow=true;b.add(rk);
+ ell(b,tm(0x5aa63f),.68,.2,.68,0,1.55,-.08);const cr=tm(0xffb3d6,{emissive:0xff5fae,emissiveIntensity:.9,transparent:true,opacity:.92});
+ for(const s of [-1,1]){const m=new T.Mesh(new T.OctahedronGeometry(.2,0).scale(.6,1.6,.6),cr);m.position.set(s*.4,1.75,.15);m.rotation.z=-s*.4;b.add(m)}
+ const E=[eye(b,-.34,1.05,.74,.16,0x1fe0c8,V(0,.85,0)),eye(b,.34,1.05,.74,.16,0x1fe0c8,V(0,.85,0))];
+ const A=[1,-1].map(s=>{const p=piv(b,s*.92,.75,.1);const g2=new T.Mesh(new T.IcosahedronGeometry(.26,0),tm(0xc98d82));g2.position.y=-.2;p.add(g2);return p});
+ for(const s of [-1,1])ell(b,tm(0x9c6e66),.26,.14,.3,s*.38,.08,.12,6);
+ return(t,dt,c)=>{const h=hop(t,2.4);c.b.position.y+=h*.45*c.u;c.b.scale.set(c.u*(1+.1*(1-h)),c.u*(1-.12*(1-h)),c.u*(1+.1*(1-h)));A.forEach((a,i)=>a.rotation.x=Math.sin(t*4.8+i*PI)*.5);blink(E,t,.3)}}},
+/* Cape */
+boulderbill:{u:.045,mode:'land',v:.018,ah:1.4,rmax:.18,build(b){const bl=tm(0x1c1d24),wh=tm(0xf7f7f5),pk=tm(0xff8fa3,{emissive:0xff6f8a,emissiveIntensity:.3}),ic=tm(0xaeeeff,{emissive:0x4fc8ff,emissiveIntensity:.5});
+ ell(b,bl,.62,.85,.6,0,.85,0);ell(b,wh,.5,.72,.32,0,.8,.32);ell(b,bl,.5,.05,.3,0,1.08,.38);for(let i=0;i<4;i++)ell(b,bl,.035,.035,.02,(hash(i)-.5)*.5,.6+hash(i*3)*.4,.62);
+ const hd=piv(b,0,1.72,.05);ell(hd,bl,.45,.42,.43);for(const s of [-1,1])ell(hd,wh,.13,.32,.28,s*.32,.05,.08);
+ const E=[eye(hd,-.18,.08,.36,.1,0x2a2a33,V(0,0,0)),eye(hd,.18,.08,.36,.1,0x2a2a33,V(0,0,0))];for(const s of [-1,1])ell(hd,pk,.1,.05,.06,s*.2,.2,.33);
+ cone(hd,bl,.09,.32,0,-.06,.38,PI/2,0,0);ell(b,ic,.48,.09,.46,0,1.38,.02,16);const pend=new T.Mesh(new T.OctahedronGeometry(.13,0).scale(.7,1.3,.7),gw(0x9ff2ff));pend.position.set(0,1.2,.5);b.add(pend);
+ const F=[1,-1].map(s=>{const p=piv(b,s*.6,1.15,0);ell(p,bl,.08,.45,.22,0,-.38,0);return{p,s}});for(const s of [-1,1])ell(b,tm(0x2b2b30),.2,.07,.3,s*.25,.05,.22);
+ return(t,dt,c)=>{c.b.rotation.z=Math.sin(t*6)*.13;c.b.position.y+=hop(t,6)*.12*c.u;F.forEach(f=>f.p.rotation.z=f.s*(.25+Math.sin(t*6+f.s)*.25));pend.rotation.y=t*2;blink(E,t,.15)}}},
+protix:{u:.05,mode:'land',v:.03,ah:1.3,rmax:.25,build(b){const ru=tm(0xc8533a),cr=tm(0xfff0dc),dk=tm(0x3a1e16),pe=tm(0xf27a97,{emissive:0xff4f7a,emissiveIntensity:.25}),pt=tm(0xffe4ec);
+ ell(b,ru,.45,.45,.85,0,.78,0);ell(b,cr,.3,.34,.3,0,.74,.55);
+ const hd=piv(b,0,1.25,.85);ell(hd,ru,.45,.42,.45);cone(hd,cr,.17,.42,0,-.08,.35,PI/2,0,0);ell(hd,dk,.07,.06,.06,0,-.08,.78);
+ for(const s of [-1,1]){cone(hd,ru,.16,.48,s*.24,.3,-.05,-.1,0,-s*.28);cone(hd,pt,.09,.3,s*.24,.33,-.0,-.1,0,-s*.28)}
+ const E=[eye(hd,-.2,.08,.36,.12,0x22d68a,V(0,0,0)),eye(hd,.2,.08,.36,.12,0x22d68a,V(0,0,0))];
+ for(let i=0;i<14;i++){const a=i/14*TAU,d=V(Math.cos(a),Math.sin(a)+.25,-.35);leaf(b,i%2?pe:pt,.55,.13,Math.cos(a)*.3,1.05+Math.sin(a)*.3,.62,d,.25)}
+ const tl=piv(b,0,.9,-.75);tl.rotation.x=.5;ell(tl,ru,.25,.25,.55,0,0,-.5);for(let i=0;i<10;i++){const a=i/10*TAU;leaf(tl,pe,.32,.09,Math.cos(a)*.12,Math.sin(a)*.12,-1.0,V(Math.cos(a),Math.sin(a),-.8),.25)}
+ const core=ell(tl,gw(0xffa040),.13,.13,.13,0,0,-1.08,10);
+ const legs=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.24,.55,z*.42);cyl(p,dk,.09,.08,.55,0,-.55,0);return p});
+ return(t,dt,c)=>{legs.forEach((l,i)=>l.rotation.x=Math.sin(t*7+(i%2^(i>>1))*PI)*.45);tl.rotation.y=Math.sin(t*3)*.35;pulse(core,.8+.35*Math.abs(Math.sin(t*5)));c.b.position.y+=hop(t,7)*.06*c.u;hd.rotation.z=Math.sin(t*1.3)*.1;blink(E,t,.35)}}},
+tablefluff:{u:.06,mode:'fly',v:.06,alt:.05,ah:.95,build(b){const wl=tm(0xf6f8fd,{emissive:0x30344a,emissiveIntensity:.15}),fc=tm(0x4b5162),gd=tm(0xe5b452,{emissive:0x7a4a10,emissiveIntensity:.3});
+ const P=[];[[0,.9,0,.62],[.5,.85,.15,.48],[-.5,.85,.15,.48],[.3,1.25,-.15,.45],[-.3,1.25,-.15,.45],[0,.75,-.5,.5],[.45,.95,-.35,.42],[-.45,.95,-.35,.42],[0,1.35,.2,.4]].forEach(([x,y,z,r])=>P.push(ell(b,wl,r,r,r,x,y,z,14)));
+ const hd=piv(b,0,.95,.62);ell(hd,fc,.36,.4,.3);const E=[eye(hd,-.15,.06,.22,.1,0x7fd0ff,V(0,0,0)),eye(hd,.15,.06,.22,.1,0x7fd0ff,V(0,0,0))];
+ for(const s of [-1,1]){const h=new T.Mesh(new T.TorusGeometry(.17,.055,8,16,PI*1.4),gd);h.position.set(s*.33,.28,-.05);h.rotation.set(0,s*PI/2,s*.6);hd.add(h)}
+ const LG=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.3,.45,z*.3);cyl(p,fc,.06,.05,.35,0,-.35,0);return p});
+ return(t,dt,c)=>{P.forEach((p,i)=>p.scale.setScalar(p.userData.r||(p.userData.r=p.scale.x)).multiplyScalar(1+.05*Math.sin(t*2+i)));LG.forEach((l,i)=>l.rotation.x=Math.sin(t*2.5+i)*.3);hd.rotation.y=Math.sin(t*.8)*.3;blink(E,t,.65)}}},
+dassling:{u:.04,mode:'land',v:.014,ah:1.1,rmax:.15,build(b){const fu=tm(0x8b7258),be=tm(0xd2b892),dk=tm(0x4a3828);
+ ell(b,fu,.7,.58,.85,0,.58,0);ell(b,be,.5,.4,.5,0,.48,.32);const hd=piv(b,0,.95,.62);ell(hd,fu,.48,.44,.45);ell(hd,dk,.16,.12,.12,0,-.07,.42);
+ for(const s of [-1,1])ell(hd,fu,.11,.13,.05,s*.32,.34,-.08);const E=[eye(hd,-.2,.1,.36,.12,0x3a2414,V(0,0,0)),eye(hd,.2,.1,.36,.12,0x3a2414,V(0,0,0))];
+ const gem=new T.Mesh(new T.OctahedronGeometry(.16,0),gw(0xffc24a));gem.position.set(0,1.17,-.2);b.add(gem);for(const s of [-1,1]){ell(b,dk,.14,.08,.2,s*.35,.06,.45);ell(b,dk,.14,.08,.2,s*.38,.06,-.4)}
+ return(t,dt,c)=>{const sit=Math.sin(t*.4)>.3;c.b.position.y+=sit?0:hop(t,6)*.25*c.u;hd.rotation.x=sit?-.25:0;gem.rotation.y=t*1.5;pulse(gem,1+.2*Math.sin(t*4));blink(E,t,.85)}}},
+breachfin:{u:.065,mode:'sea',v:.06,ah:.6,rmax:.5,build(b){const gr=tm(0x5d6d7c),wh=tm(0xf2f4f6),dk=tm(0x1e2630),vi=gw(0xa66bff);
+ ell(b,gr,.6,.55,1.2,0,.5,0);ell(b,wh,.5,.4,1.05,0,.36,.08);ell(b,vi,.02,.06,.7,.56,.52,-.1,8);ell(b,vi,.02,.06,.7,-.56,.52,-.1,8);
+ const df=cone(b,gr,.3,.7,0,.95,-.1,-.35,0,0,4);df.scale.x=.3;for(const s of [-1,1]){const f=cone(b,gr,.18,.6,s*.5,.35,.25,0,0,s*-1.95,4);f.scale.z=.35}
+ const tl=piv(b,0,.5,-1.12);for(const s of [-1,1]){const f=cone(tl,gr,.16,.6,0,0,-.05,-PI/2+s*.75,0,0,4);f.scale.x=.3}
+ ell(b,dk,.34,.08,.1,0,.33,1.08);for(let i=0;i<5;i++)cone(b,wh,.035,.08,(i-2)*.12,.36,1.12,PI,0,0,4);
+ const E=[eye(b,-.32,.72,.92,.14,0x1a1a2a,V(0,.5,0)),eye(b,.32,.72,.92,.14,0x1a1a2a,V(0,.5,0))];
+ return(t,dt,c)=>{tl.rotation.y=Math.sin(t*5)*.4;const lp=(t/9+.6)%1;if(lp<.16){const k=lp/.16;c.b.position.y=Math.sin(k*PI)*c.u*6-c.u*.3;c.b.rotation.x=-(.9-k*1.8);c.b.rotation.z=k*TAU*.5}
+  else{c.b.position.y=-c.u*.22+Math.sin(t*1.4)*c.u*.05;c.b.rotation.x=0;c.b.rotation.z=0}blink(E,t,.55)}}},
+stormlynx:{u:.05,mode:'land',v:.035,ah:1.4,rmax:.25,build(b){const ta=tm(0xc8894a),be=tm(0xf3e2c6),bk=tm(0x241a15),wh=tm(0xffffff);
+ ell(b,ta,.42,.45,.9,0,.98,0);ell(b,be,.3,.3,.6,0,.85,.15);const hd=piv(b,0,1.42,.82);ell(hd,ta,.42,.4,.42);ell(hd,wh,.2,.15,.18,0,-.12,.32);ell(hd,bk,.06,.05,.05,0,-.03,.42);
+ const tips=[];for(const s of [-1,1]){cone(hd,bk,.14,.62,s*.2,.25,-.05,-.12,0,-s*.12);cone(hd,tm(0xf4c7a8),.07,.36,s*.2,.29,.0,-.12,0,-s*.12);tips.push(ell(hd,gw(0xfff27a),.06,.1,.06,s*.28,.92,-.12,8))}
+ const E=[eye(hd,-.18,.08,.34,.11,0xf2c230,V(0,0,0)),eye(hd,.18,.08,.34,.11,0xf2c230,V(0,0,0))];for(const s of [-1,1])ell(hd,bk,.02,.12,.02,s*.13,-.08,.38);
+ const lg=new T.BufferGeometry();lg.setAttribute('position',new T.Float32BufferAttribute(new Float32Array(30),3));const bolt=new T.Line(lg,new T.LineBasicMaterial({color:0xfff7a0,transparent:true,blending:T.AdditiveBlending}));hd.add(bolt);
+ const legs=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.22,.85,z*.5);cyl(p,ta,.09,.08,.85,0,-.85,0);ell(p,bk,.1,.05,.12,0,-.85,.04);return p});cone(b,ta,.1,.4,0,1.0,-.9,-PI/2-.5,0,0);
+ return(t,dt,c)=>{legs.forEach((l,i)=>l.rotation.x=Math.sin(t*8+(i%2^(i>>1))*PI)*.5);const lp=(t/7)%1;c.b.position.y+=lp<.08?Math.sin(lp/.08*PI)*c.u*1.6:0;
+  const a=lg.attributes.position.array;for(let i=0;i<10;i++){const k=i/9;a[i*3]=-.28+k*.56+(i&&i<9?(Math.random()-.5)*.12:0);a[i*3+1]=.92+Math.sin(k*PI)*.18+(Math.random()-.5)*.08;a[i*3+2]=-.12}lg.attributes.position.needsUpdate=true;
+  bolt.material.opacity=Math.random()<.35?1:.15;tips.forEach(tp=>pulse(tp,.8+Math.random()*.6));blink(E,t,.25)}}},
+lumiright:{u:.085,mode:'sea',v:.035,ah:.5,rmax:.6,build(b){const sl=tm(0x2d3644),wh=tm(0xeaf0f4),au=[0x7affd6,0x8fa6ff,0xff9cf0];
+ ell(b,sl,1.2,.8,1.8,0,.3,0);ell(b,wh,.55,.25,.8,0,-.25,.4);for(let i=0;i<7;i++)ell(b,wh,.09+hash(i)*.07,.06,.09+hash(i*2)*.06,(hash(i*5)-.5)*.6,.95,1.1+hash(i*7)*.5,8);
+ ell(b,tm(0x161b24),.55,.05,.1,0,.1,1.68);const E=[eye(b,-.78,.36,1.2,.13,0x1a1a2a,V(0,.3,.5)),eye(b,.78,.36,1.2,.13,0x1a1a2a,V(0,.3,.5))];
+ const FL=[1,-1].map(s=>{const p=piv(b,s*1.0,.05,.6);leaf(p,sl,.9,.32,0,0,0,V(s,-.3,-.4),.25);return{p,s}});
+ const tl=piv(b,0,.3,-1.7);for(const s of [-1,1])leaf(tl,sl,.95,.38,0,0,0,V(s,0,-.7),.18);
+ const R=au.map((cc,i)=>{const m=new T.Mesh(new T.PlaneGeometry(.35,1.6,1,8),new T.MeshBasicMaterial({color:cc,transparent:true,opacity:.35,blending:T.AdditiveBlending,side:T.DoubleSide,depthWrite:false}));m.position.set((i-1)*.45,1.7,.3-i*.4);b.add(m);return m});
+ return(t,dt,c)=>{c.b.position.y=-c.u*.12+Math.sin(t*.9)*c.u*.08;tl.rotation.x=Math.sin(t*1.8)*.35;FL.forEach(f=>f.p.rotation.z=f.s*Math.sin(t*1.8)*.2);
+  R.forEach((r,i)=>{r.rotation.y=Math.sin(t*1.2+i)*.6;r.material.opacity=.18+.18*Math.sin(t*2+i*2);r.scale.y=1+.2*Math.sin(t*1.7+i)});blink(E,t,.05)}}},
+/* Dubai */
+lunoryx:{u:.05,mode:'land',v:.028,ah:1.8,rmax:.3,build(b){const wh=tm(0xf3eee5),bk=tm(0x2a2420),mo=gw(0xfff0b0);
+ ell(b,wh,.45,.48,.95,0,1.12,0);const legs=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.22,1.0,z*.6);cyl(p,wh,.08,.07,.5,0,-.5,0);cyl(p,bk,.075,.06,.5,0,-1.0,0);return p});
+ const hd=piv(b,0,1.62,.95);ell(hd,wh,.3,.32,.42);ell(hd,bk,.08,.25,.3,0,.05,.12);for(const s of [-1,1])ell(hd,bk,.07,.2,.22,s*.22,-.05,.05);
+ for(const s of [-1,1]){cone(hd,bk,.05,1.45,s*.1,.22,-.12,-.55,0,s*-.06,6);ell(hd,wh,.08,.12,.04,s*.28,.22,-.18)}
+ const E=[eye(hd,-.22,.08,.28,.1,0x3a2414,V(0,0,0)),eye(hd,.22,.08,.28,.1,0x3a2414,V(0,0,0))];
+ const moon=new T.Mesh(new T.TorusGeometry(.28,.07,8,24,PI*1.35),mo);moon.position.set(0,1.45,-.95);moon.rotation.z=-.6;hd.add(moon);cyl(b,wh,.04,.03,.5,0,1.15,-.9,-PI/2-.6,0,0);
+ return(t,dt,c)=>{legs.forEach((l,i)=>l.rotation.x=Math.sin(t*5+(i%2^(i>>1))*PI)*.4);hd.rotation.x=Math.sin(t*1.1)*.06;moon.position.y=1.45+Math.sin(t*1.5)*.06;moon.rotation.y=Math.sin(t*.8)*.5;blink(E,t,.45)}}},
+falcora:{u:.042,mode:'fly',v:.2,alt:.45,ah:.3,build(b){const sl=tm(0x56667e),cr=tm(0xf1e6cf),dk=tm(0x2b3240),yl=tm(0xf2c43a),fl=gw(0xffa23a);
+ ell(b,sl,.45,.48,.85);ell(b,cr,.35,.4,.4,0,-.05,.4);for(let i=0;i<5;i++)ell(b,dk,.04,.03,.02,(hash(i)-.5)*.4,-.1+hash(i*3)*.3,.72);
+ const hd=piv(b,0,.42,.65);ell(hd,dk,.38,.36,.4);for(const s of [-1,1])ell(hd,cr,.15,.2,.2,s*.22,-.12,.15);cone(hd,yl,.1,.26,0,-.06,.36,PI/2+.6,0,0);
+ const E=[eye(hd,-.2,.08,.28,.11,0x2a1a0a,V(0,0,0)),eye(hd,.2,.08,.28,.11,0x2a1a0a,V(0,0,0))];
+ const W=[1,-1].map(s=>{const p=piv(b,s*.35,.1,0);const pts=[[0,.35],[1.2,.2],[2.45,-.3],[1.4,-.35],[.6,-.52],[0,-.4]],tip=[[1.7,-.05],[2.45,-.3],[1.75,-.34]];flat(p,tmd(0x4d5c73),s>0?pts:mirror(pts));flat(p,fl,s>0?tip:mirror(tip),0,.01,0);return{p,s}});
+ flat(b,tmd(0x4d5c73),[[-.25,-.6],[.25,-.6],[.4,-1.3],[-.4,-1.3]]);
+ return(t,dt,c)=>{const gl=.5+.5*Math.sin(t*.5);W.forEach(w=>w.p.rotation.z=w.s*Math.sin(t*9)*.6*gl+w.s*.05);blink(E,t,.75)}}},
+dunedip:{u:.045,mode:'land',v:.03,ah:.6,rmax:.25,build(b,ctx){const yl=tm(0xeac35a,{emissive:0x3a2a00,emissiveIntensity:.2}),bd=tm(0x8a5a2a),be=tm(0xfff1c8);
+ const hd=piv(b,0,0,0);ell(hd,yl,.42,.34,.55,0,.3,.2);cone(hd,yl,.3,.42,0,.25,.65,PI/2,0,0,8);const E=[eye(hd,-.25,.45,.42,.11,0x1a1a1a,V(0,.3,.2)),eye(hd,.25,.45,.42,.11,0x1a1a1a,V(0,.3,.2))];
+ const S=[];for(let i=0;i<9;i++){const r=.38-i*.032;const m=ell(ctx.g,i%2?bd:yl,r*ctx.u,r*.85*ctx.u,r*1.4*ctx.u);S.push(m)}const q=V();
+ return(t,dt,c)=>{const dip=(k)=>(Math.sin(t*1.6-k*.9)*.5+.1)*c.u;c.b.position.y=c.gy+dip(0)+.0*c.u;
+  S.forEach((m,i)=>{c.path(t-(i+1)*.3*c.u/(SPEC.dunedip.v),q);const gq=Math.max(gy(q.x,q.z),0);m.position.set(q.x,gq+dip(i+1)+c.u*.25,q.z);m.lookAt(c.b.position.x,m.position.y,c.b.position.z)});blink(E,t,.6)}}},
+pearlune:{u:.045,mode:'sea',v:.02,ah:.7,rmax:.25,build(b){const so=tmd(0x8d7fb2,{emissive:0x2a1d4a,emissiveIntensity:.3}),si=tmd(0xf3ecff,{emissive:0x9f8fd0,emissiveIntensity:.25}),pk=tm(0xff9fc6);
+ const lo=new T.Mesh(new T.SphereGeometry(1,24,10,0,TAU,PI/2,PI/2),so);lo.scale.set(1,.45,.9);lo.position.y=.45;b.add(lo);
+ const hi=piv(b,0,.45,-.82),top=new T.Mesh(new T.SphereGeometry(1,24,10,0,TAU,0,PI/2),so);top.scale.set(1,.5,.9);top.position.z=.82;hi.add(top);
+ const inn=new T.Mesh(new T.SphereGeometry(.96,24,10,0,TAU,0,PI/2),si);inn.scale.set(1,.46,.88);inn.position.z=.82;hi.add(inn);
+ for(let i=0;i<7;i++){const a=(i/6-.5)*2.4;const r=ell(top,tm(0xb8a8dc),.04,.4,.06,Math.sin(a)*.6,.65,Math.cos(a)*.62,8);r.rotation.z=-a*.6;r.scale.set(.04,.06,.4)}
+ const pr=ell(b,tm(0xfff6fb,{emissive:0xffd2ea,emissiveIntensity:.55}),.4,.4,.4,0,.62,.05,24);const E=[eye(b,-.15,.72,.4,.09,0x7a5cff,V(0,.62,.05)),eye(b,.15,.72,.4,.09,0x7a5cff,V(0,.62,.05))];
+ for(const s of [-1,1])ell(b,pk,.07,.04,.03,s*.25,.56,.38);
+ return(t,dt,c)=>{c.b.position.y=c.u*.02+Math.sin(t*1.4)*c.u*.08;hi.rotation.x=-(.45+.3*Math.sin(t*1.1));pr.position.y=.62+Math.sin(t*2)*.03;blink(E,t,.12)}}},
+glowmel:{u:.045,mode:'land',v:.02,ah:2.0,rmax:.3,build(b){const sd=tm(0xd8af79),dk=tm(0x6e4c2c),gd=tm(0xc8902f,{emissive:0x5a3a0a,emissiveIntensity:.4});
+ ell(b,sd,.5,.48,.9,0,1.3,0);const legs=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,z])=>{const p=piv(b,x*.24,1.15,z*.6);cyl(p,sd,.09,.07,.6,0,-.6,0);ell(p,sd,.1,.1,.1,0,-.6,0);cyl(p,sd,.07,.06,.55,0,-1.15,0);ell(p,dk,.11,.05,.14,0,-1.15,.03);return p});
+ cyl(b,sd,.17,.13,.75,0,1.45,.7,.45,0,0);const hd=piv(b,0,2.12,1.12);ell(hd,sd,.24,.24,.42);ell(hd,tm(0xe8cfa6),.16,.14,.2,0,-.06,.32);for(const s of [-1,1])ell(hd,sd,.05,.1,.04,s*.18,.22,-.15);
+ const E=[eye(hd,-.17,.08,.18,.09,0x3a2414,V(0,0,0)),eye(hd,.17,.08,.18,.09,0x3a2414,V(0,0,0))];
+ const lamp=ell(b,gw(0xffc35a),.32,.38,.32,0,1.88,-.05,16);for(let i=0;i<3;i++){const r=new T.Mesh(new T.TorusGeometry(.33,.035,6,20).rotateX(PI/2),gd);r.position.set(0,1.72+i*.17,-.05);r.scale.setScalar(1-Math.abs(i-1)*.15);b.add(r)}
+ cone(b,gd,.18,.22,0,2.22,-.05);ell(b,gd,.06,.06,.06,0,2.48,-.05,8);cyl(b,sd,.03,.02,.45,0,1.3,-.88,-PI/2-.8,0,0);
+ return(t,dt,c)=>{legs.forEach((l,i)=>l.rotation.x=Math.sin(t*4+(i%2)*PI)*.35);c.b.rotation.z=Math.sin(t*4)*.04;pulse(lamp,1+.06*Math.sin(t*9)+.04*Math.sin(t*23));hd.rotation.x=Math.sin(t*2)*.08;blink(E,t,.95)}}},
+djinnkit:{u:.045,mode:'land',v:.022,alt:.04,ah:1.2,rmax:.25,build(b){const fu=tm(0xe7d4a8),dk=tm(0x7a6040),pk=tm(0xffb7b0),gd=tm(0xe0b04a,{emissive:0x6a4a10,emissiveIntensity:.4}),sm=new T.MeshBasicMaterial({color:0x6fb2ff,transparent:true,opacity:.55,blending:T.AdditiveBlending,depthWrite:false});
+ ell(b,gd,.5,.2,.35,0,.18,0);cone(b,gd,.08,.45,0,.22,.35,PI/2-.6,0,0);cyl(b,gd,.1,.15,.12,0,.32,-.05);
+ const bd=piv(b,0,.45,0);ell(bd,fu,.5,.45,.62,0,.45,0);const hd=piv(bd,0,.95,.42);ell(hd,fu,.55,.44,.45);
+ for(const s of [-1,1]){cone(hd,fu,.24,.46,s*.42,.22,-.02,0,0,-s*.75);cone(hd,pk,.13,.3,s*.42,.24,.02,0,0,-s*.75);ell(hd,dk,.03,.1,.02,s*.3,.05,.4)}
+ const E=[eye(hd,-.22,.05,.36,.15,0x55e08a,V(0,0,0)),eye(hd,.22,.05,.36,.15,0x55e08a,V(0,0,0))];ell(hd,pk,.06,.04,.04,0,-.08,.44);
+ for(const s of [-1,1])ell(bd,fu,.13,.1,.18,s*.28,.05,.4);
+ const SM=[];for(let i=0;i<10;i++){const m=ell(b,sm,.22-i*.015,.22-i*.015,.22-i*.015,0,0,0,10);m.castShadow=false;SM.push(m)}
+ return(t,dt,c)=>{bd.position.y=.45+Math.sin(t*2)*.08;SM.forEach((m,i)=>{const k=i/9,a=t*2.2-i*.55;m.position.set(Math.sin(a)*.25*k,.5+k*1.2,-.55-k*.4+Math.cos(a)*.2*k);m.material.opacity=.55*(1-k*.6)});hd.rotation.z=Math.sin(t*1.4)*.12;blink(E,t,.48)}}}};
 
-/* shared walking creature: spine follows the path over the real ground, legs step */
-function walker(o){const g=new T.Group(),n=o.n,P=arr(n),R=[],SX=[],SY=[],DY=[];
- const body=tube(n,o.nr||12,mstd({roughness:.75}),o.cf);g.add(body);
- for(let i=0;i<=n;i++){const q=o.prof(i/n);R.push(q[0]*o.sc);SX.push(q[1]);SY.push(q[2]);DY.push(q[3]*o.sc)}
- const legs=o.legs.map(L=>{const m=tube(2,7,mstd({roughness:.8}),()=>col(L.c||o.legC));g.add(m);return{...L,m,P:arr(2),R:[L.th*o.sc,L.th*.8*o.sc,L.th*.75*o.sc]}});
- const path=loopPath(o.sp,o.rr,o.v,o.ph,(t,p)=>gy(p.x,p.z)+o.hip*o.sc);
- const extra=o.extra?o.extra(g,body,o):null,step=o.v/(o.stride*o.sc)*PI;
- return{obj:g,tick(t,dt){spineFrom(path,t,P,o.len*o.sc/o.v);const bob=Math.sin(t*step*2)*.0025*o.sc;for(let i=0;i<=n;i++)P[i].y+=DY[i]+bob;
-  if(o.wig)sideWiggle(P,o.wig*o.sc,s=>Math.sin(t*step-s*5)*(o.wigf?o.wigf(s):1));body.upd(P,R,SX,SY);
-  for(const L of legs){const f=body.F[Math.round(L.s*n)],hip=f.p.clone().addScaledVector(f.s,L.side*R[Math.round(L.s*n)]*SX[Math.round(L.s*n)]*.7).addScaledVector(f.u,-R[Math.round(L.s*n)]*.3);
-   const ph=t*step+(L.side>0?0:PI)+(L.front?PI*.5:0),fw=f.t.clone().setY(0).normalize(),ft=hip.clone().addScaledVector(fw,Math.sin(ph)*o.stride*o.sc*.5).addScaledVector(f.s,L.side*.004*o.sc);
-   ft.y=gy(ft.x,ft.z)+Math.max(0,Math.cos(ph))*o.lift*o.sc;const kn=hip.clone().lerp(ft,.5).addScaledVector(fw,(L.kn||.01)*o.sc);L.P[0].copy(hip);L.P[1].copy(kn);L.P[2].copy(ft);L.m.upd(L.P,L.R)}
-  if(extra)extra(t,dt,P,body)}}}
+/* ---------- who they are: shown on each creature's card ---------- */
+const META={
+ cocobun:{t:'Cocobun',s:'Seed sprite · the coco de mer',x:'A twin-lobed sprite that hatches from a fallen sea coconut and bounces through the palm forests, fronds flapping. The little green orb above its head is said to grant one wish to whoever catches it mid-hop.',d:'Inspired by the coco de mer palm, which grows wild only on Praslin and Curieuse. Its seed is the largest of any plant on Earth.'},
+ tortelder:{t:'Tortelder',s:'Ancient spirit · giant tortoise',x:'An old tortoise sage carrying a tiny moss garden and four spirit lanterns on its shell. Each lantern holds the memory of a century it has walked, and it is still lighting new ones.',d:'Inspired by giant tortoises. Jonathan, a Seychelles giant tortoise living on St Helena, hatched around 1832 and is the oldest known living land animal.'},
+ glimmanta:{t:'Glimmanta',s:'Lagoon glider · manta ray',x:'A gentle giant that glides beneath the lagoon on starlit wings, its glowing spots mapping the night sky. Every so often it bursts from the water in a shower of light.',d:'Inspired by reef manta rays, which reach about 5 m across and are known to leap right out of the sea.'},
+ mangowing:{t:'Mangowing',s:'Sunset flier · fruit bat',x:'A fox-faced flier that patrols the hills carrying a glowing mango like a lantern. Where its fruit drips, new trees sprout by morning.',d:'Inspired by the Seychelles fruit bat, a flying fox often seen in daylight. Fruit bats spread the seeds of many native trees.'},
+ mirabec:{t:'Mirabec',s:'Prism parrot · Vallée de Mai',x:'A shy, soot-dark parrot whose long tail bends light into every colour of the rainbow. It hides in the palm valley and flashes its prism tail only for friends.',d:'Inspired by the Seychelles black parrot, the national bird, which lives mainly in the Vallée de Mai on Praslin.'},
+ coralette:{t:'Coralette',s:'Reef dancer · seahorse',x:'A seahorse wearing a crown of living coral whose tips glow like stars. It anchors its curly tail to the reef and sways to music only it can hear.',d:'Inspired by seahorses, one of the few animals where the male carries the eggs, in a pouch, until they hatch.'},
+ granibble:{t:'Granibble',s:'Boulder golem · La Digue granite',x:'A pink granite golem that wakes when the tide goes out. It wears a moss cap, grows two crystal horns, and stomps the beach to warn off storms.',d:'Inspired by the pink granite boulders of La Digue. They are about 750 million years old; the Seychelles are among the few granite islands in the open ocean.'},
+ boulderbill:{t:'Boulderbill',s:'Frost knight · African penguin',x:'A brave little knight in a frost scarf who guards the beach with an ice-crystal charm. When it waddles, frost sparkles trail behind like a cape.',d:'Inspired by African penguins of Boulders Beach. The pink patches above their eyes help them shed heat; the species was listed as Critically Endangered in 2024.'},
+ protix:{t:'Protix',s:'Fynbos fox · king protea',x:'A fox wearing a king protea ruff and a tail that ends in a flower with a glowing ember heart. Where fire has passed, Protix runs through and the fynbos blooms again.',d:'Inspired by fynbos and the king protea, South Africa’s national flower. Many fynbos plants need fire: some release their seeds after it, and the king protea resprouts from an underground stem.'},
+ tablefluff:{t:'Tablefluff',s:'Cloud sheep · Table Mountain',x:'A sheep made of cloud that grazes on top of Table Mountain. When the wind blows, it lies down on the edge and spills over the cliffs as the famous tablecloth.',d:'Inspired by the “tablecloth”: the south-easter pushes moist air up Table Mountain, it cools into cloud on top, and pours over the edge.'},
+ dassling:{t:'Dassling',s:'Sunstone dassie · rock hyrax',x:'A round little rock dweller that sunbathes on warm boulders. The amber gem on its back stores sunlight all day and glows through the night.',d:'Inspired by the rock hyrax, or dassie. Despite its size, it is among the closest living relatives of elephants, and it really has a special patch of hair on its back.'},
+ breachfin:{t:'Breachfin',s:'Abyss leaper · great white shark',x:'A grinning shark lined with violet abyss light that rockets out of the bay in spinning leaps, then vanishes into the deep with a splash.',d:'Inspired by the great white sharks of Seal Island in False Bay, famous for leaping clear of the water while hunting Cape fur seals.'},
+ stormlynx:{t:'Stormlynx',s:'Thunder cat · caracal',x:'A quick, proud cat whose tall ear tufts crackle with lightning. It can pounce on a thunderclap and is gone before the rain arrives.',d:'Inspired by the caracal, which can leap about 3 m into the air to catch birds and still lives on the wild edges of Cape Town.'},
+ lumiright:{t:'Lumiright',s:'Aurora whale · southern right whale',x:'A gentle whale calf trailing ribbons of aurora light from its back. It sings to the coast every spring, and the ribbons answer in colour.',d:'Inspired by southern right whales, which have no dorsal fin, white skin patches called callosities and a V-shaped blow. They visit Cape waters in winter and spring to calve.'},
+ lunoryx:{t:'Lunoryx',s:'Moon antelope · Arabian oryx',x:'A white desert antelope that carries the crescent moon between its long horns to light the way for night travellers across the dunes.',d:'Inspired by the Arabian oryx, hunted to extinction in the wild by 1972 and brought back by captive breeding. Seen side-on, its horns can look like one, which may have fed the unicorn legend.'},
+ falcora:{t:'Falcora',s:'Sun falcon · peregrine',x:'A falcon whose wingtips catch fire with the setting sun. It circles high above the towers and dives so fast it leaves a trail of golden sparks.',d:'Inspired by falcons, part of Emirati heritage. The peregrine falcon is the fastest animal on Earth, diving at over 300 km/h.'},
+ dunedip:{t:'Dunedip',s:'Sand swimmer · sandfish skink',x:'A golden lizard that swims through the dunes like a fish through water, popping up with a spray of glittering sand to see who is watching.',d:'Inspired by the sandfish, a skink of Arabian deserts that really “swims” through loose sand by wriggling its body.'},
+ pearlune:{t:'Pearlune',s:'Pearl keeper · Gulf oyster',x:'A shy oyster whose living pearl has a face of its own. It opens its shell at moonrise and its pearl glows to guide divers home.',d:'Inspired by the Gulf’s pearl divers. Before oil, pearling was central to life on this coast; divers held their breath for well over a minute on each dive.'},
+ glowmel:{t:'Glowmel',s:'Caravan lantern · dromedary',x:'A young camel whose hump is a lantern of warm light. It leads night caravans between the stars and the sand and never loses the way.',d:'Inspired by the dromedary. Its hump stores fat, not water, and a thirsty camel can drink over 100 litres in about ten minutes.'},
+ djinnkit:{t:'Djinnkit',s:'Lamp kitten · sand cat',x:'A tiny desert cat that lives in a golden lamp. Its tail is a ribbon of blue djinn smoke, and it grants small, silly wishes to anyone who makes it laugh.',d:'Inspired by the sand cat of Arabian deserts, including the UAE. Thick fur on the soles of its feet protects it from hot sand.'}};
+for(const k in SPEC){META[k].zd=Math.max(.24,SPEC[k].u*(SPEC[k].mode=='fly'?5.5:6));if(SPEC[k].mode=='sea')META[k].sea=1;if(SPEC[k].mode=='fly')META[k].fly=1}
 
-/* Seychelles - Aepyornis, the elephant bird, the largest bird that ever lived (Indian Ocean, Madagascar) */
-function aepyornis(sp,sc,k){const fe=col(0x6e4a2c),fe2=col(0xb48a58),skin=col(0x8a95a4);
- return walker({sp,sc,n:14,len:.11,v:.02,rr:Math.min(sp.r*.55,.22),ph:k*2.1,hip:.08,stride:.045,lift:.016,legC:0x7d7466,
-  prof:s=>[.038*Math.pow(Math.sin(PI*clamp(s*1.05)),.7)+.004,1,1.05,0],cf:(s,sn)=>fe.clone().lerp(fe2,clamp(sn*.8+.3)).multiplyScalar(.85+.3*hash(Math.floor(s*30)+(sn>0?7:0))),
-  legs:[{s:.48,side:1,th:.008,kn:-.014},{s:.48,side:-1,th:.008,kn:-.014}],
-  extra:(g,body)=>{const nk=tube(12,8,mstd({roughness:.7}),(s)=>fe.clone().lerp(skin,sm(.3,.9,s))),NP=arr(12),NR=[];g.add(nk);for(let i=0;i<=12;i++)NR.push((.014*(1-i/12)+.007)*sc);
-   const head=new T.Group();g.add(head);head.add(new T.Mesh(new T.SphereGeometry(.012*sc,10,8),new T.MeshStandardMaterial({color:0x7b8592,roughness:.7})));
-   const bk=new T.Mesh(new T.ConeGeometry(.006*sc,.028*sc,6).rotateX(PI/2).translate(0,-.002*sc,.02*sc),new T.MeshStandardMaterial({color:0x3c3a36,roughness:.5}));head.add(bk);
-   for(const sx of [-1,1]){const e=new T.Mesh(new T.SphereGeometry(.0028*sc,6,4),new T.MeshStandardMaterial({color:0x111,roughness:.1}));e.position.set(sx*.009*sc,.004*sc,.006*sc);head.add(e)}
-   return(t,dt,P)=>{const f=body.F[body.ns-1];for(let i=0;i<=12;i++){const s=i/12;NP[i].copy(f.p).addScaledVector(f.t,(s*.035+Math.sin(t*1.3+k)*.006*s)*sc).addScaledVector(V(0,1,0),s*.12*sc-s*s*.02*sc)}nk.upd(NP,NR);
-    head.position.copy(NP[12]);head.lookAt(NP[12].clone().addScaledVector(f.t.clone().setY(0).normalize(),1).add(V(0,-.25,0)).add(V(Math.sin(t*.7+k)*.3,0,0)))}}})}
-
-/* Cape - the Devil's Peak fire dragon; its smoke is the Table Mountain "tablecloth" */
-function dragon(c,sc){const g=new T.Group(),n=44,P=arr(n),R=[],SY=[],SX=[];
- const back=col(0x8f1212),dark=col(0x3a0606),belly=col(0xe7a83c);
- const body=tube(n,12,mstd({roughness:.35,metalness:.25,emissive:0x1a0300}),(s,sn)=>{const c=back.clone().lerp(belly,clamp((-.25-sn)*1.7));if(sn>.2&&Math.sin(s*170)>.2)c.lerp(dark,.5);return c});g.add(body);
- for(let i=0;i<=n;i++){const s=i/n;let r;if(s<.5)r=.008+.04*sm(0,.5,s);else if(s<.78)r=.05+.016*Math.sin((s-.5)/.28*PI);else if(s<.92)r=.05-.022*sm(.78,.86,s);else{const h=(s-.92)/.08;r=.022*(1+.4*Math.sin(h*2.4))*(1-.75*h*h)+.002}
-  R.push(r*sc);SY.push(s>.92?.7:1);SX.push(s>.5&&s<.8?1.15:1)}
- const spM=new T.MeshStandardMaterial({color:0x2a0505,roughness:.3,metalness:.3}),spG=new T.ConeGeometry(.006*sc,.03*sc,5).translate(0,.015*sc,0).rotateX(-.6),sps=[];for(let i=3;i<n-4;i+=2){const m=new T.Mesh(spG,spM);g.add(m);sps.push([i,m])}
- /* tail spade */
- const spade=poly([[0,.01*sc],[.035*sc,-.03*sc],[0,-.06*sc],[-.035*sc,-.03*sc]],new T.MeshStandardMaterial({color:0x5a0a0a,side:T.DoubleSide,roughness:.4}));g.add(spade);
- /* wings: inner arm panel + outer hand panel with scalloped membrane between finger bones */
- const memM=new T.MeshStandardMaterial({color:0x6a0f0f,emissive:0x4a0800,emissiveIntensity:.6,side:T.DoubleSide,roughness:.5,transparent:true,opacity:.94}),boneM=new T.MeshStandardMaterial({color:0x220303,roughness:.4});
- const W=[];for(const sx of [-1,1]){const sh=new T.Group(),el=new T.Group();sh.scale.set(sx*.82,.82,.82);
-  sh.add(poly([[0,.04*sc],[.3*sc,.05*sc],[.32*sc,-.02*sc],[.22*sc,-.13*sc],[.1*sc,-.17*sc],[0,-.1*sc]],memM));
-  const ab=new T.Mesh(new T.CylinderGeometry(.007*sc,.01*sc,.32*sc,6).rotateZ(PI/2).translate(.16*sc,0,.045*sc),boneM);sh.add(ab);
-  el.position.set(.31*sc,0,.04*sc);sh.add(el);
-  el.add(poly([[0,0],[.4*sc,-.01*sc],[.33*sc,-.08*sc],[.36*sc,-.17*sc],[.22*sc,-.15*sc],[.2*sc,-.26*sc],[.07*sc,-.18*sc],[.0,-.06*sc]],memM));
-  for(const [a,b] of [[.4,-.01],[.36,-.17],[.2,-.26]]){const L=Math.hypot(a,b)*sc,bn=new T.Mesh(new T.CylinderGeometry(.003*sc,.006*sc,L,5).rotateZ(PI/2).translate(L/2,0,0),boneM);bn.rotation.y=-Math.atan2(b,a);el.add(bn)}
-  g.add(sh);W.push({sh,el,sx})}
- /* head: horns, glowing eyes, opening jaw */
- const head=new T.Group();g.add(head);const hornM=new T.MeshStandardMaterial({color:0xe9dcc0,roughness:.4});
- for(const sx of [-1,1]){const h=new T.Mesh(new T.ConeGeometry(.006*sc,.07*sc,6).translate(0,.035*sc,0).rotateX(-1.15),hornM);h.position.set(sx*.013*sc,.012*sc,-.01*sc);h.rotation.z=-sx*.3;head.add(h);
-  const e=new T.Mesh(new T.SphereGeometry(.005*sc,8,6),glowM(0xffe14a,6));e.position.set(sx*.014*sc,.008*sc,.018*sc);head.add(e)}
- const jaw=new T.Mesh(new T.ConeGeometry(.012*sc,.05*sc,6).rotateX(PI/2).translate(0,0,.025*sc),new T.MeshStandardMaterial({color:0x5a0b0b,roughness:.4}));jaw.position.set(0,-.01*sc,0);head.add(jaw);
- const fire=emitter(700,true,u=>u<.15?[1,.95,.7,1+u*3,1]:u<.5?[1,.55,.12,1.6+u*2,.9]:[.55,.12,.04,2.4+u*2,(1-u)*1.4]);g.add(fire.obj);
- const smoke=emitter(240,false,u=>[.86,.86,.9,2+u*5,(1-u)*.35]);g.add(smoke.obj);
- const R0=Math.min(RAD*.55,1.55),cx=c.x*Math.min(1,(RAD*.9-R0)/Math.max(.01,Math.hypot(c.x,c.z))),cz=c.z*Math.min(1,(RAD*.9-R0)/Math.max(.01,Math.hypot(c.x,c.z))),alt=Math.max(info.maxY,.15)+.35;
- const path=(t,o)=>{const a=t*.25;return o.set(cx+Math.cos(a)*R0+Math.cos(2*a)*R0*.18,alt+.12*Math.sin(a*2)+.03*Math.sin(t*1.4),cz+Math.sin(a)*R0*.8)};
- return{obj:g,tick(t,dt){spineFrom(path,t,P,2.4);sideWiggle(P,.025*sc,s=>Math.sin(t*3-s*8)*(1-s)*.8);
-  const fl=Math.sin(t*4.2),glide=sm(.2,.8,.5+.5*Math.sin(t*.35));for(let i=0;i<=n;i++)P[i].y+=fl*.012*sc*sm(.4,.8,i/n)*(1-glide*.7);
-  body.upd(P,R,SX,SY);for(const [i,m] of sps)fix(m,body.F[i],0,R[i]*.95,0);fix(spade,body.F[0]);
-  const shF=body.F[Math.round(n*.7)];for(const w of W){fix(w.sh,shF,w.sx*R[Math.round(n*.7)]*.6,R[Math.round(n*.7)]*.5,.01*sc);const fa=.15+(.62*Math.sin(t*4.2))*(1-glide*.75);w.sh.rotateZ(w.sx*fa);w.el.rotation.z=(-.35-.4*Math.sin(t*4.2-.7))*(1-glide*.6)}
-  fix(head,body.F[n-2]);const br=((t+3)%10)<2.3;jaw.rotation.x=br?.55:.05*Math.sin(t);
-  const mouth=head.localToWorld(V(0,-.004*sc,.06*sc));g.worldToLocal(mouth);const fw=body.F[n].t;
-  if(br)for(let i=0;i<Math.ceil(dt*320);i++)fire.emit(mouth,fw.clone().multiplyScalar(.85).add(V(0,-.12,0)),.55+Math.random()*.4,.03*sc,.22);
-  if(Math.random()<dt*10)smoke.emit(body.F[Math.round(n*.92)].p,V(0,.02,0),4,.04*sc,.02);fire.tick(dt,-.15,1.2);smoke.tick(dt,-.01,.2)}}}
-
-/* Cape - Adamastor, the Titan of the Cape of Storms (Camões, Os Lusíadas), rising from the sea off Cape Point */
-function adamastor(sp,sc){const g=new T.Group(),rock=col(0x46536a),moss=col(0x6f8fa0),dk=col(0x1c2230);
- const cf=(s,sn,cs)=>{const c=rock.clone().lerp(dk,hash(Math.floor(s*40)*3+Math.floor((sn+cs)*6))*.6);if(sn>.5)c.lerp(moss,.25);return c};
- const tm=mstd({roughness:.85,metalness:.1,emissive:0x0a1626}),torso=tube(14,16,tm,cf,V(0,0,1)),TP=arr(14),TR=[],TS=[];g.add(torso);
- for(let i=0;i<=14;i++){const s=i/14;TR.push((s<.5?.14+.05*s:s<.82?.165+.07*Math.sin((s-.5)/.32*PI*.5):.235*(1-sm(.82,1,s))+.07)*sc);TS.push(1.35)}
- const headG=new T.Group();g.add(headG);const hd=new T.Mesh(new T.SphereGeometry(.1*sc,20,16),mstd({vertexColors:false,color:0x4f5d75,roughness:.8,emissive:0x0a1626}));hd.scale.set(1,1.15,1.05);headG.add(hd);
- const spk=new T.MeshStandardMaterial({color:0x2a3446,roughness:.6,metalness:.2});for(let i=0;i<7;i++){const a=(i/6-.5)*2.2,m=new T.Mesh(new T.ConeGeometry(.018*sc,(.09+.05*Math.cos(a))*sc,6).translate(0,.045*sc,0),spk);m.position.set(Math.sin(a)*.075*sc,.085*sc,Math.cos(a)*.02*sc-.01*sc);m.rotation.z=-a*.45;headG.add(m)}
- const crack=new T.Mesh(new T.SphereGeometry(.03*sc,10,8),glowM(0x8fe8ff,3));crack.scale.set(1.6,.5,.4);crack.position.set(0,-.06*sc,.08*sc);headG.add(crack);
- const beard=new T.Mesh(new T.ConeGeometry(.085*sc,.26*sc,14).rotateX(PI).translate(0,-.13*sc,.04*sc),new T.MeshStandardMaterial({color:0xe3ebf3,emissive:0x4a5a70,roughness:1,transparent:true,opacity:.92}));headG.add(beard);
- for(const sx of [-1,1]){const e=new T.Mesh(new T.SphereGeometry(.014*sc,10,8),glowM(0x8fe8ff,8));e.position.set(sx*.035*sc,.02*sc,.078*sc);headG.add(e)}
- const brow=new T.Mesh(new T.BoxGeometry(.12*sc,.02*sc,.04*sc),mstd({vertexColors:false,color:0x2a303a}));brow.position.set(0,.045*sc,.07*sc);headG.add(brow);
- const arms=[-1,1].map(sx=>{const m=tube(10,10,tm,cf,V(0,0,1));g.add(m);const h=new T.Mesh(new T.DodecahedronGeometry(.065*sc,1),mstd({vertexColors:false,color:0x3d4a5e,roughness:.85,flatShading:true}));g.add(h);const pa=new T.Mesh(new T.DodecahedronGeometry(.09*sc,0),mstd({vertexColors:false,color:0x334055,roughness:.7,flatShading:true}));g.add(pa);const R=[];for(let i=0;i<=10;i++)R.push((.085-.03*i/10)*sc);return{sx,m,h,pa,R,P:arr(10)}});
- const clouds=new T.Group();g.add(clouds);for(let i=0;i<10;i++){const m=new T.Mesh(new T.SphereGeometry((.07+.05*hash(i))*sc,14,10),new T.MeshStandardMaterial({color:0xc9d1de,emissive:0x2a3550,roughness:1,transparent:true,opacity:.5,depthWrite:false}));m.scale.y=.55;m.userData={a:i/10*TAU,r:(.26+.08*hash(i+5))*sc,y:(.05*hash(i+9))*sc};clouds.add(m)}
- const bolt=new T.LineSegments(new T.BufferGeometry(),new T.LineBasicMaterial({color:0xdff6ff,transparent:true,opacity:1,blending:T.AdditiveBlending}));g.add(bolt);
- const L=FL;
- const ring=new T.Mesh(new T.RingGeometry(.2*sc,.24*sc,48).rotateX(-PI/2),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.4,depthWrite:false}));g.add(ring);
- const c=V(sp.x,0,sp.z);let nf=1,fl=0;
- return{obj:g,tick(t,dt){const cyc=(t+7)%52,rho=cyc<7?sm(0,7,cyc):cyc<38?1:cyc<45?1-sm(38,45,cyc):0;g.visible=rho>.005;if(!g.visible){L.intensity=0;return}
-  const base=-.62*sc+rho*.62*sc,yaw=Math.sin(t*.12)*.6;const fwd=V(Math.sin(yaw),0,Math.cos(yaw)),sd=V(fwd.z,0,-fwd.x);
-  for(let i=0;i<=14;i++){const s=i/14;TP[i].set(c.x+fwd.x*Math.sin(t*.3)*.02*s*sc,base+s*.7*sc,c.z+fwd.z*Math.sin(t*.3)*.02*s*sc)}torso.upd(TP,TR,TS);
-  const top=TP[14];headG.position.set(top.x,top.y+.05*sc,top.z);headG.rotation.y=yaw+Math.sin(t*.5)*.15;
-  for(const A of arms){const sh=TP[12].clone().addScaledVector(sd,A.sx*.27*sc),rise=.5+.5*Math.sin(t*.45+A.sx),el=sh.clone().addScaledVector(sd,A.sx*.14*sc).add(V(0,(.05+.12*rise)*sc,0)).addScaledVector(fwd,.08*sc),hn=el.clone().addScaledVector(fwd,.15*sc).add(V(0,(.06+.18*rise)*sc,0)).addScaledVector(sd,A.sx*.05*sc);
-   for(let i=0;i<=10;i++){const s=i/10;A.P[i].copy(s<.5?sh.clone().lerp(el,s*2):el.clone().lerp(hn,(s-.5)*2))}A.m.upd(A.P,A.R);A.h.position.copy(hn);A.h.rotation.set(t*.2,A.sx,0);A.pa.position.copy(sh).add(V(0,.04*sc,0));A.pa.rotation.y=yaw}
-  clouds.children.forEach(m=>{const u=m.userData,a=u.a+t*.25;m.position.set(top.x+Math.cos(a)*u.r,top.y+.12*sc+u.y+Math.sin(t+u.a)*.02,top.z+Math.sin(a)*u.r)});
-  ring.position.set(c.x,.003,c.z);ring.scale.setScalar(1+.15*Math.sin(t*1.3));ring.material.opacity=.35*rho;
-  nf-=dt;if(nf<0){nf=1.5+Math.random()*3.5;fl=.18;const pts=[];let p=V(top.x+(Math.random()-.5)*.4*sc,top.y+.25*sc,top.z+(Math.random()-.5)*.4*sc);for(let i=0;i<9;i++){const q=p.clone().add(V((Math.random()-.5)*.08*sc,-.07*sc,(Math.random()-.5)*.08*sc));pts.push(p,q);p=q}bolt.geometry.setFromPoints(pts);L.position.copy(p).add(V(0,.1,0))}
-  fl-=dt;bolt.visible=fl>0;L.intensity=fl>0?14*rho:0},anchor:()=>g.visible?TP[11]:null}}
-
-/* Cape - the Flying Dutchman, the ghost ship of the Cape of Good Hope */
-function dutchman(sp,sc){const g=new T.Group(),ship=new T.Group();g.add(ship);
- const gm=new T.MeshBasicMaterial({color:0x5dffbe,transparent:true,opacity:.42,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide}),hm=new T.MeshBasicMaterial({color:0x2fbf8a,transparent:true,opacity:.55,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide});
- const hull=new T.Mesh(new T.SphereGeometry(1,20,10,0,TAU,PI/2,PI/2),hm);hull.scale.set(.045*sc,.05*sc,.15*sc);ship.add(hull);
- const deck=new T.Mesh(new T.BoxGeometry(.07*sc,.012*sc,.22*sc),hm);deck.position.y=.004*sc;ship.add(deck);const stern=new T.Mesh(new T.BoxGeometry(.075*sc,.04*sc,.05*sc),hm);stern.position.set(0,.022*sc,-.11*sc);ship.add(stern);
- for(const [z,h] of [[.07,.2],[0,.25],[-.07,.19]]){const m=new T.Mesh(new T.CylinderGeometry(.002*sc,.003*sc,h*sc,5).translate(0,h*sc/2,0),hm);m.position.z=z*sc;ship.add(m);
-  for(const [y,w] of [[.45,.11],[.75,.08]]){const s=poly([[-w*sc/2,0],[w*sc/2,0],[w*sc*.46,-.06*sc],[w*sc*.2,-.075*sc],[0,-.06*sc],[-w*sc*.25,-.08*sc],[-w*sc*.5,-.065*sc]],gm);s.rotation.x=-PI/2;s.position.set(0,h*sc*y+.06*sc,z*sc+.004*sc);ship.add(s)}}
- const lan=[];for(const z of [.13,-.13]){const l=new T.Mesh(new T.SphereGeometry(.007*sc,8,6),glowM(0x8dffd0,5));l.position.set(0,.05*sc,z*sc);ship.add(l);lan.push(l)}
- const mist=emitter(200,true,u=>[.4,1,.75,1+u*3,(1-u)*.35]);g.add(mist.obj);
- const rr=Math.min(sp.r*.6,.5),path=loopPath(sp,rr,.06,hash(sp.x+2)*6,t=>.035+.008*Math.sin(t*1.1)),p=V(),q=V();
- return{obj:g,tick(t,dt){path(t,p);path(t+.3,q);ship.position.copy(p);ship.lookAt(q.x,p.y,q.z);ship.rotation.z+=Math.sin(t*.9)*.06;ship.rotateX(Math.sin(t*1.3)*.04);
-  const f=.55+.45*Math.sin(t*.6)*Math.sin(t*.23);gm.opacity=.4*f;hm.opacity=.55*f;lan.forEach(l=>l.material.emissiveIntensity=3+3*f);
-  if(Math.random()<dt*30)mist.emit(p.clone().add(V((Math.random()-.5)*.06*sc,-.02,(Math.random()-.5)*.1*sc)),V(0,.01,0),2.5,.03*sc,.01);mist.tick(dt,0,.1)},anchor:()=>ship.position}}
-
-/* Cape - Massospondylus, an Early Jurassic dinosaur first found in South Africa */
-function massospondylus(sp,sc,k){const a=col(0x4f6a3a),b=col(0xc9c08a),st=col(0x24361c);
- return walker({sp,sc,n:30,len:.24,v:.018,rr:Math.min(sp.r*.55,.25),ph:k*2.4,hip:.05,stride:.05,lift:.012,legC:0x55602a,wig:.008,wigf:s=>s<.4?(.4-s)*2.5:0,
-  prof:s=>{let r;if(s<.38)r=.004+.026*sm(0,.38,s);else if(s<.6)r=.03+.006*Math.sin((s-.38)/.22*PI);else if(s<.93)r=.03-.02*sm(.6,.75,s);else{const h=(s-.93)/.07;r=.013*(1+.3*Math.sin(h*2.5))*(1-.7*h*h)+.002}
-   return[r,1,1.1,s>.6?.075*sm(.6,.95,s)-.01*sm(.9,1,s):-.012*sm(.38,0,s)]},
-  cf:(s,sn)=>{const c=a.clone().lerp(b,clamp((-.2-sn)*1.5));if(sn>-.1&&Math.sin(s*60)>.55)c.lerp(st,.6);return c},
-  legs:[{s:.4,side:1,th:.011,kn:.012},{s:.4,side:-1,th:.011,kn:.012},{s:.58,side:1,th:.007,front:1,kn:-.008},{s:.58,side:-1,th:.007,front:1,kn:-.008}],
-  extra:(g,body)=>{const eyes=[-1,1].map(sx=>{const e=new T.Mesh(new T.SphereGeometry(.003*sc,6,4),new T.MeshStandardMaterial({color:0x1a1200,roughness:.1}));g.add(e);return[sx,e]});
-   return()=>{const f=body.F[body.ns-2];for(const [sx,e] of eyes)fix(e,f,sx*.009*sc,.005*sc,0)}}})}
-
-/* Dubai - the Roc of the Arabian Nights */
-function roc(c,sc){const g=new T.Group(),n=18,P=arr(n),R=[],SY=[];
- const br=col(0x4a2c17),gold=col(0xd9a441),cream=col(0xeadcc0);
- const body=tube(n,12,mstd({roughness:.85}),(s,sn)=>s>.78?gold.clone().lerp(cream,clamp(-sn)):br.clone().lerp(gold,clamp(-sn*.6)).multiplyScalar(.85+.3*hash(Math.floor(s*40)+Math.floor(sn*3)*5)));g.add(body);
- for(let i=0;i<=n;i++){const s=i/n;let r=s<.75?.012+.045*Math.sin(PI*clamp(s/.75*.95+.05)):s<.86?.03:(.034*(1-sm(.9,1,s)*.7));R.push(r*sc);SY.push(1)}
- const fM=new T.MeshStandardMaterial({color:0x5a361c,roughness:.9,side:T.DoubleSide}),tipM=new T.MeshStandardMaterial({color:0x2c1a0e,roughness:.9,side:T.DoubleSide});
- const W=[];for(const sx of [-1,1]){const sh=new T.Group(),el=new T.Group();sh.scale.x=sx;
-  const zz=[];for(let i=0;i<=7;i++){const x=i/7*.38*sc;zz.push([x,-(i%2?.15:.12)*sc-.02*sc*Math.sin(i/7*PI)])}
-  sh.add(poly([[0,.05*sc],[.38*sc,.06*sc],...zz.reverse()],fM));el.position.set(.37*sc,0,.04*sc);sh.add(el);
-  const pr=[[0,.02*sc]];for(let i=0;i<7;i++){const a=-.15-i*.22;pr.push([Math.cos(a)*.48*sc,Math.sin(a)*.48*sc-.02*sc],[Math.cos(a-.11)*.36*sc,Math.sin(a-.11)*.36*sc-.02*sc])}pr.push([0,-.17*sc]);
-  el.add(poly(pr,tipM));g.add(sh);W.push({sh,el,sx})}
- const fan=poly([[0,.02*sc],[.08*sc,-.14*sc],[.03*sc,-.17*sc],[0,-.15*sc],[-.03*sc,-.17*sc],[-.08*sc,-.14*sc]],fM);g.add(fan);
- const head=new T.Group();g.add(head);const bk=new T.Mesh(new T.ConeGeometry(.012*sc,.05*sc,8).rotateX(PI/2).translate(0,0,.03*sc),new T.MeshStandardMaterial({color:0xf2c14e,roughness:.4}));bk.rotation.x=.35;head.add(bk);
- for(const sx of [-1,1]){const e=new T.Mesh(new T.SphereGeometry(.005*sc,8,6),glowM(0xffcc33,4));e.position.set(sx*.018*sc,.01*sc,.012*sc);head.add(e)}
- const talon=new T.Mesh(new T.ConeGeometry(.012*sc,.06*sc,6).rotateX(-PI/2),new T.MeshStandardMaterial({color:0x2a2a26}));g.add(talon);
- const R0=Math.min(RAD*.62,1.75),alt=Math.max(info.maxY,.1)+.62;
- const path=(t,o)=>{const a=-t*.16+1;return o.set(c.x*.3+Math.cos(a)*R0+Math.sin(2*a)*R0*.15,alt+.1*Math.sin(a*1.5),c.z*.3+Math.sin(a)*R0*.85)};
- return{obj:g,tick(t){spineFrom(path,t,P,1.4);body.upd(P,R,null,SY);const glide=sm(.1,.7,.5+.5*Math.sin(t*.28));
-  const sF=body.F[Math.round(n*.62)];for(const w of W){fix(w.sh,sF,w.sx*R[Math.round(n*.62)]*.7,R[Math.round(n*.62)]*.4,0);w.sh.rotateZ(w.sx*(.08+.55*Math.sin(t*2.6)*(1-glide)));w.el.rotation.z=(-.2-.35*Math.sin(t*2.6-.8))*(1-glide)+.05*glide}
-  fix(fan,body.F[0]);fan.rotateX(-.1);fix(head,body.F[n-1]);fix(talon,body.F[Math.round(n*.45)],0,-R[Math.round(n*.45)]*1.1,0)}}}
-
-/* Dubai - a djinn of blue smoke spiralling around the tallest tower */
-function djinn(c,top,sc){const g=new T.Group(),N=1600,geo=ptsGeo(N),pm=ptsMat(true),smk=new T.Points(geo,pm);smk.frustumCulled=false;g.add(smk);
- const seeds=Float32Array.from({length:N},(_,i)=>hash(i*1.37));
- const bm=new T.MeshStandardMaterial({color:0x3b6dff,emissive:0x1d3bff,emissiveIntensity:1.1,transparent:true,opacity:.82,roughness:.4,vertexColors:true,side:T.DoubleSide});
- const torso=tube(12,14,bm,(s,sn)=>col(0x4f86ff).lerp(col(0x9fd0ff),clamp(sn*.5+.3)),V(0,0,1)),TP=arr(12),TR=[];g.add(torso);for(let i=0;i<=12;i++){const s=i/12;TR.push((.012+.05*Math.pow(s,1.2)-.035*sm(.85,1,s))*sc)}
- const head=new T.Group();g.add(head);head.add(new T.Mesh(new T.SphereGeometry(.035*sc,16,12),bm.clone()));head.children[0].material.vertexColors=false;
- const gold=new T.MeshStandardMaterial({color:0xffc94a,metalness:1,roughness:.25,emissive:0x4a2a00});
- const knot=new T.Mesh(new T.ConeGeometry(.012*sc,.05*sc,10).translate(0,.06*sc,0),gold);head.add(knot);
- for(const sx of [-1,1]){const e=new T.Mesh(new T.SphereGeometry(.006*sc,8,6),glowM(0xffffff,6));e.position.set(sx*.013*sc,.006*sc,.03*sc);head.add(e);const ear=new T.Mesh(new T.TorusGeometry(.008*sc,.002*sc,6,12),gold);ear.position.set(sx*.034*sc,-.01*sc,0);head.add(ear)}
- const arms=[-1,1].map(sx=>{const m=tube(10,8,bm,()=>col(0x5a8cff),V(0,0,1));g.add(m);const b=new T.Mesh(new T.TorusGeometry(.016*sc,.004*sc,6,16),gold);g.add(b);const R=[];for(let i=0;i<=10;i++)R.push((.017-.006*i/10)*sc);return{sx,m,b,R,P:arr(10)}});
- const h0=Math.max(top,.25)*.85+.06,orb=.16*sc;
- return{obj:g,tick(t){const a=t*.22,cx=c.x+Math.cos(a)*orb,cz=c.z+Math.sin(a)*orb,y0=h0+.02*Math.sin(t*1.2),fwd=V(-Math.sin(a+PI/2),0,Math.cos(a+PI/2)).normalize().multiplyScalar(-1),sd=V(fwd.z,0,-fwd.x);
-  const ps=geo.attributes.position.array,cc=geo.attributes.color.array,ss=geo.attributes.aSize.array,aa=geo.attributes.aA.array;
-  for(let i=0;i<N;i++){const u=(seeds[i]+t*.07)%1,ang=u*TAU*4.5+t*1.4+seeds[i]*.6,rr=(.02+.16*(1-u)*(1-u))*sc*(1+.3*Math.sin(seeds[i]*40)),yy=c.y+u*(y0-c.y-.02);
-   const px=c.x+(cx-c.x)*u+Math.cos(ang)*rr,pz=c.z+(cz-c.z)*u+Math.sin(ang)*rr;ps[i*3]=px;ps[i*3+1]=yy;ps[i*3+2]=pz;
-   const m=u;cc[i*3]=.25+.4*m;cc[i*3+1]=.45+.35*m;cc[i*3+2]=1;ss[i]=(.012+.03*(1-u))*sc*(.6+seeds[i]);aa[i]=.5*sm(0,.08,u)*(.4+.6*u)}
-  for(const k of ['position','color','aSize','aA'])geo.attributes[k].needsUpdate=true;
-  for(let i=0;i<=12;i++){const s=i/12;TP[i].set(cx+Math.sin(t*1.5-s*3)*.01*(1-s)*sc,y0+s*.16*sc,cz)}torso.upd(TP,TR);
-  head.position.set(cx,y0+.2*sc,cz);head.lookAt(cx+fwd.x,y0+.2*sc,cz+fwd.z);
-  for(const A of arms){const sh=V(cx,y0+.145*sc,cz).addScaledVector(sd,A.sx*.05*sc),el=sh.clone().addScaledVector(sd,A.sx*.05*sc).add(V(0,-.04*sc,0)).addScaledVector(fwd,.02*sc),hn=V(cx,y0+.1*sc,cz).addScaledVector(fwd,.05*sc).addScaledVector(sd,-A.sx*.02*sc);
-   for(let i=0;i<=10;i++){const s=i/10;A.P[i].copy(s<.5?sh.clone().lerp(el,s*2):el.clone().lerp(hn,(s-.5)*2))}A.m.upd(A.P,A.R);A.b.position.copy(A.P[8]);A.b.lookAt(hn)}}}}
-
-/* Dubai - Bahamut, the colossal fish that carries the world in Arabian cosmology */
-function bahamut(sp,sc){const g=new T.Group(),n=40,P=arr(n),R=[],SY=[],SX=[];
- const deep=col(0x0b2a6b),gold=col(0xf2c057),pale=col(0xbfe9ff);
- const body=tube(n,16,mstd({roughness:.3,metalness:.45,emissive:0x061433}),(s,sn,cs,j)=>{const c=deep.clone().lerp(pale,clamp(-sn*1.3));const sc2=Math.sin(s*110+(j%2)*PI)*Math.sin(j*1.6);if(sc2>.55)c.lerp(gold,.75);return c});g.add(body);
- for(let i=0;i<=n;i++){const s=i/n;R.push((.11*Math.pow(Math.sin(PI*Math.pow(s,.78)),.85)+.006)*sc);SY.push(1.35);SX.push(.8)}
- const fm=new T.MeshStandardMaterial({color:0x3a6fd8,emissive:0x1b3c9a,emissiveIntensity:.9,side:T.DoubleSide,transparent:true,opacity:.85,roughness:.3});
- const sail=poly([[0,.1*sc],[.0,-.18*sc],[.08*sc,-.16*sc],[.1*sc,-.07*sc],[.1*sc,.04*sc]],fm);g.add(sail);
- const fluke=poly([[0,.02*sc],[.24*sc,-.16*sc],[.12*sc,-.07*sc],[0,-.04*sc],[-.12*sc,-.07*sc],[-.24*sc,-.16*sc]],fm);g.add(fluke);
- const pec=[-1,1].map(()=>{const m=poly([[0,.03*sc],[.18*sc,-.08*sc],[.03*sc,-.08*sc]],fm);g.add(m);return m});
- const eyes=[-1,1].map(()=>{const e=new T.Mesh(new T.SphereGeometry(.016*sc,10,8),glowM(0xffe48a,5));g.add(e);return e});
- const runes=emitter(300,true,u=>[1,.85,.45,1,Math.sin(u*PI)*.9]);g.add(runes.obj);const spout=emitter(260,true,u=>[.6,.9,1,1+u*2,(1-u)*.8]);g.add(spout.obj);
- const rr=Math.min(sp.r*.6,.95),path=loopPath(sp,rr,.07,hash(sp.x)*6,t=>(-.1+.045*Math.sin(t*.33))*sc);let sp0=0;
- return{obj:g,tick(t,dt){spineFrom(path,t,P,1.4*sc/.07);sideWiggle(P,.03*sc,s=>Math.sin(t*1.6-s*5)*Math.pow(1-s,1.4));body.upd(P,R,SX,SY);
-  const k=Math.round(n*.58);fix(sail,body.F[k],0,R[k]*1.3,0);sail.rotateZ(PI/2);fix(fluke,body.F[1]);fix(pec[0],body.F[Math.round(n*.72)],R[Math.round(n*.72)]*.7,-R[Math.round(n*.72)]*.4,0);fix(pec[1],body.F[Math.round(n*.72)],-R[Math.round(n*.72)]*.7,-R[Math.round(n*.72)]*.4,0);pec[1].scale.x=-1;
-  fix(eyes[0],body.F[n-4],R[n-4]*.75,R[n-4]*.35,0);fix(eyes[1],body.F[n-4],-R[n-4]*.75,R[n-4]*.35,0);
-  if(Math.random()<dt*60){const i=4+Math.floor(Math.random()*(n-8)),f=body.F[i],a=Math.random()*TAU;runes.emit(f.p.clone().addScaledVector(f.s,Math.cos(a)*R[i]*.85).addScaledVector(f.u,Math.sin(a)*R[i]*1.15),V(0,.004,0),2,.02*sc,0)}runes.tick(dt);
-  const hy=P[n-3].y;sp0-=dt;if(hy>-.075*sc&&sp0<0){sp0=.03;const f=body.F[n-6];spout.emit(f.p.clone().addScaledVector(f.u,R[n-6]),V(0,.5,0),1.2,.03*sc,.12)}spout.tick(dt,.55,.2)}}}
-
-/* Dubai - Stegotetrabelodon, the four-tusked elephant whose 7-million-year-old trackway is at Mleisa, Abu Dhabi */
-function stego(sp,sc,k){const a=col(0x8a7762),b=col(0xb3a089);
- return walker({sp,sc,n:14,len:.2,v:.016,rr:Math.min(sp.r*.55,.3),ph:k*1.9,hip:.072,stride:.05,lift:.012,legC:0x7a6a58,
-  prof:s=>{let r;if(s<.1)r=.01+.03*sm(0,.1,s);else if(s<.75)r=.05+.012*Math.sin((s-.1)/.65*PI);else{const h=(s-.75)/.25;r=.05*(1-h*.45)+.004}return[r,.95,1.1,s>.75?-.01*sm(.75,1,s):0]},
-  cf:(s,sn,cs,j)=>a.clone().lerp(b,clamp(sn*.4+.2)).multiplyScalar(.85+.25*hash(Math.floor(s*30)*11+j)),
-  legs:[{s:.22,side:1,th:.017,kn:-.004},{s:.22,side:-1,th:.017,kn:-.004},{s:.66,side:1,th:.018,front:1,kn:.004},{s:.66,side:-1,th:.018,front:1,kn:.004}],
-  extra:(g,body)=>{const tr=tube(12,8,mstd({roughness:.8}),()=>a.clone().multiplyScalar(.9)),TP=arr(12),TRr=[];g.add(tr);for(let i=0;i<=12;i++)TRr.push((.012-.007*i/12)*sc);
-   const tm=new T.MeshStandardMaterial({color:0xf1e7cf,roughness:.35}),tusks=[[1,.006,.1,-.35],[-1,.006,.1,-.35],[1,-.012,.06,.25],[-1,-.012,.06,.25]].map(([sx,y,l,tilt])=>{const m=new T.Mesh(new T.ConeGeometry(.005*sc,l*sc,6).rotateX(PI/2).translate(0,0,l*sc/2),tm);m.userData={sx,y,tilt};g.add(m);return m});
-   const em=new T.MeshStandardMaterial({color:0x9a8670,roughness:.8,side:T.DoubleSide}),ears=[-1,1].map(sx=>{const m=new T.Mesh(new T.CircleGeometry(.03*sc,14),em);m.userData={sx};g.add(m);return m});
-   return(t,dt,P)=>{const f=body.F[body.ns-1],hf=body.F[body.ns];
-    for(let i=0;i<=12;i++){const s=i/12,sw=Math.sin(t*1.1+k*2-s*2)*.25*s;TP[i].copy(hf.p).addScaledVector(f.t,(.02+s*.02+Math.sin(sw)*.02*s)*sc).addScaledVector(f.s,Math.sin(sw)*.03*s*sc).addScaledVector(V(0,1,0),-s*.085*sc+s*s*.025*sc*Math.sin(t*.6+k))}tr.upd(TP,TRr);
-    for(const m of tusks){const u=m.userData;fix(m,f,u.sx*.018*sc,u.y*sc,.02*sc);m.rotateX(-u.tilt);m.rotateY(u.sx*.12)}
-    for(const m of ears){fix(m,f,m.userData.sx*.045*sc,.01*sc,-.015*sc);m.rotateY(m.userData.sx*(1.2+.35*Math.sin(t*2+k)))}}}})}
+/* collectible cards: original design for this app (elements, HP, moves, rarity) */
+const EL={
+ tide:{n:'Tide',a:'#36d1ff',b:'#0b5ed7',p:'M12 3C9 8 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 8 12 3z'},
+ abyss:{n:'Abyss',a:'#a78bfa',b:'#2a145e',p:'M15 3a9 9 0 1 0 6 13A7 7 0 0 1 15 3z'},
+ wild:{n:'Wild',a:'#8ee28f',b:'#1f7a4d',p:'M5 19C5 9 11 4 20 4c0 9-5 15-15 15zm0 0l8-8'},
+ flame:{n:'Flame',a:'#ffb347',b:'#c0122e',p:'M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 1-6 1-9z'},
+ storm:{n:'Storm',a:'#f9e45b',b:'#3f3a8f',p:'M13 2L4 14h7l-2 8 9-12h-7z'},
+ spirit:{n:'Spirit',a:'#b9f6ff',b:'#2f5f80',p:'M6 20V10a6 6 0 0 1 12 0v10l-2-2-2 2-2-2-2 2-2-2z'},
+ sky:{n:'Sky',a:'#ffe8a3',b:'#d4781c',p:'M20 4C12 4 6 9 4 20c3-4 6-6 10-7-3 0-5-1-6-2 5 0 9-2 12-7z'},
+ mirage:{n:'Mirage',a:'#ff9ce0',b:'#6d28b5',p:'M12 2l2.6 6.9 7.4.4-5.6 4.6 1.9 7.1L12 17l-6.3 4 1.9-7.1L2 9.3l7.4-.4z'},
+ sand:{n:'Sand',a:'#ffd08a',b:'#a0522d',p:'M2 19c3-4 6-6 10-6s7 2 10 6zM6 12c2-3 4-4 7-4s5 1 7 3'},
+ stone:{n:'Stone',a:'#ffc2d4',b:'#8a4a5c',p:'M7 4h10l4 7-4 9H7l-4-9z'},
+ frost:{n:'Frost',a:'#d6f6ff',b:'#3b82c4',p:'M11 2h2v7.3l5.2-3 1 1.7L14 11l5.2 3-1 1.7-5.2-3V22h-2v-9.3l-5.2 3-1-1.7L10 11 4.8 8l1-1.7 5.2 3z'},
+ star:{n:'Star',a:'#fff1a8',b:'#b8860b',p:'M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z'}};
+const TC={
+ cocobun:{no:1,reg:'Seychelles',e:'wild',hp:70,r:1,w:'flame',rs:'tide',m:[['Frond Bounce',1,20,''],['Wishing Seed',2,50,'Flip a coin. If heads, heal 30 damage.']]},
+ tortelder:{no:2,reg:'Seychelles',e:'spirit',hp:180,r:3,w:'abyss',rs:'storm',m:[['Century Shell',2,40,'Prevent all damage to this creature next turn.'],['Lantern of Ages',4,140,'']]},
+ glimmanta:{no:3,reg:'Seychelles',e:'tide',hp:150,r:2,w:'storm',rs:'flame',m:[['Starlit Glide',1,30,''],['Lagoon Leap',3,110,'Leaps from the sea in a burst of light.']]},
+ mangowing:{no:4,reg:'Seychelles',e:'sky',hp:90,r:1,w:'frost',rs:'wild',m:[['Mango Lantern',1,30,'Heal 20 damage from one of your creatures.'],['Seed Rain',2,60,'']]},
+ mirabec:{no:5,reg:'Seychelles',e:'mirage',hp:100,r:2,w:'storm',rs:'spirit',m:[['Prism Flash',1,30,'The foe is dazzled and can’t retreat.'],['Rainbow Tail',3,90,'']]},
+ coralette:{no:6,reg:'Seychelles',e:'star',hp:80,r:1,w:'abyss',rs:'tide',m:[['Coral Crown',1,20,''],['Reef Waltz',2,60,'Move one energy to another creature.']]},
+ granibble:{no:7,reg:'Seychelles',e:'stone',hp:160,r:2,w:'tide',rs:'storm',m:[['Moss Headbutt',2,50,''],['Granite Stomp',3,120,'Does 20 damage to itself.']]},
+ boulderbill:{no:8,reg:'Cape Town',e:'frost',hp:90,r:1,w:'flame',rs:'tide',m:[['Waddle Guard',1,20,'Take 20 less damage next turn.'],['Frost Charm',2,60,'']]},
+ protix:{no:9,reg:'Cape Town',e:'flame',hp:110,r:2,w:'tide',rs:'wild',m:[['Petal Ruff',1,30,''],['Fynbos Rebirth',3,100,'Heal 30 damage from each of your creatures.']]},
+ tablefluff:{no:10,reg:'Cape Town',e:'sky',hp:120,r:2,w:'storm',rs:'sand',m:[['Fluff Pillow',1,20,'Heal 30 damage from this creature.'],['Tablecloth Pour',3,90,'Hides the mountain: the foe can’t see this turn.']]},
+ dassling:{no:11,reg:'Cape Town',e:'stone',hp:70,r:1,w:'wild',rs:'flame',m:[['Sunbathe',1,10,'Attach an energy from your deck.'],['Sunstone Glow',2,50,'']]},
+ breachfin:{no:12,reg:'Cape Town',e:'abyss',hp:170,r:3,w:'storm',rs:'tide',m:[['Deep Grin',2,60,''],['Spinning Breach',4,160,'Leaps from the bay in a full spin.']]},
+ stormlynx:{no:13,reg:'Cape Town',e:'storm',hp:110,r:2,w:'stone',rs:'sky',m:[['Static Tufts',1,30,'Flip a coin. If heads, the foe is stunned.'],['Thunder Pounce',3,100,'']]},
+ lumiright:{no:14,reg:'Cape Town',e:'spirit',hp:200,r:3,w:'abyss',rs:'frost',m:[['V-Spout',2,50,''],['Aurora Song',4,150,'Heal 50 damage from each of your creatures.']]},
+ lunoryx:{no:15,reg:'Dubai',e:'star',hp:140,r:3,w:'abyss',rs:'mirage',m:[['Crescent Light',2,50,''],['Moonlit Charge',3,120,'Lights the way: draw two cards.']]},
+ falcora:{no:16,reg:'Dubai',e:'sky',hp:120,r:2,w:'storm',rs:'sand',m:[['Sun Dive',2,70,''],['Golden Stoop',3,130,'The fastest attack in the deck: always goes first.']]},
+ dunedip:{no:17,reg:'Dubai',e:'sand',hp:80,r:1,w:'tide',rs:'storm',m:[['Dune Dive',1,20,'This creature hides: no damage next turn on heads.'],['Sand Spray',2,50,'']]},
+ pearlune:{no:18,reg:'Dubai',e:'tide',hp:90,r:2,w:'wild',rs:'flame',m:[['Moonrise Glow',1,20,''],['Pearl Beacon',2,70,'Return a creature from your discard pile to your hand.']]},
+ glowmel:{no:19,reg:'Dubai',e:'flame',hp:130,r:2,w:'tide',rs:'sand',m:[['Lantern Hump',1,30,''],['Caravan March',3,90,'Each of your creatures heals 10 damage.']]},
+ djinnkit:{no:20,reg:'Dubai',e:'mirage',hp:60,r:1,w:'spirit',rs:'sand',m:[['Puff of Smoke',1,10,'Switch this creature with one on your bench.'],['Tiny Wish',2,40,'Draw a card.']]}};
+const HUNT={sey:['cocobun','tortelder','glimmanta','mangowing','mirabec','coralette','granibble'],cape:['boulderbill','protix','tablefluff','dassling','breachfin','stormlynx','lumiright'],dxb:['lunoryx','falcora','dunedip','pearlune','glowmel','djinnkit']};
+F.EL=EL;F.TC=TC;F.HUNT=HUNT;
 
 /* ---------- the world around the map ---------- */
 let sky,falls,isles=[],motes,moteSeeds;
@@ -381,70 +427,6 @@ function envTick(t){const g=motes.geometry.attributes,R=REG[region]||REG.sey,N=g
  for(const k of ['position','color','aSize','aA'])g[k].needsUpdate=true;
  for(const s of isles){const u=s.userData,a=u.a+t*u.sp;s.position.set(Math.cos(a)*u.r,u.y+Math.sin(t*.5+u.a)*.05,Math.sin(a)*u.r);s.rotation.y=-a*.5}}
 
-/* ---------- who they are: shown on each creature's card ---------- */
-const META={
- serpent:{t:'Lagoon Sea Serpent',s:'Legend · sailors of the Indian Ocean',zd:.75,sea:1,
-  x:'Sea serpents fill the logbooks and harbour tales of the old Indian Ocean trade routes. In this world a jade serpent with a golden belly coils through the clear Seychelles lagoons, breaking the surface in three bright arches before sliding back under the reef.',
-  d:'Mythical. Sea-serpent sightings were reported for centuries by sailors worldwide; most are now explained as oarfish, whales or floating weed.'},
- kraken:{t:'Kraken',s:'Legend · the monster of the deep',zd:1.1,sea:1,
-  x:'The kraken began in Norse sailors’ stories of a sea monster so large it was mistaken for an island. It rises here from the deep blue water beyond the reef, arms curling out of a whirlpool, then sinks out of sight again.',
-  d:'Mythical, but inspired by real giant squid (Architeuthis), which live in the deep Indian Ocean and reach about 12 m.'},
- megalodon:{t:'Megalodon',s:'Prehistoric · 23 to 3.6 million years ago',zd:.6,sea:1,
-  x:'Otodus megalodon was the largest shark that ever lived. Its fossil teeth, up to 18 cm long, are found in ocean sediments around the world. Here it patrols the reef drop-off and breaches now and then.',
-  d:'Real. Estimated length 15–20 m. Extinct about 3.6 million years ago.'},
- aepyornis:{t:'Elephant Bird',s:'Prehistoric · Aepyornis maximus',zd:.45,
-  x:'The elephant birds of Madagascar, the Seychelles’ great island neighbour, were the heaviest birds known. Flightless, about 3 m tall, they laid the largest eggs of any animal. Here a small flock wanders the island forest.',
-  d:'Real. Lived in Madagascar until about 1,000 years ago. Eggs held about 8 litres.'},
- dragon:{t:'Devil’s Peak Dragon',s:'Fantasy · inspired by a Cape Town legend',zd:1.1,fly:1,
-  x:'Cape Town folklore says the “tablecloth” cloud over Table Mountain is smoke from a contest between the pirate Jan van Hunks and the devil on Devil’s Peak. In this world the smoke comes from a crimson fire dragon that circles the mountain.',
-  d:'Fantasy creature made for this map. The van Hunks smoking-contest legend is a real Cape Town tale.'},
- adamastor:{t:'Adamastor',s:'Legend · Titan of the Cape of Storms',zd:1.4,sea:1,
-  x:'In Luís de Camões’ epic poem Os Lusíadas (1572), Adamastor is the giant who guards the Cape of Good Hope and threatens Vasco da Gama’s fleet with storms. Here he rises waist-deep from the sea, crowned with storm clouds and lightning.',
-  d:'From Portuguese literature. The Cape was first called the Cape of Storms by Bartolomeu Dias in 1488.'},
- dutchman:{t:'The Flying Dutchman',s:'Legend · the ghost ship of the Cape',zd:.55,sea:1,
-  x:'Sailors told of a ship doomed never to make port, forever trying to round the Cape of Good Hope. Its glowing outline is said to appear in storms, a warning of disaster.',
-  d:'Legend from the 1700s onward. Funicular and viewpoints at Cape Point are named after it.'},
- massospondylus:{t:'Massospondylus',s:'Prehistoric · South Africa, about 200 million years ago',zd:.6,
-  x:'Massospondylus was a long-necked plant-eating dinosaur of the Early Jurassic, one of the first dinosaurs ever named from Africa. Nests with embryos, among the oldest known, were found in the Golden Gate Highlands of South Africa.',
-  d:'Real. About 4–6 m long. Named by Richard Owen in 1854.'},
- roc:{t:'Roc',s:'Legend · the Arabian Nights',zd:1.2,fly:1,
-  x:'In the voyages of Sinbad the Sailor, the roc is a bird so vast it carries off elephants and blots out the sun. Here it soars on slow wingbeats over the Gulf, its shadow sweeping across the desert.',
-  d:'Mythical. The legend may echo Madagascar’s real elephant birds, reported by medieval Arab travellers.'},
- djinn:{t:'Djinn',s:'Legend · Arabian folklore',zd:.7,
-  x:'In Arabian folklore the djinn are spirits made of smokeless fire, living unseen beside humans. This one rises from a spiral of blue smoke out of the sand and drifts above the land, arms folded, gold at its wrists.',
-  d:'From pre-Islamic and Islamic tradition. The word gives English “genie”.'},
- bahamut:{t:'Bahamut',s:'Legend · Arabian cosmology',zd:1.6,sea:1,
-  x:'Medieval Arabic cosmology describes Bahamut, a fish of unimaginable size, swimming in the cosmic ocean and carrying a bull on whose back the earth rests. Here it glides through the Gulf, golden scales glowing, spouting light as it surfaces.',
-  d:'Mythical. Described by writers such as al-Qazwini in the 13th century.'},
- stego:{t:'Stegotetrabelodon',s:'Prehistoric · Abu Dhabi, about 7 million years ago',zd:.6,
-  x:'A relative of elephants with four tusks, two above and two below. At Mleisa in Abu Dhabi, a 7-million-year-old trackway records a whole herd walking together, thought to be left by Stegotetrabelodon.',
-  d:'Real. Fossils come from the Baynunah Formation of the UAE.'}};
-
-/* collectible cards: original design for this app (elements, HP, moves, rarity) */
-const EL={
- tide:{n:'Tide',a:'#36d1ff',b:'#0b5ed7',p:'M12 3C9 8 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 8 12 3z'},
- abyss:{n:'Abyss',a:'#a78bfa',b:'#2a145e',p:'M15 3a9 9 0 1 0 6 13A7 7 0 0 1 15 3z'},
- wild:{n:'Wild',a:'#8ee28f',b:'#1f7a4d',p:'M5 19C5 9 11 4 20 4c0 9-5 15-15 15zm0 0l8-8'},
- flame:{n:'Flame',a:'#ffb347',b:'#c0122e',p:'M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 1-6 1-9z'},
- storm:{n:'Storm',a:'#f9e45b',b:'#3f3a8f',p:'M13 2L4 14h7l-2 8 9-12h-7z'},
- spirit:{n:'Spirit',a:'#b9f6ff',b:'#2f5f80',p:'M6 20V10a6 6 0 0 1 12 0v10l-2-2-2 2-2-2-2 2-2-2z'},
- sky:{n:'Sky',a:'#ffe8a3',b:'#d4781c',p:'M20 4C12 4 6 9 4 20c3-4 6-6 10-7-3 0-5-1-6-2 5 0 9-2 12-7z'},
- mirage:{n:'Mirage',a:'#ff9ce0',b:'#6d28b5',p:'M12 2l2.6 6.9 7.4.4-5.6 4.6 1.9 7.1L12 17l-6.3 4 1.9-7.1L2 9.3l7.4-.4z'},
- sand:{n:'Sand',a:'#ffd08a',b:'#a0522d',p:'M2 19c3-4 6-6 10-6s7 2 10 6zM6 12c2-3 4-4 7-4s5 1 7 3'}};
-const TC={
- serpent:{no:1,reg:'Seychelles',e:'tide',hp:120,r:2,w:'storm',rs:'flame',m:[['Coil Wave',1,40,''],['Lagoon Lash',3,90,'Three bright arches burst from the lagoon at once.']]},
- kraken:{no:2,reg:'Seychelles',e:'abyss',hp:220,r:3,w:'storm',rs:'tide',m:[['Ink Cloud',1,30,'The foe’s next attack misses on a coin flip.'],['Whirlpool Crush',4,150,'']]},
- megalodon:{no:3,reg:'Seychelles',e:'tide',hp:190,r:2,w:'wild',rs:'sand',m:[['Reef Ambush',2,60,''],['Breach Bite',3,130,'Leaps clear of the water before it strikes.']]},
- aepyornis:{no:4,reg:'Seychelles',e:'wild',hp:140,r:1,w:'flame',rs:'tide',m:[['Giant Egg Guard',1,20,'Heal 30 damage from this creature.'],['Stampede Kick',2,70,'']]},
- dragon:{no:5,reg:'Cape Town',e:'flame',hp:210,r:3,w:'tide',rs:'wild',m:[['Tablecloth Smoke',2,50,'Covers the mountain: the foe can’t see this turn.'],['Devil’s Peak Inferno',4,160,'']]},
- adamastor:{no:6,reg:'Cape Town',e:'storm',hp:250,r:3,w:'wild',rs:'tide',m:[['Cape of Storms',2,80,''],['Titan’s Wrath',4,180,'Lightning splits the sky over the point.']]},
- dutchman:{no:7,reg:'Cape Town',e:'spirit',hp:130,r:2,w:'sky',rs:'tide',m:[['Phantom Sail',1,40,'Glides through any wall of fog.'],['Cursed Voyage',3,110,'']]},
- massospondylus:{no:8,reg:'Cape Town',e:'wild',hp:150,r:1,w:'flame',rs:'sand',m:[['Long-Neck Graze',1,30,''],['Tail Sweep',2,80,'Hits every foe on the bench for 10.']]},
- roc:{no:9,reg:'Dubai',e:'sky',hp:200,r:3,w:'storm',rs:'sand',m:[['Sun Shadow',2,60,''],['Elephant Lift',4,140,'Carries the foe away over the Gulf.']]},
- djinn:{no:10,reg:'Dubai',e:'mirage',hp:170,r:2,w:'spirit',rs:'sand',m:[['Three Wishes',1,50,'Draw three cards and keep one.'],['Sandstorm Mirage',3,120,'']]},
- bahamut:{no:11,reg:'Dubai',e:'abyss',hp:240,r:3,w:'storm',rs:'flame',m:[['Deep Current',2,70,''],['World Bearer',4,170,'Carries the whole world on its back.']]},
- stego:{no:12,reg:'Dubai',e:'sand',hp:180,r:2,w:'tide',rs:'flame',m:[['Four-Tusk Charge',2,60,''],['Desert Trumpet',3,100,'Scares away every foe with less than 60 HP.']]}};
-F.EL=EL;F.TC=TC;
 F.META=META;F._fg=()=>FG;F.hash=hash;
 F.info=()=>{const o={};for(const k in META){const m=META[k];o[m.t]={t:m.t,x:m.x,p:'photos/cre-'+k+'.jpg',own:1}}return o};
 F.desc=()=>{const o={};for(const k in META)o[META[k].t]=META[k].d;return o};
@@ -469,9 +451,7 @@ function flora(){const {n,sea,S,k,img}=info;if(!img)return;const N=2600,tg=new T
 
 /* ---------- a live 3D figure of one creature, for its card ---------- */
 let FG=null;
-const MAKE={serpent:()=>serpent({x:0,z:0,r:.9},1),kraken:()=>kraken({x:0,z:0,r:.9},1),megalodon:()=>megalodon({x:0,z:0,r:.8},1),aepyornis:()=>aepyornis({x:0,z:0,r:.6},1.4,0),
- dragon:()=>dragon({x:0,z:0},1),adamastor:()=>adamastor({x:0,z:0,r:1},1),dutchman:()=>dutchman({x:0,z:0,r:.7},1.4),massospondylus:()=>massospondylus({x:0,z:0,r:.6},1.3,0),
- roc:()=>roc({x:0,z:0},1),djinn:()=>djinn({x:0,y:0,z:0},.3,1.2),bahamut:()=>bahamut({x:0,z:0,r:1.4},1),stego:()=>stego({x:0,z:0,r:.6},1.3,0)};
+const MAKE={};for(const k in SPEC)MAKE[k]=()=>critter(k,{x:0,z:0,r:.3,R:.3,fig:1},1);
 const STUB={n:2,S:1,k:1,ex:1,sea:new Uint8Array(4),maxY:0,marks:[],gy:()=>0};
 F.figure=(nm,cv,opt={})=>{if(FG){cancelAnimationFrame(FG.raf);FG.sc.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{if(m.map)m.map.dispose();if(m.alphaMap)m.alphaMap.dispose();m.dispose()})});FG.r.renderLists.dispose();FG.off();FG=null}if(!nm||!MAKE[nm]||!cv)return;
  /* one renderer per canvas for the page's lifetime: iOS Safari allows only a few WebGL contexts */
@@ -480,7 +460,7 @@ F.figure=(nm,cv,opt={})=>{if(FG){cancelAnimationFrame(FG.raf);FG.sc.traverse(o=>
  const saved=info;info=STUB;let c;try{c=MAKE[nm]()}finally{info=saved}sc.add(c.obj);
  const fc=document.createElement('canvas');fc.width=fc.height=128;{const g=fc.getContext('2d'),gr=g.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'#fff');gr.addColorStop(.45,'#fff');gr.addColorStop(1,'#000');g.fillStyle=gr;g.fillRect(0,0,128,128)}const fade=new T.CanvasTexture(fc);
  let gnd=null;if(M.sea){gnd=new T.Mesh(new T.CircleGeometry(2.2,64).rotateX(-PI/2),new T.MeshStandardMaterial({color:0x1e7fb0,transparent:true,opacity:.55,alphaMap:fade,roughness:.15,metalness:.2,depthWrite:false}));gnd.renderOrder=2;sc.add(gnd);const deep=new T.Mesh(new T.CircleGeometry(2.2,64).rotateX(-PI/2),new T.MeshStandardMaterial({color:0x08263f,transparent:true,alphaMap:fade,depthWrite:false}));gnd.add(deep);deep.position.y=-.5}
- else if(!M.fly){gnd=new T.Mesh(new T.CircleGeometry(1.6,64).rotateX(-PI/2),new T.MeshStandardMaterial({color:nm=='stego'||nm=='djinn'?0x9a7a48:0x2f5a2c,roughness:.95,transparent:true,alphaMap:fade}));gnd.receiveShadow=true;sc.add(gnd)}
+ else if(!M.fly){gnd=new T.Mesh(new T.CircleGeometry(1.6,64).rotateX(-PI/2),new T.MeshStandardMaterial({color:TC[nm]&&TC[nm].reg=='Dubai'?0x9a7a48:0x2f5a2c,roughness:.95,transparent:true,alphaMap:fade}));gnd.receiveShadow=true;sc.add(gnd)}
  const cam=new T.PerspectiveCamera(32,1,.01,60);let az=opt.az??.9,el=opt.el??.32,drag=null,last=performance.now(),t0=opt.hold??(performance.now()/1000),sz=(M.zd||.8)*(opt.zm||1.55),ctr=V(),first=true;
  const down=e=>{drag=[e.clientX,az,e.clientY,el];cv.setPointerCapture&&cv.setPointerCapture(e.pointerId)},move=e=>{if(!drag)return;az=drag[1]-(e.clientX-drag[0])*.01;el=clamp(drag[3]+(e.clientY-drag[2])*.006,.02,1.2)},up=()=>{drag=null};
  cv.addEventListener('pointerdown',down);cv.addEventListener('pointermove',move);cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
@@ -499,18 +479,14 @@ F.setView=(grp,id,o)=>{if(U.uFanDesert)U.uFanDesert.value=grp=='dxb'?1:0;for(con
  try{fields()}catch(e){console.warn(e);return}
  const add=(c,nm)=>{if(c){c.name=nm;crs.push(c);G.add(c.obj)}},seaS=spots(D.sea,4,.7,.12),landS=spots(D.land,6,.35,.05);const t0=performance.now();
  try{
- if(grp=='sey'){const big=seaS[0],s2=seaS[1]||seaS[0],s3=seaS[2]||seaS[1]||seaS[0];
-  if(big&&big.r>.3)add(kraken(big,Math.min(1.3,big.r*1.6)),'kraken');
-  if(s2&&s2.r>.15)add(serpent(s2,Math.min(1.4,.6+s2.r)),'serpent');
-  if(s3&&s3.r>.12)add(megalodon(s3,Math.min(1.3,.6+s3.r)),'megalodon');
-  landS.slice(0,3).forEach((s,k)=>{if(s.r>.06)add(aepyornis(s,1.1,k),'aepyornis')})}
- if(grp=='cape'){const tm=mark('Table Mountain','Devil\'s Peak','Simonsberg','Old Lighthouse','Groot Constantia','Huguenot Monument');add(dragon(tm?{x:tm.p[0],z:tm.p[2]}:{x:0,z:0},1.25),'dragon');
-  const cp=mark('Cape Point','Cape of Good Hope','Old Lighthouse','Penguin colony','Robben Island');const as=cp?nearest(D.sea,cp.p[0],cp.p[2],.3):seaS[0];if(as)add(adamastor(as,1.1),'adamastor');
-  const ds=seaS.find(s=>!as||Math.hypot(s.x-as.x,s.z-as.z)>.6);if(ds&&ds.r>.12)add(dutchman(ds,1.2),'dutchman');
-  landS.slice(0,3).forEach((s,k)=>{if(s.r>.07)add(massospondylus(s,1.1,k),'massospondylus')})}
- if(grp=='dxb'){add(roc({x:0,z:0},1.2),'roc');const bk=mark('Burj Khalifa','Burj Al Arab');let cx=0,cz=0;if(bk){cx=bk.p[0];cz=bk.p[2]}else if(landS[0]){cx=landS[0].x;cz=landS[0].z}const top=gy(cx,cz)+.5;
-  add(djinn({x:cx,y:gy(cx,cz),z:cz},top,1.2),'djinn');if(seaS[0]&&seaS[0].r>.2)add(bahamut(seaS[0],Math.min(1.4,.5+seaS[0].r*.9)),'bahamut');
-  landS.filter(s=>!bk||Math.hypot(s.x-cx,s.z-cz)>.35).slice(0,3).forEach((s,k)=>{if(s.r>.08)add(stego(s,1.15,k),'stego')})}
+ const L=landS.filter(s=>s.r>.03),Sx=seaS,S=(nm,sp)=>{if(sp)add(critter(nm,sp,1),nm)},fc=(c,R)=>{const d=Math.hypot(c.x,c.z),m=Math.max(.01,RAD*.88-R),q=d>m?m/d:1;return{x:c.x*q,z:c.z*q,R}},mp=m=>m?{x:m.p[0],z:m.p[2]}:null;
+ if(grp=='sey'){S('glimmanta',Sx[0]);S('coralette',Sx[1]||Sx[0]);S('cocobun',L[0]);S('tortelder',L[1]||L[0]);S('granibble',L[2]||L[0]);
+  S('mirabec',fc(mp(mark('Vallée de Mai','Morne Seychellois','Anse Lazio','La Digue'))||L[0]||{x:0,z:0},Math.min(.45,RAD*.25)));S('mangowing',fc({x:0,z:0},Math.min(RAD*.55,1.3)))}
+ if(grp=='cape'){S('tablefluff',fc(mp(mark('Table Mountain','Devil\'s Peak','Upper Cable Station','Simonsberg','Cape Point','Groot Constantia','Huguenot Monument'))||{x:0,z:0},.32));
+  const bb=mp(mark('Boulders Beach','Penguin colony','Cape Point','Cape of Good Hope','Green Point Lighthouse'));S('boulderbill',bb?nearest(D.land,bb.x,bb.z,.02):L[3]||L[0]);
+  S('breachfin',Sx[0]);S('lumiright',Sx[1]||Sx[0]);S('protix',L[0]);S('stormlynx',L[1]||L[0]);S('dassling',L[2]||L[0])}
+ if(grp=='dxb'){S('falcora',fc({x:0,z:0},Math.min(RAD*.55,1.4)));S('pearlune',Sx[0]);S('lunoryx',L[0]);S('glowmel',L[1]||L[0]);S('dunedip',L[2]||L[0]);
+  const bk=mp(mark('Burj Khalifa','Burj Al Arab','Dubai Frame'));S('djinnkit',bk?nearest(D.land,bk.x+.12,bk.z+.12,.03):L[3]||L[0])}
  try{flora()}catch(e){console.warn('flora',e)}
  }catch(e){console.warn('fantasy',e)}
  F.built=crs.length;F.ms=performance.now()-t0};
