@@ -1,0 +1,87 @@
+{
+ "id": "blauburger",
+ "prime_name": "BLAUBURGER",
+ "display_name": "Blauburger",
+ "vivc": 1457,
+ "wikidata": "Q804398",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "181-2",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLOSTERNEUBURG 181-2",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ZWEIGELTREBE 181-2",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "AUSTRIA",
+  "parents": [
+   "PORTUGIESER BLAU",
+   "BLAUFRAENKISCH"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "PORTUGIESER BLAU X BLAUFRAENKISCH",
+  "breeder": "Zweigelt, Fritz",
+  "year_crossed": 1923,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1457",
+    "title": "VIVC passport 1457 — BLAUBURGER",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1457",
+   "title": "VIVC passport 1457 — BLAUBURGER",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q804398",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

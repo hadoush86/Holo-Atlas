@@ -1,0 +1,555 @@
+{
+ "region": "nz-central-otago",
+ "bounds": [
+  167.849352,
+  -45.970869,
+  170.657447,
+  -43.774068
+ ],
+ "crs": "EPSG:32759",
+ "bounds_utm": [
+  255725.5,
+  4909127.6,
+  472565.5,
+  5148742.0
+ ],
+ "grid": {
+  "width": 1807,
+  "height": 1997,
+  "res_m": 120
+ },
+ "exaggeration": 2.0,
+ "elevation_encoding": "uint16-decimetres-above-base",
+ "base_dm": -262,
+ "sea_level_dm": 262,
+ "z_range_m": [
+  -26.1,
+  2866.5
+ ],
+ "dem": {
+  "product": "Copernicus GLO-90",
+  "tiles": [
+   "Copernicus_DSM_COG_30_S46_00_E167_00_DEM",
+   "Copernicus_DSM_COG_30_S46_00_E168_00_DEM",
+   "Copernicus_DSM_COG_30_S46_00_E169_00_DEM",
+   "Copernicus_DSM_COG_30_S46_00_E170_00_DEM",
+   "Copernicus_DSM_COG_30_S45_00_E167_00_DEM",
+   "Copernicus_DSM_COG_30_S45_00_E168_00_DEM",
+   "Copernicus_DSM_COG_30_S45_00_E169_00_DEM",
+   "Copernicus_DSM_COG_30_S45_00_E170_00_DEM",
+   "Copernicus_DSM_COG_30_S44_00_E168_00_DEM",
+   "Copernicus_DSM_COG_30_S44_00_E169_00_DEM",
+   "Copernicus_DSM_COG_30_S44_00_E170_00_DEM"
+  ],
+  "absent_tiles_ocean": [
+   "Copernicus_DSM_COG_30_S44_00_E167_00_DEM"
+  ],
+  "sea_fill_pct": 0.15
+ },
+ "imagery": {
+  "product": "Sentinel-2 L2A",
+  "collection": "sentinel-2-c1-l2a",
+  "file": "image.jpg",
+  "composite": "per-pixel median of SCL-masked TCI (visual) scenes, common percentile stretch",
+  "w": 3614,
+  "h": 3994,
+  "res_m": 60.0,
+  "scenes": [
+   "S2A_T59GLL_20210113T222545_L2A",
+   "S2B_T59GLL_20260211T222535_L2A",
+   "S2A_T59GLL_20250112T222539_L2A",
+   "S2B_T59GLL_20250206T222543_L2A",
+   "S2A_T59GLL_20240207T222657_L2A",
+   "S2B_T59GLL_20230108T222541_L2A",
+   "S2A_T59GLL_20230212T222542_L2A",
+   "S2C_T59GLL_20250214T223732_L2A",
+   "S2A_T59GLL_20240220T223738_L2A",
+   "S2C_T59GLL_20250211T222607_L2A",
+   "S2B_T59GLK_20230223T224807_L2A",
+   "S2B_T59GLK_20260227T224806_L2A",
+   "S2A_T59GLK_20250105T223706_L2A",
+   "S2A_T59GLK_20230212T222542_L2A",
+   "S2C_T59GLK_20250227T224831_L2A",
+   "S2A_T59GLK_20210129T224807_L2A",
+   "S2B_T59GLK_20230108T222541_L2A",
+   "S2A_T59GLK_20210218T224806_L2A",
+   "S2B_T59GLK_20260118T224803_L2A",
+   "S2B_T59GLK_20210111T223708_L2A",
+   "S2B_T58GGQ_20230223T224807_L2A",
+   "S2B_T58GGQ_20210111T223708_L2A",
+   "S2C_T58GGQ_20250227T224831_L2A",
+   "S2B_T58GGQ_20260227T224806_L2A",
+   "S2B_T58GGQ_20210114T224806_L2A",
+   "S2A_T58GGQ_20250105T223706_L2A",
+   "S2B_T58GGQ_20260118T224803_L2A",
+   "S2A_T58GGQ_20210129T224807_L2A",
+   "S2B_T58GGQ_20230210T223707_L2A",
+   "S2A_T58GGQ_20210218T224806_L2A",
+   "S2A_T59GLM_20250105T223706_L2A",
+   "S2B_T59GLM_20230213T224805_L2A",
+   "S2B_T59GLM_20250103T224806_L2A",
+   "S2A_T59GLM_20210129T224807_L2A",
+   "S2B_T59GLM_20260118T224803_L2A",
+   "S2A_T59GLM_20240210T223734_L2A",
+   "S2C_T59GLM_20250214T223732_L2A",
+   "S2A_T59GLM_20240220T223738_L2A",
+   "S2A_T59GLM_20230225T223706_L2A",
+   "S2A_T59GLM_20250118T224805_L2A",
+   "S2A_T59GML_20240217T222703_L2A",
+   "S2A_T59GML_20250105T223706_L2A",
+   "S2A_T59GML_20240220T223738_L2A",
+   "S2B_T59GML_20250127T222544_L2A",
+   "S2B_T59GML_20230108T222541_L2A",
+   "S2A_T59GML_20230225T223706_L2A",
+   "S2B_T59GML_20240222T222542_L2A",
+   "S2A_T59GML_20230212T222542_L2A",
+   "S2B_T59GML_20230118T222541_L2A",
+   "S2B_T59GML_20240126T223707_L2A",
+   "S2A_T58GGS_20240210T223734_L2A",
+   "S2B_T58GGS_20260118T224803_L2A",
+   "S2A_T58GGS_20210215T223708_L2A",
+   "S2B_T58GGS_20230213T224805_L2A",
+   "S2B_T58GGS_20250103T224806_L2A",
+   "S2A_T58GGS_20250118T224805_L2A",
+   "S2B_T58GGS_20230111T223704_L2A",
+   "S2A_T58GGS_20210129T224807_L2A",
+   "S2B_T58GGS_20250222T224811_L2A",
+   "S2B_T58GGS_20230223T224807_L2A",
+   "S2C_T58GGR_20250214T223732_L2A",
+   "S2A_T58GGR_20210129T224807_L2A",
+   "S2A_T58GGR_20240220T223738_L2A",
+   "S2B_T58GGR_20260118T224803_L2A",
+   "S2B_T58GGR_20230223T224807_L2A",
+   "S2A_T58GGR_20250105T223706_L2A",
+   "S2B_T58GGR_20250222T224811_L2A",
+   "S2B_T58GGR_20250202T224809_L2A",
+   "S2B_T58GGR_20230213T224805_L2A",
+   "S2B_T58GGR_20210111T223708_L2A",
+   "S2B_T59GMM_20230108T222541_L2A",
+   "S2A_T59GMM_20250105T223706_L2A",
+   "S2A_T59GMM_20240220T223738_L2A",
+   "S2A_T59GMM_20240217T222703_L2A",
+   "S2B_T59GMM_20240222T222542_L2A",
+   "S2A_T59GMM_20230225T223706_L2A",
+   "S2B_T59GMM_20230118T222541_L2A",
+   "S2A_T59GMM_20210113T222545_L2A",
+   "S2B_T59GMM_20260221T222539_L2A",
+   "S2B_T59GMM_20250127T222544_L2A",
+   "S2B_T59GMK_20230227T222545_L2A",
+   "S2B_T59GMK_20230108T222541_L2A",
+   "S2A_T59GMK_20250105T223706_L2A",
+   "S2B_T59GMK_20250127T222544_L2A",
+   "S2A_T59GMK_20230212T222542_L2A",
+   "S2B_T59GMK_20230210T223707_L2A",
+   "S2B_T59GMK_20230128T222541_L2A",
+   "S2A_T59GMK_20230225T223706_L2A",
+   "S2A_T59GMK_20210205T223708_L2A",
+   "S2B_T59GMK_20230118T222541_L2A"
+  ],
+  "mgrs_tiles": [
+   "MGRS-58GGQ",
+   "MGRS-58GGR",
+   "MGRS-58GGS",
+   "MGRS-59GLK",
+   "MGRS-59GLL",
+   "MGRS-59GLM",
+   "MGRS-59GMK",
+   "MGRS-59GML",
+   "MGRS-59GMM"
+  ],
+  "n_used": 90,
+  "date_range": "2021-01-11/2026-02-27",
+  "months": "01-02",
+  "max_cloud_pct": 20,
+  "holes_pct": 0.0,
+  "stretch": {
+   "lo": 4.0,
+   "hi": 251.5,
+   "gamma": 0.9
+  }
+ },
+ "soil": {
+  "file": "soil.png",
+  "legend": [
+   {
+    "class": "Andosols",
+    "color": "#243d9a"
+   },
+   {
+    "class": "Cambisols",
+    "color": "#8e3a23"
+   },
+   {
+    "class": "Gleysols",
+    "color": "#9a4812"
+   },
+   {
+    "class": "Leptosols",
+    "color": "#7ccd5f"
+   },
+   {
+    "class": "Luvisols",
+    "color": "#ac4fc5"
+   },
+   {
+    "class": "Phaeozems",
+    "color": "#e74c92"
+   },
+   {
+    "class": "Podzols",
+    "color": "#66f98b"
+   },
+   {
+    "class": "Regosols",
+    "color": "#158cb3"
+   }
+  ],
+  "summary": {
+   "wrb_shares": [
+    {
+     "class": "Cambisols",
+     "share_pct": 68.0
+    },
+    {
+     "class": "Andosols",
+     "share_pct": 29.7
+    },
+    {
+     "class": "Luvisols",
+     "share_pct": 1.5
+    },
+    {
+     "class": "Podzols",
+     "share_pct": 0.7
+    },
+    {
+     "class": "Regosols",
+     "share_pct": 0.0
+    },
+    {
+     "class": "Leptosols",
+     "share_pct": 0.0
+    },
+    {
+     "class": "Phaeozems",
+     "share_pct": 0.0
+    },
+    {
+     "class": "Gleysols",
+     "share_pct": 0.0
+    }
+   ],
+   "clay": {
+    "label": "clay",
+    "unit": "%",
+    "depth": "0-30 cm (depth-weighted)",
+    "mean": 22.3,
+    "p10": 18.6,
+    "p90": 26.6
+   },
+   "sand": {
+    "label": "sand",
+    "unit": "%",
+    "depth": "0-30 cm (depth-weighted)",
+    "mean": 50.5,
+    "p10": 43.9,
+    "p90": 57.0
+   },
+   "silt": {
+    "label": "silt",
+    "unit": "%",
+    "depth": "0-30 cm (depth-weighted)",
+    "mean": 27.1,
+    "p10": 21.0,
+    "p90": 31.7
+   },
+   "phh2o": {
+    "label": "pH (H2O)",
+    "unit": "pH",
+    "depth": "0-30 cm (depth-weighted)",
+    "mean": 5.8,
+    "p10": 5.2,
+    "p90": 6.5
+   },
+   "soc": {
+    "label": "organic carbon",
+    "unit": "g/kg",
+    "depth": "0-30 cm (depth-weighted)",
+    "mean": 114.7,
+    "p10": 38.1,
+    "p90": 194.1
+   }
+  },
+  "resolution_m": 250
+ },
+ "climate": {
+  "dataset": "TerraClimate monthly 1991-2020 (1/24 deg, ~4 km), area-weighted over the viticultural band",
+  "period": "1991-2020",
+  "gst_c": 13.1,
+  "gdd_winkler": 697,
+  "huglin": 1115,
+  "rain_annual_mm": 484,
+  "rain_gs_mm": 298,
+  "koppen": "Cfb",
+  "interannual_sd": {
+   "gst_c": 0.7,
+   "gdd_winkler": 127,
+   "huglin": 156,
+   "rain_annual_mm": 51,
+   "rain_gs_mm": 45
+  },
+  "monthly_tmean_c": [
+   16.2,
+   15.9,
+   13.6,
+   10.0,
+   6.1,
+   1.6,
+   0.0,
+   2.7,
+   6.1,
+   9.2,
+   11.9,
+   14.7
+  ],
+  "monthly_precip_mm": [
+   47,
+   37,
+   39,
+   39,
+   42,
+   38,
+   38,
+   33,
+   36,
+   43,
+   41,
+   51
+  ],
+  "method": {
+   "daily_mean": "monthly (Tmax+Tmin)/2",
+   "growing_season": "Oct-Apr",
+   "gdd": "Winkler, monthly method: sum of max(Tmean-10,0) x days over the growing season (slightly lower than daily-data GDD in shoulder months)",
+   "huglin": "Huglin, monthly method with latitude coefficient K",
+   "koppen": "Peel et al. 2007",
+   "weighting": "OSM vineyard parcels (69-468 m); climate cells weighted by their cover of this mask"
+  },
+  "cells": 55,
+  "sources": [
+   {
+    "url": "https://www.climatologylab.org/terraclimate.html",
+    "title": "TerraClimate monthly tmax, tmin, ppt 1991-2020 (1/24 deg), via UI THREDDS NCSS",
+    "publisher": "Climatology Lab, University of California Merced / University of Idaho; Abatzoglou et al. 2018, Sci Data 5:170191 (CC0)",
+    "tier": "scholarly",
+    "accessed": "2026-12-10"
+   }
+  ],
+  "cross_check": {
+   "dataset": "CHELSA V2.1 1981-2010 (30 arc-s, ~1 km)",
+   "reason": "complex terrain: p10-p90 altitude range 1167 m >= 400 m",
+   "gst_c": 13.2,
+   "gdd_winkler": 693.0,
+   "huglin": 1113.0,
+   "rain_annual_mm": 474.0,
+   "rain_gs_mm": 297.0,
+   "koppen": "Dfb",
+   "cells": 253,
+   "relative_diff_pct": {
+    "gdd_winkler": -0.6,
+    "huglin": -0.2,
+    "rain_annual_mm": -2.1,
+    "rain_gs_mm": -0.3,
+    "gst_c_diff": 0.1
+   },
+   "flags": [],
+   "sources": [
+    {
+     "url": "https://chelsa-climate.org/",
+     "title": "CHELSA V2.1 monthly climatologies 1981-2010 (30 arc-s)",
+     "publisher": "WSL; Karger et al. 2017, Sci Data 4:170122 (CC BY 4.0)",
+     "tier": "scholarly",
+     "accessed": "2026-12-10"
+    }
+   ]
+  },
+  "comparison_era5": {
+   "dataset": "1991-2020 daily normals via Open-Meteo archive API: temperature ERA5-Land (0.1 deg); precipitation ERA5 (0.25 deg) because Open-Meteo serves no ERA5-Land precipitation",
+   "gst_c": 12.1,
+   "gdd_winkler": 605,
+   "huglin": 963,
+   "rain_annual_mm": 981,
+   "rain_gs_mm": 628,
+   "koppen": "Cfb",
+   "points": [
+    {
+     "lon": 169.2807,
+     "lat": -45.0055,
+     "dem_elevation_m": 423,
+     "era5_land_cell_elevation_m": 413.0,
+     "era5_cell_elevation_m": 413.0,
+     "gst_c": 12.1,
+     "gdd_winkler": 605,
+     "huglin": 963,
+     "rain_annual_mm": 981,
+     "rain_gs_mm": 628,
+     "koppen": "Cfb",
+     "monthly_tmean_c": [
+      15.1,
+      15.0,
+      12.8,
+      9.5,
+      6.1,
+      2.3,
+      0.8,
+      2.9,
+      5.7,
+      8.4,
+      10.8,
+      13.6
+     ],
+     "monthly_precip_mm": [
+      102,
+      77,
+      79,
+      71,
+      83,
+      67,
+      62,
+      63,
+      79,
+      97,
+      94,
+      107
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://open-meteo.com/en/docs/historical-weather-api",
+     "title": "ERA5-Land daily 1991-2020 (0.1 deg) via Open-Meteo Historical Weather API",
+     "publisher": "Copernicus Climate Change Service (ERA5-Land, Muñoz-Sabater et al. 2021) via Open-Meteo.com (CC BY 4.0)",
+     "tier": "scholarly",
+     "accessed": "2026-12-10"
+    }
+   ]
+  },
+  "review": {
+   "status": "cross_checked_agree",
+   "notes": []
+  }
+ },
+ "elevation_stats": {
+  "scope": "whole appellation area; vineyard-only values under 'vineyard'",
+  "alt_min_m": 40,
+  "alt_max_m": 2770,
+  "alt_mean_m": 873,
+  "alt_p10_m": 345,
+  "alt_p90_m": 1512,
+  "slope_mean_deg": 15.8,
+  "slope_p90_deg": 32.8,
+  "aspect_main": "W",
+  "aspect_shares_pct": {
+   "N": 9.8,
+   "NE": 11.1,
+   "E": 14.8,
+   "SE": 12.6,
+   "S": 11.4,
+   "SW": 11.9,
+   "W": 15.5,
+   "NW": 12.9
+  },
+  "flat_share_pct": 13.6,
+  "vineyard": {
+   "scope": "OSM landuse=vineyard parcels inside the appellation, rasterised at the tile grid (120 m, all-touched; small parcels are over-represented in area)",
+   "alt_min_m": 69,
+   "alt_max_m": 469,
+   "alt_mean_m": 260,
+   "alt_p10_m": 199,
+   "alt_p90_m": 356,
+   "slope_mean_deg": 3.9,
+   "slope_p90_deg": 9.3,
+   "aspect_main": "NE",
+   "aspect_shares_pct": {
+    "N": 18.4,
+    "NE": 28.0,
+    "E": 17.3,
+    "SE": 7.8,
+    "S": 4.2,
+    "SW": 4.5,
+    "W": 10.3,
+    "NW": 9.6
+   },
+   "flat_share_pct": 39.8,
+   "osm": {
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "osm_timestamp": "2026-12-10T18:27:36Z",
+    "features": 273,
+    "cells_in_appellation": 2641,
+    "area_in_appellation_ha_raster": 3803
+   }
+  }
+ },
+ "files": {
+  "height": "height.png",
+  "height_raw": "height.u16",
+  "image": "image.jpg",
+  "soil": "soil.png",
+  "mask": "mask.png",
+  "vineyards": "vineyards.geojson",
+  "vineyards_mask": "vineyards.png"
+ },
+ "baked_at": "2026-12-10T18:39:25+00:00",
+ "bake_seconds": 4,
+ "sources": [
+  {
+   "url": "https://registry.opendata.aws/copernicus-dem/",
+   "title": "Copernicus DEM GLO-90 (COG, AWS Open Data)",
+   "publisher": "European Space Agency / Copernicus",
+   "tier": "official",
+   "accessed": "2026-12-10"
+  },
+  {
+   "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a",
+   "title": "Sentinel-2 L2A Collection 1 (Earth Search STAC, Element 84; COGs on AWS Open Data)",
+   "publisher": "Contains modified Copernicus Sentinel data, ESA",
+   "tier": "official",
+   "accessed": "2026-12-10",
+   "note": "Scenes: S2A_T59GLL_20210113T222545_L2A, S2B_T59GLL_20260211T222535_L2A, S2A_T59GLL_20250112T222539_L2A, S2B_T59GLL_20250206T222543_L2A, S2A_T59GLL_20240207T222657_L2A, S2B_T59GLL_20230108T222541_L2A, S2A_T59GLL_20230212T222542_L2A, S2C_T59GLL_20250214T223732_L2A, S2A_T59GLL_20240220T223738_L2A, S2C_T59GLL_20250211T222607_L2A, S2B_T59GLK_20230223T224807_L2A, S2B_T59GLK_20260227T224806_L2A, S2A_T59GLK_20250105T223706_L2A, S2A_T59GLK_20230212T222542_L2A, S2C_T59GLK_20250227T224831_L2A, S2A_T59GLK_20210129T224807_L2A, S2B_T59GLK_20230108T222541_L2A, S2A_T59GLK_20210218T224806_L2A, S2B_T59GLK_20260118T224803_L2A, S2B_T59GLK_20210111T223708_L2A, S2B_T58GGQ_20230223T224807_L2A, S2B_T58GGQ_20210111T223708_L2A, S2C_T58GGQ_20250227T224831_L2A, S2B_T58GGQ_20260227T224806_L2A, S2B_T58GGQ_20210114T224806_L2A, S2A_T58GGQ_20250105T223706_L2A, S2B_T58GGQ_20260118T224803_L2A, S2A_T58GGQ_20210129T224807_L2A, S2B_T58GGQ_20230210T223707_L2A, S2A_T58GGQ_20210218T224806_L2A, S2A_T59GLM_20250105T223706_L2A, S2B_T59GLM_20230213T224805_L2A, S2B_T59GLM_20250103T224806_L2A, S2A_T59GLM_20210129T224807_L2A, S2B_T59GLM_20260118T224803_L2A, S2A_T59GLM_20240210T223734_L2A, S2C_T59GLM_20250214T223732_L2A, S2A_T59GLM_20240220T223738_L2A, S2A_T59GLM_20230225T223706_L2A, S2A_T59GLM_20250118T224805_L2A, S2A_T59GML_20240217T222703_L2A, S2A_T59GML_20250105T223706_L2A, S2A_T59GML_20240220T223738_L2A, S2B_T59GML_20250127T222544_L2A, S2B_T59GML_20230108T222541_L2A, S2A_T59GML_20230225T223706_L2A, S2B_T59GML_20240222T222542_L2A, S2A_T59GML_20230212T222542_L2A, S2B_T59GML_20230118T222541_L2A, S2B_T59GML_20240126T223707_L2A, S2A_T58GGS_20240210T223734_L2A, S2B_T58GGS_20260118T224803_L2A, S2A_T58GGS_20210215T223708_L2A, S2B_T58GGS_20230213T224805_L2A, S2B_T58GGS_20250103T224806_L2A, S2A_T58GGS_20250118T224805_L2A, S2B_T58GGS_20230111T223704_L2A, S2A_T58GGS_20210129T224807_L2A, S2B_T58GGS_20250222T224811_L2A, S2B_T58GGS_20230223T224807_L2A, S2C_T58GGR_20250214T223732_L2A, S2A_T58GGR_20210129T224807_L2A, S2A_T58GGR_20240220T223738_L2A, S2B_T58GGR_20260118T224803_L2A, S2B_T58GGR_20230223T224807_L2A, S2A_T58GGR_20250105T223706_L2A, S2B_T58GGR_20250222T224811_L2A, S2B_T58GGR_20250202T224809_L2A, S2B_T58GGR_20230213T224805_L2A, S2B_T58GGR_20210111T223708_L2A, S2B_T59GMM_20230108T222541_L2A, S2A_T59GMM_20250105T223706_L2A, S2A_T59GMM_20240220T223738_L2A, S2A_T59GMM_20240217T222703_L2A, S2B_T59GMM_20240222T222542_L2A, S2A_T59GMM_20230225T223706_L2A, S2B_T59GMM_20230118T222541_L2A, S2A_T59GMM_20210113T222545_L2A, S2B_T59GMM_20260221T222539_L2A, S2B_T59GMM_20250127T222544_L2A, S2B_T59GMK_20230227T222545_L2A, S2B_T59GMK_20230108T222541_L2A, S2A_T59GMK_20250105T223706_L2A, S2B_T59GMK_20250127T222544_L2A, S2A_T59GMK_20230212T222542_L2A, S2B_T59GMK_20230210T223707_L2A, S2B_T59GMK_20230128T222541_L2A, S2A_T59GMK_20230225T223706_L2A, S2A_T59GMK_20210205T223708_L2A, S2B_T59GMK_20230118T222541_L2A"
+  },
+  {
+   "url": "https://files.isric.org/soilgrids/latest/data/",
+   "title": "SoilGrids 2.0 (250 m): WRB most probable RSG, clay, sand, silt, pH(H2O), SOC 0-30 cm",
+   "publisher": "ISRIC - World Soil Information (CC BY 4.0); Poggio et al. 2021, SOIL 7:217-240",
+   "tier": "scholarly",
+   "accessed": "2026-12-10"
+  },
+  {
+   "url": "https://www.climatologylab.org/terraclimate.html",
+   "title": "TerraClimate monthly tmax, tmin, ppt 1991-2020 (1/24 deg), via UI THREDDS NCSS",
+   "publisher": "Climatology Lab, University of California Merced / University of Idaho; Abatzoglou et al. 2018, Sci Data 5:170191 (CC0)",
+   "tier": "scholarly",
+   "accessed": "2026-12-10"
+  },
+  {
+   "url": "https://chelsa-climate.org/",
+   "title": "CHELSA V2.1 monthly climatologies 1981-2010 (30 arc-s)",
+   "publisher": "WSL; Karger et al. 2017, Sci Data 4:170122 (CC BY 4.0)",
+   "tier": "scholarly",
+   "accessed": "2026-12-10"
+  },
+  {
+   "url": "https://www.openstreetmap.org/copyright",
+   "title": "OpenStreetMap landuse=vineyard via Overpass API (https://maps.mail.ru/osm/tools/overpass/api/interpreter), data as of 2026-12-10T18:27:36Z",
+   "publisher": "© OpenStreetMap contributors (ODbL 1.0)",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  },
+  {
+   "url": "https://www.iponz.govt.nz/assets/GIRegister/1839/Central-Otago-GI-boundary.zip",
+   "title": "IPONZ GI boundary data, Central Otago (IP 1007)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ]
+}

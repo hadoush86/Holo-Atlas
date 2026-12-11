@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/country.schema.json",
+  "title": "Wine-producing country",
+  "type": "object",
+  "required": ["id", "iso2", "name", "status", "oiv", "region_register", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "iso2": {"$ref": "common.schema.json#/$defs/isoCountry"},
+    "name": {"$ref": "common.schema.json#/$defs/localizedName"},
+    "status": {
+      "enum": ["wine", "wine_unverified", "viticulture_only", "historical_wine"],
+      "description": "wine = wine production recorded (OIV or national body); viticulture_only = OIV records vineyard area but no wine production (table/dried grapes); historical_wine = wine culture documented historically, no current commercial wine (e.g. Iran); wine_unverified = named in the project brief as wine-producing but OIV records no wine production, national source still to be attached"
+    },
+    "status_note": {"type": "string"},
+    "world": {"enum": ["old", "new"], "description": "Conventional Old/New World split used by the filter; see docs for definition"},
+    "political_note": {"type": "string", "description": "Neutral note on disputed status where relevant"},
+    "overseas_of": {"type": "string", "description": "For territories shown with a parent country (e.g. Réunion with France)"},
+    "oiv": {
+      "type": "object",
+      "required": ["listed"],
+      "additionalProperties": false,
+      "properties": {
+        "listed": {"type": "boolean"},
+        "oiv_name": {"type": "string"},
+        "wine_production_khl": {"$ref": "common.schema.json#/$defs/measured"},
+        "vineyard_area_ha": {"$ref": "common.schema.json#/$defs/measured"}
+      }
+    },
+    "region_register": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["official_loaded", "official_partial", "pending", "none_exists"]},
+        "registers": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "string"}
+      }
+    },
+    "regions": {"type": "array", "items": {"type": "string"}},
+    "sources": {"$ref": "common.schema.json#/$defs/sources"}
+  }
+}

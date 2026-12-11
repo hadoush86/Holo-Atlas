@@ -1,0 +1,81 @@
+{
+ "id": "septimer",
+ "prime_name": "SEPTIMER",
+ "display_name": "Septimer",
+ "vivc": 11494,
+ "wikidata": "Q2271798",
+ "berry_colour": "rose",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AZ 3952",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "S. 3952",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GERMANY",
+  "parents": [
+   "GEWUERZTRAMINER",
+   "MUELLER THURGAU WEISS"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "GEWUERZTRAMINER X MUELLER THURGAU",
+  "breeder": "Scheu, Georg",
+  "year_crossed": 1927,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=11494",
+    "title": "VIVC passport 11494 — SEPTIMER",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=11494",
+   "title": "VIVC passport 11494 — SEPTIMER",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q2271798",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

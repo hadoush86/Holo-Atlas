@@ -1,0 +1,106 @@
+{
+ "id": "vitovska",
+ "prime_name": "VITOVSKA",
+ "display_name": "Vitovska",
+ "vivc": 24412,
+ "wikidata": "Q2528752",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "DOLCIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GARGANIA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIBOLLA GIALLA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 10054",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "VITOUSKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VITOVSKA GARGANIJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VITOVSKA GRGANJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "SLOVENIA",
+  "parents": [
+   "GLERA",
+   "MALVASIA BIANCA LUNGA"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "PROSECCO TONDO X MALVASIA BIANCA LUNGA",
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24412",
+    "title": "VIVC passport 24412 — VITOVSKA",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24412",
+   "title": "VIVC passport 24412 — VITOVSKA",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q2528752",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

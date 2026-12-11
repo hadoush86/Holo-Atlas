@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/region.schema.json",
+  "title": "Wine region / appellation / sub-region",
+  "description": "One file per region in data/regions/. Every fact group carries sources[]. Unknown values are {value:null, note}. Phase 1 index records carry only identity + sources; the other groups are filled in Phase 4 and enforced by the 'complete' flag.",
+  "type": "object",
+  "required": ["id", "name", "country", "classification", "identity_sources", "completeness"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z]{2}(-[a-z0-9]+)+$", "description": "iso2 + slug, e.g. de-mosel"},
+    "name": {"$ref": "common.schema.json#/$defs/localizedName"},
+    "country": {"$ref": "common.schema.json#/$defs/isoCountry"},
+    "parent": {"type": ["string", "null"]},
+    "children": {"type": "array", "items": {"type": "string"}},
+    "classification": {
+      "type": "object",
+      "required": ["level", "scheme"],
+      "additionalProperties": false,
+      "properties": {
+        "scheme": {"type": "string", "description": "e.g. EU PDO/PGI, AU GI, NZ GI, WO, DO (Chile), VQA, VDP"},
+        "level": {"type": "string", "description": "As written in law: AOC/AOP, IGP, DOCG, DOC, IGT, DOP, IG, DAC, Grosse Lage, Grand Cru, Premier Cru, GI zone, GI region, GI subregion, WO region/district/ward ..."},
+        "eu_type": {"enum": ["PDO", "PGI", null]},
+        "register_id": {"type": "string", "description": "Official register number, e.g. PDO-FR-A0994, IPONZ IP 1007"},
+        "other_register_ids": {"type": "array", "items": {"type": "string"}, "description": "Further dossiers for the same name (e.g. Romanian PDOs registered once per wine category)"},
+        "eu_protection_date": {"type": "string", "format": "date", "description": "Date of EU protection in eAmbrosia; NOT the national creation date"},
+        "cross_border": {"type": "array", "items": {"type": "string"}},
+        "status_note": {"type": "string"},
+        "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification"]},
+        "year_created": {"$ref": "common.schema.json#/$defs/measured"},
+        "governing_body": {"type": ["string", "null"]},
+        "private_classification_note": {"type": "string", "description": "e.g. VDP Grosse Lage is a private association classification, not state law"}
+      }
+    },
+    "identity_sources": {"$ref": "common.schema.json#/$defs/sources"},
+    "is_spirits_region": {"type": "boolean", "description": "Cognac / Armagnac vineyards: shown, flagged as grown for distillation"},
+    "location": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "boundary_file": {"type": ["string", "null"]},
+        "boundary_source_tier": {"enum": ["official", "scholarly_municipal", "osm_wikidata", "approx"],
+          "description": "official = register geodata; scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
+        "resolution": {"enum": ["parcel", "municipality", "register_polygon", "approx"]},
+        "boundary_note": {"type": "string"},
+        "approx": {"type": "boolean"},
+        "centroid": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+        "bbox": {"$ref": "common.schema.json#/$defs/bbox"},
+        "vineyard_area_ha": {"$ref": "common.schema.json#/$defs/measured"},
+        "producers": {"$ref": "common.schema.json#/$defs/measured"},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "grapes": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "principal": {"type": "array", "items": {"type": "string", "description": "grape id"}},
+        "secondary": {"type": "array", "items": {"type": "string"}},
+        "plantings": {"type": "array", "items": {"type": "object", "required": ["grape"], "properties": {"grape": {"type": "string"}, "area_ha": {"type": "number"}, "share_pct": {"type": "number"}, "year": {"type": "integer"}}}},
+        "blending_rules": {"type": "string"},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "styles": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "colours": {"type": "array", "items": {"enum": ["red", "white", "rose", "orange"]}},
+        "sparkling": {"type": "array", "items": {"enum": ["traditional", "tank", "ancestral", "transfer", "carbonation"]}},
+        "fortified": {"type": "boolean"},
+        "sweet": {"type": "array", "items": {"enum": ["botrytis", "passito", "icewine", "late_harvest", "fortified_sweet", "vin_de_paille", "other"]}},
+        "rules": {
+          "type": "object",
+          "properties": {
+            "min_alcohol_pct": {"type": ["number", "null"]},
+            "max_yield_hl_ha": {"type": ["number", "null"]},
+            "ageing": {"type": "array", "items": {"type": "object", "required": ["term", "rule"], "properties": {"term": {"type": "string"}, "rule": {"type": "string"}}}},
+            "must_weight": {"type": "array", "items": {"type": "object", "required": ["term", "value", "unit"], "properties": {"term": {"type": "string"}, "value": {"type": "number"}, "unit": {"enum": ["Oechsle", "KMW", "Baume", "g/L sugar", "% potential alcohol"]}}}},
+            "harvest": {"type": "string"}
+          }
+        },
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "soil": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "main": {"type": "array", "items": {"$ref": "#/$defs/soilUnit"}},
+        "secondary": {"type": "array", "items": {"$ref": "#/$defs/soilUnit"}},
+        "soilgrids": {"type": "object", "description": "Baked summary: WRB class shares, clay/sand/silt %, pH, SOC at 0-30 cm"},
+        "drainage_note": {"type": "string"},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "climate": {
+      "type": "object",
+      "required": ["sources", "dataset"],
+      "properties": {
+        "dataset": {"type": "string", "description": "e.g. ERA5-Land 1991-2020 via Open-Meteo archive"},
+        "koppen": {"type": ["string", "null"]},
+        "gst_c": {"type": ["number", "null"], "description": "Growing-season mean temperature (Apr-Oct N / Oct-Apr S)"},
+        "gdd_winkler": {"type": ["number", "null"]},
+        "huglin": {"type": ["number", "null"]},
+        "rain_annual_mm": {"type": ["number", "null"]},
+        "rain_gs_mm": {"type": ["number", "null"]},
+        "influences": {"type": "array", "items": {"type": "string"}},
+        "risks": {"type": "array", "items": {"enum": ["spring_frost", "winter_freeze", "hail", "drought", "heat", "rot_humidity", "wildfire_smoke"]}},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "topography": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "alt_min_m": {"type": ["number", "null"]}, "alt_max_m": {"type": ["number", "null"]}, "alt_mean_m": {"type": ["number", "null"]},
+        "slope_mean_deg": {"type": ["number", "null"]}, "aspect_main": {"type": ["string", "null"]},
+        "named_slopes": {"type": "array", "items": {"type": "string"}},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "history": {"type": "object", "required": ["text", "sources"], "properties": {"text": {"type": "string"}, "key_dates": {"type": "array", "items": {"type": "object", "required": ["year", "event"], "properties": {"year": {"type": "integer"}, "event": {"type": "string"}}}}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+    "highlights": {"type": "object", "required": ["sources"], "properties": {"styles": {"type": "array", "items": {"type": "string"}}, "sites": {"type": "array", "items": {"type": "string"}}, "producers": {"type": "array", "items": {"type": "string"}, "description": "Only where central to regional identity"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+    "food": {"type": "object", "required": ["sources"], "properties": {"local": {"type": "array", "items": {"type": "string"}}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+    "sommelier": {"$ref": "sommelier.schema.json"},
+    "completeness": {
+      "type": "object",
+      "required": ["phase", "expert_reviewed"],
+      "properties": {
+        "phase": {"enum": ["index", "partial", "complete"]},
+        "expert_reviewed": {"type": "boolean"},
+        "reviewed_on": {"type": "string", "format": "date"},
+        "missing": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "$defs": {
+    "soilUnit": {
+      "type": "object",
+      "required": ["plain"],
+      "properties": {
+        "plain": {"type": "string", "description": "Plain-language name, e.g. 'Devonian slate'"},
+        "lithology": {"type": "string"},
+        "geological_age": {"type": "string", "description": "e.g. Lower Devonian (~400 Ma), Kimmeridgian (Upper Jurassic)"},
+        "origin": {"type": "string"}
+      }
+    }
+  }
+}

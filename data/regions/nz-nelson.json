@@ -1,0 +1,73 @@
+{
+ "id": "nz-nelson",
+ "name": {
+  "local": "Nelson",
+  "en": "Nelson"
+ },
+ "country": "NZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1006",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-nelson.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   172.91,
+   -41.40166
+  ],
+  "bbox": [
+   172.05059,
+   -42.30557,
+   173.59872,
+   -40.49801
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1836/Nelson-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Nelson (IP 1006)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ }
+}

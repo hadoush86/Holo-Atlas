@@ -1,0 +1,171 @@
+// Info sheets (level 4). Only data from the pipeline is shown; nothing is filled in by hand.
+import { getJSON, esc, fmt, srcList } from './util.js';
+import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
+
+const STATUS_TXT = {
+  wine: 'Wine-producing country (OIV records wine production).',
+  wine_unverified: 'Listed as wine-producing; OIV records no wine production. National source still to be attached.',
+  viticulture_only: 'OIV records vineyards (mainly table or drying grapes) but no wine production.',
+  historical_wine: 'Historical wine culture; no current commercial wine production.',
+};
+const PENDING = '<p class="note">Not yet sourced. This section is filled from official specifications and reviewed by the lead wine authority in Phase 4.</p>';
+
+let regionsP = null;
+const regions = () => (regionsP ||= getJSON('data/web/regions.json'));
+const countries = () => getJSON('data/web/countries.json');
+
+function regionButton(r, cname) {
+  const n = r.tr || r.local;
+  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : ''}
+    <span class="src"> · ${esc(r.lvl)}${r.st !== 'registered' ? ' (' + esc(r.st) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
+}
+
+export async function countrySheet(iso) {
+  const [cs, rs] = await Promise.all([countries(), regions()]);
+  const c = cs.find(x => x.iso === iso);
+  if (!c) return `<h1>Unknown country</h1>`;
+  const list = rs.filter(r => r.c === iso).sort((a, b) => (b.tile - a.tile) || (a.tr || a.local).localeCompare(b.tr || b.local));
+  const w = c.oiv.wine_production_khl, v = c.oiv.vineyard_area_ha;
+  return `<h1>${esc(c.name)}</h1><p class="sub">${esc(c.local)}</p>
+    <div class="tags"><span class="tag">${c.world === 'old' ? 'Old World' : 'New World'}</span>
+      <span class="tag ${c.status === 'wine' ? '' : 'warn'}">${esc(c.status.replace('_', ' '))}</span>
+      ${c.overseas_of ? `<span class="tag">overseas, shown with ${esc(c.overseas_of)}</span>` : ''}</div>
+    <p>${esc(STATUS_TXT[c.status])}${c.note ? ' ' + esc(c.note) : ''}</p>
+    ${c.political_note ? `<p class="note">${esc(c.political_note)}</p>` : ''}
+    <h2>OIV statistics</h2>
+    <dl><dt>Wine production</dt><dd>${w.value != null ? fmt(w.value) + ' thousand hl (' + w.year + ')' : '—'}</dd>
+        <dt>Vineyard area</dt><dd>${v.value != null ? fmt(v.value) + ' ha (' + v.year + ')' : '—'}</dd></dl>
+    <p class="note beginner-only">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>
+    <h2>Wine regions (${list.length})</h2>
+    ${list.length ? list.map(r => regionButton(r)).join('') : '<p class="note">' + esc(c.register?.note || 'No regions loaded yet.') + '</p>'}
+    <p class="note expert-only">Register status: <b>${esc(c.register.status)}</b>${c.register.note ? ' · ' + esc(c.register.note) : ''}</p>
+    ${srcList(c.sources)}`;
+}
+
+function climateBlock(cl) {
+  const x = cl.cross_check;
+  const flags = [...(cl.review?.notes || [])];
+  return `<h2>Climate (${esc(cl.period || '')})</h2>
+    <p class="beginner-only">Growing-season average <b>${cl.gst_c} °C</b>; heat summation (Winkler) <b>${fmt(cl.gdd_winkler)}</b> degree-days;
+      about <b>${fmt(cl.rain_annual_mm)} mm</b> of rain a year, ${fmt(cl.rain_gs_mm)} mm of it in the growing season. Climate type ${esc(cl.koppen)}.</p>
+    <dl class="expert-only">
+      <dt>Growing-season mean</dt><dd>${cl.gst_c} °C (σ ${cl.interannual_sd?.gst_c ?? '—'})</dd>
+      <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})</dd>
+      <dt>Huglin index</dt><dd>${fmt(cl.huglin)} (σ ${fmt(cl.interannual_sd?.huglin)})</dd>
+      <dt>Rain, annual</dt><dd>${fmt(cl.rain_annual_mm)} mm</dd>
+      <dt>Rain, growing season</dt><dd>${fmt(cl.rain_gs_mm)} mm</dd>
+      <dt>Köppen</dt><dd>${esc(cl.koppen)}</dd>
+      <dt>Dataset</dt><dd>${esc(cl.dataset)}</dd>
+      <dt>Weighting</dt><dd>${esc(cl.method?.weighting || '')}</dd>
+      ${x ? `<dt>Cross-check</dt><dd>${esc(x.dataset)}: GDD ${fmt(x.gdd_winkler)}, Huglin ${fmt(x.huglin)}, rain ${fmt(x.rain_annual_mm)} mm
+        (${x.flags.length ? 'disagrees' : 'agrees'})</dd>` : ''}
+    </dl>
+    ${flags.map(f => `<p class="flag">${esc(f)}</p>`).join('')}
+    <p class="note expert-only">${esc(cl.method?.gdd || '')}. Grid values (1–4 km) do not capture slope microclimates.</p>
+    ${srcList(cl.sources.concat(x ? x.sources : []))}`;
+}
+
+function terrainBlock(st, meta) {
+  const v = st.vineyard && st.vineyard.alt_min_m != null ? st.vineyard : null;
+  const asp = (s) => Object.entries(s.aspect_shares_pct).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, p]) => `${k} ${p}%`).join(', ');
+  return `<h2>Topography</h2>
+    ${v ? `<p class="beginner-only">Vines grow mostly between <b>${v.alt_p10_m}</b> and <b>${v.alt_p90_m} m</b>, on slopes averaging ${v.slope_mean_deg}°,
+      mostly facing ${esc(v.aspect_main)}.</p>` : ''}
+    <dl class="expert-only">
+      ${v ? `<dt>Vineyards (OSM)</dt><dd>${v.alt_min_m}–${v.alt_max_m} m, p10–p90 ${v.alt_p10_m}–${v.alt_p90_m}, mean ${v.alt_mean_m} m</dd>
+      <dt>Vineyard slope</dt><dd>mean ${v.slope_mean_deg}°, p90 ${v.slope_p90_deg}°</dd>
+      <dt>Vineyard aspect</dt><dd>${asp(v)}</dd>
+      <dt>Parcels</dt><dd>${fmt(v.osm.features)} OSM polygons (${esc((v.osm.osm_timestamp || '').slice(0, 10))})</dd>` : ''}
+      <dt>Appellation</dt><dd>${st.alt_min_m}–${st.alt_max_m} m, mean ${st.alt_mean_m} m, slope ${st.slope_mean_deg}°</dd>
+      <dt>Terrain model</dt><dd>${esc(meta.dem.product)}, ${meta.grid.res_m} m grid, vertical ×${meta.exaggeration}</dd>
+      <dt>Imagery</dt><dd>Sentinel-2 L2A median of ${meta.imagery.n_used} scenes, ${esc(meta.imagery.date_range)}</dd>
+    </dl>
+    ${v ? '' : `<p class="note">${esc(st.vineyard?.note || 'No vineyard parcel layer for this region.')}</p>`}
+    <p class="note expert-only">${esc(v ? v.scope : st.scope)}</p>`;
+}
+
+function soilBlock(soil) {
+  const s = soil.summary, top = s.wrb_shares.filter(x => x.share_pct >= 1);
+  return `<h2>Soil (modelled)</h2>
+    <p class="beginner-only">Satellite-and-model soil map: mostly ${top.slice(0, 2).map(x => `<b>${esc(x.class)}</b>`).join(' and ')}.
+      Local vineyard soils (for example slate, schist or terraces) need the geological description, coming in Phase 4.</p>
+    <dl class="expert-only">
+      <dt>WRB groups</dt><dd>${top.map(x => `${esc(x.class)} ${x.share_pct}%`).join(', ')}</dd>
+      ${['clay', 'sand', 'silt', 'phh2o', 'soc'].map(k => s[k]?.mean != null ? `<dt>${esc(s[k].label)}</dt><dd>${s[k].mean} ${esc(s[k].unit)} (p10–p90 ${s[k].p10}–${s[k].p90}), ${esc(s[k].depth)}</dd>` : '').join('')}
+    </dl>
+    <p class="note">ISRIC SoilGrids is a 250 m machine-learning model. It cannot resolve terraces or the parent rock that defines many crus.</p>`;
+}
+
+export async function regionSheet(id, meta) {
+  const [r, rs, cs] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries()]);
+  const c = cs.find(x => x.iso === r.country);
+  const cl = r.classification;
+  const name = r.name.translit || r.name.local;
+  const kids = rs.filter(x => x.parent === id), parent = r.parent ? rs.find(x => x.id === r.parent) : null;
+  const loc = r.location || {};
+  return `<h1>${esc(name)}</h1>
+    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : ''}${esc(cl.level)} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
+      ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
+    <div class="tags"><span class="tag">${esc(cl.register_id)}</span><span class="tag">${esc(cl.status)}</span>
+      ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
+      ${loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
+    ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
+    ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
+    ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${meta ? climateBlock(meta.climate) + terrainBlock(meta.elevation_stats, meta) + soilBlock(meta.soil) : `<p class="note">No 3D terrain baked for this region yet (Phase 4).</p>`}
+    <h2>Grapes, styles and rules</h2>${PENDING}
+    <h2>History, highlights and food</h2>${PENDING}
+    <h2>Sommelier</h2>${PENDING}
+    <h2>Identity sources</h2>${srcList(r.identity_sources)}
+    ${meta ? srcList(meta.sources) : ''}
+    <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;
+}
+
+export async function grapeSheet(id) {
+  const g = await getJSON(`data/grapes/${id}.json`);
+  const o = g.origin;
+  const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
+  return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(g.prime_name)} · VIVC ${g.vivc}</p>
+    <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
+      ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
+    <h2>Origin</h2>
+    <dl><dt>Country/area</dt><dd>${esc(o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : 'not recorded')}</dd>
+      ${o.parents?.length ? `<dt>Parents (DNA)</dt><dd>${o.parents.map(esc).join(' × ')}</dd>` : ''}
+      ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
+      ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}</dl>
+    <h2>Synonyms (${syn.length})</h2>
+    <p class="note">From VIVC, not yet curated by the lead wine authority.</p>
+    <p class="beginner-only">${syn.slice(0, 12).map(s => esc(s.name)).join(', ')}${syn.length > 12 ? '…' : ''}</p>
+    <p class="expert-only">${syn.map(s => esc(s.name)).join(', ')}</p>
+    ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
+    <h2>Growing, wine profile, where it grows</h2>${PENDING}
+    ${srcList(g.identity_sources)}`;
+}
+
+export function legendHTML(layers, meta) {
+  if (layers.soil) return '<b>Soil (SoilGrids WRB)</b>' + meta.soil.legend.map(l => `<div class="row"><i style="background:${esc(l.color)}"></i>${esc(l.class)}</div>`).join('');
+  if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
+  if (layers.aspect) return '<b>Aspect (facing)</b>' + Object.entries(ASPECT_COLS).map(([k, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${k}</div>`).join('') +
+    '<div class="row"><i style="background:rgb(200,200,200)"></i>flat (&lt;2°)</div>';
+  if (layers.vineyards && meta.files.vineyards) return '<div class="row"><i style="background:#c58be0"></i>Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
+  return '<div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
+}
+
+export function aboutHTML() {
+  return `<h1 id="about-title">Terroir Atlas</h1>
+  <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery. Every fact links to its source.
+  The United States, Spain and Australia are excluded by project rule; grapes that originate there still appear with their true origin.</p>
+  <h2>Data and licences</h2><ul class="list">
+  <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
+  <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data.</li>
+  <li>Globe: NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli), public domain.</li>
+  <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
+  <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>
+  <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
+  <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
+  <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
+  <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
+  <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li></ul>
+  <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
+  Climate values describe 1–4 km grid cells, not individual slopes.</p>`;
+}

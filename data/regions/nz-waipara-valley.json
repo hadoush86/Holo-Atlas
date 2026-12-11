@@ -1,0 +1,77 @@
+{
+ "id": "nz-waipara-valley",
+ "name": {
+  "local": "Waipara Valley",
+  "en": "Waipara Valley",
+  "alt": [
+   "Waipara"
+  ]
+ },
+ "country": "NZ",
+ "parent": "nz-north-canterbury",
+ "children": [],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1010",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-north-canterbury)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-waipara-valley.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   172.76568,
+   -43.04991
+  ],
+  "bbox": [
+   172.60136,
+   -43.14716,
+   172.94494,
+   -42.95134
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1845/Waipara-Valley-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Waipara Valley / Waipara (IP 1010)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ }
+}

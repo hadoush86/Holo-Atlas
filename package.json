@@ -1,0 +1,11 @@
+{
+  "name": "terroir-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview3d": "node pipeline/src/preview3d.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

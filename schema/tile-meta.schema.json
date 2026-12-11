@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/tile-meta.schema.json",
+  "title": "Baked terrain tile meta.json",
+  "type": "object",
+  "required": ["region", "bounds", "exaggeration", "sea_level_dm", "dem", "imagery", "baked_at", "sources"],
+  "properties": {
+    "region": {"type": "string"},
+    "bounds": {"$ref": "common.schema.json#/$defs/bbox"},
+    "margin_deg": {"type": "number"},
+    "grid": {"type": "object", "properties": {"width": {"type": "integer"}, "height": {"type": "integer"}, "res_m": {"type": "number"}}},
+    "exaggeration": {"type": "number", "minimum": 1},
+    "sea_level_dm": {"type": "integer"},
+    "elevation_encoding": {"const": "uint16-decimetres-above-base", "description": "16-bit PNG; elevation_m = (value + base_dm) / 10. Lossless decimetres covering 6553 m of relief (int16 would cap at 3276 m)."},
+    "base_dm": {"type": "integer"},
+    "crs": {"type": "string"},
+    "bounds_utm": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+    "z_range_m": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+    "files": {"type": "object", "required": ["height", "image", "soil", "mask"]},
+    "dem": {"type": "object", "required": ["product"], "properties": {"product": {"enum": ["Copernicus GLO-30", "Copernicus GLO-90"]}, "tiles": {"type": "array", "items": {"type": "string"}}}},
+    "imagery": {"type": "object", "required": ["product"], "properties": {"product": {"const": "Sentinel-2 L2A"}, "scenes": {"type": "array", "items": {"type": "string"}}, "date_range": {"type": "string"}, "composite": {"type": "string"}, "max_cloud_pct": {"type": "number"}}},
+    "soil": {"type": "object"},
+    "climate": {"type": "object", "required": ["dataset", "gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm", "koppen", "sources"]},
+    "elevation_stats": {"type": "object", "required": ["alt_min_m", "alt_max_m", "alt_mean_m", "slope_mean_deg", "aspect_main"]},
+    "baked_at": {"type": "string", "format": "date-time"},
+    "sources": {"$ref": "common.schema.json#/$defs/sources"}
+  }
+}

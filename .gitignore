@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+# large / re-downloadable raw inputs
+pipeline/raw/ne/
+pipeline/raw/*.zip
+pipeline/raw/vivc/
+pipeline/raw/gisco/
+pipeline/raw/eu_pdo/*.gpkg
+pipeline/raw/nz_gi/
+pipeline/raw/bakecache/
+node_modules/
+pipeline/raw/bmng_july_5400.jpg

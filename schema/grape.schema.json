@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terroir-atlas/schema/grape.schema.json",
+  "title": "Grape variety (VIVC identity reference)",
+  "type": "object",
+  "required": ["id", "prime_name", "vivc", "identity_sources", "completeness"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "prime_name": {"type": "string", "description": "VIVC prime name, as written by VIVC (upper case)"},
+    "display_name": {"type": "string", "description": "Common name in title case with correct accents, e.g. 'Riesling', 'Grüner Veltliner'"},
+    "vivc": {"type": "integer"},
+    "wikidata": {"type": "string"},
+    "berry_colour": {"enum": ["blanc", "gris", "rose", "rouge", "noir", null]},
+    "utilization": {"type": ["string", "null"], "description": "VIVC utilization field (e.g. WINE GRAPE, WINE GRAPE, TABLE GRAPE)"},
+    "species": {"type": ["string", "null"]},
+    "species_class": {"enum": ["vinifera", "hybrid", "interspecific", "non_vinifera", null]},
+    "piwi": {"type": ["boolean", "null"], "description": "Fungus-resistant variety (PIWI); only true when a source says so"},
+    "synonyms": {
+      "type": "array",
+      "items": {"type": "object", "required": ["name", "source"], "properties": {"name": {"type": "string"}, "country": {"type": "string"}, "source": {"enum": ["vivc", "national_catalogue", "law", "reference"]}, "curated_note": {"type": "string"}, "search": {"type": "boolean", "description": "false = not used for search (e.g. name of a distinct variety; historical misnomer)"}, "conflicts_with": {"type": "string"}}}
+    },
+    "origin": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "country": {"type": ["string", "null"], "description": "Origin may be Spain or USA (grape encyclopedia only)"},
+        "area": {"type": ["string", "null"]},
+        "parents": {"type": "array", "items": {"type": "string"}, "maxItems": 2},
+        "pedigree_confirmed_by_markers": {"type": ["boolean", "null"]},
+        "pedigree_as_given": {"type": ["string", "null"]},
+        "breeder": {"type": ["string", "null"]},
+        "year_crossed": {"type": ["integer", "null"]},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
+    "identity_sources": {"$ref": "common.schema.json#/$defs/sources"},
+    "viticulture": {"type": "object", "required": ["sources"], "properties": {"budbreak": {"enum": ["early", "mid", "late", null]}, "ripening": {"enum": ["early", "mid", "late", null]}, "vigour": {"enum": ["low", "moderate", "high", null]}, "disease": {"type": "array", "items": {"type": "string"}}, "climate_pref": {"type": "string"}, "soil_pref": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+    "wine": {"type": "object", "required": ["sources"], "properties": {"aromas": {"type": "array", "items": {"type": "string"}}, "acid": {"type": "string"}, "tannin": {"type": "string"}, "body": {"type": "string"}, "styles": {"type": "array", "items": {"type": "string"}}, "ageing": {"type": "string"}, "partners": {"type": "array", "items": {"type": "string"}}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+    "regions": {"type": "array", "items": {"type": "string"}, "description": "Region ids; must be mirrored in region.grapes"},
+    "area_by_country": {"type": "array", "items": {"type": "object", "required": ["country", "area_ha", "year", "source"], "properties": {"country": {"type": "string"}, "area_ha": {"type": "number"}, "year": {"type": "integer"}, "source": {"$ref": "common.schema.json#/$defs/source"}}}},
+    "sommelier": {"$ref": "sommelier.schema.json"},
+    "inclusion": {"type": "object", "description": "Why this grape is in the encyclopedia", "properties": {"reasons": {"type": "array", "items": {"enum": ["vivc_area_in_covered_country", "eu_national_catalogue", "named_in_appellation", "wikidata_vivc_candidate", "utilization_unknown"]}}}},
+    "completeness": {"type": "object", "required": ["phase", "expert_reviewed"], "properties": {"phase": {"enum": ["index", "partial", "complete"]}, "expert_reviewed": {"type": "boolean"}, "missing": {"type": "array", "items": {"type": "string"}}}}
+  }
+}

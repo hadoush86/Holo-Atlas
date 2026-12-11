@@ -1,0 +1,180 @@
+"""Build the web app's static data under data/web/ (small, mobile-friendly derivatives).
+
+- globe/bmng-july-{4096,2048}.jpg  NASA Blue Marble Next Generation, true colour, July 2004 (public domain).
+- countries.geojson   in-scope countries only (simplified Natural Earth 10m), with status. Excluded countries
+                      (US, ES, AU) are not drawn or listed at all.
+- regions.json        one record per region: id, names, country, level, centroid, bbox, tile flag.
+- search.json         countries, regions (local, translit, alt names) and grapes (display + searchable VIVC synonyms).
+- tiles/<id>/         web tiles: height.webp (lossless, RGB-packed uint16 dm, exact in browsers), image.webp, soil.png,
+                      mask.png, vineyards.png, meta.json (trimmed). Max 2048 px heights and imagery.
+"""
+import json
+import pathlib
+import shutil
+import unicodedata
+
+import numpy as np
+import requests
+import shapefile
+import yaml
+from PIL import Image
+from shapely.geometry import mapping, shape
+
+Image.MAX_IMAGE_PIXELS = None
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+DATA = ROOT / "data"
+WEB = DATA / "web"
+RAW = ROOT / "pipeline" / "raw"
+UA = {"User-Agent": "TerroirAtlas-pipeline/0.1 (open-data research)"}
+BMNG = ("https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/"
+        "world.200407.3x5400x2700.jpg")
+CFG = yaml.safe_load((ROOT / "pipeline" / "config" / "countries.yaml").read_text())
+EXCL = set(CFG["excluded"]) | set(CFG["excluded_territories"])
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return " ".join("".join(c if c.isalnum() else " " for c in s).split())
+
+
+def globe():
+    d = WEB / "globe"
+    d.mkdir(parents=True, exist_ok=True)
+    raw = RAW / "bmng_july_5400.jpg"
+    if not raw.exists():
+        r = requests.get(BMNG, headers=UA, timeout=300)
+        r.raise_for_status()
+        raw.write_bytes(r.content)
+    im = Image.open(raw).convert("RGB")
+    for w in (4096, 2048):
+        im.resize((w, w // 2), Image.LANCZOS).save(d / f"bmng-july-{w}.jpg", quality=86, optimize=True, progressive=True)
+    (d / "SOURCE.json").write_text(json.dumps({"url": BMNG, "title": "Blue Marble: Next Generation, July 2004 (true colour)",
+        "publisher": "NASA Earth Observatory (Reto Stöckli), public domain"}, indent=1))
+
+
+def countries():
+    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text())}
+    r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
+    feats, geoms = [], {}
+    for sr in r.iterShapeRecords():
+        d = sr.record.as_dict()
+        iso = d["ISO_A2_EH"] if d["ISO_A2_EH"] not in ("-99", None) else d["ISO_A2"]
+        if iso in EXCL or iso not in cs:
+            continue
+        g = shape(sr.shape.__geo_interface__).buffer(0)
+        geoms[iso] = geoms[iso].union(g) if iso in geoms else g
+    for iso, g in geoms.items():
+        c = cs[iso]
+        g = g.simplify(0.03, preserve_topology=True)
+        feats.append({"type": "Feature", "properties": {"iso": iso, "name": c["name"]["en"], "local": c["name"]["local"],
+                      "status": c["status"]}, "geometry": json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), 3))})
+    missing = sorted(set(cs) - set(geoms))
+    (WEB / "countries.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats,
+        "attribution": "Natural Earth (public domain)", "no_polygon": missing}, separators=(",", ":"), ensure_ascii=False))
+    out = []
+    for iso, c in sorted(cs.items()):
+        out.append({"iso": iso, "name": c["name"]["en"], "local": c["name"]["local"], "status": c["status"],
+                    "world": c["world"], "note": c.get("status_note"), "political_note": c.get("political_note"),
+                    "overseas_of": c.get("overseas_of"), "register": c["region_register"],
+                    "oiv": c["oiv"], "sources": c["sources"]})
+    (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("countries:", len(feats), "polygons; without NE polygon:", missing)
+
+
+def regions():
+    tiles = {p.name for p in (DATA / "tiles").iterdir() if (p / "meta.json").exists()} if (DATA / "tiles").exists() else set()
+    out = []
+    for f in sorted((DATA / "regions").glob("*.json")):
+        if f.name == "index.json":
+            continue
+        r = json.loads(f.read_text())
+        if r["country"] in EXCL:
+            continue
+        loc = r.get("location") or {}
+        out.append({"id": r["id"], "local": r["name"]["local"], "en": r["name"].get("en"), "tr": r["name"].get("translit"),
+                    "alt": r["name"].get("alt"), "c": r["country"], "lvl": r["classification"]["level"],
+                    "eu": r["classification"].get("eu_type"), "st": r["classification"]["status"],
+                    "parent": r.get("parent"), "kids": r.get("children") or [],
+                    "xy": loc.get("centroid"), "bbox": loc.get("bbox"), "bsrc": loc.get("boundary_source_tier"),
+                    "tile": r["id"] in tiles})
+    (WEB / "regions.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(x["tile"] for x in out))
+    return out
+
+
+def search(regs):
+    items = []
+    for c in json.loads((WEB / "countries.json").read_text()):
+        keys = {norm(c["name"]), *(norm(x) for x in c["local"].split(" / "))}
+        items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": c["local"], "n": sorted(keys)})
+    cname = {c["iso"]: c["name"] for c in json.loads((WEB / "countries.json").read_text())}
+    for r in regs:
+        names = [r["local"], r.get("en"), r.get("tr"), *(r.get("alt") or [])]
+        keys = {norm(x) for x in names if x}
+        items.append({"k": "region", "id": r["id"], "t": r.get("tr") or r["local"],
+                      "s": f"{r['lvl']} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") else ""),
+                      "n": sorted(keys)})
+    for g in json.loads((DATA / "grapes" / "index.json").read_text()):
+        keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
+        origin = (g["origin"] or "").title()
+        items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or '?'} · {origin}".strip(" ·"),
+                      "n": sorted(k for k in keys if k)})
+    (WEB / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")))
+    print("search items:", len(items), "keys:", sum(len(i["n"]) for i in items))
+
+
+def tiles():
+    for d in sorted((DATA / "tiles").iterdir()):
+        if not (d / "meta.json").exists():
+            continue
+        m = json.loads((d / "meta.json").read_text())
+        o = WEB / "tiles" / d.name
+        if o.exists():
+            shutil.rmtree(o)
+        o.mkdir(parents=True)
+        h = np.array(Image.open(d / "height.png")).astype(np.uint16)
+        H, W = h.shape
+        f = min(1.0, 2048 / max(H, W))
+        if f < 1:
+            # average in float metres, then re-encode (keeps relief honest at lower resolution)
+            hw, hh = max(2, round(W * f)), max(2, round(H * f))
+            h = np.array(Image.fromarray(h.astype(np.float32), mode="F").resize((hw, hh), Image.BOX))
+            h = np.clip(np.round(h), 0, 65535).astype(np.uint16)
+        rgb = np.zeros((*h.shape, 3), dtype=np.uint8)
+        rgb[..., 0] = h >> 8
+        rgb[..., 1] = h & 255
+        Image.fromarray(rgb, "RGB").save(o / "height.webp", lossless=True, method=6, quality=100)
+        im = Image.open(d / "image.jpg").convert("RGB")
+        fi = min(1.0, 2048 / max(im.size))
+        if fi < 1:
+            im = im.resize((round(im.width * fi), round(im.height * fi)), Image.LANCZOS)
+        im.save(o / "image.webp", quality=80, method=6)
+        for name, mx in (("soil.png", 1024), ("mask.png", 1024), ("vineyards.png", 2048)):
+            if (d / name).exists():
+                x = Image.open(d / name)
+                fx = min(1.0, mx / max(x.size))
+                if fx < 1:
+                    x = x.resize((round(x.width * fx), round(x.height * fx)), Image.NEAREST)
+                x.save(o / name, optimize=True)
+        wm = {k: m[k] for k in ("region", "bounds", "crs", "bounds_utm", "exaggeration", "base_dm", "sea_level_dm",
+                                "z_range_m", "dem", "climate", "elevation_stats", "baked_at", "sources")}
+        wm["imagery"] = {k: m["imagery"][k] for k in ("product", "date_range", "n_used", "mgrs_tiles", "composite")}
+        wm["soil"] = {"legend": m["soil"]["legend"], "summary": m["soil"]["summary"]}
+        wm["grid"] = {"width": int(h.shape[1]), "height": int(h.shape[0]),
+                      "res_m": round((m["bounds_utm"][2] - m["bounds_utm"][0]) / h.shape[1], 2)}
+        wm["height_encoding"] = "lossless WebP RGB: value = R*256 + G (decimetres above base_dm)"
+        wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png", "mask": "mask.png",
+                       **({"vineyards": "vineyards.png"} if (o / "vineyards.png").exists() else {})}
+        (o / "meta.json").write_text(json.dumps(wm, ensure_ascii=False, separators=(",", ":")))
+        size = sum(p.stat().st_size for p in o.iterdir()) / 1e6
+        print(f"web tile {d.name}: {wm['grid']['width']}x{wm['grid']['height']} @ {wm['grid']['res_m']} m, {size:.1f} MB")
+
+
+if __name__ == "__main__":
+    WEB.mkdir(parents=True, exist_ok=True)
+    globe()
+    countries()
+    regs = regions()
+    search(regs)
+    tiles()
