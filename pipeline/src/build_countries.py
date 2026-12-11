@@ -171,6 +171,11 @@ def main():
                 rr["note"] = reg["pending"][iso]
         elif iso == "NZ":
             rr = {"status": "official_loaded", "registers": [reg[iso]]}
+        elif iso == "CL":
+            rr = {"status": "official_loaded", "registers": ["Decreto 464 de 1994 (zonificación vitícola), consolidated text "
+                  "14-JUL-2026, LeyChile idNorma 13601"],
+                  "note": "6 wine regions, subregions, zones and areas, the Rapa Nui area and the special DO Secano Interior; "
+                          "the 61 Chilean GIs in the UK register are attached to their decree units."}
         elif iso == "AR":
             rr = {"status": "official_loaded", "registers": ["INV (Instituto Nacional de Vitivinicultura): Listado completo de IG y DOC, "
                   "actualizado a septiembre 2025 - https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"],

@@ -42,7 +42,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | BG | Bulgaria | България | `wine` | 639 (2025) | 57,660 (2025) | yes | `official_loaded` |  |
 | KH | Cambodia | កម្ពុជា | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CA | Canada | Canada | `wine` | 645 (2025) | 9,505 (2025) | yes | `official_partial` |  |
-| CL | Chile | Chile | `wine` | 8,386 (2025) | 153,561 (2025) | yes | `official_partial` |  |
+| CL | Chile | Chile | `wine` | 8,386 (2025) | 153,561 (2025) | yes | `official_loaded` | Decreto 464 de 1994 (consolidated 14-JUL-2026): 119 units (regions, subregions, zones, areas, Rapa Nui, DOE Secano Interior); UK register rows attached. Boundaries pending. |
 | CN | China | 中华人民共和国 | `wine` | 2,161 (2025) | 733,493 (2025) | yes | `official_partial` |  |
 | CO | Colombia | Colombia | `wine` | 25 (2025) | 3,228 (2025) | yes | `pending` |  |
 | HR | Croatia | Hrvatska | `wine` | 699 (2025) | 21,433 (2025) | yes | `official_loaded` |  |

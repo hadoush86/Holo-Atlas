@@ -26,7 +26,7 @@ await mkdir(outDir, { recursive: true });
 const ALL_VP = [['iphone-se', 375, 667], ['iphone-pro-max', 430, 932], ['landscape', 932, 430], ['foldable', 760, 840]];
 const VIEWPORTS = process.env.VIEWPORTS ? ALL_VP.filter(v => process.env.VIEWPORTS.split(',').includes(v[0])) : ALL_VP;
 const SEARCH = [['Cannonau', 'Grenache'], ['Kekfrankos', 'Blaufränkisch'], ['Primitivo', 'Zinfandel'], ['Tinta Roriz', 'Tempranillo'],
-  ['Ugni Blanc', 'Trebbiano'], ['Spatburgunder', 'Pinot'], ['santorini', 'Santorini'], ['Uco Valley', 'Valle de Uco'], ['Bannockburn', 'Bannockburn'], ['barolo', 'Barolo']];
+  ['Ugni Blanc', 'Trebbiano'], ['Spatburgunder', 'Pinot'], ['santorini', 'Santorini'], ['Uco Valley', 'Valle de Uco'], ['Leyda', 'Valle de Leyda'], ['Bannockburn', 'Bannockburn'], ['barolo', 'Barolo']];
 
 const countries = JSON.parse(await readFile(join(root, 'data/web/countries.json'), 'utf8'));
 const regions = JSON.parse(await readFile(join(root, 'data/web/regions.json'), 'utf8'));
@@ -35,7 +35,7 @@ const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 42949672
 const pool = [...regions]; const sample = [];
 for (let i = 0; i < +(process.env.N_REGIONS || 50) && pool.length; i++) sample.push(pool.splice(Math.floor(rnd() * pool.length), 1)[0]);
 // fixed cases: the newest register (Argentina, INV) and its D.O.C. category
-for (const id of ['ar-lujan-de-cuyo-doc', 'ar-paraje-altamira']) { const r = regions.find(x => x.id === id); if (r && !sample.includes(r)) sample.push(r); }
+for (const id of ['ar-lujan-de-cuyo-doc', 'ar-paraje-altamira', 'cl-apalta', 'cl-secano-interior']) { const r = regions.find(x => x.id === id); if (r && !sample.includes(r)) sample.push(r); }
 
 const results = []; let failed = 0; const timing = {};
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });

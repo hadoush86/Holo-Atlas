@@ -170,9 +170,9 @@ def bake_tile(t, max_px, img_px):
     tid = t["id"]
     out = WEB / tid
     tmp = WEB / (tid + ".partial")
-    if tmp.exists():
-        shutil.rmtree(tmp)
-    tmp.mkdir(parents=True)
+    tmp.mkdir(parents=True, exist_ok=True)  # claimed (created empty) by main(); any earlier content is a failed attempt
+    for x in tmp.iterdir():
+        shutil.rmtree(x) if x.is_dir() else x.unlink()
     mem = member_geoms(t["members"])
     union = unary_union([g for _, g in mem.values()])
     grid = B.make_grid(union, max_px)
@@ -240,6 +240,22 @@ def bake_tile(t, max_px, img_px):
     return meta
 
 
+RUN_START = dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=5)  # pool workers start within seconds of each other
+
+
+def failed_since(t0):
+    out = set()
+    if LOG.exists():
+        for line in LOG.read_text().splitlines():
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            if not r.get("ok") and dt.datetime.fromisoformat(r["at"]) >= t0:
+                out.add(r["tile"])
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-px", type=int, default=1536)
@@ -250,6 +266,7 @@ def main():
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
     ap.add_argument("--redo-imagery", nargs="*", help="rebuild the imagery of these baked tiles (or all batch tiles if none given)")
+    ap.add_argument("--worker", default="1", help="label of this worker in the pool (logs only)")
     ap.add_argument("--shard", default="0/1", help="i/n: bake only every n-th tile starting at i (parallel workers)")
     a = ap.parse_args()
     if a.redo_imagery is not None:
@@ -283,11 +300,28 @@ def main():
             continue
         if t["country"] in a.skip_country or (a.country and t["country"] not in a.country):
             continue
-        if t.get("baked_trial") or (WEB / t["id"] / "meta.json").exists() or (WEB / (t["id"] + ".partial")).exists():
+        if t.get("baked_trial") or (WEB / t["id"] / "meta.json").exists():
+            continue
+        # a tile that already failed during this pool run (another worker) is left for an explicit --only retry
+        if t["id"] in failed_since(RUN_START):
+            continue
+        try:  # atomic claim: mkdir fails if another worker already holds this tile, so any number of workers can share the plan
+            (WEB / (t["id"] + ".partial")).mkdir(parents=True)
+        except FileExistsError:
             continue
         try:
             print(f"[{t['id']}] {len(t['members'])} members, {t['extent_km']} km", flush=True)
-            m = bake_tile(t, a.max_px, a.img_px)
+            for attempt in (1, 2):  # one retry for transient network errors (truncated COG reads, STAC/HTTP timeouts)
+                try:
+                    m = bake_tile(t, a.max_px, a.img_px)
+                    break
+                except Exception as e:
+                    transient = type(e).__name__ in ("RasterioIOError", "APIError", "ConnectionError", "ReadTimeout",
+                                                     "ChunkedEncodingError", "CPLE_HttpResponseError") or "Cannot read" in str(e)
+                    if attempt == 2 or not transient:
+                        raise
+                    print(f"  transient {type(e).__name__}; retrying in 30 s", flush=True)
+                    time.sleep(30)
             rec = {"tile": t["id"], "ok": True, "seconds": m["bake_seconds"], "members": len(t["members"])}
             print(f"  ok in {m['bake_seconds']} s", flush=True)
         except Exception as e:

@@ -148,7 +148,7 @@ def uk_records(existing_names):
     for row in d["rows"]:
         cc = (row.get("country_of_origin") or [None])[0]
         iso = UK_ISO.get(cc)
-        if not iso or iso in EXCLUDED:
+        if not iso or iso in EXCLUDED or iso == "CL":  # Chile comes from Decreto 464 (cl_decreto464.py)
             continue
         title = re.sub(r"\s+", " ", row["title"]).strip()
         key = row["link"].rsplit("/", 1)[-1]
@@ -185,7 +185,12 @@ def uk_records(existing_names):
 
 def main():
     from ar_inv import ar_records  # Argentina: INV I.G./D.O.C. list
-    recs = eu_records() + nz_records() + ar_records()
+    from cl_decreto464 import cl_records  # Chile: Decreto 464 zoning (UK register rows attached as second source)
+    uk = json.loads((RAW / "uk_gi_wines.json").read_text())
+    cl, unmatched = cl_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "chile"], uk)
+    if unmatched:
+        sys.exit(f"Chilean UK rows not matched to Decreto 464: {unmatched}")
+    recs = eu_records() + nz_records() + ar_records() + cl
     recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
     (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}
