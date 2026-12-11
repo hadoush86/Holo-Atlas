@@ -31,3 +31,59 @@
 {"tile": "t-it-0128", "ok": true, "seconds": 339, "members": 5, "at": "2026-12-11T06:47:12+00:00"}
 {"tile": "t-fr-clairette-du-languedoc", "ok": true, "seconds": 376, "members": 21, "at": "2026-12-11T06:50:21+00:00"}
 {"tile": "t-it-0212", "ok": true, "seconds": 349, "members": 4, "at": "2026-12-11T06:51:03+00:00"}
+{"tile": "t-it-0179", "ok": true, "seconds": 381, "members": 6, "at": "2026-12-11T06:52:54+00:00"}
+{"tile": "t-it-0172", "ok": true, "seconds": 420, "members": 5, "at": "2026-12-11T06:54:12+00:00"}
+{"tile": "t-fr-beaumes-de-venise", "ok": true, "seconds": 306, "members": 19, "at": "2026-12-11T06:55:27+00:00"}
+{"tile": "t-it-0144", "ok": true, "seconds": 324, "members": 3, "at": "2026-12-11T06:56:27+00:00"}
+{"tile": "t-it-0196", "ok": true, "seconds": 365, "members": 6, "at": "2026-12-11T06:58:59+00:00"}
+{"tile": "t-fr-anjou-brissac", "ok": true, "seconds": 288, "members": 18, "at": "2026-12-11T07:00:15+00:00"}
+{"tile": "t-it-0192", "ok": true, "seconds": 410, "members": 5, "at": "2026-12-11T07:01:02+00:00"}
+{"tile": "t-it-0164", "ok": true, "seconds": 335, "members": 3, "at": "2026-12-11T07:02:02+00:00"}
+{"tile": "t-it-0136", "ok": true, "seconds": 310, "members": 5, "at": "2026-12-11T07:04:09+00:00"}
+{"tile": "t-fr-cotes-du-rhone-villages-massif-d-uchaux", "ok": true, "seconds": 299, "members": 17, "at": "2026-12-11T07:05:15+00:00"}
+{"tile": "t-it-0153", "ok": true, "seconds": 358, "members": 4, "at": "2026-12-11T07:06:59+00:00"}
+{"tile": "t-it-0183", "ok": true, "seconds": 352, "members": 3, "at": "2026-12-11T07:07:54+00:00"}
+{"tile": "t-fr-blaye", "ok": true, "seconds": 312, "members": 16, "at": "2026-12-11T07:10:26+00:00"}
+{"tile": "t-it-0174", "ok": true, "seconds": 391, "members": 5, "at": "2026-12-11T07:10:39+00:00"}
+{"tile": "t-it-0161", "ok": true, "seconds": 349, "members": 4, "at": "2026-12-11T07:12:49+00:00"}
+{"tile": "t-fr-bugey", "ok": false, "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-fr-bugey.partial/soil.png'", "trace": "Traceback (most recent call last):\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 289, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 198, in bake_tile\n    Image.fromarray(B.soil_rgba(wrb)).save(tmp / \"soil.png\", optimize=True)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/holo-atlas/.venv/lib/python3.13/site-packages/PIL/Image.py\", line 2707, in save\n    fp = builtins.open(filename, \"w+b\")\nFileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-fr-bugey.partial/soil.png'\n", "at": "2026-12-11T07:14:05+00:00"}
+{"tile": "t-it-0218", "ok": false, "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0218.partial/image.webp'", "trace": "Traceback (most recent call last):\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 289, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 195, in bake_tile\n    Image.fromarray(img).save(tmp / \"image.webp\", quality=74, method=6)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/holo-atlas/.venv/lib/python3.13/site-packages/PIL/Image.py\", line 2707, in save\n    fp = builtins.open(filename, \"w+b\")\nFileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0218.partial/image.webp'\n", "at": "2026-12-11T07:14:50+00:00"}
+{"tile": "t-it-0199", "ok": false, "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0199.partial/soil.png'", "trace": "Traceback (most recent call last):\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 289, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 198, in bake_tile\n    Image.fromarray(B.soil_rgba(wrb)).save(tmp / \"soil.png\", optimize=True)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/holo-atlas/.venv/lib/python3.13/site-packages/PIL/Image.py\", line 2707, in save\n    fp = builtins.open(filename, \"w+b\")\nFileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0199.partial/soil.png'\n", "at": "2026-12-11T07:14:53+00:00"}
+{"tile": "t-it-0193", "ok": false, "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0193.partial/meta.json'", "trace": "Traceback (most recent call last):\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 289, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 236, in bake_tile\n    (tmp / \"meta.json\").write_text(json.dumps(meta, ensure_ascii=False, separators=(\",\", \":\")))\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/pathlib/_local.py\", line 555, in write_text\n    return PathBase.write_text(self, data, encoding, errors, newline)\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/pathlib/_abc.py\", line 651, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/pathlib/_local.py\", line 537, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/user/holo-atlas/data/web/tiles/t-it-0193.partial/meta.json'\n", "at": "2026-12-11T07:15:24+00:00"}
+{"tile": "t-fr-bergerac", "ok": true, "seconds": 352, "members": 12, "at": "2026-12-11T07:19:57+00:00"}
+{"tile": "t-it-0215", "ok": true, "seconds": 333, "members": 3, "at": "2026-12-11T07:20:57+00:00"}
+{"tile": "t-it-0147", "ok": true, "seconds": 402, "members": 3, "at": "2026-12-11T07:21:33+00:00"}
+{"tile": "t-it-0154", "ok": true, "seconds": 408, "members": 4, "at": "2026-12-11T07:21:41+00:00"}
+{"tile": "t-it-0126", "ok": true, "seconds": 334, "members": 2, "at": "2026-12-11T07:26:31+00:00"}
+{"tile": "t-it-0167", "ok": true, "seconds": 306, "members": 3, "at": "2026-12-11T07:26:39+00:00"}
+{"tile": "t-fr-banyuls", "ok": true, "seconds": 434, "members": 11, "at": "2026-12-11T07:27:11+00:00"}
+{"tile": "t-it-0200", "ok": true, "seconds": 351, "members": 4, "at": "2026-12-11T07:27:32+00:00"}
+{"tile": "t-fr-vin-de-savoie-abymes-ou-les-abymes", "ok": true, "seconds": 229, "members": 9, "at": "2026-12-11T07:31:00+00:00"}
+{"tile": "t-it-0185", "ok": true, "seconds": 286, "members": 3, "at": "2026-12-11T07:31:25+00:00"}
+{"tile": "t-it-0137", "ok": true, "seconds": 308, "members": 2, "at": "2026-12-11T07:31:39+00:00"}
+{"tile": "t-it-0155", "ok": true, "seconds": 310, "members": 2, "at": "2026-12-11T07:36:49+00:00"}
+{"tile": "t-it-0202", "ok": true, "seconds": 325, "members": 3, "at": "2026-12-11T07:36:50+00:00"}
+{"tile": "t-it-0130", "ok": true, "seconds": 565, "members": 3, "at": "2026-12-11T07:36:57+00:00"}
+{"tile": "t-fr-cabardes", "ok": true, "seconds": 412, "members": 8, "at": "2026-12-11T07:37:52+00:00"}
+{"tile": "t-it-0159", "ok": true, "seconds": 290, "members": 3, "at": "2026-12-11T07:41:47+00:00"}
+{"tile": "t-it-0216", "ok": true, "seconds": 331, "members": 3, "at": "2026-12-11T07:42:22+00:00"}
+{"tile": "t-fr-chateau-grillet", "ok": true, "seconds": 275, "members": 8, "at": "2026-12-11T07:42:27+00:00"}
+{"tile": "t-it-0127", "ok": true, "seconds": 325, "members": 2, "at": "2026-12-11T07:47:47+00:00"}
+{"tile": "t-it-0175", "ok": true, "seconds": 362, "members": 3, "at": "2026-12-11T07:47:50+00:00"}
+{"tile": "t-fr-coteaux-du-loir", "ok": true, "seconds": 358, "members": 8, "at": "2026-12-11T07:48:26+00:00"}
+{"tile": "t-it-0168", "ok": true, "seconds": 714, "members": 2, "at": "2026-12-11T07:48:43+00:00"}
+{"tile": "t-it-0189", "ok": true, "seconds": 233, "members": 3, "at": "2026-12-11T07:51:43+00:00"}
+{"tile": "t-fr-languedoc-la-mejanelle", "ok": true, "seconds": 281, "members": 8, "at": "2026-12-11T07:53:06+00:00"}
+{"tile": "t-it-0141", "ok": true, "seconds": 328, "members": 2, "at": "2026-12-11T07:53:14+00:00"}
+{"tile": "t-fr-alsace-grand-cru-altenberg-de-bergbieten", "ok": true, "seconds": 218, "members": 7, "at": "2026-12-11T07:56:45+00:00"}
+{"tile": "t-it-0182", "ok": true, "seconds": 482, "members": 2, "at": "2026-12-11T07:56:45+00:00"}
+{"tile": "t-it-0211", "ok": true, "seconds": 410, "members": 3, "at": "2026-12-11T07:58:32+00:00"}
+{"tile": "t-it-0157", "ok": true, "seconds": 433, "members": 2, "at": "2026-12-11T08:00:28+00:00"}
+{"tile": "t-fr-coteaux-d-ancenis", "ok": true, "seconds": 311, "members": 7, "at": "2026-12-11T08:01:56+00:00"}
+{"tile": "t-it-0194", "ok": true, "seconds": 349, "members": 2, "at": "2026-12-11T08:02:34+00:00"}
+{"tile": "t-it-0217", "ok": true, "seconds": 427, "members": 3, "at": "2026-12-11T08:05:40+00:00"}
+{"tile": "t-it-0169", "ok": true, "seconds": 330, "members": 2, "at": "2026-12-11T08:05:58+00:00"}
+{"tile": "t-it-0205", "ok": true, "seconds": 320, "members": 2, "at": "2026-12-11T08:07:54+00:00"}
+{"tile": "t-fr-bourgueil", "ok": true, "seconds": 396, "members": 6, "at": "2026-12-11T08:08:32+00:00"}
+{"tile": "t-it-0135", "ok": false, "error": "RasterioIOError: Cannot read 5907288 bytes", "trace": "Traceback (most recent call last):\n  File \"rasterio/_base.pyx\", line 322, in rasterio._base.DatasetBase.__init__\n  File \"rasterio/_base.pyx\", line 234, in rasterio._base.open_dataset\n    return exc_wrap_pointer(hds)\n  File \"rasterio/_err.pyx\", line 359, in rasterio._err.exc_wrap_pointer\nrasterio._err.CPLE_FileIOError: Cannot read 5907288 bytes\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 289, in main\n    print(f\"[{t['id']}] {len(t['members'])} members, {t['extent_km']} km\", flush=True)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/holo-atlas/pipeline/src/bake_tiles.py\", line 197, in bake_tile\n    wrb, props = B.soil_rasters(grid)\n                 ~~~~~~~~~~~~~~^^^^^^\n  File \"/home/user/holo-atlas/pipeline/src/bake.py\", line 268, in soil_rasters\n    with rasterio.open(f\"{base}/{prop}/{prop}_{d}_mean.vrt\") as s:\n         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/holo-atlas/.venv/lib/python3.13/site-packages/rasterio/env.py\", line 464, in wrapper\n    return f(*args, **kwds)\n  File \"/home/user/holo-atlas/.venv/lib/python3.13/site-packages/rasterio/__init__.py\", line 367, in open\n    dataset = DatasetReader(path, driver=driver, sharing=sharing, thread_safe=thread_safe, **kwargs)\n  File \"rasterio/_base.pyx\", line 331, in rasterio._base.DatasetBase.__init__\nrasterio.errors.RasterioIOError: Cannot read 5907288 bytes\n", "at": "2026-12-11T08:09:10+00:00"}
+{"tile": "t-it-0187", "ok": true, "seconds": 394, "members": 2, "at": "2026-12-11T08:12:32+00:00"}
