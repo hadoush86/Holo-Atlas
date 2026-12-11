@@ -176,6 +176,10 @@ async function showRegion(id) {
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
     if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.12), new THREE.Vector3());
+    else { // no mapped point yet: frame the country instead of leaving the globe where it was
+      const bb = globe?.countryBBox(r.c);
+      if (bb) await fly(ll2v((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, THREE.MathUtils.clamp(1 + Math.max(bb[2] - bb[0], bb[3] - bb[1]) / 38, 1.18, 3.2)), new THREE.Vector3());
+    }
     setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local);
     crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
     return;

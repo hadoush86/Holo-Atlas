@@ -184,7 +184,8 @@ def uk_records(existing_names):
 
 
 def main():
-    recs = eu_records() + nz_records()
+    from ar_inv import ar_records  # Argentina: INV I.G./D.O.C. list
+    recs = eu_records() + nz_records() + ar_records()
     recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
     (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}

@@ -64,4 +64,4 @@ Screenshots: `tests/screenshots/phase5/`.
 - **Food pairings:** not built yet. Pairings must be sourced, and none is in the content files.
 - **SAT tasting grid and label decoder:** present for the 8 expert-reviewed regions only (Barolo, Chablis, Champagne, Douro, Mosel, Pauillac, Tokaj, Central Otago).
 - **Climate, soil and terrain filters** cover 1,427 of 2,857 regions while baking continues (104 of 483 tiles; jobs running).
-- **Argentina** is listed as a country, but its INV IG/DOC register is not loaded (Phase 4c). Chile, South Africa and Georgia come only from the UK GI register, so their national hierarchies are pending.
+- **Argentina** (added after the first report): 119 I.G. + 2 D.O.C. loaded from INV's official list (Sept 2025), with containment parents from INV's location column and INV's own English names (Uco Valley, Tulum Valley...). No boundaries or map points yet, so their pages frame the country. Chile, South Africa and Georgia still come only from the UK GI register; their national hierarchies are pending.

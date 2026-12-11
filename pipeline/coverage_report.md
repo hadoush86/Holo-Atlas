@@ -29,7 +29,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | AF | Afghanistan | افغانستان | `viticulture_only` | — | 103,789 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
 | AL | Albania | Shqipëria | `wine` | 223 (2024) | 9,417 (2025) | yes | `official_partial` |  |
 | DZ | Algeria | الجزائر | `wine` | 180 (2024) | 67,541 (2025) | yes | `pending` |  |
-| AR | Argentina | Argentina | `wine` | 10,772 (2025) | 196,220 (2025) | yes | `pending` |  |
+| AR | Argentina | Argentina | `wine` | 10,772 (2025) | 196,220 (2025) | yes | `official_loaded` | INV list of IG and DOC (Sept 2025): 119 I.G. + 2 D.O.C. loaded; boundaries and per-IG varieties pending. |
 | AM | Armenia | Հայաստան | `wine` | 127 (2024) | 15,463 (2025) | yes | `pending` |  |
 | AT | Austria | Österreich | `wine` | 2,532 (2025) | 43,773 (2025) | yes | `official_loaded` |  |
 | AZ | Azerbaijan | Azərbaycan | `wine` | 101 (2024) | 14,865 (2025) | yes | `pending` |  |

@@ -171,6 +171,10 @@ def main():
                 rr["note"] = reg["pending"][iso]
         elif iso == "NZ":
             rr = {"status": "official_loaded", "registers": [reg[iso]]}
+        elif iso == "AR":
+            rr = {"status": "official_loaded", "registers": ["INV (Instituto Nacional de Vitivinicultura): Listado completo de IG y DOC, "
+                  "actualizado a septiembre 2025 - https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"],
+                  "note": "119 I.G. and 2 D.O.C. (Luján de Cuyo, San Rafael) under Ley 25.163. Boundaries and per-IG varieties pending."}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:

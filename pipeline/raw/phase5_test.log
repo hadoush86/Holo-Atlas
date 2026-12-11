@@ -1,13 +1,13 @@
 PASS [iphone-se] globe: top bar and sheet do not overlap
 PASS [iphone-se] all 111 country pages load (111 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 50 random regions load (50 ok, 25 in 3D)
+PASS [iphone-se] 52 random regions load (52 ok, 29 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
 PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 34.7)
 PASS [iphone-se] filter controls stay inside the sheet (ok)
-PASS [iphone-se] filter grape=Nebbiolo narrows 2857 -> 89 and lists Barolo
-PASS [iphone-se] + GDD Winkler II narrows to 17
+PASS [iphone-se] filter grape=Nebbiolo narrows 2978 -> 89 and lists Barolo
+PASS [iphone-se] + GDD Winkler II narrows to 18
 PASS [iphone-se] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-se] clear all filters restores the full count
 PASS [iphone-se] compare table shows 3 regions (3)
@@ -19,6 +19,7 @@ PASS [iphone-se] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Pelo
 PASS [iphone-se] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [iphone-se] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
 PASS [iphone-se] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
+PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [iphone-se] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [iphone-se] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [iphone-se] touch targets >= 36 px on globe page (small: none)
@@ -30,13 +31,13 @@ PASS [iphone-se] no console errors
 PASS [iphone-pro-max] globe: top bar and sheet do not overlap
 PASS [iphone-pro-max] all 111 country pages load (111 ok)
 PASS [iphone-pro-max] country: top bar and sheet do not overlap
-PASS [iphone-pro-max] 50 random regions load (50 ok, 25 in 3D)
+PASS [iphone-pro-max] 52 random regions load (52 ok, 29 in 3D)
 PASS [iphone-pro-max] elevation profile: two taps draw a profile chart
 PASS [iphone-pro-max] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-pro-max] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 35.9)
 PASS [iphone-pro-max] filter controls stay inside the sheet (ok)
-PASS [iphone-pro-max] filter grape=Nebbiolo narrows 2857 -> 89 and lists Barolo
-PASS [iphone-pro-max] + GDD Winkler II narrows to 17
+PASS [iphone-pro-max] filter grape=Nebbiolo narrows 2978 -> 89 and lists Barolo
+PASS [iphone-pro-max] + GDD Winkler II narrows to 18
 PASS [iphone-pro-max] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-pro-max] clear all filters restores the full count
 PASS [iphone-pro-max] compare table shows 3 regions (3)
@@ -48,6 +49,7 @@ PASS [iphone-pro-max] search "Tinta Roriz" finds Tempranillo (top: Tempranillo |
 PASS [iphone-pro-max] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [iphone-pro-max] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
 PASS [iphone-pro-max] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
+PASS [iphone-pro-max] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [iphone-pro-max] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [iphone-pro-max] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [iphone-pro-max] touch targets >= 36 px on globe page (small: none)
@@ -59,13 +61,13 @@ PASS [iphone-pro-max] no console errors
 PASS [landscape] globe: top bar and sheet do not overlap
 PASS [landscape] all 111 country pages load (111 ok)
 PASS [landscape] country: top bar and sheet do not overlap
-PASS [landscape] 50 random regions load (50 ok, 25 in 3D)
+PASS [landscape] 52 random regions load (52 ok, 29 in 3D)
 PASS [landscape] elevation profile: two taps draw a profile chart
 PASS [landscape] elevation profile panel does not overlap sheet or toolbar
 PASS [landscape] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 33.4)
 PASS [landscape] filter controls stay inside the sheet (ok)
-PASS [landscape] filter grape=Nebbiolo narrows 2857 -> 89 and lists Barolo
-PASS [landscape] + GDD Winkler II narrows to 17
+PASS [landscape] filter grape=Nebbiolo narrows 2978 -> 89 and lists Barolo
+PASS [landscape] + GDD Winkler II narrows to 18
 PASS [landscape] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [landscape] clear all filters restores the full count
 PASS [landscape] compare table shows 3 regions (3)
@@ -77,6 +79,7 @@ PASS [landscape] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Pelo
 PASS [landscape] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [landscape] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
 PASS [landscape] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
+PASS [landscape] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [landscape] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [landscape] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [landscape] touch targets >= 36 px on globe page (small: none)
@@ -88,13 +91,13 @@ PASS [landscape] no console errors
 PASS [foldable] globe: top bar and sheet do not overlap
 PASS [foldable] all 111 country pages load (111 ok)
 PASS [foldable] country: top bar and sheet do not overlap
-PASS [foldable] 50 random regions load (50 ok, 25 in 3D)
+PASS [foldable] 52 random regions load (52 ok, 29 in 3D)
 PASS [foldable] elevation profile: two taps draw a profile chart
 PASS [foldable] elevation profile panel does not overlap sheet or toolbar
 PASS [foldable] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 49.8)
 PASS [foldable] filter controls stay inside the sheet (ok)
-PASS [foldable] filter grape=Nebbiolo narrows 2857 -> 89 and lists Barolo
-PASS [foldable] + GDD Winkler II narrows to 17
+PASS [foldable] filter grape=Nebbiolo narrows 2978 -> 89 and lists Barolo
+PASS [foldable] + GDD Winkler II narrows to 18
 PASS [foldable] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [foldable] clear all filters restores the full count
 PASS [foldable] compare table shows 3 regions (3)
@@ -106,6 +109,7 @@ PASS [foldable] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Pelou
 PASS [foldable] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [foldable] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
 PASS [foldable] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
+PASS [foldable] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [foldable] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [foldable] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [foldable] touch targets >= 36 px on globe page (small: none)
@@ -116,5 +120,5 @@ PASS [foldable] WCAG AA text contrast on #/f (all pass)
 PASS [foldable] no console errors
 
 ALL PASSED
-sample: fr-chassagne-montrachet-premier-cru-en-virondot, it-colli-di-luni, fr-chassagne-montrachet-premier-cru-les-bondues, it-valdichiana-toscana, it-carignano-del-sulcis, fr-ladoix-premier-cru-bois-roussot, fr-pouilly-fuisse-premier-cru-pouilly, fr-chablis-premier-cru-vaupulent, ch-boudry, li-balzers, ch-johannisberg-du-valais, fr-auxey-duresses-ou-auxey-duresses-cote-de-beaune, fr-pouilly-fuisse-premier-cru-les-vignes-blanches, gr-plagies-aigialeias, fr-alsace-grand-cru-praelatenberg, it-torgiano-rosso-riserva, fr-pays-d-oc, fr-maranges-ou-maranges-cote-de-beaune, nl-achterhoek-winterswijk, cl-coquimbo, za-kwazulu-natal, fr-isere, it-dolcetto-di-ovada, ge-gurjaani, fr-vosne-romanee, fr-pays-des-bouches-du-rhone, za-klein-river, fr-morey-saint-denis-premier-cru-les-gruenchers, fr-pouilly-vinzelles-premier-cru-les-quarts, fr-chablis-premier-cru-vaucoupin, fr-coteaux-de-coiffy, it-nurra, fr-beaune-premier-cru-les-chouacheux, fr-meursault-premier-cru-clos-des-perrieres, za-hex-river-valley, fr-chassagne-montrachet-premier-cru-guerchere, pl-libiaz, fr-coteaux-de-l-auxois, fr-nuits-saint-georges-premier-cru-les-terres-blanches, fr-cotes-de-provence-sainte-victoire, nz-marlborough, fr-saint-aubin-premier-cru-les-castets, fr-maures, fr-vosne-romanee-premier-cru, cy-krasochoria-lemesou-afamis, fr-anjou, cl-valle-de-aconcagua-whether-or-not-followed-by-panquehue, fr-alsace-grand-cru-gloeckelberg, it-martina, fr-coteaux-du-quercy
-timing (s): {"iphone-se":54,"iphone-pro-max":57,"landscape":50,"foldable":59}
+sample: fr-bourgogne-montrecul-ou-montre-cul-ou-en-montre-cul, it-castelli-romani, fr-cabernet-d-anjou, it-trentino, it-bianco-dell-empolese, fr-gevrey-chambertin-premier-cru-petits-cazetiers, fr-pernand-vergelesses-premier-cru-vergelesses, fr-beaune-premier-cru-les-chouacheux, ar-villa-ventana, it-vignanello, be-vin-mousseux-de-qualite-de-wallonie, dk-dons, fr-pernand-vergelesses-premier-cru-sous-fretille, gr-lakonia, de-grossraschener-see, it-terratico-di-bibbona, fr-muscadet-cotes-de-grandlieu, fr-ladoix-premier-cru-le-clou-d-orge, li-ruggel, bg-shumen, za-klein-karoo, fr-gevrey-chambertin-premier-cru-craipillot, it-colline-teramane-montepulciano-d-abruzzo, fr-volnay-premier-cru-la-gigotte, fr-vinsobres, fr-muscadet-sevre-et-maine-le-pallet, za-klaasvoogds, fr-montagny-premier-cru-les-chaumelottes, fr-pommard-premier-cru-clos-de-la-commaraine, fr-beaune-premier-cru-les-cents-vignes, fr-chassagne-montrachet-premier-cru-tete-du-clos, it-montecucco, fr-alsace-grand-cru-vorbourg, fr-macon-saint-gengoux-le-national, za-hemel-en-aarde-ridge, fr-bourgogne, nz-martinborough, fr-chassagne-montrachet-premier-cru, fr-morey-saint-denis-premier-cru-les-faconnieres, fr-corton-hautes-mourottes, nl-utrecht, fr-romanee-conti, fr-languedoc-saint-georges-d-orques, fr-vin-des-allobroges, ch-fresens, de-taubertaler-landwein, bg-stara-zagora, cz-cechy, it-lamezia, fr-clairette-du-languedoc-ceyras, ar-lujan-de-cuyo-doc, ar-paraje-altamira
+timing (s): {"iphone-se":57,"iphone-pro-max":63,"landscape":58,"foldable":65}
