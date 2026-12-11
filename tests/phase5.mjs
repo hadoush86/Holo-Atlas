@@ -58,10 +58,22 @@ for (const [name, w, h] of VIEWPORTS) {
   const go = (hash, titleStarts, timeout = 60000) => page.evaluate(x => { location.hash = x; }, hash)
     .then(() => page.waitForFunction(t => document.title.startsWith(t), titleStarts, { timeout }));
   const t0 = Date.now();
+  // grape pictures are hot-linked from Wikimedia; serve a local stand-in so tests stay offline and deterministic
+  const stand = await readFile(join(root, 'icons/icon-192.png'));
+  await page.route('https://upload.wikimedia.org/**', r => r.fulfill({ contentType: 'image/png', body: stand }));
 
   await page.goto(base + 'index.html#/');
   await page.waitForFunction(() => window.__ta && document.querySelector('#sheet-body h1'), null, { timeout: 120000 });
   await page.waitForTimeout(1500);
+  // ------------------------------------------------ first-run tour: shown once, five steps, then remembered
+  check(await page.locator('#tour[open]').count() === 1, 'first run: the guided tour opens');
+  let steps = 0;
+  while (await page.locator('#tour[open]').count() && steps < 8) { await page.click('#tour [data-t="next"]'); steps++; }
+  check(steps === 5 && await page.evaluate(() => localStorage.getItem('ta-onboarded') === '1'), `tour: ${steps} steps, then closes and is remembered`);
+  await page.reload();
+  await page.waitForFunction(() => window.__ta && document.querySelector('#sheet-body h1'), null, { timeout: 120000 });
+  await page.waitForTimeout(800);
+  check(await page.locator('#tour[open]').count() === 0, 'tour does not reopen on the next visit');
   check(!overlaps(await box('#topbar'), await box('#sheet')), 'globe: top bar and sheet do not overlap');
 
   // ------------------------------------------------ every country
@@ -98,8 +110,12 @@ for (const [name, w, h] of VIEWPORTS) {
     await page.waitForFunction(() => window.__ta.state.level === 'region' && window.__ta.state.tile, null, { timeout: 180000 });
     await page.click('[data-tool="profile"]');
     const cv = await box('#gl');
-    const tap = async (fx, fy) => { const x = cv.x + cv.width * fx, y = cv.y + cv.height * fy; await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.up(); };
-    await tap(0.35, 0.35); await page.waitForTimeout(300); await tap(0.65, 0.4); await page.waitForTimeout(600);
+    // tap inside the map area that is actually visible: below the toolbar/profile card, above a bottom sheet
+    const pb0 = await box('#profile'), tbb = await box('#toolbar'), shb = await box('#sheet');
+    const top = Math.max(cv.y, (tbb ? tbb.y + tbb.height : 0), (pb0 && pb0.y < cv.y + cv.height / 2 ? pb0.y + pb0.height : 0)) + 10;
+    const bottom = Math.min(cv.y + cv.height, shb && shb.x < cv.x + cv.width / 2 && shb.y > top ? shb.y : cv.y + cv.height, pb0 && pb0.y >= cv.y + cv.height / 2 ? pb0.y : 1e9) - 10;
+    const tap = async (fx, fy) => { const x = cv.x + cv.width * fx, y = top + (bottom - top) * fy; await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.up(); };
+    await tap(0.3, 0.3); await page.waitForTimeout(300); await tap(0.6, 0.6); await page.waitForTimeout(600);
     const svg = await page.locator('#profile svg').count();
     check(svg === 1, 'elevation profile: two taps draw a profile chart');
     const pb = await box('#profile'), sh = await box('#sheet'), tb = await box('#toolbar');
@@ -164,12 +180,26 @@ for (const [name, w, h] of VIEWPORTS) {
   const unnamed = await page.evaluate(() => [...document.querySelectorAll('button, input, select, [role=radio]')].filter(el => el.offsetParent &&
     !(el.getAttribute('aria-label') || el.textContent.trim() || el.labels?.length || el.getAttribute('aria-labelledby'))).map(el => el.outerHTML.slice(0, 60)));
   check(unnamed.length === 0, `every control has an accessible name (${unnamed.join(' ') || 'ok'})`);
-  for (const route of ['#/', '#/r/fr-champagne', '#/f']) {
+  // ------------------------------------------------ guide and grape pictures
+  await go('#/help', 'How to use');
+  check(await page.locator('#sheet-body h2').count() >= 6, 'full guide (#/help) renders its sections');
+  await go('#/g/pinot-noir', 'pinot-noir');
+  const fig = await page.evaluate(() => { const i = document.querySelector('figure.grape-pic img'); const c = document.querySelector('figure.grape-pic figcaption');
+    return i && c ? { src: i.getAttribute('src'), alt: i.alt, cap: c.textContent } : null; });
+  check(!!fig && fig.src.startsWith('https://upload.wikimedia.org/') && /CC|Public|CC0/.test(fig.cap) && fig.cap.includes('Wikimedia Commons') && fig.alt.length > 5,
+    `grape page shows a Commons picture with licence and credit (${fig ? fig.cap.slice(0, 80) : 'none'})`);
+  // ------------------------------------------------ appearance: switch in Settings, check both themes
+  for (const theme of ['light', 'dark']) {
+  await page.click('#btn-about'); await page.click(`[data-theme-pref="${theme}"]`);
+  check(await page.evaluate(() => document.documentElement.dataset.theme) === theme, `Settings switches to ${theme} appearance`);
+  await page.keyboard.press('Escape'); await page.waitForTimeout(200);
+  for (const route of ['#/', '#/r/fr-champagne', '#/f', '#/help', '#/g/pinot-noir']) {
     await page.evaluate(x => { location.hash = x; }, route); await page.waitForTimeout(1200);
     const bad = await page.evaluate(() => {
       const lum = c => { const [r, g, b] = c.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
       const rgb = s => (s.match(/[\d.]+/g) || []).map(Number);
-      const bgOf = el => { for (let e = el; e; e = e.parentElement) { const c = rgb(getComputedStyle(e).backgroundColor); if (c.length >= 3 && (c[3] ?? 1) > 0.5) return c; } return [11, 15, 20]; };
+      const page = rgb(getComputedStyle(document.documentElement).backgroundColor);
+      const bgOf = el => { for (let e = el; e; e = e.parentElement) { const c = rgb(getComputedStyle(e).backgroundColor); if (c.length >= 3 && (c[3] ?? 1) > 0.5) return c; } return page; };
       const out = [];
       for (const el of document.querySelectorAll('#sheet-body *, #topbar *, #toolbar *')) {
         if (!el.offsetParent || ![...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) continue;
@@ -180,7 +210,8 @@ for (const [name, w, h] of VIEWPORTS) {
       }
       return out;
     });
-    check(bad.length === 0, `WCAG AA text contrast on ${route} (${bad.slice(0, 4).join('; ') || 'all pass'})`);
+    check(bad.length === 0, `WCAG AA text contrast, ${theme}, on ${route} (${bad.slice(0, 4).join('; ') || 'all pass'})`);
+  }
   }
   check(errors.length === 0, `no console errors${errors.length ? ': ' + [...new Set(errors)].slice(0, 4).join(' | ') : ''}`);
   timing[name] = Math.round((Date.now() - t0) / 1000);

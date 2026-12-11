@@ -6,6 +6,8 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML } from './panel.js';
 import { getJSON, esc, makeUTM, reducedMotion } from './util.js';
+import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
+import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
 
 const $ = s => document.querySelector(s);
@@ -28,7 +30,21 @@ function resize() {
   const w = canvas.clientWidth, h = canvas.clientHeight;
   if (!w || !h) return;
   renderer.setSize(w, h, false);
-  if (camera) { camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  if (camera) { camera.aspect = w / h; frameVisible(); }
+  state.dirty = true;
+}
+/** The map runs full-bleed under the floating bar and, on phones, under the bottom sheet. Shift the projection centre
+ *  to the middle of the part that is actually visible, so what you fly to lands in view and not behind glass. */
+function frameVisible() {
+  const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h || !camera) return;
+  const c = canvas.getBoundingClientRect();
+  const bar = document.getElementById('topbar').getBoundingClientRect();
+  const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
+  const overlay = getComputedStyle(sh).position === 'fixed';
+  const top = Math.max(0, bar.bottom - c.top), bottom = overlay ? Math.max(0, c.bottom - sr.top) : 0;
+  const dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.2, h * 0.22);
+  if (Math.abs(dy) < 2) camera.clearViewOffset(); else camera.setViewOffset(w, h, 0, Math.round(dy), w, h);
+  camera.updateProjectionMatrix();
   state.dirty = true;
 }
 const requestRender = () => { state.dirty = true; };
@@ -41,8 +57,8 @@ function setupControls() {
   controls?.dispose();
   controls = new OrbitControls(camera, canvas);
   controls.enableDamping = !reducedMotion();
-  controls.dampingFactor = 0.08;
-  controls.addEventListener('change', requestRender);
+  controls.dampingFactor = 0.065; // a little glide after a flick, but it settles quickly
+  controls.addEventListener('change', () => { tuneGlobeSpeed(); requestRender(); });
   controls.addEventListener('start', () => cancelAnim());
 }
 
@@ -82,18 +98,33 @@ canvas.addEventListener('webglcontextrestored', async () => {
 
 // ---------------------------------------------------------------- camera flights
 function cancelAnim() { state.anim = null; }
-function fly(toPos, toTarget, ms = 1400) {
+/** Camera flight. On the globe the path is a great circle with a zoom-out "hop" for long jumps (as map apps do),
+ *  distance interpolated in log space so the approach decelerates evenly, and a duration that grows with the
+ *  angle travelled and the zoom change instead of a fixed time. Elsewhere a plain eased move. */
+const ease = k => k < .5 ? 16 * k ** 5 : 1 - Math.pow(-2 * k + 2, 5) / 2; // easeInOutQuint: soft start, soft landing
+const easeS = k => k * k * (3 - 2 * k);
+function fly(toPos, toTarget, ms, plain = false) {
   if (reducedMotion()) { camera.position.copy(toPos); controls.target.copy(toTarget); controls.update(); requestRender(); return Promise.resolve(); }
   const p0 = camera.position.clone(), t0 = controls.target.clone();
+  const onGlobe = !plain && (state.level === 'globe' || state.level === 'country');
+  const d0 = p0.length(), d1 = toPos.length();
+  const ang = p0.angleTo(toPos); // radians on the globe
+  const zoom = Math.abs(Math.log(d1 / d0));
+  if (ms == null) ms = onGlobe ? THREE.MathUtils.clamp(900 + ang * 650 + zoom * 520, 900, 2800) : 1200;
+  // altitude hop: only for long jumps that end close to the surface, never higher than the start's comfort zone
+  const hop = onGlobe ? Math.max(0, Math.min(1.6, ang * 0.9) - Math.max(0, Math.min(d0, d1) - 1) * 0.6) : 0;
+  const q0 = new THREE.Quaternion(), q1 = new THREE.Quaternion().setFromUnitVectors(p0.clone().normalize(), toPos.clone().normalize());
+  const dir0 = p0.clone().normalize(), q = new THREE.Quaternion();
   const start = performance.now();
   return new Promise(res => {
     state.anim = (t) => {
-      const k = Math.min(1, (t - start) / ms), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
-      if (state.level === 'globe' || state.level === 'country') {
-        // great-circle path for the globe: slerp direction, lerp distance
-        const d = THREE.MathUtils.lerp(p0.length(), toPos.length(), e);
-        const dir = p0.clone().normalize().lerp(toPos.clone().normalize(), e).normalize();
-        camera.position.copy(dir.multiplyScalar(d));
+      const k = Math.min(1, (t - start) / ms), e = ease(k);
+      if (onGlobe) {
+        // rotate mostly while high, zoom mostly at the start (out) and the end (in)
+        const er = easeS(THREE.MathUtils.clamp((k - 0.08) / 0.84, 0, 1));
+        q.slerpQuaternions(q0, q1, er);
+        const d = Math.exp(THREE.MathUtils.lerp(Math.log(d0), Math.log(d1), e)) + hop * Math.sin(Math.PI * k) * Math.min(d0, d1) * 0.55;
+        camera.position.copy(dir0).applyQuaternion(q).multiplyScalar(d);
       } else camera.position.lerpVectors(p0, toPos, e);
       controls.target.lerpVectors(t0, toTarget, e);
       controls.update();
@@ -102,9 +133,18 @@ function fly(toPos, toTarget, ms = 1400) {
   });
 }
 
+/** Drag sensitivity that follows altitude: near the surface one finger-width moves a few kilometres, not a continent. */
+function tuneGlobeSpeed() {
+  if (state.level === 'region') return;
+  const d = camera.position.length();
+  controls.rotateSpeed = THREE.MathUtils.clamp((d - 1) * 0.32, 0.035, 0.42);
+  controls.zoomSpeed = THREE.MathUtils.clamp(0.35 + (d - 1) * 0.15, 0.35, 0.7);
+}
+
 function globeLimits() {
   controls.minDistance = 1.08; controls.maxDistance = 6; controls.enablePan = false;
-  controls.rotateSpeed = 0.5; controls.zoomSpeed = 0.8;
+  controls.zoomToCursor = false; controls.panSpeed = 1;
+  tuneGlobeSpeed();
   controls.maxPolarAngle = Math.PI; controls.minPolarAngle = 0;
   camera.near = 0.001; camera.far = 100; camera.updateProjectionMatrix();
 }
@@ -134,8 +174,9 @@ async function showGlobe() {
   const wine = cs.filter(c => c.status !== 'viticulture_only');
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a dot on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    Gold dots have full 3D terrain so far: Mosel, Douro and Central Otago.</p>
-    <h2>3D terrain available</h2>
+    Gold dots open in 3D: ${(globe?.regions || []).filter(r => r.tile).length} regions so far.</p>
+    <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
+    <h2>Start with a classic</h2>
     ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} <span class="src">${esc(c.local)}</span></button>`).join('')}
@@ -186,14 +227,17 @@ async function showRegion(id) {
   }
   // fly in on the globe first, then switch to the terrain scene
   state.level = 'country';
-  if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3(), 1100);
+  if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3());
   statusEl.textContent = 'Loading terrain…';
   let tile;
   try { tile = await tiles.get(r.tile); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
   statusEl.textContent = '';
   if (state.region !== id) return; // user navigated away meanwhile
   state.tile = tile;
+  const fade = !reducedMotion();
+  if (fade) { canvas.classList.add('fade'); await new Promise(r => setTimeout(r, 200)); }
   await buildTerrainScene(tile, r, regs);
+  if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
   $('#toolbar').hidden = false;
@@ -213,7 +257,7 @@ async function memberGeom(id) {
 
 async function buildTerrainScene(tile, r, regs) {
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x0b0f14);
+  scene.background = new THREE.Color(sceneBg());
   scene.add(new THREE.HemisphereLight(0xffffff, 0x3a3328, 1.35));
   const sun = new THREE.DirectionalLight(0xffffff, 1.5);
   // soft late-morning light from the equator side (south in the north, north in the south)
@@ -247,6 +291,8 @@ async function buildTerrainScene(tile, r, regs) {
   camera.near = span / 2000; camera.far = span * 8; camera.updateProjectionMatrix();
   controls.minDistance = span * 0.03; controls.maxDistance = span * 2.2; controls.enablePan = true;
   controls.maxPolarAngle = Math.PI * 0.47; controls.screenSpacePanning = false;
+  // calmer hand-feel on the terrain: slower orbit and pinch, zoom towards the finger or pointer
+  controls.rotateSpeed = 0.42; controls.zoomSpeed = 0.6; controls.panSpeed = 0.7; controls.zoomToCursor = true;
   // fit the whole tile in view for the current aspect ratio (portrait phones have a narrow horizontal FOV)
   const vfov = THREE.MathUtils.degToRad(camera.fov), hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
   const wE = tile.W * tile.meta.grid.res_m, hN = tile.H * tile.meta.grid.res_m;
@@ -255,6 +301,12 @@ async function buildTerrainScene(tile, r, regs) {
   camera.position.set(dist * Math.cos(elev) * Math.sin(az), zc + dist * Math.sin(elev), (south ? 1 : -1) * dist * Math.cos(elev) * Math.cos(az));
   controls.target.set(0, zc, 0); controls.maxDistance = Math.max(controls.maxDistance, dist * 1.6); controls.update();
   requestRender();
+  // arrival: settle gently from a higher, wider view into the oblique one
+  if (!reducedMotion()) {
+    const end = camera.position.clone(), tgt = controls.target.clone();
+    camera.position.sub(tgt).multiplyScalar(1.3).add(tgt); camera.position.y += dist * 0.25; controls.update();
+    fly(end, tgt, 1500, true);
+  }
 }
 
 // ---------------------------------------------------------------- labels and accessible pins
@@ -319,6 +371,8 @@ function setSheet(html, title) {
 }
 sheetBody.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) location.hash = b.dataset.go; });
 const sheet = $('#sheet');
+new ResizeObserver(() => frameVisible()).observe(sheet);
+sheet.addEventListener('transitionend', frameVisible);
 $('#sheet-handle').addEventListener('click', () => {
   const exp = sheet.classList.toggle('expanded'); sheet.classList.remove('collapsed');
   $('#sheet-handle').setAttribute('aria-expanded', String(exp));
@@ -349,7 +403,26 @@ $('#btn-back').addEventListener('click', () => {
   if (state.level === 'region' || state.region) location.hash = state.country ? `#/c/${state.country}` : '#/';
   else location.hash = '#/';
 });
-$('#btn-about').addEventListener('click', () => { $('#about-body').innerHTML = aboutHTML(); $('#about').showModal(); });
+$('#btn-about').addEventListener('click', () => { $('#about-body').innerHTML = aboutHTML(themePref()); $('#about').showModal(); });
+// settings: appearance and help
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-theme-pref]');
+  if (t) {
+    setTheme(t.dataset.themePref);
+    t.parentElement.querySelectorAll('[data-theme-pref]').forEach(b => b.setAttribute('aria-checked', String(b === t)));
+    return;
+  }
+  const g = e.target.closest('[data-guide]');
+  if (g) {
+    if ($('#about').open) $('#about').close();
+    if (g.dataset.guide === 'tour') { e.preventDefault(); startTour(); }
+  }
+});
+onTheme(() => {
+  if (globe) globe.scene.background = new THREE.Color(sceneBg());
+  if (state.terrainScene) state.terrainScene.background = new THREE.Color(sceneBg());
+  requestRender();
+});
 
 // ---------------------------------------------------------------- search UI
 const q = $('#q'), results = $('#results');
@@ -461,6 +534,12 @@ async function route() {
   const h = location.hash || '#/';
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
+    if (h === '#/help') {
+      endProfile(); leaveTerrain();
+      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]);
+      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      return;
+    }
     if (h === '#/f' || h === '#/x') {
       endProfile();
       leaveTerrain();
@@ -492,6 +571,7 @@ window.addEventListener('hashchange', route);
   }
   requestAnimationFrame(loop);
   await route();
+  maybeTour();
   window.__ta = { state, camera };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

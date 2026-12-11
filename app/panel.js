@@ -216,11 +216,25 @@ async function regionLinks(ids) {
       .map(r => `<a class="link" href="#/r/${esc(r.id)}">${esc(r.tr || r.local)}</a>`).join(', ')}</p>`).join('');
 }
 
+/** Commons picture with the attribution its licence requires (author, licence, link to the file page). */
+function grapePic(p, name) {
+  if (!p) return '';
+  const what = p.kind === 'illustration' ? 'Illustration' : 'Photo';
+  const lic = p.licence_url ? `<a href="${esc(p.licence_url)}" rel="license noopener" target="_blank">${esc(p.licence)}</a>` : esc(p.licence);
+  return `<figure class="grape-pic"><img src="${esc(p.src)}" srcset="${esc(p.src)} 1x, ${esc(p.src2x)} 2x" width="${p.w}" height="${p.h}"
+      loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"
+      alt="${esc(what)} of ${esc(name)} grapes${p.kind === 'illustration' ? ' (historical ampelography plate)' : ''}">
+    <figcaption>${what}: ${esc(p.title)}${p.author ? ` · ${esc(p.author)}` : ''} · ${lic} ·
+      <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
+}
+
 export async function grapeSheet(id) {
   const g = await getJSON(`data/grapes/${id}.json`);
   const o = g.origin;
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
+  const pics = await getJSON('data/web/grape_images.json').catch(() => ({}));
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(g.prime_name)} · VIVC ${g.vivc}</p>
+    ${grapePic(pics[id], g.display_name)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
@@ -249,8 +263,16 @@ export function legendHTML(layers, meta) {
   return '<div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
 }
 
-export function aboutHTML() {
-  return `<h1 id="about-title">Terroir Atlas</h1>
+export function aboutHTML(themePref = 'system') {
+  const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
+    .map(([k, l]) => `<button role="radio" aria-checked="${k === themePref}" data-theme-pref="${k}">${l}</button>`).join('');
+  return `<h1 id="about-title">Settings</h1>
+  <h2 id="appearance-label">Appearance</h2>
+  <div class="seg" role="radiogroup" aria-labelledby="appearance-label">${seg}</div>
+  <p class="src">System follows your device's light or dark setting.</p>
+  <h2>Help</h2>
+  <div class="btn-row"><button class="btn" data-guide="tour">Show the quick tour</button><a class="btn" href="#/help" data-guide="full" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Full guide</a></div>
+  <h2>About Terroir Atlas</h2>
   <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery. Every fact links to its source.
   The United States, Spain and Australia are excluded by project rule; grapes that originate there still appear with their true origin.</p>
   <h2>Data and licences</h2><ul class="list">
@@ -263,7 +285,12 @@ export function aboutHTML() {
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
-  <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li></ul>
+  <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
+  <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and
+  Instituto Geográfico Nacional (IGN) departments and BAHRA localities; Switzerland, Federal Office for Agriculture (BLW) AOC directory and
+  swisstopo swissBOUNDARIES3D; Georgia, National Wine Agency; United Kingdom GI register for other origins.</li>
+  <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
+  images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain).</li></ul>
   <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
   Climate values describe 1–4 km grid cells, not individual slopes.</p>`;
 }

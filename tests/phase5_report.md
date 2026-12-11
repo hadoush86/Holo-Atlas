@@ -71,4 +71,28 @@ Screenshots: `tests/screenshots/phase5/`.
 - **Argentina locations** (IGN, Instituto Geográfico Nacional): 79 outlines and 34 points or department frames for the 121 I.G./D.O.C. The INV list gives each I.G.'s location but not its legal limit, so I.G.s drawn as their namesake province or department are flagged approximate. Valle de Uco and Cuyo use the composition the INV list itself states. Districts (Agrelo, Vistalba, La Consulta…) are points from IGN's BAHRA gazetteer, with no outline. 8 zones the list does not delimit (Patagonia, Valles Calchaquíes, Valles del Famatina, Valle del Tulum, Alto Valle de Río Negro, Quebrada de Humahuaca, Valles Templados, Tafí) have no location.
 - **Switzerland**: 63 AOCs from the federal directory (OFAG/BLW, 1 Jan 2026), with cantonal, regional and local levels read from the table's columns. 10 are new to the app, e.g. Aargau, Jura, Dézaley, Calamin, and Rosso/Bianco/Rosato del Ticino. The 32 further Swiss names protected in the UK (Neuchâtel commune designations; traditional names such as Fendant, Dôle, Dorin, Salvagnin, Nostrano) are kept and labelled as not separate AOCs. Locations come from swisstopo swissBOUNDARIES3D 2026-01: cantonal AOCs are drawn as the canton and 4 Neuchâtel designations as their municipality, all flagged approximate (the AOC covers only registered vineyard land); the rest are framed by their canton.
 - **South Africa: blocked.** sawis.co.za serves an incomplete TLS certificate chain and this environment's proxy refuses it, so the Wine of Origin hierarchy is not loaded; only the 102 UK-protected WO names are shown. No other source was swapped in.
-- Suite re-run after Georgia: 128/128; after Switzerland and the AR/CH locations: 132/132 passed at all 4 viewports.
+- Suite re-run after Georgia: 128/128; after Switzerland and the AR/CH locations: 132/132; after Phase 6: 188/188 passed at all 4 viewports.
+
+## Phase 6: guide, grape pictures, motion, appearance, glass
+
+- **Guide**: a five-card tour on first launch, shown once per device and replayable from Settings. A full "How to use" page is at `#/help` and linked from the home sheet. The wording adapts to touch or mouse.
+- **Settings** (the ••• button): Appearance (System, Light, Dark), quick tour, full guide, and About with data credits. Sources added: Chile BCN, Argentina IGN/INV, swisstopo/BLW, Georgia NWA, Wikimedia Commons.
+- **Grape pictures**: 482 of 1,764 grapes have one.
+  - Pictures come from Wikidata (variety items with a VIVC number and an image), checked against Commons for licence: 347 photos and 135 illustrations, mostly Viala & Vermorel *Ampélographie* plates.
+  - Every caption names the author and licence and links to the Commons file page.
+  - 23 Wikidata images were excluded by hand because they don't show the variety (wine glasses, stamps, castles, vineyard landscapes, other varieties). Reasons are in `pipeline/src/grape_images.py`.
+  - The images load from Wikimedia's servers in the visitor's browser. Self-hosting failed: upload.wikimedia.org returned HTTP 429 with a 600 s Retry-After to this build environment after 3 files.
+- **Motion**:
+  - Globe flights follow a great circle (quaternion slerp), with distance eased in log space and a small altitude hop on long jumps.
+  - Duration scales with the angle travelled and the zoom change (0.9–2.8 s), up from a fixed 1.4 s. Measured: Chile → Georgia 2.7 s, peak 1.6° per frame at 60 fps.
+  - Globe drag speed scales with altitude (0.035–0.42); damping is 0.065.
+  - Terrain: slower orbit (0.42), pinch (0.6) and pan (0.7), zoom towards the finger, a cross-fade from globe to terrain, and a 1.5 s settle into the oblique view.
+  - The projection centre is moved to the middle of the visible map (between the floating bar and the sheet).
+  - Reduce Motion still jumps without animation.
+- **Appearance and materials**:
+  - Light and dark palettes; the theme is applied before first paint, and the 3D background and browser theme colour follow it.
+  - Translucent "glass" panels: background blur and saturation, specular top edge, hairline rim and soft shadow.
+  - Floating capsule controls over a full-bleed map, iOS-style segmented controls, 44 px targets and the system font.
+  - Fallbacks: solid panels with Reduce Transparency, stronger edges with Increase Contrast.
+  - This is a web approximation of Apple's Liquid Glass. Real refraction and lensing are not available to web pages.
+- **Tests added**: tour (shown, 5 steps, remembered, not reshown), full guide, grape picture with licence and credit (Wikimedia served from a local stand-in), switching appearance through Settings, and WCAG AA contrast in both light and dark on 5 routes.

@@ -1,7 +1,7 @@
 // Terroir Atlas service worker: precache the app shell; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v5-1';
+const VERSION = 'ta-v6-1';
 const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/globe.js', 'app/terrain.js', 'app/panel.js', 'app/search.js',
-  'app/util.js', 'app/explore.js', 'vendor/three/three.module.min.js', 'vendor/three/OrbitControls.js', 'manifest.webmanifest',
+  'app/util.js', 'app/explore.js', 'app/theme.js', 'app/guide.js', 'vendor/three/three.module.min.js', 'vendor/three/OrbitControls.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'data/web/countries.json', 'data/web/countries.geojson', 'data/web/regions.json',
   'data/web/globe/bmng-july-2048.jpg'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));

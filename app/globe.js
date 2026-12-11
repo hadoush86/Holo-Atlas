@@ -1,6 +1,7 @@
 // Level 1-2: world globe (NASA Blue Marble true colour) with in-scope country outlines and region points.
 import * as THREE from 'three';
 import { getJSON } from './util.js';
+import { sceneBg } from './theme.js';
 
 const R = 1;
 export function ll2v(lon, lat, r = R) {
@@ -17,7 +18,7 @@ const STATUS_COL = { wine: 0xf2c862, wine_unverified: 0xd8b06a, historical_wine:
 export class Globe {
   constructor(renderer, onChange) {
     this.scene = new THREE.Scene();
-    this.scene.background = new THREE.Color(0x0b0f14);
+    this.scene.background = new THREE.Color(sceneBg());
     this.onChange = onChange;
     this.renderer = renderer;
     this.group = new THREE.Group();
