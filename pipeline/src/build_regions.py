@@ -148,7 +148,7 @@ def uk_records(existing_names):
     for row in d["rows"]:
         cc = (row.get("country_of_origin") or [None])[0]
         iso = UK_ISO.get(cc)
-        if not iso or iso in EXCLUDED or iso == "CL":  # Chile comes from Decreto 464 (cl_decreto464.py)
+        if not iso or iso in EXCLUDED or iso in ("CL", "GE"):  # Chile: Decreto 464 (cl_decreto464.py); Georgia: NWA list (ge_nwa.py)
             continue
         title = re.sub(r"\s+", " ", row["title"]).strip()
         key = row["link"].rsplit("/", 1)[-1]
@@ -190,7 +190,11 @@ def main():
     cl, unmatched = cl_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "chile"], uk)
     if unmatched:
         sys.exit(f"Chilean UK rows not matched to Decreto 464: {unmatched}")
-    recs = eu_records() + nz_records() + ar_records() + cl
+    from ge_nwa import ge_records  # Georgia: National Wine Agency appellation list (UK register rows attached)
+    ge, unmatched = ge_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "georgia"], uk)
+    if unmatched:
+        sys.exit(f"Georgian UK rows not matched to the NWA list: {unmatched}")
+    recs = eu_records() + nz_records() + ar_records() + cl + ge
     recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
     (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}

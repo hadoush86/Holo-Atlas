@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-11 12:18 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -29,7 +29,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | AF | Afghanistan | افغانستان | `viticulture_only` | — | 103,789 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
 | AL | Albania | Shqipëria | `wine` | 223 (2024) | 9,417 (2025) | yes | `official_partial` |  |
 | DZ | Algeria | الجزائر | `wine` | 180 (2024) | 67,541 (2025) | yes | `pending` |  |
-| AR | Argentina | Argentina | `wine` | 10,772 (2025) | 196,220 (2025) | yes | `official_loaded` | INV list of IG and DOC (Sept 2025): 119 I.G. + 2 D.O.C. loaded; boundaries and per-IG varieties pending. |
+| AR | Argentina | Argentina | `wine` | 10,772 (2025) | 196,220 (2025) | yes | `official_loaded` | 119 I.G. and 2 D.O.C. (Luján de Cuyo, San Rafael) under Ley 25.163. Boundaries and per-IG varieties pending. |
 | AM | Armenia | Հայաստան | `wine` | 127 (2024) | 15,463 (2025) | yes | `pending` |  |
 | AT | Austria | Österreich | `wine` | 2,532 (2025) | 43,773 (2025) | yes | `official_loaded` |  |
 | AZ | Azerbaijan | Azərbaycan | `wine` | 101 (2024) | 14,865 (2025) | yes | `pending` |  |
@@ -42,7 +42,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | BG | Bulgaria | България | `wine` | 639 (2025) | 57,660 (2025) | yes | `official_loaded` |  |
 | KH | Cambodia | កម្ពុជា | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CA | Canada | Canada | `wine` | 645 (2025) | 9,505 (2025) | yes | `official_partial` |  |
-| CL | Chile | Chile | `wine` | 8,386 (2025) | 153,561 (2025) | yes | `official_loaded` | Decreto 464 de 1994 (consolidated 14-JUL-2026): 119 units (regions, subregions, zones, areas, Rapa Nui, DOE Secano Interior); UK register rows attached. Boundaries pending. |
+| CL | Chile | Chile | `wine` | 8,386 (2025) | 153,561 (2025) | yes | `official_loaded` | 6 wine regions, subregions, zones and areas, the Rapa Nui area and the special DO Secano Interior; the 61 Chilean GIs in the UK register are attached to their decree units. |
 | CN | China | 中华人民共和国 | `wine` | 2,161 (2025) | 733,493 (2025) | yes | `official_partial` |  |
 | CO | Colombia | Colombia | `wine` | 25 (2025) | 3,228 (2025) | yes | `pending` |  |
 | HR | Croatia | Hrvatska | `wine` | 699 (2025) | 21,433 (2025) | yes | `official_loaded` |  |
@@ -57,7 +57,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | ET | Ethiopia | ኢትዮጵያ | `wine` | 4 (2024) | 2,607 (2025) | yes | `pending` |  |
 | FR | France | France | `wine` | 36,079 (2025) | 740,231 (2025) | yes | `official_loaded` |  |
 | PF | French Polynesia | Polynésie française | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; overseas, shown with FR |
-| GE | Georgia | საქართველო | `wine` | 2,562 (2025) | 49,570 (2025) | yes | `official_partial` |  |
+| GE | Georgia | საქართველო | `wine` | 2,562 (2025) | 49,570 (2025) | yes | `official_loaded` | 33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). The 18 also protected in the UK are attached to their entries. Boundaries pending. |
 | DE | Germany | Deutschland | `wine` | 7,550 (2025) | 101,965 (2025) | yes | `official_loaded` |  |
 | GR | Greece | Ελλάδα | `wine` | 1,618 (2025) | 92,833 (2025) | yes | `official_loaded` |  |
 | GD | Grenada | Grenada | `viticulture_only` | — | 2,976 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
@@ -108,7 +108,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | PT | Portugal | Portugal | `wine` | 5,956 (2025) | 171,349 (2025) | yes | `official_loaded` |  |
 | QA | Qatar | قطر | `viticulture_only` | — | 1 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
 | CV | Republic of Cabo Verde | Cabo Verde / Kabu Verdi | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
-| KR | Republic of Korea | 대한민국 | `wine_unverified` | — | 15,908 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. The only Korean GI in the UK "wines" register (Gochang bokbunja-ju) is black-raspberry wine, not grape wine, and is excluded. |
+| KR | Republic of Korea | 대한민국 | `wine_unverified` | — | 15,908 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists. The only Korean GI in the UK 'wines' register (Gochang bokbunja-ju) is a black-raspberry wine, not grape wine, and is excluded. |
 | RO | Romania | România | `wine` | 3,265 (2025) | 187,154 (2025) | yes | `official_loaded` |  |
 | RU | Russian Federation | Россия | `wine` | 5,721 (2025) | 110,214 (2025) | yes | `pending` |  |
 | RE | Réunion | La Réunion | `wine_unverified` | — | 41 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; overseas, shown with FR |
@@ -117,7 +117,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | RS | Serbia | Србија | `wine` | 508 (2025) | 18,201 (2025) | yes | `official_partial` |  |
 | SK | Slovakia | Slovensko | `wine` | 318 (2025) | 13,003 (2025) | yes | `official_loaded` |  |
 | SI | Slovenia | Slovenija | `wine` | 485 (2025) | 14,131 (2025) | yes | `official_loaded` |  |
-| ZA | South Africa | South Africa / Suid-Afrika | `wine` | 10,204 (2025) | 108,820 (2025) | yes | `official_partial` |  |
+| ZA | South Africa | South Africa / Suid-Afrika | `wine` | 10,204 (2025) | 108,820 (2025) | yes | `official_partial` | 102 wine GIs as protected in the UK (trade agreements). Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown. |
 | SE | Sweden | Sverige | `wine_unverified` | — | 150 (2025) | yes | `none_exists` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CH | Switzerland | Schweiz / Suisse / Svizzera / Svizra | `wine` | 820 (2025) | 15,570 (2025) | yes | `official_partial` |  |
 | SY | Syria | سوريا | `wine` | 1 (2017) | 46,991 (2025) | yes | `pending` |  |
