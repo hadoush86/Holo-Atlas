@@ -268,7 +268,8 @@ def main():
             if d.name.endswith(".partial") or not mf.exists():
                 continue
             m = json.loads(mf.read_text())
-            if "members" in m and m.get("vineyards", {}).get("error"):
+            # --only: refresh the named tiles (e.g. after a member boundary changed); otherwise only failed fetches
+            if "members" in m and ((a.only and d.name in a.only) or (not a.only and m.get("vineyards", {}).get("error"))):
                 ok, info = refresh_vineyards(d.name)
                 print("refresh", d.name, "ok" if ok else "FAILED", info, flush=True)
         return

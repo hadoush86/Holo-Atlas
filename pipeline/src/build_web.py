@@ -183,6 +183,7 @@ def tiles():
         wm["grid"] = {"width": int(h.shape[1]), "height": int(h.shape[0]),
                       "res_m": round((m["bounds_utm"][2] - m["bounds_utm"][0]) / h.shape[1], 2)}
         wm["height_encoding"] = "lossless WebP RGB: value = R*256 + G (decimetres above base_dm)"
+        wm["height_step_dm"] = 1
         wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png",
                        **({"vineyards": "vineyards.png"} if (o / "vineyards.png").exists() else {})}
         (o / "meta.json").write_text(json.dumps(wm, ensure_ascii=False, separators=(",", ":")))

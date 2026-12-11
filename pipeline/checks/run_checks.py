@@ -4,10 +4,14 @@
 2. Coverage: data/countries.json contains every in-scope country (rebuilt by build_countries.py; it fails the build
    itself if anything is missing) and no record anywhere has an excluded country (US, ES, AU or their territories).
 3. Grape cross-links (region -> grape and grape -> region) once grapes/regions carry links.
-4. Boundary containment: added in Phase 2 when boundaries are baked.
+4. Boundary containment: every region inside its country; every child inside its parent (raster test).
+5. Web tiles (data/web/tiles): required keys and files, members are known regions, plausible climate and elevation.
+
+Usage: run_checks.py [--skip-boundaries]   (the boundary pass is the slow, memory-heavy part)
 """
 import json
 import pathlib
+import re
 import sys
 
 import yaml
@@ -123,6 +127,22 @@ def main():
     linked = sum(1 for r in regions if r.get("grapes"))
     report.append(f"[crosslink] regions with grape lists: {linked} (filled in Phase 4); broken links: {len(missing_g) + len(missing_back)}")
 
+    if "--skip-boundaries" in sys.argv:
+        report.append("[boundary] skipped (--skip-boundaries)")
+    else:
+        boundary_checks(regions, fails, report)
+
+    web_tile_checks(regions, fails, report)
+
+    print("\n".join(report))
+    if fails:
+        print("\nFAILURES:")
+        print("\n".join(fails[:60]))
+        sys.exit(1)
+    print("\nALL CHECKS PASSED")
+
+
+def boundary_checks(regions, fails, report):
     # 4. boundaries: every region inside its country, every child inside its parent.
     # Country polygons: Eurostat GISCO CNTR_RG_01M_2024 (official 1:1 million, incl. small islands), simplified ~200 m
     # and indexed (STRtree) to keep memory low.
@@ -198,12 +218,52 @@ def main():
     report.append(f"[boundary] {checked} boundaries checked; overlapping another country (>5 %) or nearer another country: "
                   f"{len(outside)}; child outside parent (<90 %): {len(notin_parent)}")
 
-    print("\n".join(report))
-    if fails:
-        print("\nFAILURES:")
-        print("\n".join(fails[:60]))
-        sys.exit(1)
-    print("\nALL CHECKS PASSED")
+
+KOPPEN = re.compile(r"^(A[fmw]|B[WS][hk]|C[sfw][abc]|D[sfw][abcd]|E[TF])$")
+WEB_KEYS = ["tile", "members", "bounds", "grid", "base_dm", "height_encoding", "height_step_dm", "files", "sources"]
+
+
+def web_tile_checks(regions, fails, report):
+    rids = {r["id"] for r in regions}
+    tiles_dir = DATA / "web" / "tiles"
+    n, problems, members = 0, [], 0
+    for f in sorted(tiles_dir.glob("*/meta.json")):
+        if f.parent.name.endswith(".partial"):
+            continue
+        n += 1
+        tid = f.parent.name
+        m = json.loads(f.read_text())
+        if "members" not in m:          # trial-tile format (Phase 2), converted by build_web.py
+            m.setdefault("members", {m.get("region", tid): {}})
+        for k in WEB_KEYS:
+            if k not in m and not (k == "tile" and "region" in m):
+                problems.append(f"{tid}: missing key {k}")
+        for k, fn in (m.get("files") or {}).items():
+            if not (f.parent / fn).exists():
+                problems.append(f"{tid}: missing file {fn}")
+        for rid, mm in m["members"].items():
+            members += 1
+            if rid not in rids:
+                problems.append(f"{tid}: unknown member {rid}")
+            cl = mm.get("climate") or {}
+            if cl:
+                if not (0 < cl.get("gst_c", -1) < 35):
+                    problems.append(f"{tid}/{rid}: growing-season temperature {cl.get('gst_c')}")
+                if not (0 <= cl.get("gdd_winkler", -1) < 5000):
+                    problems.append(f"{tid}/{rid}: GDD {cl.get('gdd_winkler')}")
+                if not (0 < cl.get("rain_annual_mm", 0) < 6000):
+                    problems.append(f"{tid}/{rid}: rain {cl.get('rain_annual_mm')}")
+                if not KOPPEN.match(cl.get("koppen") or ""):
+                    problems.append(f"{tid}/{rid}: Koppen {cl.get('koppen')}")
+                if not cl.get("dataset"):
+                    problems.append(f"{tid}/{rid}: climate without dataset")
+            es = mm.get("elevation_stats") or {}
+            vals = [es.get(k) for k in ("alt_min_m", "alt_mean_m", "alt_max_m")]
+            if all(v is not None for v in vals) and not (vals[0] <= vals[1] <= vals[2]):
+                problems.append(f"{tid}/{rid}: elevation stats out of order {vals}")
+    if problems:
+        fails.append(f"web tiles: {problems[:20]}")
+    report.append(f"[web tiles] {n} tiles, {members} members checked; problems: {len(problems)}")
 
 
 if __name__ == "__main__":

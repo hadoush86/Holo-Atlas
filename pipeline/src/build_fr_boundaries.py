@@ -107,7 +107,10 @@ def main():
             unmatched.append(app)
             continue
         rid = cands[0]
-        geom = transform(tf, unary_union(gs).buffer(0))
+        # The AOC's production area includes the parcels of its complementary geographical names: INAO publishes
+        # some of those parcels only under the denomination (e.g. Côtes du Roussillon Villages Les Aspres).
+        own_denoms = [g for d, dg in denoms.items() if app_of_denom[d] == app for g in dg]
+        geom = transform(tf, unary_union(gs + own_denoms).buffer(0))
         rel = f"boundaries/fr/{rid}.geojson"
         g = write(DATA / rel, geom, {"id": rid, "inao_app": app, "source": "INAO parcel delimitation"})
         r = regs[rid]
