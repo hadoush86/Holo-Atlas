@@ -1,0 +1,64 @@
+{
+ "id": "fr-cotes-du-rhone-villages-vaison-la-romaine",
+ "name": {
+  "local": "Côtes du Rhône Villages Vaison-la-Romaine"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-du-rhone-villages",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes du Rhône Villages Vaison-la-Romaine",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Decree date to be sourced from the cahier des charges."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes du Rhône Villages"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-rhone-villages-vaison-la-romaine.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.04131,
+   44.27964
+  ],
+  "bbox": [
+   4.97963,
+   44.26775,
+   5.07542,
+   44.29326
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ }
+}

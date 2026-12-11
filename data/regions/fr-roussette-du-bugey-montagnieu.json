@@ -1,0 +1,64 @@
+{
+ "id": "fr-roussette-du-bugey-montagnieu",
+ "name": {
+  "local": "Roussette du Bugey Montagnieu"
+ },
+ "country": "FR",
+ "parent": "fr-roussette-du-bugey",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Roussette du Bugey Montagnieu",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Decree date to be sourced from the cahier des charges."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Roussette du Bugey"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-roussette-du-bugey-montagnieu.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.49595,
+   45.78306
+  ],
+  "bbox": [
+   5.46475,
+   45.78129,
+   5.50286,
+   45.80058
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ }
+}

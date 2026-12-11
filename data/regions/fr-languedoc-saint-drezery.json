@@ -1,0 +1,64 @@
+{
+ "id": "fr-languedoc-saint-drezery",
+ "name": {
+  "local": "Languedoc Saint-Drézéry"
+ },
+ "country": "FR",
+ "parent": "fr-languedoc",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Languedoc Saint-Drézéry",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Decree date to be sourced from the cahier des charges."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Languedoc"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-languedoc-saint-drezery.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.95546,
+   43.71839
+  ],
+  "bbox": [
+   3.95051,
+   43.7016,
+   3.99584,
+   43.74789
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ }
+}

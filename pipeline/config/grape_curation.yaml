@@ -1,0 +1,30 @@
+# Expert curation of variety names in appellation specifications (lead wine authority).
+# Each entry: the exact name as written in the PDO data -> VIVC prime number, with the rationale.
+# Only names whose meaning is certain for EVERY appellation that lists them belong here; homonyms whose meaning
+# depends on the appellation (e.g. "Bonarda": Croatina in Oltrepò Pavese vs Bonarda Piemontese in Piedmont)
+# are handled per region, not here.
+"Pignola N":
+  vivc: 9252
+  prime: PIGNOLA VALTELLINESE
+  rationale: >-
+    Listed only by Lombardy (Valtellina / Sondrio) appellations, where "Pignola" is the local variety Pignola
+    Valtellinese (VIVC 9252). VIVC also uses the name for Pinot Noir, Forsellina and a white Pignola, which do not
+    apply in Valtellina.
+"Blauer Spätburgunder N":
+  vivc: 9279
+  prime: PINOT NOIR
+  rationale: >-
+    "Blauer Spätburgunder" is the German and Austrian legal (Weingesetz / Weinverordnung) name of Pinot Noir. VIVC also
+    lists it as a synonym of Silvaner Blau, which is not meant by any German or Austrian PDO specification.
+"Lipovina B":
+  vivc: 5314
+  prime: HARSLEVELUE
+  rationale: >-
+    Lipovina is the Slovak (and Croatian) name of Hárslevelű, used in the Tokaj and other Slovak PDO specifications.
+    VIVC also lists it for Wipbacher Weiss, which is not grown in these appellations.
+"Gamza N":
+  vivc: 5898
+  prime: KADARKA KEK
+  rationale: >-
+    Gamza is the Bulgarian name of Kadarka (Kadarka kék) in the Danubian Plain PDOs. VIVC also has the distinct
+    Bulgarian crossing Varnenska Gimza, which is not the traditional Gamza of these specifications.

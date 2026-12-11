@@ -8,16 +8,41 @@
  "children": [],
  "classification": {
   "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-  "level": "PDO",
+  "level": "AOC/AOP",
   "eu_type": "PDO",
   "register_id": "PDO-FR-A0195",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "value": 1948,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+     "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 avril 1948 (cahier des charges, chapter I)"
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1374 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+     "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
  },
  "identity_sources": [
   {
@@ -40,29 +65,28 @@
  },
  "location": {
   "boundary_file": "boundaries/fr/fr-fitou.geojson",
-  "boundary_source_tier": "scholarly_municipal",
+  "boundary_source_tier": "official",
   "approx": false,
-  "resolution": "municipality",
+  "resolution": "parcel",
   "centroid": [
-   2.98682,
-   42.91669
+   2.96125,
+   42.95657
   ],
   "bbox": [
-   2.66308,
-   42.83031,
-   3.0606,
-   43.00445
+   2.68426,
+   42.83042,
+   3.05999,
+   43.00363
   ],
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
-    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
-    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
-    "accessed": "2026-12-10",
-    "tier": "scholarly",
-    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
  }
 }

@@ -96,8 +96,35 @@ function soilBlock(soil) {
     <p class="note">ISRIC SoilGrids is a 250 m machine-learning model. It cannot resolve terraces or the parent rock that defines many crus.</p>`;
 }
 
+function memberBlocks(id, meta) {
+  const m = meta?.members?.[id];
+  if (!meta) return '<p class="note">No 3D terrain baked for this region yet.</p>';
+  if (!m || m.note) return `<p class="note">${esc(m?.note || 'No statistics for this appellation in this tile.')}</p>`;
+  return climateBlock(m.climate) + terrainBlock(m.elevation_stats, meta) + soilBlock({ summary: m.soil_summary, legend: meta.soil.legend });
+}
+
+let grapeNamesP = null;
+const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
+
+function grapeBlock(r, gn = {}) {
+  const g = r.grapes, st = r.styles;
+  if (!g && !st) return `<h2>Grapes, styles and rules</h2>${PENDING}`;
+  const ru = st?.rules || {};
+  return `<h2>Permitted grapes${g?.permitted ? ` (${g.permitted.length})` : ''}</h2>
+    ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, gn[x]?.[0] || x.replace(/-/g, ' ')]).sort((a, b) => a[1].localeCompare(b[1]))
+      .map(([x, n]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>`).join(', ')}</p>` : ''}
+    ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
+    ${g?.note ? `<p class="note">${esc(g.note)}</p>` : ''}
+    <h2>Key rules</h2><dl>
+      ${st?.eu_categories?.length ? `<dt>EU categories</dt><dd>${st.eu_categories.map(esc).join(', ')}</dd>` : ''}
+      ${ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}</dd>` : ''}
+      ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
+      ${ru.irrigation ? `<dt>Irrigation</dt><dd>${esc(ru.irrigation)}</dd>` : ''}</dl>
+    ${srcList((g?.sources || []).concat(st?.sources || []))}`;
+}
+
 export async function regionSheet(id, meta) {
-  const [r, rs, cs] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries()]);
+  const [r, rs, cs, gn] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames()]);
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
   const name = r.name.translit || r.name.local;
@@ -109,16 +136,28 @@ export async function regionSheet(id, meta) {
     <div class="tags"><span class="tag">${esc(cl.register_id)}</span><span class="tag">${esc(cl.status)}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
+    ${r.political_note ? `<p class="note">${esc(r.political_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
-    ${meta ? climateBlock(meta.climate) + terrainBlock(meta.elevation_stats, meta) + soilBlock(meta.soil) : `<p class="note">No 3D terrain baked for this region yet (Phase 4).</p>`}
-    <h2>Grapes, styles and rules</h2>${PENDING}
+    ${memberBlocks(id, meta)}
+    ${grapeBlock(r, gn)}
+
     <h2>History, highlights and food</h2>${PENDING}
     <h2>Sommelier</h2>${PENDING}
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
     ${meta ? srcList(meta.sources) : ''}
     <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;
+}
+
+async function regionLinks(ids) {
+  const rs = await regions();
+  const by = new Map(rs.map(r => [r.id, r]));
+  const groups = {};
+  for (const id of ids) { const r = by.get(id); if (r) (groups[r.c] ||= []).push(r); }
+  return Object.entries(groups).sort((a, b) => b[1].length - a[1].length).map(([c, list]) =>
+    `<p><b>${esc(c)}</b> (${list.length}): ${list.sort((a, b) => (a.tr || a.local).localeCompare(b.tr || b.local))
+      .map(r => `<a class="link" href="#/r/${esc(r.id)}">${esc(r.tr || r.local)}</a>`).join(', ')}</p>`).join('');
 }
 
 export async function grapeSheet(id) {
@@ -138,7 +177,10 @@ export async function grapeSheet(id) {
     <p class="beginner-only">${syn.slice(0, 12).map(s => esc(s.name)).join(', ')}${syn.length > 12 ? '…' : ''}</p>
     <p class="expert-only">${syn.map(s => esc(s.name)).join(', ')}</p>
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
-    <h2>Growing, wine profile, where it grows</h2>${PENDING}
+    <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
+    ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
+    <p class="note">From the permitted-variety lists of EU PDO specifications (Candiago et al. 2022). Other countries follow in Phase 4.</p>
+    <h2>Growing and wine profile</h2>${PENDING}
     ${srcList(g.identity_sources)}`;
 }
 

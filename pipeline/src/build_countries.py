@@ -128,6 +128,15 @@ def main():
     brief = {iso for lst in CFG["brief_minimum"].values() for iso in lst}
     oiv_positive = {iso for iso, v in oiv.items() if v["wine"] or v["vine"]}
     target = (brief | oiv_positive) - excluded
+    uk_count = {}
+    uk_f = RAW / "uk_gi_wines.json"
+    if uk_f.exists():
+        iso_of = {"south-africa": "ZA", "switzerland": "CH", "serbia": "RS", "chile": "CL", "albania": "AL", "georgia": "GE",
+                  "liechtenstein": "LI", "united-kingdom": "GB", "canada": "CA", "moldova": "MD", "japan": "JP", "south-korea": "KR"}
+        for row in json.loads(uk_f.read_text())["rows"]:
+            iso = iso_of.get((row.get("country_of_origin") or [None])[0])
+            if iso:
+                uk_count[iso] = uk_count.get(iso, 0) + 1
     eamb_count = {}
     for r in EAMB["results"]:
         if r["status"] == "Registered":
@@ -164,6 +173,9 @@ def main():
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:
             rr = {"status": "pending", "note": reg["pending"].get(iso, reg["pending"]["*"])}
+            if uk_count.get(iso):
+                rr = {"status": "official_partial", "registers": ["UK GI register (DEFRA), wine GIs protected in the UK"],
+                      "note": f"{uk_count[iso]} wine GIs as protected in the UK (trade agreements). " + reg["pending"].get(iso, reg["pending"]["*"])}
             if eamb_count.get(iso):
                 rr["status"] = "official_partial"
                 rr["registers"] = [reg["EU"]]

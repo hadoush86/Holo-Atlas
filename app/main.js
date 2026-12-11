@@ -181,11 +181,11 @@ async function showRegion(id) {
   if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3(), 1100);
   statusEl.textContent = 'Loading terrain…';
   let tile;
-  try { tile = await tiles.get(id); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
+  try { tile = await tiles.get(r.tile); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
   statusEl.textContent = '';
   if (state.region !== id) return; // user navigated away meanwhile
   state.tile = tile;
-  buildTerrainScene(tile, r, regs);
+  await buildTerrainScene(tile, r, regs);
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
   $('#toolbar').hidden = false;
@@ -197,7 +197,12 @@ async function showRegion(id) {
   setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
 }
 
-function buildTerrainScene(tile, r, regs) {
+async function memberGeom(id) {
+  const reg = await getJSON(`data/regions/${id}.json`);
+  return reg.location?.boundary_file ? (await getJSON('data/' + reg.location.boundary_file)).features[0].geometry : null;
+}
+
+async function buildTerrainScene(tile, r, regs) {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x0b0f14);
   scene.add(new THREE.HemisphereLight(0xffffff, 0x3a3328, 1.35));
@@ -206,11 +211,17 @@ function buildTerrainScene(tile, r, regs) {
   const south = (r.xy?.[1] ?? 1) >= 0;
   sun.position.set(-0.6, 1.1, south ? 0.9 : -0.9); scene.add(sun);
   tile.derive();
+  const geom = await memberGeom(r.id);
+  if (geom) tile.setMember(geom);
   tile.compose(state.layers);
   const lowEnd = Math.min(screen.width, screen.height) < 500 && devicePixelRatio > 2;
   const mesh = tile.mesh || tile.buildMesh(lowEnd ? 384 : 512);
   scene.add(mesh);
-  // child outlines (e.g. Bannockburn within Central Otago)
+  // outlines: children of the selected appellation (white) and the other appellations sharing this tile (thin, grey)
+  const members = Object.keys(tile.meta.members || {}).filter(m => m !== r.id && !r.kids.includes(m));
+  for (const m of members) {
+    memberGeom(m).then(g => { if (g && state.tile === tile) { const o = tile.outline(g, 0x9aa7b4); o.material.opacity = 0.55; scene.add(o); requestRender(); } }).catch(() => {});
+  }
   for (const kid of r.kids) {
     getJSON(`data/regions/${kid}.json`).then(k => k.location?.boundary_file && getJSON('data/' + k.location.boundary_file))
       .then(fc => { if (fc && state.tile === tile) { scene.add(tile.outline(fc.features[0].geometry, 0xffffff)); requestRender(); } }).catch(() => {});
