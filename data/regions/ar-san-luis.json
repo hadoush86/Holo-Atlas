@@ -48,5 +48,31 @@
    "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-san-luis.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -65.92271,
+   -33.91708
+  ],
+  "bbox": [
+   -67.38379,
+   -36.00118,
+   -64.8827,
+   -31.8338
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the whole province of San Luis (IGN); the INV resolution's legal limit was not transcribed."
  }
 }

@@ -48,5 +48,31 @@
    "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-san-javier.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -65.09286,
+   -32.09391
+  ],
+  "bbox": [
+   -65.60637,
+   -32.32674,
+   -64.92882,
+   -31.86
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the IGN department of San Javier (Córdoba), whose name the I.G. carries; the INV resolution's legal limit was not transcribed and may be smaller."
  }
 }

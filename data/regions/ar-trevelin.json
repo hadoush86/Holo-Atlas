@@ -48,5 +48,31 @@
    "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -71.46403,
+   -43.07916
+  ],
+  "bbox": [
+   -72.1799,
+   -43.6181,
+   -70.5949,
+   -42.48196
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Locality inside the department of Futaleufú (Chubut). Point from the IGN/BAHRA gazetteer; no outline: the INV resolution's legal limit was not transcribed."
  }
 }

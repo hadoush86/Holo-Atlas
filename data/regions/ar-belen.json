@@ -48,5 +48,31 @@
    "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-belen.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -66.9232,
+   -26.98822
+  ],
+  "bbox": [
+   -67.3639,
+   -28.05748,
+   -66.44531,
+   -25.91862
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the IGN department of Belén (Catamarca), whose name the I.G. carries; the INV resolution's legal limit was not transcribed and may be smaller."
  }
 }

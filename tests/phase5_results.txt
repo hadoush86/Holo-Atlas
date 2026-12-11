@@ -1,7 +1,7 @@
 PASS [iphone-se] globe: top bar and sheet do not overlap
 PASS [iphone-se] all 111 country pages load (111 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 56 random regions load (56 ok, 29 in 3D)
+PASS [iphone-se] 56 random regions load (56 ok, 31 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
 PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 34.7)
@@ -30,103 +30,7 @@ PASS [iphone-se] WCAG AA text contrast on #/ (all pass)
 PASS [iphone-se] WCAG AA text contrast on #/r/fr-champagne (all pass)
 PASS [iphone-se] WCAG AA text contrast on #/f (all pass)
 PASS [iphone-se] no console errors
-PASS [iphone-pro-max] globe: top bar and sheet do not overlap
-PASS [iphone-pro-max] all 111 country pages load (111 ok)
-PASS [iphone-pro-max] country: top bar and sheet do not overlap
-PASS [iphone-pro-max] 56 random regions load (56 ok, 29 in 3D)
-PASS [iphone-pro-max] elevation profile: two taps draw a profile chart
-PASS [iphone-pro-max] elevation profile panel does not overlap sheet or toolbar
-PASS [iphone-pro-max] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 35.8)
-PASS [iphone-pro-max] filter controls stay inside the sheet (ok)
-PASS [iphone-pro-max] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
-PASS [iphone-pro-max] + GDD Winkler II narrows to 18
-PASS [iphone-pro-max] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
-PASS [iphone-pro-max] clear all filters restores the full count
-PASS [iphone-pro-max] compare table shows 3 regions (3)
-PASS [iphone-pro-max] compare table scrolls inside its own box (no page overflow)
-PASS [iphone-pro-max] search "Cannonau" finds Grenache (top: Grenache | Doronadu | Rosonadu)
-PASS [iphone-pro-max] search "Kekfrankos" finds Blaufränkisch (top: Blaufränkisch | Juhfark | Berbecel)
-PASS [iphone-pro-max] search "Primitivo" finds Zinfandel (top: Zinfandel | Dolcetto | Primitivo di Manduria)
-PASS [iphone-pro-max] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Peloursin | Mondeuse Noire)
-PASS [iphone-pro-max] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
-PASS [iphone-pro-max] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
-PASS [iphone-pro-max] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
-PASS [iphone-pro-max] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
-PASS [iphone-pro-max] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
-PASS [iphone-pro-max] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
-PASS [iphone-pro-max] search "Bannockburn" finds Bannockburn (top: Bannockburn)
-PASS [iphone-pro-max] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
-PASS [iphone-pro-max] touch targets >= 36 px on globe page (small: none)
-PASS [iphone-pro-max] every control has an accessible name (ok)
-PASS [iphone-pro-max] WCAG AA text contrast on #/ (all pass)
-PASS [iphone-pro-max] WCAG AA text contrast on #/r/fr-champagne (all pass)
-PASS [iphone-pro-max] WCAG AA text contrast on #/f (all pass)
-PASS [iphone-pro-max] no console errors
-PASS [landscape] globe: top bar and sheet do not overlap
-PASS [landscape] all 111 country pages load (111 ok)
-PASS [landscape] country: top bar and sheet do not overlap
-PASS [landscape] 56 random regions load (56 ok, 29 in 3D)
-PASS [landscape] elevation profile: two taps draw a profile chart
-PASS [landscape] elevation profile panel does not overlap sheet or toolbar
-PASS [landscape] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 33.4)
-PASS [landscape] filter controls stay inside the sheet (ok)
-PASS [landscape] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
-PASS [landscape] + GDD Winkler II narrows to 18
-PASS [landscape] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
-PASS [landscape] clear all filters restores the full count
-PASS [landscape] compare table shows 3 regions (3)
-PASS [landscape] compare table scrolls inside its own box (no page overflow)
-PASS [landscape] search "Cannonau" finds Grenache (top: Grenache | Doronadu | Rosonadu)
-PASS [landscape] search "Kekfrankos" finds Blaufränkisch (top: Blaufränkisch | Juhfark | Berbecel)
-PASS [landscape] search "Primitivo" finds Zinfandel (top: Zinfandel | Dolcetto | Primitivo di Manduria)
-PASS [landscape] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Peloursin | Mondeuse Noire)
-PASS [landscape] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
-PASS [landscape] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
-PASS [landscape] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
-PASS [landscape] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
-PASS [landscape] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
-PASS [landscape] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
-PASS [landscape] search "Bannockburn" finds Bannockburn (top: Bannockburn)
-PASS [landscape] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
-PASS [landscape] touch targets >= 36 px on globe page (small: none)
-PASS [landscape] every control has an accessible name (ok)
-PASS [landscape] WCAG AA text contrast on #/ (all pass)
-PASS [landscape] WCAG AA text contrast on #/r/fr-champagne (all pass)
-PASS [landscape] WCAG AA text contrast on #/f (all pass)
-PASS [landscape] no console errors
-PASS [foldable] globe: top bar and sheet do not overlap
-PASS [foldable] all 111 country pages load (111 ok)
-PASS [foldable] country: top bar and sheet do not overlap
-PASS [foldable] 56 random regions load (56 ok, 29 in 3D)
-PASS [foldable] elevation profile: two taps draw a profile chart
-PASS [foldable] elevation profile panel does not overlap sheet or toolbar
-PASS [foldable] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 49.8)
-PASS [foldable] filter controls stay inside the sheet (ok)
-PASS [foldable] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
-PASS [foldable] + GDD Winkler II narrows to 18
-PASS [foldable] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
-PASS [foldable] clear all filters restores the full count
-PASS [foldable] compare table shows 3 regions (3)
-PASS [foldable] compare table scrolls inside its own box (no page overflow)
-PASS [foldable] search "Cannonau" finds Grenache (top: Grenache | Doronadu | Rosonadu)
-PASS [foldable] search "Kekfrankos" finds Blaufränkisch (top: Blaufränkisch | Juhfark | Berbecel)
-PASS [foldable] search "Primitivo" finds Zinfandel (top: Zinfandel | Dolcetto | Primitivo di Manduria)
-PASS [foldable] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Peloursin | Mondeuse Noire)
-PASS [foldable] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
-PASS [foldable] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
-PASS [foldable] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
-PASS [foldable] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
-PASS [foldable] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
-PASS [foldable] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
-PASS [foldable] search "Bannockburn" finds Bannockburn (top: Bannockburn)
-PASS [foldable] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
-PASS [foldable] touch targets >= 36 px on globe page (small: none)
-PASS [foldable] every control has an accessible name (ok)
-PASS [foldable] WCAG AA text contrast on #/ (all pass)
-PASS [foldable] WCAG AA text contrast on #/r/fr-champagne (all pass)
-PASS [foldable] WCAG AA text contrast on #/f (all pass)
-PASS [foldable] no console errors
 
 ALL PASSED
 sample: fr-beaune-premier-cru-les-tuvilains, it-cannellino-di-frascati, fr-blagny-premier-cru-sous-le-dos-d-ane, it-terre-di-veleja, it-bagnoli-di-sopra, fr-floc-de-gascogne, fr-nuits-saint-georges-premier-cru-rue-de-chaux, fr-beaujolais-marchampt, ar-zonda, it-verdicchio-di-matelica, bg-brestnik, de-baden, fr-nuits-saint-georges-premier-cru-les-vaucrains, gr-geraneia, cl-valle-del-malleco, it-spoleto, fr-morey-saint-denis-premier-cru-clos-sorbe, fr-haut-montravel, jp-shan-xing, bg-sungurlare, za-klaasvoogds, fr-estaing, it-colli-maceratesi, fr-volnay-premier-cru-clos-de-la-barre, fr-vin-de-savoie-chautagne, fr-morey-saint-denis-premier-cru-la-bussiere, za-jonkershoek-valley, fr-meursault-premier-cru, fr-pays-des-bouches-du-rhone, fr-beaujolais-les-ardillats, fr-chassagne-montrachet-premier-cru-en-virondot, it-matera, fr-alsace-grand-cru-altenberg-de-bergbieten, fr-macon-bray, za-groenekloof, fr-beaune-premier-cru-pertuisots, nz-canterbury, fr-chassagne-montrachet-premier-cru-guerchere, fr-monthelie-premier-cru-les-champs-fulliots, fr-cheverny, nl-limburg, fr-puligny-montrachet-premier-cru-le-cailleret, fr-l-etoile, fr-vin-de-savoie-ayze, ch-la-beroche, cz-novosedelske-slamove-vino, bg-trakiyska-nizina, cl-til-til, it-grignolino-d-asti, fr-chassagne-montrachet-premier-cru-les-fairendes, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi
-timing (s): {"iphone-se":66,"iphone-pro-max":69,"landscape":63,"foldable":72}
+timing (s): {"iphone-se":79}

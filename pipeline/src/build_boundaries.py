@@ -173,6 +173,8 @@ def main():
         (REG / f"{rid}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
     import cl_boundaries  # Chile: Decreto 464 legal limits as unions of BCN comunas/provinces (writes the cl-* records itself)
     cl_boundaries.main()
+    import ar_boundaries  # Argentina: IGN departments/provinces and BAHRA points for the INV I.G.s (flagged approx)
+    ar_boundaries.main()
     n = sum(1 for f in REG.glob("*.json") if f.name != "index.json" and "location" in json.loads(f.read_text()))
     print(f"regions with location: {n}/{len(regs)}")
 
