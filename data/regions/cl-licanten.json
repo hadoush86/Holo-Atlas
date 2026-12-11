@@ -44,8 +44,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-licanten.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -71.93577,
+   -34.96923
+  ],
+  "bbox": [
+   -72.187,
+   -35.05958,
+   -71.83119,
+   -34.87803
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit. The decree lists Licantén as an area of the Valle del Teno zone, but the comuna of Licantén is not in Teno's comuna list, so this outline lies outside its parent. Drawn as the decree says."
  }
 }

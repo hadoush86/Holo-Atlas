@@ -184,7 +184,12 @@ def boundary_checks(regions, fails, report):
         pm = binary_dilation(rasterize([parent], out_shape=(h, w), transform=tr, all_touched=True).astype(bool))
         return float((cm & pm).sum() / max(cm.sum(), 1))
 
-    checked, outside, notin_parent = 0, [], []
+    # children that lie outside their parent because the legal text itself says so (reported, not failed)
+    LEGAL_EXCEPTIONS = {
+        "cl-chillan": "Decreto 464 adds Chillán Viejo and Ñiquén to the Chillán area; neither is in Valle del Itata's comuna list",
+        "cl-licanten": "Decreto 464 lists Licantén as an area of Valle del Teno but leaves it out of Teno's comuna list",
+    }
+    checked, outside, notin_parent, legal = 0, [], [], []
     for r in regions:
         bf = bfile[r["id"]]
         if not bf:
@@ -212,11 +217,12 @@ def boundary_checks(regions, fails, report):
         if pid and bfile.get(pid):
             frac = inside_fraction(g, pid)
             if frac < 0.90:
-                notin_parent.append((r["id"], pid, round(frac, 3)))
+                (legal if r["id"] in LEGAL_EXCEPTIONS else notin_parent).append((r["id"], pid, round(frac, 3)))
     if outside or notin_parent:
         fails.append(f"boundary containment: outside country {outside[:20]}; outside parent {notin_parent[:20]}")
     report.append(f"[boundary] {checked} boundaries checked; overlapping another country (>5 %) or nearer another country: "
-                  f"{len(outside)}; child outside parent (<90 %): {len(notin_parent)}")
+                  f"{len(outside)}; child outside parent (<90 %): {len(notin_parent)}"
+                  + (f"; outside parent by the legal text itself (documented, not failed): {legal}" if legal else ""))
 
 
 KOPPEN = re.compile(r"^(A[fmw]|B[WS][hk]|C[sfw][abc]|D[sfw][abcd]|E[TF])$")

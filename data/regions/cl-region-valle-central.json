@@ -60,8 +60,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-region-valle-central.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -71.16844,
+   -34.73301
+  ],
+  "bbox": [
+   -72.7859,
+   -36.54346,
+   -69.76981,
+   -32.92248
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN region polygons named in the decree's legal limit. Región Metropolitana, VI Región de O'Higgins and VII Región del Maule (the decree: from the province of Chacabuco to the provinces of Cauquenes and Linares)."
  }
 }

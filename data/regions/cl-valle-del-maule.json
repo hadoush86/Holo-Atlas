@@ -48,8 +48,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-valle-del-maule.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -71.3639,
+   -35.75772
+  ],
+  "bbox": [
+   -72.64816,
+   -36.54346,
+   -70.31175,
+   -34.97158
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN province/comuna polygons named in the decree's legal limit. Province of Talca without the comuna of Río Claro, province of Linares and the comuna of Cauquenes."
  }
 }

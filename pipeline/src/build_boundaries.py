@@ -171,8 +171,10 @@ def main():
             if r["country"] == "NZ":
                 r["completeness"]["missing"] = [m for m in r["completeness"]["missing"] if not m.startswith("hierarchy")]
         (REG / f"{rid}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
-    n = sum(1 for r in regs.values() if "location" in r)
-    print(f"regions with boundary: {n}/{len(regs)}")
+    import cl_boundaries  # Chile: Decreto 464 legal limits as unions of BCN comunas/provinces (writes the cl-* records itself)
+    cl_boundaries.main()
+    n = sum(1 for f in REG.glob("*.json") if f.name != "index.json" and "location" in json.loads(f.read_text()))
+    print(f"regions with location: {n}/{len(regs)}")
 
 
 if __name__ == "__main__":

@@ -52,8 +52,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-melipilla.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -71.27015,
+   -33.80501
+  ],
+  "bbox": [
+   -71.71449,
+   -34.07597,
+   -70.93528,
+   -33.53902
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit."
  }
 }

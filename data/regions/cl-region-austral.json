@@ -51,8 +51,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-region-austral.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "municipality",
+  "centroid": [
+   -72.59685,
+   -46.10847
+  ],
+  "bbox": [
+   -75.72192,
+   -55.98,
+   -66.41823,
+   -38.32051
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN region/province polygons named in the decree's legal limit. The decree's southern limit is 'where soil and climate allow the vine'; drawn as the province of Cautín and every administrative region to the south."
  }
 }

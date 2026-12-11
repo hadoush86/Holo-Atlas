@@ -44,8 +44,35 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
+   "boundary (rural locality: no official polygon)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -70.58609,
+   -34.74137
+  ],
+  "bbox": [
+   -71.04731,
+   -35.00544,
+   -70.24825,
+   -34.47736
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Rural locality inside the comuna named; no official polygon for the locality, so no outline is drawn. Point and frame are those of the comuna of San Fernando."
  }
 }

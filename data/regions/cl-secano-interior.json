@@ -44,8 +44,34 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (from the comunas/provinces named in the legal limit)",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-secano-interior.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "municipality",
+  "centroid": [
+   -70.82215,
+   -35.68767
+  ],
+  "bbox": [
+   -72.88441,
+   -37.2489,
+   -70.31175,
+   -34.83191
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit. Only the dry-farmed (secano) parts of these comunas qualify; the outline is the union of the comunas and is larger than the legal area."
  }
 }
