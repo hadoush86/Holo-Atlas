@@ -442,6 +442,16 @@ async function renderFilter() {
 }
 $('#btn-filter').addEventListener('click', () => { location.hash = location.hash === '#/f' ? '#/' : '#/f'; });
 
+/** Back from a 3D terrain to the globe without a flight (filter, compare and grape pages). */
+function leaveTerrain() {
+  if (state.level !== 'region') return;
+  state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
+  $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits();
+  controls.target.set(0, 0, 0); camera.position.copy(HOME);
+  controls.update(); // re-aim the camera at the globe (damping is off under reduced motion, so the loop will not)
+  requestRender();
+}
+
 // ---------------------------------------------------------------- router
 async function route() {
   const h = location.hash || '#/';
@@ -449,7 +459,7 @@ async function route() {
   try {
     if (h === '#/f' || h === '#/x') {
       endProfile();
-      if (state.level === 'region') { state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe'); $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits(); controls.target.set(0, 0, 0); camera.position.copy(HOME); requestRender(); }
+      leaveTerrain();
       if (h === '#/f') { crumbs([['Filter', h]]); await renderFilter(); }
       else { setSheet(await X.compareSheet(X.compareList()), 'Compare'); crumbs([['Compare', h]]); }
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
@@ -458,7 +468,7 @@ async function route() {
     if (kind === 'c') await showCountry(decodeURIComponent(id));
     else if (kind === 'r') await showRegion(decodeURIComponent(id));
     else if (kind === 'g') {
-      if (state.level === 'region') { state.level = 'globe'; $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits(); controls.target.set(0, 0, 0); camera.position.copy(HOME); requestRender(); }
+      leaveTerrain();
       const g = decodeURIComponent(id);
       setSheet(await grapeSheet(g), g);
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');

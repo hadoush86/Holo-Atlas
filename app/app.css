@@ -121,15 +121,16 @@ dialog .close { float: right; }
 #btn-filter { position: relative; display: grid; place-items: center; }
 .dot-badge { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 9px; background: var(--accent);
   color: #1a1406; font-size: 11px; font-weight: 700; display: grid; place-items: center; padding: 0 4px; }
-.filters { display: grid; gap: 10px; margin: 8px 0; }
+.filters { display: grid; gap: 10px; margin: 8px 0; min-width: 0; }
+.filters > *, .filters label, .filters fieldset { min-width: 0; }
 .filters label, .filters legend { display: grid; gap: 4px; color: var(--muted); font-size: 13px; }
 .filters select, .filters input:not([type=range]) { min-height: var(--tap); border-radius: 10px; border: 1px solid var(--line);
-  background: var(--panel-2); color: var(--text); padding: 0 10px; font-size: 15px; }
+  background: var(--panel-2); color: var(--text); padding: 0 10px; font-size: 15px; width: 100%; min-width: 0; max-width: 100%; }
 .filters fieldset { border: 1px solid var(--line); border-radius: 12px; padding: 6px 10px 10px; margin: 0; }
 .filters legend { display: flex; gap: 8px; padding: 0 4px; }
 .filters output { color: var(--text); font-weight: 600; }
 .range2 { display: grid; gap: 2px; }
-.range2 input { width: 100%; min-height: 32px; accent-color: var(--accent); }
+.range2 input { width: 100%; margin: 0; box-sizing: border-box; min-height: 32px; accent-color: var(--accent); }
 .bands { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
 .chip.sm { min-height: 36px; padding: 0 12px; font-size: 13px; }
 .cmp-bar { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; }
@@ -137,9 +138,9 @@ dialog .close { float: right; }
 .cmp-wrap { overflow-x: auto; margin: 8px 0; }
 table.cmp { border-collapse: collapse; font-size: 13px; min-width: 100%; }
 table.cmp th, table.cmp td { text-align: left; vertical-align: top; padding: 6px 5px; border-bottom: 1px solid var(--line); }
-table.cmp tbody th { color: var(--muted); font-weight: 500; max-width: 96px; font-size: 12px; }
+table.cmp tbody th { color: var(--muted); font-weight: 500; min-width: 84px; max-width: 110px; font-size: 12px; hyphens: auto; }
 table.cmp td { min-width: 76px; }
-table.cmp th, table.cmp td { overflow-wrap: anywhere; }
+table.cmp td { overflow-wrap: break-word; }
 table.cmp thead a { color: var(--text); font-weight: 700; }
 table.cmp thead .link { display: block; font-size: 12px; font-weight: 400; color: #9fc7ff; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .profile { position: absolute; right: calc(8px + var(--safe-r)); bottom: 8px; z-index: 11; width: min(360px, calc(100% - 16px));

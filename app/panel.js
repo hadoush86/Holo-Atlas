@@ -163,6 +163,12 @@ function contentBlocks(r) {
     const t = sm.tasting, nose = [...(t.nose?.primary || []), ...(t.nose?.tertiary || [])];
     out.push(`<h2>Typical wine (official description)</h2>${nose.length ? `<p>${nose.map(esc).join('; ')}.</p>` : ''}${t.quality_readiness ? `<p>${esc(t.quality_readiness)}</p>` : ''}`);
   }
+  if (sm?.service && (sm.service.windows?.length || sm.service.temp_c || sm.service.glass || sm.service.decant_minutes != null)) {
+    const sv = sm.service, TIER = { entry: 'Entry level', village_regional: 'Village / regional', premier_grand_top: 'Premier, grand cru or top' };
+    out.push(`<h2>Service</h2><dl>${sv.temp_c ? `<dt>Serving temperature</dt><dd>${sv.temp_c[0]}–${sv.temp_c[1]} °C</dd>` : ''}
+      ${sv.glass ? `<dt>Glass</dt><dd>${esc(sv.glass)}</dd>` : ''}${sv.decant_minutes != null ? `<dt>Decant</dt><dd>${sv.decant_minutes} min</dd>` : ''}
+      ${(sv.windows || []).map(w => `<dt>Drinking window: ${esc(TIER[w.tier] || w.tier)}</dt><dd>${/^[\d\s–-]+$/.test(w.years) ? esc(w.years) + ' years' : esc(w.years)}</dd>`).join('')}</dl>`);
+  }
   if (sm?.winemaking?.length) out.push(`<h2>Winemaking</h2><ul class="list">${sm.winemaking.map(w => `<li><b>${esc(w.method)}</b>: ${esc(w.note)}</li>`).join('')}</ul>`);
   if (sm) out.push(srcList(sm.sources));
   if (hi) out.push(`<h2>History</h2><p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}

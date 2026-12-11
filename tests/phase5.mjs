@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { createRequire } from 'node:module';
+import { spawnSync } from 'node:child_process';
 const require = createRequire(import.meta.url);
 const { chromium } = require(require.resolve('playwright', { paths: [process.env.NODE_PATH || ''] }));
 
@@ -36,6 +37,12 @@ for (let i = 0; i < +(process.env.N_REGIONS || 50) && pool.length; i++) sample.p
 
 const results = []; let failed = 0; const timing = {};
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+
+// mean brightness (0-255) of a PNG, via the pipeline's Python (Pillow); used to catch a blank globe
+function meanBrightness(png) {
+  const r = spawnSync(join(root, '.venv/bin/python'), ['-I', '-c', 'import sys,io;from PIL import Image,ImageStat;print(ImageStat.Stat(Image.open(io.BytesIO(sys.stdin.buffer.read())).convert("L")).mean[0])'], { input: png });
+  return parseFloat(r.stdout.toString());
+}
 const overlaps = (a, b) => a && b && a.x < b.x + b.width - 1 && b.x < a.x + a.width - 1 && a.y < b.y + b.height - 1 && b.y < a.y + a.height - 1;
 
 for (const [name, w, h] of VIEWPORTS) {
@@ -102,6 +109,12 @@ for (const [name, w, h] of VIEWPORTS) {
   // ------------------------------------------------ filters
   try {
     await go('#/f', 'Filter', 30000);
+    await page.waitForTimeout(800);
+    const lum = meanBrightness(await page.screenshot({ type: 'png', clip: await box('#gl') }));
+    check(lum > 22, `globe is drawn after leaving the 3D terrain for the filter page (mean brightness ${lum.toFixed(1)})`);
+    const spill = await page.evaluate(() => { const sb = document.querySelector('#sheet-body').getBoundingClientRect();
+      return [...document.querySelectorAll('#sheet-body *')].filter(e => e.offsetParent && e.getBoundingClientRect().right > sb.right + 1 && !e.closest('.cmp-wrap')).map(e => e.id || e.tagName).slice(0, 5); });
+    check(spill.length === 0, `filter controls stay inside the sheet (${spill.join(', ') || 'ok'})`);
     const count = () => page.locator('#f-count b').textContent().then(t => +t.replace(/,/g, ''));
     const all = await count();
     await page.fill('#f-grape', 'Nebbiolo'); await page.locator('#f-grape').dispatchEvent('change');

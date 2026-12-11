@@ -73,7 +73,7 @@ export async function filterSheet() {
   </form>
   <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
-   These exist only where terrain has been baked. GDD uses the monthly method, which reads slightly low in cool shoulder months.</p>
+   These exist only where terrain has been baked. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <h2>Matching regions${list.length > 150 ? ' (first 150)' : ''}</h2>
   ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(r.tr || r.local)}
      <span class="src">${esc(r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')

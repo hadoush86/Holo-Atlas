@@ -1,0 +1,67 @@
+# Phase 5 report: filters, compare, elevation profile, tests
+
+Generated 2026-12-11. Full machine output: `tests/phase5_results.txt`. Hand spot-check: `tests/phase5_spotcheck.md`.
+Screenshots: `tests/screenshots/phase5/`.
+
+## What was built
+
+| Feature | Where | Notes |
+|---|---|---|
+| Filter sheet | `app/explore.js`, route `#/f`, funnel button in the top bar (badge = active filters) | Grape (accent-insensitive, any name in the encyclopedia), permitted grape skin colour, EU product category, classification, Old/New World, dominant WRB soil, growing degree-days (Winkler Ia–V chips + two sliders), vineyard altitude. Non-matching globe dots shrink to grey and cannot be tapped. |
+| Facets | `pipeline/src/build_web.py:facets()` → `data/web/facets.json` | 2,857 regions; grape lists for 1,066; climate, soil and altitude for 1,427 (baked tiles only). A region without baked data is **left out and counted**, never estimated. |
+| Compare | route `#/x`, "+ Compare" on every region page, up to 3 regions (kept in localStorage) | GDD + Winkler band, Huglin, growing-season mean, rain, Köppen, altitude (vineyards or whole area, labelled), slope, soil, legal max yield and minimum alcohol, permitted grapes, categories, grapes shared by all. |
+| Elevation profile | "Profile" chip on the 3D terrain; tap two points | Line draped on the terrain; SVG chart with climb, descent and steepest gradient; the DEM product and grid are named. |
+| Service block | region panel | Serving temperature, glass, decanting, drinking windows, shown where a sourced value exists (Chablis so far). |
+| Search | `app/search.js` | Ties (one synonym shared by several VIVC varieties) are now ranked by how many appellations use the grape, so "Ugni Blanc" gives Trebbiano Toscano first. |
+
+## Automated tests (`tests/phase5.mjs`, headless Chromium, SwiftShader WebGL, reduced motion)
+
+**116 checks, 0 failures** across 375×667, 430×932, 932×430 and 760×840 (54–59 s per viewport). Each viewport covers:
+
+- all **111** country pages load
+- **50 seeded-random regions** load, the same set at every viewport, 3D tile included where baked (26–27 per viewport); the layer toolbar does not overlap the sheet or the top bar
+- elevation profile: two taps draw the chart; the panel does not overlap the sheet or the toolbar
+- filters:
+  - grape = Nebbiolo narrows 2,857 → 89 and lists Barolo
+  - + Winkler II narrows to 17
+  - + New World gives 0
+  - clearing restores the full count
+- after leaving the 3D terrain, the globe is drawn (mean brightness 33–50 vs ~14 for blank) and the filter controls stay inside the sheet
+- compare shows 3 regions, and its table scrolls inside its own box
+- synonym search: Cannonau → Grenache, Kékfrankos → Blaufränkisch, Primitivo → Zinfandel, Tinta Roriz → Tempranillo, Ugni Blanc → Trebbiano, Spätburgunder → Pinot noir, plus Santorini, Bannockburn and Barolo
+- touch targets ≥ 36 px; every control has an accessible name
+- WCAG AA text contrast on the globe, the Champagne page and the filter sheet
+- no console errors
+
+### Bugs found and fixed in this phase
+
+1. **Crash** on regions whose vineyard statistics have no OSM block (`panel.js` terrainBlock). Two of the random regions failed to open. Fixed.
+2. **Blank globe** after leaving a 3D terrain for the filter, compare or grape page: the camera was moved but not re-aimed (`leaveTerrain()` in `main.js`). Found by looking at the screenshots, not by the first version of the suite, so a brightness check was added.
+3. **Filter controls overflowed** the sheet; **compare row headers broke letter by letter** in the narrow side panel. Fixed in CSS; overflow check added.
+4. **Data:** a Korean black-raspberry wine GI was in the region list (found by the random-region test). It is excluded with a recorded reason. Two misspelled variety names in the EU data were curated, which raised grape links from 25,258 to 25,373 and cut unresolved names from 1,340 to 1,225.
+
+### Pipeline checks (`pipeline/checks/run_checks.py`, full run including boundaries)
+
+**ALL CHECKS PASSED.**
+
+- Schemas: countries, regions, grapes and tile metas.
+- Coverage.
+- Boundaries: 2,007 checked; 0 outside their country; 0 children outside their parent (after the DGC parcel fix).
+- Web tiles: 96 tiles, 1,460 members, 0 problems.
+
+## Brief items not fully met (honest status)
+
+- **60 fps** was not measured. Headless SwiftShader (software WebGL) says nothing about phone GPU frame rate. What is in place:
+  - render on demand
+  - adaptive pixel ratio (steps down when frames exceed 26 ms)
+  - LRU of 3 tiles, with GPU release on eviction
+  - WebGL context-loss handling
+  - pause when the tab is hidden
+  - reduced-motion support
+
+  Real-device profiling still needs a phone.
+- **Vintage charts:** not built. The brief allows published sources only. I have not collected a published chart whose licence permits reuse, so nothing is shown rather than an invented one.
+- **Food pairings:** not built yet. Pairings must be sourced, and none is in the content files.
+- **SAT tasting grid and label decoder:** present for the 8 expert-reviewed regions only (Barolo, Chablis, Champagne, Douro, Mosel, Pauillac, Tokaj, Central Otago).
+- **Climate, soil and terrain filters** cover 1,427 of 2,857 regions while baking continues (104 of 483 tiles; jobs running).
+- **Argentina** is listed as a country, but its INV IG/DOC register is not loaded (Phase 4c). Chile, South Africa and Georgia come only from the UK GI register, so their national hierarchies are pending.
