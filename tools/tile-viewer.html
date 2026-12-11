@@ -23,6 +23,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 const q = new URLSearchParams(location.search);
 const id = q.get('tile') || 'de-mosel';
 const layer = q.get('layer') || 'image';
+const showVy = q.get('vineyards') !== '0';
 const base = `/data/tiles/${id}/`;
 const meta = await (await fetch(base + 'meta.json')).json();
 const region = await (await fetch(`/data/regions/${id}.json`)).json();
@@ -59,6 +60,14 @@ for (let y = 1; y < cv.height - 1; y++) for (let x = 1; x < cv.width - 1; x++) {
   else if (!a) { d[k] *= .55; d[k + 1] *= .55; d[k + 2] *= .58; }
 }
 g.putImageData(id2, 0, 0);
+if (showVy && meta.files.vineyards_mask) {   // subtle vineyard-parcel overlay (OSM, ODbL)
+  const vm = await img(base + meta.files.vineyards_mask);
+  const vc = document.createElement('canvas'); vc.width = cv.width; vc.height = cv.height;
+  const vg = vc.getContext('2d'); vg.drawImage(vm, 0, 0, cv.width, cv.height);
+  const vd = vg.getImageData(0, 0, cv.width, cv.height).data, od = g.getImageData(0, 0, cv.width, cv.height);
+  for (let k = 0; k < vd.length; k += 4) if (vd[k] > 127) { od.data[k] = od.data[k] * .55 + 150 * .45; od.data[k + 1] = od.data[k + 1] * .55 + 60 * .45; od.data[k + 2] = od.data[k + 2] * .55 + 160 * .45; }
+  g.putImageData(od, 0, 0);
+}
 const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -75,11 +84,12 @@ const cam = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, span / 100
 const zc = ((meta.z_range_m[0] + meta.z_range_m[1]) / 2) * ex;
 cam.position.set(-span * 0.18, span * 0.55, span * 0.72);
 const ctl = new OrbitControls(cam, renderer.domElement); ctl.target.set(0, zc, 0); ctl.update();
-const c = meta.climate, s = meta.elevation_stats, n = region.name.translit || region.name.local;
+const c = meta.climate, s0 = meta.elevation_stats, s = s0.vineyard && s0.vineyard.alt_min_m != null ? s0.vineyard : s0,
+      n = region.name.translit || region.name.local;
 document.getElementById('hud').innerHTML =
   `<b>${n}</b> · ${region.classification.level} · Copernicus ${meta.dem.product.split(' ')[1]} + Sentinel-2 L2A · ` +
-  `vertical ×${ex}${layer === 'soil' ? ' · SoilGrids WRB overlay' : ''}<br>` +
-  `Altitude ${s.alt_min_m}–${s.alt_max_m} m · slope ${s.slope_mean_deg}° · aspect ${s.aspect_main} · ` +
+  `vertical ×${ex}${layer === 'soil' ? ' · SoilGrids WRB overlay' : ''}${showVy && meta.files.vineyards_mask ? ' · <span style="color:#c58be0">vineyards (OSM)</span>' : ''}<br>` +
+  `${s === s0 ? 'Appellation' : 'Vineyard'} altitude ${s.alt_p10_m}–${s.alt_p90_m} m (p10–p90) · slope ${s.slope_mean_deg}° · aspect ${s.aspect_main} · ` +
   `GST ${c.gst_c} °C · Winkler ${c.gdd_winkler} · Huglin ${c.huglin} · ${c.rain_annual_mm} mm · Köppen ${c.koppen}`;
 function loop() { renderer.render(scene, cam); requestAnimationFrame(loop); }
 loop();

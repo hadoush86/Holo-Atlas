@@ -1,5 +1,5 @@
 """Download every wine GI record from the EU eAmbrosia register (public API used by the official register web app)."""
-import json, time, sys, pathlib, requests
+import json, time, pathlib, requests
 API = "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/gi-applications/filter"
 UA = {"User-Agent": "TerroirAtlas-pipeline/0.1 (open-data research)", "Content-Type": "application/json"}
 out = pathlib.Path(__file__).resolve().parents[1] / "raw" / "eambrosia_wine.json"

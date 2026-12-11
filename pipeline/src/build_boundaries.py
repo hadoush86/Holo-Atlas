@@ -10,7 +10,6 @@ Order of preference (project rule):
 Writes data/boundaries/<iso>/<region-id>.geojson (EPSG:4326, simplified ~30 m) and updates data/regions/*.json.
 Also derives NZ parent/child links by spatial containment (>= 90 % of child area inside parent).
 """
-import io
 import json
 import pathlib
 import time

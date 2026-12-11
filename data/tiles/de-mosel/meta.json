@@ -258,85 +258,135 @@
   "resolution_m": 250
  },
  "climate": {
-  "dataset": "1991-2020 daily normals via Open-Meteo archive API: temperature ERA5-Land (0.1 deg); precipitation ERA5 (0.25 deg) because Open-Meteo serves no ERA5-Land precipitation",
-  "variables": {
-   "temperature_2m_max/min": "ERA5-Land",
-   "precipitation_sum": "ERA5"
-  },
-  "method": {
-   "daily_mean": "(Tmax+Tmin)/2",
-   "growing_season": "Apr-Oct",
-   "gdd": "Winkler: sum of max(Tmean-10,0) over the growing season, mean of 30 seasons",
-   "huglin": "Huglin: sum over Apr-Sep of max(((Tmean-10)+(Tmax-10))/2,0) x K(lat)",
-   "koppen": "Peel et al. 2007 rules on 1991-2020 monthly means"
-  },
-  "point_selection": "Points sampled (farthest-spread) in the lowest elevation quartile of the appellation, where viticulture concentrates in valley regions; to be replaced by vineyard-parcel sampling when a parcel layer is available.",
-  "review": {
-   "status": "unvalidated",
-   "note": "Not yet compared with station normals or published vineyard climate studies for this region; treat absolute values with caution in steep or basin-and-range terrain where a ~9 km grid smooths local relief."
-  },
-  "caveat": "ERA5-Land is a ~9 km grid (ERA5 ~28 km for rain); values describe grid cells, not a vineyard slope. Compare era5_land_cell_elevation_m with the vineyard altitude before reading absolute temperatures.",
-  "gst_c": 14.8,
-  "gdd_winkler": 1128,
-  "huglin": 1532,
-  "rain_annual_mm": 772,
-  "rain_gs_mm": 446,
+  "dataset": "TerraClimate monthly 1991-2020 (1/24 deg, ~4 km), area-weighted over the viticultural band",
+  "period": "1991-2020",
+  "gst_c": 14.4,
+  "gdd_winkler": 988,
+  "huglin": 1426,
+  "rain_annual_mm": 789,
+  "rain_gs_mm": 444,
   "koppen": "Cfb",
-  "points": [
-   {
-    "lon": 7.0107,
-    "lat": 49.9767,
-    "dem_elevation_m": 113,
-    "era5_land_cell_elevation_m": 108.0,
-    "era5_cell_elevation_m": 108.0,
-    "gst_c": 14.8,
-    "gdd_winkler": 1128,
-    "huglin": 1532,
-    "rain_annual_mm": 772,
-    "rain_gs_mm": 446,
-    "koppen": "Cfb",
-    "monthly_tmean_c": [
-     2.3,
-     2.9,
-     6.0,
-     9.7,
-     13.6,
-     16.8,
-     19.0,
-     18.8,
-     15.1,
-     10.8,
-     6.2,
-     3.1
-    ],
-    "monthly_precip_mm": [
-     65,
-     56,
-     61,
-     52,
-     68,
-     68,
-     69,
-     65,
-     61,
-     62,
-     64,
-     79
-    ]
-   }
+  "interannual_sd": {
+   "gst_c": 0.6,
+   "gdd_winkler": 123,
+   "huglin": 147,
+   "rain_annual_mm": 93,
+   "rain_gs_mm": 75
+  },
+  "monthly_tmean_c": [
+   1.5,
+   2.3,
+   5.7,
+   9.3,
+   13.1,
+   16.4,
+   18.5,
+   18.4,
+   14.5,
+   10.3,
+   5.6,
+   2.4
   ],
+  "monthly_precip_mm": [
+   71,
+   59,
+   60,
+   48,
+   63,
+   68,
+   68,
+   66,
+   62,
+   69,
+   68,
+   86
+  ],
+  "method": {
+   "daily_mean": "monthly (Tmax+Tmin)/2",
+   "growing_season": "Apr-Oct",
+   "gdd": "Winkler, monthly method: sum of max(Tmean-10,0) x days over the growing season (slightly lower than daily-data GDD in shoulder months)",
+   "huglin": "Huglin, monthly method with latitude coefficient K",
+   "koppen": "Peel et al. 2007",
+   "weighting": "OSM vineyard parcels (63-378 m); climate cells weighted by their cover of this mask"
+  },
+  "cells": 144,
   "sources": [
    {
-    "url": "https://open-meteo.com/en/docs/historical-weather-api",
-    "title": "ERA5-Land daily 1991-2020 (0.1 deg) via Open-Meteo Historical Weather API",
-    "publisher": "Copernicus Climate Change Service (ERA5-Land, Muñoz-Sabater et al. 2021) via Open-Meteo.com (CC BY 4.0)",
+    "url": "https://www.climatologylab.org/terraclimate.html",
+    "title": "TerraClimate monthly tmax, tmin, ppt 1991-2020 (1/24 deg), via UI THREDDS NCSS",
+    "publisher": "Climatology Lab, University of California Merced / University of Idaho; Abatzoglou et al. 2018, Sci Data 5:170191 (CC0)",
     "tier": "scholarly",
     "accessed": "2026-12-10"
    }
-  ]
+  ],
+  "comparison_era5": {
+   "dataset": "1991-2020 daily normals via Open-Meteo archive API: temperature ERA5-Land (0.1 deg); precipitation ERA5 (0.25 deg) because Open-Meteo serves no ERA5-Land precipitation",
+   "gst_c": 14.8,
+   "gdd_winkler": 1128,
+   "huglin": 1532,
+   "rain_annual_mm": 772,
+   "rain_gs_mm": 446,
+   "koppen": "Cfb",
+   "points": [
+    {
+     "lon": 7.0107,
+     "lat": 49.9767,
+     "dem_elevation_m": 113,
+     "era5_land_cell_elevation_m": 108.0,
+     "era5_cell_elevation_m": 108.0,
+     "gst_c": 14.8,
+     "gdd_winkler": 1128,
+     "huglin": 1532,
+     "rain_annual_mm": 772,
+     "rain_gs_mm": 446,
+     "koppen": "Cfb",
+     "monthly_tmean_c": [
+      2.3,
+      2.9,
+      6.0,
+      9.7,
+      13.6,
+      16.8,
+      19.0,
+      18.8,
+      15.1,
+      10.8,
+      6.2,
+      3.1
+     ],
+     "monthly_precip_mm": [
+      65,
+      56,
+      61,
+      52,
+      68,
+      68,
+      69,
+      65,
+      61,
+      62,
+      64,
+      79
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://open-meteo.com/en/docs/historical-weather-api",
+     "title": "ERA5-Land daily 1991-2020 (0.1 deg) via Open-Meteo Historical Weather API",
+     "publisher": "Copernicus Climate Change Service (ERA5-Land, Muñoz-Sabater et al. 2021) via Open-Meteo.com (CC BY 4.0)",
+     "tier": "scholarly",
+     "accessed": "2026-12-10"
+    }
+   ]
+  },
+  "review": {
+   "status": "unvalidated",
+   "notes": []
+  }
  },
  "elevation_stats": {
-  "scope": "whole appellation area (no open vineyard-parcel layer available for this bake)",
+  "scope": "whole appellation area; vineyard-only values under 'vineyard'",
   "alt_min_m": 56,
   "alt_max_m": 677,
   "alt_mean_m": 260,
@@ -357,19 +407,46 @@
   },
   "flat_share_pct": 12.8,
   "vineyard": {
-   "value": null,
-   "note": "Vineyard-only altitude/slope/aspect need a vineyard parcel layer (OSM landuse=vineyard via Overpass, CORINE 221); both hosts were unreachable at bake time."
+   "scope": "OSM landuse=vineyard parcels inside the appellation, rasterised at the tile grid (60 m, all-touched; small parcels are over-represented in area)",
+   "alt_min_m": 63,
+   "alt_max_m": 379,
+   "alt_mean_m": 182,
+   "alt_p10_m": 115,
+   "alt_p90_m": 258,
+   "slope_mean_deg": 12.8,
+   "slope_p90_deg": 25.0,
+   "aspect_main": "W",
+   "aspect_shares_pct": {
+    "N": 6.3,
+    "NE": 6.2,
+    "E": 9.8,
+    "SE": 13.8,
+    "S": 17.7,
+    "SW": 16.8,
+    "W": 18.0,
+    "NW": 11.5
+   },
+   "flat_share_pct": 5.1,
+   "osm": {
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "osm_timestamp": "2026-12-10T18:31:50Z",
+    "features": 10250,
+    "cells_in_appellation": 45222,
+    "area_in_appellation_ha_raster": 16280
+   }
   }
  },
  "files": {
   "height": "height.png",
+  "height_raw": "height.u16",
   "image": "image.jpg",
   "soil": "soil.png",
   "mask": "mask.png",
-  "height_raw": "height.u16"
+  "vineyards": "vineyards.geojson",
+  "vineyards_mask": "vineyards.png"
  },
- "baked_at": "2026-12-10T17:56:07+00:00",
- "bake_seconds": 801,
+ "baked_at": "2026-12-10T18:39:15+00:00",
+ "bake_seconds": 6,
  "sources": [
   {
    "url": "https://registry.opendata.aws/copernicus-dem/",
@@ -394,11 +471,18 @@
    "accessed": "2026-12-10"
   },
   {
-   "url": "https://open-meteo.com/en/docs/historical-weather-api",
-   "title": "ERA5-Land daily 1991-2020 (0.1 deg) via Open-Meteo Historical Weather API",
-   "publisher": "Copernicus Climate Change Service (ERA5-Land, Muñoz-Sabater et al. 2021) via Open-Meteo.com (CC BY 4.0)",
+   "url": "https://www.climatologylab.org/terraclimate.html",
+   "title": "TerraClimate monthly tmax, tmin, ppt 1991-2020 (1/24 deg), via UI THREDDS NCSS",
+   "publisher": "Climatology Lab, University of California Merced / University of Idaho; Abatzoglou et al. 2018, Sci Data 5:170191 (CC0)",
    "tier": "scholarly",
    "accessed": "2026-12-10"
+  },
+  {
+   "url": "https://www.openstreetmap.org/copyright",
+   "title": "OpenStreetMap landuse=vineyard via Overpass API (https://maps.mail.ru/osm/tools/overpass/api/interpreter), data as of 2026-12-10T18:31:50Z",
+   "publisher": "© OpenStreetMap contributors (ODbL 1.0)",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
   },
   {
    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",

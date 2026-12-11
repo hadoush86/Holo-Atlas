@@ -11,9 +11,11 @@ Outputs data/tiles/<region-id>/:
   meta.json    bounds, CRS, grid, exaggeration, base/sea level, sources, stats, climate, bake time (schema/tile-meta)
 Data sources (all fetched live, nothing invented):
   Copernicus DEM GLO-30/GLO-90 (AWS Open Data), Sentinel-2 L2A collection 1 via Earth Search STAC (Element 84),
-  ISRIC SoilGrids 2.0 (250 m), ERA5-Land daily 1991-2020 via Open-Meteo archive API.
+  ISRIC SoilGrids 2.0 (250 m), TerraClimate 1991-2020 (+ CHELSA V2.1 cross-check in complex terrain, see climate.py),
+  OpenStreetMap landuse=vineyard parcels via Overpass API (main server, falling back to public mirrors; endpoint recorded).
 """
 import argparse
+import climate as climmod
 import datetime as dt
 import json
 import math
@@ -30,7 +32,7 @@ from rasterio.enums import Resampling
 from rasterio.features import rasterize
 from rasterio.transform import from_origin
 from rasterio.warp import reproject
-from shapely.geometry import shape, mapping, Point
+from shapely.geometry import shape, mapping
 from shapely.ops import transform as shp_transform
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -61,10 +63,6 @@ SRC = {
            "publisher": "Contains modified Copernicus Sentinel data, ESA", "tier": "official"},
     "soil": {"url": "https://files.isric.org/soilgrids/latest/data/", "title": "SoilGrids 2.0 (250 m): WRB most probable RSG, clay, sand, silt, pH(H2O), SOC 0-30 cm",
              "publisher": "ISRIC - World Soil Information (CC BY 4.0); Poggio et al. 2021, SOIL 7:217-240", "tier": "scholarly"},
-    "climate": {"url": "https://open-meteo.com/en/docs/historical-weather-api",
-                "title": "ERA5-Land daily 1991-2020 (0.1 deg) via Open-Meteo Historical Weather API",
-                "publisher": "Copernicus Climate Change Service (ERA5-Land, Muñoz-Sabater et al. 2021) via Open-Meteo.com (CC BY 4.0)",
-                "tier": "scholarly"},
 }
 
 
@@ -291,157 +289,92 @@ def bake_soil(grid, mask):
     return rgba, out, legend
 
 
-# ----------------------------------------------------------------------------------------- Climate (ERA5-Land)
-def huglin_k(lat):
-    a = abs(lat)
-    for lim, k in ((40, 1.00), (42, 1.02), (44, 1.03), (46, 1.04), (48, 1.05), (50, 1.06)):
-        if a <= lim:
-            return k
-    return 1.06
+# ----------------------------------------------------------------------------------------- Vineyard parcels (OSM)
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 
 
-def koppen(tm, pm, lat):
-    """Köppen-Geiger class from monthly mean temperature (°C) and precipitation (mm), Peel et al. 2007 rules."""
-    tm, pm = np.asarray(tm), np.asarray(pm)
-    north = lat >= 0
-    summer = [3, 4, 5, 6, 7, 8] if north else [9, 10, 11, 0, 1, 2]
-    winter = [9, 10, 11, 0, 1, 2] if north else [3, 4, 5, 6, 7, 8]
-    mat, map_ = tm.mean(), pm.sum()
-    thot, tcold = tm.max(), tm.min()
-    ps, pw = pm[summer].sum(), pm[winter].sum()
-    pthresh = 2 * mat + (28 if ps >= 0.7 * map_ else 0 if pw >= 0.7 * map_ else 14)
-    if thot < 10:
-        return "ET" if thot > 0 else "EF"
-    if map_ < 10 * pthresh:
-        b = "BW" if map_ < 5 * pthresh else "BS"
-        return b + ("h" if mat >= 18 else "k")
-    psdry, pwdry = pm[summer].min(), pm[winter].min()
-    pswet, pwwet = pm[summer].max(), pm[winter].max()
-    if tcold >= 18:
-        pdry = pm.min()
-        return "Af" if pdry >= 60 else ("Am" if pdry >= 100 - map_ / 25 else "Aw")
-    s = "s" if (psdry < 40 and psdry < pwwet / 3) else ("w" if pwdry < pswet / 10 else "f")
-    n10 = int((tm >= 10).sum())
-    third = "a" if thot >= 22 else ("b" if n10 >= 4 else ("c" if tcold > -38 else "d"))
-    return ("C" if tcold > 0 else "D") + s + third
+def fetch_vineyards(bbox_ll, depth=0):
+    """Split into quadrants on timeout (large regions), up to 3 levels; parcels are de-duplicated by geometry."""
+    polys, info = _fetch_vineyards_once(bbox_ll)
+    if polys is not None or depth >= 3:
+        return polys, info
+    w, s_, e, n = bbox_ll
+    mx, my = (w + e) / 2, (s_ + n) / 2
+    allp, seen, eps = [], set(), set()
+    stamp = None
+    for bb in ((w, s_, mx, my), (mx, s_, e, my), (w, my, mx, n), (mx, my, e, n)):
+        p, i = fetch_vineyards(bb, depth + 1)
+        if p is None:
+            return None, i
+        for g in p:
+            k = g.wkb
+            if k not in seen:
+                seen.add(k)
+                allp.append(g)
+        eps.add(i.get("endpoint"))
+        stamp = i.get("osm_timestamp") or stamp
+    return allp, {"endpoint": ", ".join(sorted(e for e in eps if e)), "osm_timestamp": stamp, "features": len(allp),
+                  "note": f"queried in sub-boxes (split depth {depth + 1})"}
 
 
-def _open_meteo(points, daily, model):
-    params = {"latitude": ",".join(f"{p[1]:.4f}" for p in points), "longitude": ",".join(f"{p[0]:.4f}" for p in points),
-              "start_date": "1991-01-01", "end_date": "2020-12-31", "daily": daily, "models": model, "timezone": "GMT"}
-    for attempt in range(6):
+def _fetch_vineyards_once(bbox_ll):
+    """OSM landuse=vineyard polygons in the bbox. Tries the main Overpass server, then public mirrors of the same
+    OSM database; the endpoint actually used is recorded. Data © OpenStreetMap contributors, ODbL 1.0."""
+    from shapely.geometry import Polygon, LineString
+    from shapely.ops import polygonize, unary_union
+    w, s_, e, n = bbox_ll
+    q = (f'[out:json][timeout:180];(way["landuse"="vineyard"]({s_},{w},{n},{e});'
+         f'relation["landuse"="vineyard"]({s_},{w},{n},{e}););out geom;')
+    last = None
+    for ep in OVERPASS:
         try:
-            r = requests.get("https://archive-api.open-meteo.com/v1/archive", params=params, headers=UA, timeout=600)
-        except requests.ConnectionError:
-            time.sleep(30 * (attempt + 1))
-            continue
-        if r.status_code == 429:
-            time.sleep(90 * (attempt + 1))
-            continue
-        r.raise_for_status()
-        js = r.json()
-        return js if isinstance(js, list) else [js]
-    raise RuntimeError("Open-Meteo unreachable or rate limit not cleared after 6 attempts")
-
-
-def _arr(d, k):
-    a = np.array([np.nan if v is None else v for v in d["daily"][k]], dtype=float)
-    if not np.isfinite(a).any():
-        raise RuntimeError(f"Open-Meteo returned no data for {k}; refusing to substitute zeros")
-    return a
-
-
-def bake_climate(points, lat_ref):
-    # Temperatures: ERA5-Land (0.1 deg). Precipitation: ERA5 (0.25 deg) - Open-Meteo serves no precipitation for
-    # the era5_land model (returns null), so precipitation is taken from ERA5 and labelled as such.
-    t_js = _open_meteo(points, "temperature_2m_max,temperature_2m_min", "era5_land")
-    p_js = _open_meteo(points, "precipitation_sum", "era5")
-    js = []
-    for a, b in zip(t_js, p_js):
-        a = dict(a)
-        a["daily"] = dict(a["daily"], precipitation_sum=b["daily"]["precipitation_sum"])
-        a["elevation_precip_cell"] = b.get("elevation")
-        js.append(a)
-    per = []
-    for p, d in zip(points, js):
-        t = np.array(d["daily"]["time"], dtype="datetime64[D]")
-        tx, tn, pr = _arr(d, "temperature_2m_max"), _arr(d, "temperature_2m_min"), _arr(d, "precipitation_sum")
-        tmean = (tx + tn) / 2.0  # Winkler/Huglin convention: daily mean = (Tmax + Tmin) / 2
-        months = t.astype("datetime64[M]").astype(int) % 12 + 1
-        years = t.astype("datetime64[Y]").astype(int) + 1970
-        north = p[1] >= 0
-        gs = np.isin(months, [4, 5, 6, 7, 8, 9, 10]) if north else np.isin(months, [10, 11, 12, 1, 2, 3, 4])
-        hg = np.isin(months, [4, 5, 6, 7, 8, 9]) if north else np.isin(months, [10, 11, 12, 1, 2, 3])
-        season_year = years if north else np.where(months >= 7, years + 1, years)  # S: season labelled by Jan year
-        valid_years = range(1992, 2021) if not north else range(1991, 2021)  # S: need full seasons inside 1991-2020
-        gdd, hug, gst, rgs, rann = [], [], [], [], []
-        for y in valid_years:
-            sel = season_year == y
-            gdd.append(np.nansum(np.maximum(tmean[sel & gs] - 10, 0)))
-            hug.append(np.nansum(np.maximum(((tmean[sel & hg] - 10) + (tx[sel & hg] - 10)) / 2, 0)) * huglin_k(p[1]))
-            gst.append(np.nanmean(tmean[sel & gs]))
-            rgs.append(np.nansum(pr[sel & gs]))
-        for y in range(1991, 2021):
-            rann.append(np.nansum(pr[years == y]))
-        tm = [np.nanmean(tmean[months == m]) for m in range(1, 13)]
-        pm = [np.nansum(pr[months == m]) / 30.0 for m in range(1, 13)]
-        per.append({"lon": p[0], "lat": p[1], "dem_elevation_m": p[2] if len(p) > 2 else None,
-                    "era5_land_cell_elevation_m": d.get("elevation"), "era5_cell_elevation_m": d.get("elevation_precip_cell"),
-                    "gst_c": round(float(np.mean(gst)), 1), "gdd_winkler": round(float(np.mean(gdd))),
-                    "huglin": round(float(np.mean(hug))), "rain_annual_mm": round(float(np.mean(rann))),
-                    "rain_gs_mm": round(float(np.mean(rgs))), "koppen": koppen(tm, pm, p[1]),
-                    "monthly_tmean_c": [round(float(x), 1) for x in tm], "monthly_precip_mm": [round(float(x)) for x in pm]})
-    agg = {k: (round(float(np.mean([q[k] for q in per])), 1) if k == "gst_c" else round(float(np.mean([q[k] for q in per]))))
-           for k in ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm")}
-    kc = [q["koppen"] for q in per]
-    agg["koppen"] = max(set(kc), key=kc.count)
-    north = lat_ref >= 0
-    return {"dataset": "1991-2020 daily normals via Open-Meteo archive API: temperature ERA5-Land (0.1 deg); "
-                       "precipitation ERA5 (0.25 deg) because Open-Meteo serves no ERA5-Land precipitation",
-            "variables": {"temperature_2m_max/min": "ERA5-Land", "precipitation_sum": "ERA5"},
-            "method": {"daily_mean": "(Tmax+Tmin)/2", "growing_season": "Apr-Oct" if north else "Oct-Apr",
-                       "gdd": "Winkler: sum of max(Tmean-10,0) over the growing season, mean of 30 seasons",
-                       "huglin": f"Huglin: sum over {'Apr-Sep' if north else 'Oct-Mar'} of max(((Tmean-10)+(Tmax-10))/2,0) x K(lat)",
-                       "koppen": "Peel et al. 2007 rules on 1991-2020 monthly means"},
-            "point_selection": "Points sampled (farthest-spread) in the lowest elevation quartile of the appellation, where "
-                               "viticulture concentrates in valley regions; to be replaced by vineyard-parcel sampling "
-                               "when a parcel layer is available.",
-            "review": {"status": "unvalidated", "note": "Not yet compared with station normals or published vineyard "
-                       "climate studies for this region; treat absolute values with caution in steep or "
-                       "basin-and-range terrain where a ~9 km grid smooths local relief."},
-            "caveat": "ERA5-Land is a ~9 km grid (ERA5 ~28 km for rain); values describe grid cells, not a vineyard slope. "
-                      "Compare era5_land_cell_elevation_m with the vineyard altitude before reading absolute temperatures.",
-            **agg, "points": per, "sources": [src("climate")]}
-
-
-def climate_points(grid, dem, mask, n):
-    """Farthest-spread points among in-boundary cells in the lowest elevation quartile (deterministic)."""
-    z = dem[mask]
-    q25 = np.percentile(z, 25)
-    rows, cols = np.nonzero(mask & (dem <= q25))
-    step = max(1, len(rows) // 4000)
-    rows, cols = rows[::step], cols[::step]
-    xs, ys = rasterio.transform.xy(grid["transform"], rows, cols)
-    xs, ys = np.asarray(xs), np.asarray(ys)
-    # start nearest to the centroid of the low band, then farthest-point sampling (min separation ~ one ERA5-Land cell)
-    i0 = int(np.argmin((xs - xs.mean()) ** 2 + (ys - ys.mean()) ** 2))
-    chosen = [i0]
-    d = np.hypot(xs - xs[i0], ys - ys[i0])
-    while len(chosen) < n:
-        j = int(np.argmax(d))
-        if d[j] < 9000:
-            break
-        chosen.append(j)
-        d = np.minimum(d, np.hypot(xs - xs[j], ys - ys[j]))
-    inv = Transformer.from_crs(grid["crs"], 4326, always_xy=True).transform
-    out = []
-    for i in chosen:
-        lon, lat = inv(xs[i], ys[i])
-        out.append((round(lon, 4), round(lat, 4), round(float(dem[rows[i], cols[i]]))))
-    return out
+            r = requests.post(ep, data={"data": q}, headers=UA, timeout=240)
+            if r.status_code == 200 and r.headers.get("content-type", "").startswith("application/json"):
+                js = r.json()
+                break
+            last = f"{ep}: HTTP {r.status_code}"
+        except requests.RequestException as ex:
+            last = f"{ep}: {type(ex).__name__}"
+    else:
+        return None, {"error": last}
+    polys = []
+    for el in js["elements"]:
+        if el["type"] == "way" and len(el.get("geometry", [])) >= 4:
+            pts = [(g["lon"], g["lat"]) for g in el["geometry"]]
+            if pts[0] == pts[-1]:
+                pg = Polygon(pts)
+                if pg.is_valid and pg.area > 0:
+                    polys.append(pg)
+        elif el["type"] == "relation":
+            outer = [LineString([(g["lon"], g["lat"]) for g in m["geometry"]]) for m in el.get("members", [])
+                     if m.get("role") == "outer" and m.get("geometry")]
+            inner = [LineString([(g["lon"], g["lat"]) for g in m["geometry"]]) for m in el.get("members", [])
+                     if m.get("role") == "inner" and m.get("geometry")]
+            o = unary_union(list(polygonize(outer))) if outer else None
+            if o is not None and not o.is_empty:
+                if inner:
+                    o = o.difference(unary_union(list(polygonize(inner))))
+                polys.append(o)
+    stamp = js.get("osm3s", {}).get("timestamp_osm_base")
+    return polys, {"endpoint": ep, "osm_timestamp": stamp, "features": len(polys)}
 
 
 # ----------------------------------------------------------------------------------------- stats
+def _zstats(dem, slope, aspect, sel):
+    z = dem[sel]
+    flat = slope[sel] < 2
+    asp = aspect[sel][~flat]
+    names = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
+    hist = np.bincount(((asp + 22.5) // 45).astype(int) % 8, minlength=8)
+    return {"alt_min_m": round(float(z.min())), "alt_max_m": round(float(z.max())), "alt_mean_m": round(float(z.mean())),
+            "alt_p10_m": round(float(np.percentile(z, 10))), "alt_p90_m": round(float(np.percentile(z, 90))),
+            "slope_mean_deg": round(float(slope[sel].mean()), 1), "slope_p90_deg": round(float(np.percentile(slope[sel], 90)), 1),
+            "aspect_main": names[int(hist.argmax())] if hist.sum() else None,
+            "aspect_shares_pct": {k: round(100 * float(c) / max(hist.sum(), 1), 1) for k, c in zip(names, hist)},
+            "flat_share_pct": round(100 * float(flat.mean()), 1)}
+
+
 def terrain_stats(dem, mask, res):
     gy, gx = np.gradient(dem, res)
     slope = np.degrees(np.arctan(np.hypot(gx, gy)))
@@ -464,6 +397,27 @@ def terrain_stats(dem, mask, res):
                          "(OSM landuse=vineyard via Overpass, CORINE 221); both hosts were unreachable at bake time."}}, slope
 
 
+def aspect_arr(dem, res):
+    gy, gx = np.gradient(dem, res)
+    return (np.degrees(np.arctan2(-gx, gy)) + 360) % 360
+
+
+def _vy_to_json(polys, info):
+    return {"polys": [mapping(p) for p in polys] if polys else [], "info": info}
+
+
+def save_vineyards(out, polys, geom):
+    """Vineyard overlay as GeoJSON (parcels intersecting the appellation, simplified ~5 m)."""
+    feats = []
+    for g in polys:
+        pg = shape(g)
+        if pg.intersects(geom):
+            pg = pg.simplify(0.00005, preserve_topology=True)
+            feats.append({"type": "Feature", "properties": {}, "geometry": mapping(pg)})
+    (out / "vineyards.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats,
+        "attribution": "© OpenStreetMap contributors, ODbL 1.0"}, separators=(",", ":")))
+
+
 # ----------------------------------------------------------------------------------------- main
 def choose_exaggeration(relief_m, span_m):
     ratio = relief_m / span_m
@@ -478,7 +432,6 @@ def main():
     ap.add_argument("region")
     ap.add_argument("--max-px", type=int, default=2048)
     ap.add_argument("--img-px", type=int, default=4096)
-    ap.add_argument("--climate-points", type=int, default=1)
     ap.add_argument("--redo", default="", help="comma list of stages to recompute: dem,imagery,soil,climate (default: reuse cache)")
     a = ap.parse_args()
     redo = set(filter(None, a.redo.split(",")))
@@ -518,6 +471,7 @@ def main():
     print(f"  DEM GLO-{glo}: {len(used)} tiles, z {dem.min():.0f}..{dem.max():.0f} m", flush=True)
 
     stats, slope = terrain_stats(dem, mask, grid["res"])
+    stats.pop("vineyard", None)
     c = geom.representative_point()
     img, imeta = cached("imagery", lambda: bake_imagery(grid, c.y, a.img_px), "npz")
     imeta = dict(imeta)
@@ -529,11 +483,69 @@ def main():
     Image.fromarray(soil_rgba).save(out / "soil.png", optimize=True)
     print(f"  SoilGrids: {soil['wrb_shares'][:3]}", flush=True)
 
-    clim = cached("climate", lambda: bake_climate(climate_points(grid, dem, mask, a.climate_points), c.y))
-    clim.setdefault("review", {"status": "unvalidated", "note": "Not yet compared with station normals or published "
-                     "vineyard climate studies for this region; treat absolute values with caution in steep or "
-                     "basin-and-range terrain where a ~9 km grid smooths local relief."})
-    print(f"  Climate: GST {clim['gst_c']} °C, GDD {clim['gdd_winkler']}, HI {clim['huglin']}, {clim['koppen']}", flush=True)
+    # Vineyard parcels (OSM). If enough parcels exist inside the appellation they define the climate weighting and
+    # the vineyard statistics; otherwise fall back to the lowest elevation quartile ('viticultural band').
+    vy = cached("vineyards", lambda: _vy_to_json(*fetch_vineyards(tuple(geom.bounds))))
+    vmask = np.zeros_like(mask)
+    vy_info = vy["info"]
+    if vy.get("polys"):
+        fwd = Transformer.from_crs(4326, grid["crs"], always_xy=True).transform
+        shapes = [(mapping(shp_transform(fwd, shape(g))), 1) for g in vy["polys"]]
+        vmask = rasterize(shapes, out_shape=mask.shape, transform=grid["transform"], fill=0, dtype=np.uint8,
+                          all_touched=True).astype(bool) & mask
+        save_vineyards(out, vy["polys"], geom)
+        Image.fromarray((vmask * 255).astype(np.uint8)).save(out / "vineyards.png", optimize=True)
+    vy_info["cells_in_appellation"] = int(vmask.sum())
+    vy_info["area_in_appellation_ha_raster"] = round(float(vmask.sum()) * grid["res"] ** 2 / 1e4)
+    if vmask.sum() >= 20:
+        stats["vineyard"] = {"scope": "OSM landuse=vineyard parcels inside the appellation, rasterised at the tile grid "
+                             f"({grid['res']} m, all-touched; small parcels are over-represented in area)",
+                             **_zstats(dem, slope, aspect_arr(dem, grid["res"]), vmask), "osm": vy_info}
+        stats["scope"] = "whole appellation area; vineyard-only values under 'vineyard'"
+        band, band_kind = vmask, "OSM vineyard parcels"
+    else:
+        stats["vineyard"] = {"value": None, "note": f"Too few OSM vineyard parcels in the appellation ({int(vmask.sum())} cells); "
+                             "vineyard statistics not computed.", "osm": vy_info}
+        band, band_kind = mask & (dem <= np.percentile(dem[mask], 25)), "lowest elevation quartile of the appellation"
+    bbox_ll = tuple(geom.bounds)
+    tc = cached("climate_terraclimate", lambda: climmod.terraclimate(band, grid, c.y, bbox_ll))
+    relief = stats["alt_p90_m"] - stats["alt_p10_m"]
+    complex_terrain = relief >= 400
+    ch = cached("climate_chelsa", lambda: climmod.chelsa(band, grid, c.y, bbox_ll)) if complex_terrain else None
+    era = None
+    if (cache / "climate.json").exists():  # earlier ERA5-Land daily run (trial regions only)
+        era = json.loads((cache / "climate.json").read_text())
+    clim = {
+        "dataset": "TerraClimate monthly 1991-2020 (1/24 deg, ~4 km), area-weighted over the viticultural band",
+        "period": "1991-2020",
+        **{k: tc[k] for k in ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm", "koppen")},
+        "interannual_sd": {k: tc[k + "_sd"] for k in ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm")},
+        "monthly_tmean_c": tc["monthly_tmean_c"], "monthly_precip_mm": tc["monthly_precip_mm"],
+        "method": {"daily_mean": "monthly (Tmax+Tmin)/2", "growing_season": "Apr-Oct" if c.y >= 0 else "Oct-Apr",
+                   "gdd": "Winkler, monthly method: sum of max(Tmean-10,0) x days over the growing season "
+                          "(slightly lower than daily-data GDD in shoulder months)",
+                   "huglin": "Huglin, monthly method with latitude coefficient K", "koppen": "Peel et al. 2007",
+                   "weighting": f"{band_kind} ({int(dem[band].min())}-{int(dem[band].max())} m); climate cells weighted "
+                                "by their cover of this mask"},
+        "cells": tc["cells"],
+        "sources": [climmod.src("terraclimate")],
+    }
+    review = {"status": "unvalidated", "notes": []}
+    if ch:
+        diffs, flags = climmod.compare(tc, ch)
+        clim["cross_check"] = {"dataset": "CHELSA V2.1 1981-2010 (30 arc-s, ~1 km)", "reason": f"complex terrain: "
+                               f"p10-p90 altitude range {relief} m >= 400 m", **{k: ch[k] for k in
+                               ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm", "koppen", "cells")},
+                               "relative_diff_pct": diffs, "flags": flags, "sources": [climmod.src("chelsa")]}
+        review["notes"] += flags
+        review["status"] = "disagreement" if flags else "cross_checked_agree"
+    if era:  # earlier trial run: ERA5-Land temperature + ERA5 precipitation via Open-Meteo (kept for comparison only)
+        clim["comparison_era5"] = {k: era.get(k) for k in ("dataset", "gst_c", "gdd_winkler", "huglin", "rain_annual_mm",
+                                                          "rain_gs_mm", "koppen", "points", "sources")}
+    clim["review"] = review
+    print(f"  Climate (TerraClimate): GST {clim['gst_c']} °C, GDD {clim['gdd_winkler']}, HI {clim['huglin']}, "
+          f"rain {clim['rain_annual_mm']} mm, {clim['koppen']}" + (f" | CHELSA: GDD {ch['gdd_winkler']}, HI {ch['huglin']}, "
+          f"rain {ch['rain_annual_mm']} mm, flags {review['notes']}" if ch else ""), flush=True)
 
     span = max(grid["width"], grid["height"]) * grid["res"]
     ex = choose_exaggeration(float(dem.max() - dem.min()), span)
@@ -556,10 +568,17 @@ def main():
         "soil": {"file": "soil.png", "legend": legend, "summary": soil, "resolution_m": 250},
         "climate": clim,
         "elevation_stats": stats,
-        "files": {"height": "height.png", "height_raw": "height.u16", "image": "image.jpg", "soil": "soil.png", "mask": "mask.png"},
+        "files": {"height": "height.png", "height_raw": "height.u16", "image": "image.jpg", "soil": "soil.png", "mask": "mask.png",
+                  **({"vineyards": "vineyards.geojson", "vineyards_mask": "vineyards.png"}
+                     if (out / "vineyards.png").exists() else {})},
         "baked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "bake_seconds": round(time.time() - t0),
-        "sources": [src(f"dem{glo}"), src("s2", f"Scenes: {', '.join(imeta['scenes'])}"), src("soil"), src("climate"),
+        "sources": [src(f"dem{glo}"), src("s2", f"Scenes: {', '.join(imeta['scenes'])}"), src("soil"),
+                    climmod.src("terraclimate"), *( [climmod.src("chelsa")] if ch else [] ),
+                    *([{"url": "https://www.openstreetmap.org/copyright", "title": "OpenStreetMap landuse=vineyard via Overpass API "
+                        f"({vy_info.get('endpoint')}), data as of {vy_info.get('osm_timestamp')}",
+                        "publisher": "© OpenStreetMap contributors (ODbL 1.0)", "accessed": TODAY, "tier": "secondary"}]
+                      if vy_info.get("endpoint") else []),
                     *region["location"]["sources"]],
     }
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
