@@ -8,7 +8,8 @@ start() { # name, pattern, command...
   setsid nohup "$@" > "pipeline/raw/$name.log" 2>&1 < /dev/null &
   echo "started: $name"
 }
-rm -rf data/web/tiles/*.partial 2>/dev/null   # only safe when no bake worker is running
+# remove only stale partial tiles (untouched for 30 min); live workers keep writing to theirs
+find data/web/tiles -maxdepth 1 -name "*.partial" -type d -mmin +30 -exec rm -rf {} + 2>/dev/null
 start grape_verify "link_eu_grapes.py --resolve-only --verify" $PY -u pipeline/src/link_eu_grapes.py --resolve-only --verify
 start fetch_specs  "src/fetch_specs.py" $PY -u pipeline/src/fetch_specs.py
 for i in 0 1 2; do

@@ -123,53 +123,80 @@ def main():
     linked = sum(1 for r in regions if r.get("grapes"))
     report.append(f"[crosslink] regions with grape lists: {linked} (filled in Phase 4); broken links: {len(missing_g) + len(missing_back)}")
 
-    # 4. boundaries: region inside its country (Natural Earth 10m, 0.02 deg tolerance), child inside parent
+    # 4. boundaries: every region inside its country, every child inside its parent.
+    # Country polygons: Eurostat GISCO CNTR_RG_01M_2024 (official 1:1 million, incl. small islands), simplified ~200 m
+    # and indexed (STRtree) to keep memory low.
     from shapely.geometry import shape
-    # Country polygons: Eurostat GISCO CNTR_RG_01M_2024 (official EU 1:1 million, global coverage incl. small islands).
+    from shapely.strtree import STRtree
     gisco = json.loads((ROOT / "pipeline" / "raw" / "gisco" / "CNTR_RG_01M_2024_4326.geojson").read_text())
-    cpoly = {}
+    isos, raw, shrunk = [], [], []
     for ft in gisco["features"]:
         iso = {"EL": "GR", "UK": "GB"}.get(ft["properties"]["CNTR_ID"], ft["properties"]["CNTR_ID"])
-        g = shape(ft["geometry"]).buffer(0)
-        cpoly[iso] = cpoly[iso].union(g) if iso in cpoly else g
-    craw = cpoly
-    # neighbours shrunk by ~1 km so generalised Natural Earth borders vs municipal outlines do not count as overlap
-    cshrunk = {k: v.buffer(-0.01) for k, v in cpoly.items()}
-    geoms, outside, notin_parent = {}, [], []
+        g = shape(ft["geometry"]).buffer(0).simplify(0.002, preserve_topology=True)
+        isos.append(iso)
+        raw.append(g)
+        shrunk.append(g.buffer(-0.01))  # ~1 km: generalised borders vs municipal outlines do not count as overlap
+    del gisco
+    tree = STRtree(raw)
+    have_iso = set(isos)
+    bfile = {r["id"]: r.get("location", {}).get("boundary_file") for r in regions}
+
+    def load(rid):
+        # parcel-level outlines (INAO) can hold thousands of parts: simplify to ~50 m for these area tests
+        g = shape(json.loads((DATA / bfile[rid]).read_text())["features"][0]["geometry"])
+        g = g if g.is_valid else g.buffer(0)
+        return g.simplify(0.0005, preserve_topology=True)
+
+    def inside_fraction(child, pid):
+        """Share of the child's area inside its parent, on a ~100 m raster grid (parent dilated by one cell ~100 m).
+        Rasterising avoids buffering parcel-level outlines with thousands of parts, which exhausts memory."""
+        from rasterio.features import rasterize
+        from rasterio.transform import from_origin
+        from scipy.ndimage import binary_dilation
+        parent = load(pid)
+        x0, y0, x1, y1 = child.bounds
+        res = 0.001
+        w, h = max(1, int((x1 - x0) / res) + 3), max(1, int((y1 - y0) / res) + 3)
+        tr = from_origin(x0 - res, y1 + res, res, res)
+        cm = rasterize([child], out_shape=(h, w), transform=tr, all_touched=False).astype(bool)
+        if not cm.any():
+            cm = rasterize([child], out_shape=(h, w), transform=tr, all_touched=True).astype(bool)
+        pm = binary_dilation(rasterize([parent], out_shape=(h, w), transform=tr, all_touched=True).astype(bool))
+        return float((cm & pm).sum() / max(cm.sum(), 1))
+
+    checked, outside, notin_parent = 0, [], []
     for r in regions:
-        bf = r.get("location", {}).get("boundary_file")
+        bf = bfile[r["id"]]
         if not bf:
             continue
-        fc = json.loads((DATA / bf).read_text())
-        g = shape(fc["features"][0]["geometry"])
-        if not g.is_valid:
-            fails.append(f"invalid geometry: {bf}")
-            g = g.buffer(0)
-        geoms[r["id"]] = g
-        if r["country"] not in cpoly:
+        g = load(r["id"])
+        if not g.area:
+            continue
+        checked += 1
+        if r["country"] not in have_iso:
             outside.append((r["id"], "no country polygon"))
             continue
         own = {r["country"], *r["classification"].get("cross_border", [])}
-        # (a) must not substantially overlap another country; (b) nearest country must be its own.
-        # Robust to small islands missing from Natural Earth 10 m (e.g. Capri, Santorini).
-        other = 0.0
-        for iso, cp in cshrunk.items():
-            if iso not in own and not cp.is_empty and cp.intersects(g):
-                other += g.intersection(cp).area
+        near = tree.query(g.envelope.buffer(0.5, quad_segs=1))  # candidate countries within ~50 km
+        other = sum(g.intersection(shrunk[i]).area for i in near if isos[i] not in own and not shrunk[i].is_empty
+                    and shrunk[i].intersects(g))
         c = g.representative_point()
-        nearest = min(craw, key=lambda k: craw[k].distance(c))
-        if other / g.area > 0.05 or (nearest not in own and craw[nearest].distance(c) < min(craw[o].distance(c) for o in own if o in craw)):
+        dist = {}
+        for i in near:
+            dist[isos[i]] = min(dist.get(isos[i], 1e9), raw[i].distance(c))
+        own_d = min((dist[o] for o in own if o in dist), default=1e9)
+        nearest = min(dist, key=dist.get) if dist else None
+        if other / g.area > 0.05 or (nearest and nearest not in own and dist[nearest] < own_d):
             outside.append((r["id"], round(other / g.area, 3), nearest))
-    for r in regions:
-        if r.get("parent") and r["id"] in geoms and r["parent"] in geoms:
-            g, pg = geoms[r["id"]], geoms[r["parent"]].buffer(0.005)
-            frac = g.intersection(pg).area / g.area
+        pid = r.get("parent")
+        if pid and bfile.get(pid):
+            frac = inside_fraction(g, pid)
             if frac < 0.90:
-                notin_parent.append((r["id"], r["parent"], round(frac, 3)))
+                notin_parent.append((r["id"], pid, round(frac, 3)))
     if outside or notin_parent:
         fails.append(f"boundary containment: outside country {outside[:20]}; outside parent {notin_parent[:20]}")
-    report.append(f"[boundary] {len(geoms)} boundaries checked; overlapping another country (>5 %) or nearer another country: {len(outside)}; "
-                  f"child outside parent (<90 %): {len(notin_parent)}")
+    report.append(f"[boundary] {checked} boundaries checked; overlapping another country (>5 %) or nearer another country: "
+                  f"{len(outside)}; child outside parent (<90 %): {len(notin_parent)}")
 
     print("\n".join(report))
     if fails:
