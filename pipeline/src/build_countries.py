@@ -189,7 +189,18 @@ def main():
             rr = {"status": "official_loaded", "registers": ["National Wine Agency of Georgia: Protected Designations of Origin "
                   "(appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"],
                   "note": "33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). "
-                          "The 18 also protected in the UK are attached to their entries. Boundaries pending."}
+                          "The 18 also protected in the UK are attached to their entries. Locations are approximate "
+                          "(village hulls or points from the product specifications)."}
+        elif iso == "BR":
+            rr = {"status": "official_loaded", "registers": ["INPI registered geographical indications (technical sheets) - "
+                  "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas"],
+                  "note": "13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from "
+                          "IBGE municipal and district limits; permitted varieties not parsed yet."}
+        elif iso == "MD":
+            rr = {"status": "official_loaded", "registers": ["AGEPI national register of appellations of origin and geographical "
+                  "indications - http://www.db.agepi.md/GeogrIndications/SearchGI.aspx"],
+                  "note": "7 wine names: DOP Romăneşti, Ciumai, Dealul Craveţ, Tigheci; IGP Codru, Valul lui Traian, Ştefan Vodă "
+                          "(Divin IGP is a brandy). Grapes from the single documents; locations approximate."}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:
@@ -263,7 +274,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
           "|---|---|---|---|---|---|---|---|---|"]
     for c in sorted(countries, key=lambda c: c["name"]["en"]):
         o = c["oiv"]
-        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA") else None  # national registers loaded, or a register note worth showing
+        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA", "MD", "BR") else None  # national registers loaded, or a register note worth showing
         notes = "; ".join(x for x in [c.get("status_note"), national, ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
                                       "political note" if c.get("political_note") else None] if x)
         L.append(f"| {c['iso2']} | {c['name']['en']} | {c['name']['local']} | `{c['status']}` | {fmt(o['wine_production_khl'])} | "

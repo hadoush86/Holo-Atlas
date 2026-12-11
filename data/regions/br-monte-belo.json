@@ -1,0 +1,88 @@
+{
+ "id": "br-monte-belo",
+ "name": {
+  "local": "Monte Belo"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Monte Belo (BR402012000006-3)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/MonteBelo.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402012000006-3",
+  "status": "registered",
+  "year_created": {
+   "value": 2013,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Monte Belo (BR402012000006-3)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/MonteBelo.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (01/10/2013)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 01/10/2013. Product: Vinhos e espumantes."
+ },
+ "specification_url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/MonteBelo.pdf",
+ "location": {
+  "boundary_file": "boundaries/br/br-monte-belo.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.63917,
+   -29.14356
+  ],
+  "bbox": [
+   -51.68194,
+   -29.20472,
+   -51.59639,
+   -29.06667
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Monte Belo (BR402012000006-3)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/MonteBelo.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 56 km²; this outline covers about 115 km².",
+  "area_text": "A região delimitada de “Monte Belo” é uma área contínua localizada nos municípios de Monte Belo do Sul, Bento Gonçalves e Santa Teresa, totalizando 56,09 km², Tendo Como Pontos Cardeais Extremos As Seguintes Coordenadas: 29°04'36\"S e 51°40'19\"WGR ao norte; 29°11'41\"S e 51°38'24\"WGR ao sul; 29°09'00\"S e 51°36'23\"WGR a leste; 29°08'49\"S E 51°44'22\"WGR a oeste."
+ }
+}

@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-11 14:25 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-11 18:33 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -38,7 +38,7 @@ Generated 2026-12-11 14:25 UTC by `pipeline/src/build_countries.py`.
 | BE | Belgium | België / Belgique / Belgien | `wine` | 21 (2025) | 891 (2025) | yes | `official_loaded` |  |
 | BO | Bolivia | Bolivia | `wine` | 82 (2025) | 3,739 (2025) | yes | `pending` |  |
 | BA | Bosnia and Herzegovina | Босна и Херцеговина / Bosna i Hercegovina | `wine` | 67 (2024) | 3,419 (2025) | yes | `pending` |  |
-| BR | Brazil | Brasil | `wine` | 2,826 (2025) | 90,708 (2025) | yes | `official_partial` |  |
+| BR | Brazil | Brasil | `wine` | 2,826 (2025) | 90,708 (2025) | yes | `official_loaded` | 13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from IBGE municipal and district limits; permitted varieties not parsed yet. |
 | BG | Bulgaria | България | `wine` | 639 (2025) | 57,660 (2025) | yes | `official_loaded` |  |
 | KH | Cambodia | កម្ពុជា | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CA | Canada | Canada | `wine` | 645 (2025) | 9,505 (2025) | yes | `official_partial` |  |
@@ -57,7 +57,7 @@ Generated 2026-12-11 14:25 UTC by `pipeline/src/build_countries.py`.
 | ET | Ethiopia | ኢትዮጵያ | `wine` | 4 (2024) | 2,607 (2025) | yes | `pending` |  |
 | FR | France | France | `wine` | 36,079 (2025) | 740,231 (2025) | yes | `official_loaded` |  |
 | PF | French Polynesia | Polynésie française | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; overseas, shown with FR |
-| GE | Georgia | საქართველო | `wine` | 2,562 (2025) | 49,570 (2025) | yes | `official_loaded` | 33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). The 18 also protected in the UK are attached to their entries. Boundaries pending. |
+| GE | Georgia | საქართველო | `wine` | 2,562 (2025) | 49,570 (2025) | yes | `official_loaded` | 33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). The 18 also protected in the UK are attached to their entries. Locations are approximate (village hulls or points from the product specifications). |
 | DE | Germany | Deutschland | `wine` | 7,550 (2025) | 101,965 (2025) | yes | `official_loaded` |  |
 | GR | Greece | Ελλάδα | `wine` | 1,618 (2025) | 92,833 (2025) | yes | `official_loaded` |  |
 | GD | Grenada | Grenada | `viticulture_only` | — | 2,976 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
@@ -88,7 +88,7 @@ Generated 2026-12-11 14:25 UTC by `pipeline/src/build_countries.py`.
 | MT | Malta | Malta | `wine` | 11 (2025) | 424 (2025) | yes | `official_loaded` |  |
 | MU | Mauritius | Maurice / Mauritius | `wine` | 34 (2024) | — | no (added from OIV) | `pending` |  |
 | MX | Mexico | Mexko / Meejikoo / México | `wine` | 423 (2025) | 39,514 (2025) | yes | `pending` |  |
-| MD | Moldova | Republica Moldova | `wine` | 1,785 (2025) | 109,700 (2025) | yes | `official_partial` |  |
+| MD | Moldova | Republica Moldova | `wine` | 1,785 (2025) | 109,700 (2025) | yes | `official_loaded` | 7 wine names: DOP Romăneşti, Ciumai, Dealul Craveţ, Tigheci; IGP Codru, Valul lui Traian, Ştefan Vodă (Divin IGP is a brandy). Grapes from the single documents; locations approximate. |
 | MN | Mongolia | Монгол Улс | `wine` | 3 (2024) | — | no (added from OIV) | `pending` |  |
 | ME | Montenegro | Montenegro | `wine` | 101 (2024) | 2,561 (2025) | yes | `pending` |  |
 | MA | Morocco | ⵍⵎⵖⵔⵉⴱ / المغرب | `wine` | 431 (2024) | 43,034 (2025) | yes | `pending` |  |

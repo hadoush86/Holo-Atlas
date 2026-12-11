@@ -77,7 +77,7 @@ Screenshots: `tests/screenshots/phase5/`.
 
 - **Guide**: a five-card tour on first launch, shown once per device and replayable from Settings. A full "How to use" page is at `#/help` and linked from the home sheet. The wording adapts to touch or mouse.
 - **Settings** (the ••• button): Appearance (System, Light, Dark), quick tour, full guide, and About with data credits. Sources added: Chile BCN, Argentina IGN/INV, swisstopo/BLW, Georgia NWA, Wikimedia Commons.
-- **Grape pictures**: 482 of 1,764 grapes have one.
+- **Grape pictures** (first pass; see the update below): 482 of 1,764 grapes had one.
   - Pictures come from Wikidata (variety items with a VIVC number and an image), checked against Commons for licence: 347 photos and 135 illustrations, mostly Viala & Vermorel *Ampélographie* plates.
   - Every caption names the author and licence and links to the Commons file page.
   - 23 Wikidata images were excluded by hand because they don't show the variety (wine glasses, stamps, castles, vineyard landscapes, other varieties). Reasons are in `pipeline/src/grape_images.py`.
@@ -96,3 +96,53 @@ Screenshots: `tests/screenshots/phase5/`.
   - Fallbacks: solid panels with Reduce Transparency, stronger edges with Increase Contrast.
   - This is a web approximation of Apple's Liquid Glass. Real refraction and lensing are not available to web pages.
 - **Tests added**: tour (shown, 5 steps, remembered, not reshown), full guide, grape picture with licence and credit (Wikimedia served from a local stand-in), switching appearance through Settings, and WCAG AA contrast in both light and dark on 5 routes.
+
+## After Phase 6: grape pictures, Georgia specifications, Moldova register
+
+- **Grape pictures, second pass: 531 of 1,782 grapes** have a freely licensed picture (396 photos, 135 illustrations). Sources, in order of preference:
+  1. JKI grapevine collection reference photos (VIVC, on Commons): 59. A cluster photographed in the field is preferred over a lab shot or a whole plant.
+  2. Wikidata variety image: 430.
+  3. Wikipedia article image, hand-checked: 30.
+  4. Viala & Vermorel *Ampélographie* plates (1901–1910), matched to the variety by hand: 12.
+- **Every other grape** shows a generic cluster drawing, made for the app (CC0) and tinted to the VIVC berry colour. Its caption says plainly that it is not that variety.
+  - Commons full-text search is effectively closed to this environment ("too busy" and rate limits), so only batch APIs were used. Varieties pictured on Commons but not linked from Wikidata may still be missed.
+  - The 18 Georgian and Moldovan varieties added in this pass have no picture yet.
+- **Georgia, specifications**: all 33 product specifications parsed (30 in English, plus 4 in Georgian for pages without an English file). Results:
+  - Permitted grapes, linked to VIVC.
+  - Vineyard altitude, where the specification sets one.
+  - A location for every appellation: 19 approximate outlines (hull of the listed villages, widened by 1.5 km) and 14 points.
+  - Not linked to a grape:
+    - Mujuretuli: VIVC treats it as a synonym of Aleksandrouli, while Georgian law names two varieties.
+    - Kabistoni and Dzelshavi: ambiguous names.
+    - Chitistvala and Kakhuri Mtsvivani: no VIVC match.
+  - **Kvareli and Kindzmarauli** state 41.50°N in their specifications, 50–58 km from the villages they list. That is probably a typo; their points use the villages instead.
+- **Moldova, national register** (AGEPI database of appellations of origin and geographical indications, read with a headless browser):
+  - Seven wine names are protected. Their single documents are saved in `pipeline/raw/md_agepi/`.
+    - DOP: Romăneşti DO-1, Ciumai DO-7, Dealul Craveţ DO-14, **Tigheci DO-16** (registered 13 Apr 2026; new to the app, under Valul lui Traian).
+    - IGP: Codru IG-1, Valul lui Traian IG-3, Ştefan Vodă IG-4.
+  - Excluded:
+    - Divin IG-2 (brandy) and Nistreni DO-15 (fruit spirit): not wine.
+    - Taraclia, Aligote de Taraclia and Chardonnay de Taraclia (refused) and Mereni (withdrawn): never protected.
+  - Permitted grapes come from each single document; 12 Moldovan and ex-Soviet crossings were added to the grape list from VIVC. "Traminer roz/rosé" is left unlinked because VIVC gives it as a synonym of both Gewürztraminer and Savagnin Rose. Ciumai has no single document in the register, so it has no grape list.
+  - All locations are approximate:
+    - Valul lui Traian and Ştefan Vodă: the districts the register names (Natural Earth). For Valul lui Traian these total about 5,700 km², matching the register's 570,000 ha. Ştefan Vodă's registered area is only 10,000 ha, so its outline is the containing districts.
+    - Codru: hull of its 15 named wine centres.
+    - Tigheci: hull of 90 of its 91 listed localities (Bulgărica is not in GeoNames).
+    - Ciumai: hull of its 4 villages.
+    - Romăneşti and Dealul Craveţ: points (2 villages each).
+- **Brazil, INPI register**: all 173 of INPI's technical sheets for registered geographical indications were downloaded and filtered by product, so none is missed by name.
+  - **13 are wine** (10 IP, 3 DO), up from the single EU-protected Vale dos Vinhedos.
+    - IP: Vale dos Vinhedos (2002), Pinto Bandeira, Altos Montes, Monte Belo, Farroupilha, Campanha Gaúcha, Vinhos de Altitude de Santa Catarina, Vale do São Francisco, Bituruna, Vinhos de Inverno Sul de Minas.
+    - DO: Vale dos Vinhedos (2012), Vales da Uva Goethe, Altos de Pinto Bandeira.
+  - Outlines come from IBGE's official municipal and district limits.
+    - Santa Catarina, Vale do São Francisco and Bituruna are exact: their legal limits *are* municipal limits. Their areas match the stated ones within 1%.
+    - Campanha Gaúcha is drawn from the municipalities and districts it names (43,326 km² against 44,365 km² stated). Two districts it includes only in part are left out.
+    - The rest are approximate.
+      - Their legal limits follow watersheds, altitude or a field survey.
+      - Where the sheet gives extreme coordinates, the named municipalities are clipped to that box.
+      - These outlines are 2–3 times larger than the legal area, and each note gives both areas.
+  - Permitted varieties are set in each IG's *Caderno de Especificações Técnicas* (linked on its page) and are not parsed yet.
+- **Not reached**:
+  - Moldova's ONVV site (onvv.md) is unreachable from this environment (proxy: connect unreachable). Nothing was taken from it.
+  - Uruguay: not started. INAVI's regional zoning is not a GI register, and there is no INPI-style list to read.
+- Suite after Georgia, Moldova, Brazil and the grape pictures: 188/188 passed at all 4 viewports. It was re-run on one viewport with Tigheci, Romăneşti, Vale dos Vinhedos and Campanha Gaúcha added to the fixed sample: all passed.

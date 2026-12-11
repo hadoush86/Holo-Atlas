@@ -1,0 +1,87 @@
+{
+ "id": "br-vale-do-sao-francisco",
+ "name": {
+  "local": "Vale do São Francisco"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedoSoFrancisco.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Vale do São Francisco (BR402020000021-3)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedoSoFrancisco.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402020000021-3",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedoSoFrancisco.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Vale do São Francisco (BR402020000021-3)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedoSoFrancisco.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (01/11/2022)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 01/11/2022. Product: Vinho fino, vinho nobre, espumante natural e vinho moscatel espumante."
+ },
+ "specification_url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedoSoFrancisco.pdf",
+ "location": {
+  "boundary_file": "boundaries/br/br-vale-do-sao-francisco.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipal",
+  "centroid": [
+   -41.00412,
+   -9.087
+  ],
+  "bbox": [
+   -41.9031,
+   -9.8438,
+   -39.3512,
+   -8.3293
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedoSoFrancisco.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Vale do São Francisco (BR402020000021-3)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedoSoFrancisco.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: union of the municipalities the sheet names, whose limits are the legal limit (IBGE). The sheet gives 25,138 km²; this outline covers about 25,171 km².",
+  "area_text": "A área geográfica delimitada da Indicação de Procedência de vinhos Vale do São Francisco é uma área contínua de 25.138 km², com as seguintes coordenadas extremas: ao norte, 8°19’45” de latitude Sul e 39°48’51” de longitude oeste; ao sul, 9°50’37” de latitude Sul e 39°47’44” de longitude oeste; a leste, 9°09’26” de latitude Sul e 39°21’04” de longitude oeste; a oeste, 9°42’16” de latitude Sul e 41°54’11” de longitude oeste. Seus limites são os limites político-administrativos dos municípios de Lagoa Grande, Petrolina e Santa Maria da Boa Vista, no estado de Pernambuco; e, Casa Nova e Curaçá, no estado da Bahia, incluindo integralmente seus territórios, conforme definidos pelo IBGE."
+ }
+}

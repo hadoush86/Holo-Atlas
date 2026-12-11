@@ -35,7 +35,7 @@ const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 42949672
 const pool = [...regions]; const sample = [];
 for (let i = 0; i < +(process.env.N_REGIONS || 50) && pool.length; i++) sample.push(pool.splice(Math.floor(rnd() * pool.length), 1)[0]);
 // fixed cases: the newest register (Argentina, INV) and its D.O.C. category
-for (const id of ['ar-lujan-de-cuyo-doc', 'ar-paraje-altamira', 'cl-apalta', 'cl-secano-interior', 'ge-okami', 'ge-saperavi-khashmi', 'ch-dezaley', 'ch-fendant']) { const r = regions.find(x => x.id === id); if (r && !sample.includes(r)) sample.push(r); }
+for (const id of ['ar-lujan-de-cuyo-doc', 'ar-paraje-altamira', 'cl-apalta', 'cl-secano-interior', 'ge-okami', 'ge-saperavi-khashmi', 'ch-dezaley', 'ch-fendant', 'md-tigheci', 'md-romanesti', 'br-vale-dos-vinhedos', 'br-campanha-gaucha']) { const r = regions.find(x => x.id === id); if (r && !sample.includes(r)) sample.push(r); }
 
 const results = []; let failed = 0; const timing = {};
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });

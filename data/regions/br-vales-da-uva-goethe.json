@@ -1,0 +1,88 @@
+{
+ "id": "br-vales-da-uva-goethe",
+ "name": {
+  "local": "Vales da Uva Goethe"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValesdaUvaGoethealt..pdf",
+   "title": "INPI technical sheet of the registered geographical indication Vales da Uva Goethe (IG201009)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValesdaUvaGoethealt..pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "DO (denominação de origem)",
+  "eu_type": null,
+  "register_id": "INPI IG201009",
+  "status": "registered",
+  "year_created": {
+   "value": 2012,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValesdaUvaGoethealt..pdf",
+     "title": "INPI technical sheet of the registered geographical indication Vales da Uva Goethe (IG201009)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValesdaUvaGoethealt..pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (14/02/2012)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 14/02/2012. Product: Vinho Branco Seco, Vinho Branco Suave ou Demi Séc, Vinho Leve Branco Seco, Vinho Leve Branco Suave ou Demi Séc, Vinho Espumante Brut, ou Demi Séc obtidos pelo método “Champenoise”, Vinho Espumante Brut, ou Demi Séc obtidos pelo método “Charmat”, Vinho Licoroso.."
+ },
+ "specification_url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValesdaUvaGoethe..pdf",
+ "location": {
+  "boundary_file": "boundaries/br/br-vales-da-uva-goethe.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -49.29445,
+   -28.48665
+  ],
+  "bbox": [
+   -49.7123,
+   -28.8649,
+   -49.0301,
+   -28.1257
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValesdaUvaGoethealt..pdf",
+    "title": "INPI technical sheet of the registered geographical indication Vales da Uva Goethe (IG201009)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValesdaUvaGoethealt..pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names (IBGE). The legal limits follow the watersheds of the Urussanga and Tubarão rivers within these municipalities. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 459 km²; this outline covers about 1,811 km².",
+  "area_text": "A área geográfica delimitada para a produção de Vinhos Goethe, com qualidade D.O.V.U.G. localiza-se nos municípios Urussanga, Pedras Grandes, Morro da Fumaça, Cocal do Sul, Treze de Maio, Orleans, Nova Veneza e Içara, no Estado de Santa Catarina, conforme estabelece o Art. 1º. do Estatuto da PROGOETHE, para área de abrangência e inclusão de seus associados. Os limites do VALES DA UVA GOETHE que determinam a área geográfica para a produção da Uva Goethe com a qualidade D.O.V.U.G, cujos vinhedos deverão estar instalados nas áreas delimitadas, são definidos pelos divisores de água das bacias do Rio Urussanga e do Rio Tubarão. Compreendendo os limites formados pelas sub-bacias do Rio América, do Rio Caeté, do Rio Cocal, do Rio do Carvão, do Rio Maior que são afluentes do Rio Urussanga e o vale principal desse mesmo Rio. Acrescida das sub- bacias do Rio Lageado, do Rio Molha, do Rio Armazém e do Rio Azambuja que fazem parte da bacia do Rio Tubarão, com área total de 458,90 km²."
+ }
+}

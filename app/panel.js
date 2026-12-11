@@ -254,7 +254,7 @@ export async function grapeSheet(id) {
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
     ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
-    <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and Georgia's appellations (National Wine Agency); other countries as their registers are loaded.</p>
+    <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022), Georgia's appellations (National Wine Agency) and Moldova's (AGEPI single documents); other countries as their registers are loaded.</p>
     <h2>Growing and wine profile</h2>${PENDING}
     ${srcList(g.identity_sources)}`;
 }
@@ -293,9 +293,11 @@ export function aboutHTML(themePref = 'system') {
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and
   Instituto Geográfico Nacional (IGN) departments and BAHRA localities; Switzerland, Federal Office for Agriculture (BLW) AOC directory and
-  swisstopo swissBOUNDARIES3D; Georgia, National Wine Agency; United Kingdom GI register for other origins.</li>
+  swisstopo swissBOUNDARIES3D; Georgia, National Wine Agency product specifications; Moldova, AGEPI register of appellations and geographical indications;
+  village locations from GeoNames (CC BY 4.0) and districts from Natural Earth; United Kingdom GI register for other origins.</li>
   <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
-  images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain).</li></ul>
+  images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain).
+  Where no free picture exists, a generic cluster drawing (made for this app, CC0) is shown and labelled as such.</li></ul>
   <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
   Climate values describe 1–4 km grid cells, not individual slopes.</p>`;
 }
