@@ -61,8 +61,77 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Akhasheni\" shall be prepared with the grapes of Saperavi. Usage of other varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    350,
+    700
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/4",
+     "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-akhasheni.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.73333,
+   41.8
+  ],
+  "bbox": [
+   45.71503,
+   41.75178,
+   45.83234,
+   41.81128
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 4 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

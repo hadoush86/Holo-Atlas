@@ -5,21 +5,42 @@
  },
  "country": "MD",
  "parent": null,
- "children": [],
+ "children": [
+  "md-tigheci"
+ ],
  "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
+  "scheme": "Republic of Moldova: national register of geographical indications (IGP) (Law 66/2008 on the protection of geographical indications, appellations of origin and traditional specialities)",
+  "level": "IGP (indicaţie geografică protejată)",
   "eu_type": null,
-  "register_id": "UK valul-lui-traian",
+  "register_id": "AGEPI IG-3",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "National creation date to be sourced from the national register."
+   "value": 2013,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3212",
+     "title": "AGEPI national register of geographical indications: VALUL LUI TRAIAN (IG-3)",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3212.txt."
+    }
+   ],
+   "note": "Year of national registration (01.11.2013)."
   },
-  "governing_body": null,
-  "status_note": "UK registration 2020-12-31"
+  "governing_body": "AGEPI (register); National Office of Vine and Wine (ONVV)",
+  "status_note": "Registered 01.11.2013 (filed 17.05.2012). Product: 33 vinuri de struguri, inclusiv vinuri albe, roze şi roşii; vinuri licoroase tari şi de desert; vinuri spumante, vinuri spumante de calitate şi vinuri spumante de calitate de tip aromat. Also protected in the UK (see second source)."
  },
  "identity_sources": [
+  {
+   "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3212",
+   "title": "AGEPI national register of geographical indications: VALUL LUI TRAIAN (IG-3)",
+   "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3212.txt."
+  },
   {
    "url": "https://www.gov.uk/protected-food-drink-names/valul-lui-traian",
    "title": "UK GI register: Valul lui Traian",
@@ -33,10 +54,97 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "muskat-de-yaloven",
+   "pervenets-magaracha",
+   "sukholimanskii-belyi",
+   "muscat-a-petits-grains-blancs",
+   "riesling-weiss",
+   "onitskanskii-belyi",
+   "feteasca-regala",
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-franc",
+   "feteasca-alba",
+   "mueller-thurgau-weiss",
+   "gamay-teinturier-freaux",
+   "babeasca-neagra",
+   "pervomaiskii",
+   "chardonnay-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "floricica",
+   "sauvignon-blanc",
+   "pinot-blanc",
+   "rkatsiteli",
+   "kodrinskii",
+   "saperavi",
+   "hibernal",
+   "luminitsa",
+   "silvaner-gruen",
+   "aligote",
+   "viorika",
+   "legenda",
+   "cot",
+   "merlot-noir",
+   "bianca",
+   "riton",
+   "syrah"
+  ],
+  "unresolved": [
+   "Traminer roze"
+  ],
+  "note": "Varieties named in the single document (amended version where one exists). Not linked: Traminer roze (VIVC gives \"Traminer rosé\" as a synonym of both Gewürztraminer and Savagnin Rose).",
+  "rule_text": "Soiuri la producerea vinurilor: - vinuri albe: Aligote A, Alb de Oniţcani A, Bianca A, Chardonnay A, Feteasca Albă A, Feteasca Regală A, Floricica A, Hibernal A, Legenda A, Luminiţa A, Muscat Frontignan A, Muscat de Ialoveni A, Muscat Ottonel A, Muller Turgau A, Perveneţ Magaracea A, Pinot alb A, Pinot Gris S, Riesling de Rhin A, Riton A, Rkaţiteli A, Sauvignon A, Silvaner A, Suholimanski belii A, Traminer roze A, Viorica A, Sortiment alb (care provine în diferite asamblări din soiuri albe menţionate); - vinuri roze: Cabernet Sauvignon R, Cabernet Franc R, Codrinski R, Gamay Freaux R, Malbec R, Merlot R, Pervomaiski R, Pinot Gris S, Pinot Noir R, Rara Neagră R, Saperavi R, Syrah R, Sortiment roşu (care provine în diferite asamblări din soiurile roşii menţionate); - vinuri roşii: Cabernet Sauvignon, Cabernet Franc, Codrinski, Feteasca Neagră R, Gamay Freaux, Malbec R, Merlot R, Pervomaisk",
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3212",
+    "title": "AGEPI: single document (Documentul unic) for VALUL LUI TRAIAN",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_mod_3212.pdf."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/md/md-valul-lui-traian.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   28.52328,
+   46.09269
+  ],
+  "bbox": [
+   28.06214,
+   45.46177,
+   29.01537,
+   46.7235
+  ],
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3212",
+    "title": "AGEPI national register of geographical indications: VALUL LUI TRAIAN (IG-3)",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3212.txt."
+   },
+   {
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+    "title": "Natural Earth 1:10m admin-1 states and provinces",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: the districts the register names (Leova, Cantemir, Cahul, Comrat Autonomous Territory, Taraclia), from Natural Earth admin-1. Comrat, Ceadîr-Lunga and Vulcăneşti, named in the register, make up the Gagauzia autonomous territory (Natural Earth: \"Comrat Autonomous Territory\"). Approximate: the register defines the area as the localities of these districts set by Ministry order 105/2011, and the district lines are generalised."
  }
 }

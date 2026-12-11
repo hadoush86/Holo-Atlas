@@ -53,8 +53,77 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "\"SAPERAVI KHASHMI\" shall be produced only with the grapes of vine variety Saperavi cultivated on the micro-zone Khashmi.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/21",
+    "title": "National Wine Agency of Georgia: product specification of Saperavi Khashmi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    730,
+    800
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/21",
+     "title": "National Wine Agency of Georgia: product specification of Saperavi Khashmi (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.16667,
+   41.71667
+  ],
+  "bbox": [
+   45.14667,
+   41.69667,
+   45.18667,
+   41.73667
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/21",
+    "title": "National Wine Agency of Georgia: product specification of Saperavi Khashmi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
  }
 }

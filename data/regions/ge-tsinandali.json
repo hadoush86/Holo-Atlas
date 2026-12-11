@@ -61,8 +61,79 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "mtsvane-kakhuri",
+   "rkatsiteli",
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Tsinandali\" white shall be prepared only with the grapes of: § Rkatsiteli – no less than 85%; § Mtsvane Kakhuri (Kakuri Green) – no more than 15%. In the case of \"Tsinandali\" white production the usage of other varieties is prohibited. Wine \"Tsinandali\" red shall be prepared only from the grapes of Saperavi. Usage of other varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/18",
+    "title": "National Wine Agency of Georgia: product specification of Tsinandali (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    350,
+    700
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/18",
+     "title": "National Wine Agency of Georgia: product specification of Tsinandali (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-tsinandali.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.58333,
+   41.9
+  ],
+  "bbox": [
+   45.373,
+   41.85227,
+   45.64194,
+   41.98105
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/18",
+    "title": "National Wine Agency of Georgia: product specification of Tsinandali (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 14 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

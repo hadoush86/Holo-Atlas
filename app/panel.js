@@ -217,14 +217,19 @@ async function regionLinks(ids) {
 }
 
 /** Commons picture with the attribution its licence requires (author, licence, link to the file page). */
-function grapePic(p, name) {
-  if (!p) return '';
+const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
+function grapePic(p, name, colour) {
+  if (!p) {
+    if (!SKIN_WORD[colour]) return '';
+    return `<figure class="grape-pic generic"><img src="app/img/cluster-${colour}.svg" width="480" height="520" alt="Generic drawing of a grape cluster in ${SKIN_WORD[colour]} colour">
+      <figcaption>Generic illustration, not ${esc(name)} itself: no freely licensed picture of this variety was found yet. Berry colour from VIVC: ${SKIN_WORD[colour]}.</figcaption></figure>`;
+  }
   const what = p.kind === 'illustration' ? 'Illustration' : 'Photo';
   const lic = p.licence_url ? `<a href="${esc(p.licence_url)}" rel="license noopener" target="_blank">${esc(p.licence)}</a>` : esc(p.licence);
   return `<figure class="grape-pic"><img src="${esc(p.src)}" srcset="${esc(p.src)} 1x, ${esc(p.src2x)} 2x" width="${p.w}" height="${p.h}"
       loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"
       alt="${esc(what)} of ${esc(name)} grapes${p.kind === 'illustration' ? ' (historical ampelography plate)' : ''}">
-    <figcaption>${what}: ${esc(p.title)}${p.author ? ` · ${esc(p.author)}` : ''} · ${lic} ·
+    <figcaption>${p.via?.startsWith('JKI') ? 'Reference photo (JKI grapevine collection)' : p.via?.startsWith('Viala') ? 'Plate from Viala &amp; Vermorel, <i>Ampélographie</i>' : what}: ${esc(p.title)}${p.author ? ` · ${esc(p.author)}` : ''} · ${lic} ·
       <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
 }
 
@@ -234,7 +239,7 @@ export async function grapeSheet(id) {
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
   const pics = await getJSON('data/web/grape_images.json').catch(() => ({}));
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(g.prime_name)} · VIVC ${g.vivc}</p>
-    ${grapePic(pics[id], g.display_name)}
+    ${grapePic(pics[id], g.display_name, g.berry_colour)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
@@ -249,7 +254,7 @@ export async function grapeSheet(id) {
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
     ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
-    <p class="note">From the permitted-variety lists of EU PDO specifications (Candiago et al. 2022). Other countries follow in Phase 4.</p>
+    <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and Georgia's appellations (National Wine Agency); other countries as their registers are loaded.</p>
     <h2>Growing and wine profile</h2>${PENDING}
     ${srcList(g.identity_sources)}`;
 }

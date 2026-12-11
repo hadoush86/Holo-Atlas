@@ -61,8 +61,79 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "alexandroouli"
+  ],
+  "unresolved": [
+   "Mujuretuli"
+  ],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text). Not linked: Mujuretuli (VIVC lists Mujuretuli as a synonym of Aleksandrouli although Georgian law names them as two varieties; Kabistoni and Dzelshavi match several VIVC varieties; Chitistvala and Kakhuri Mtsvivani are not resolved to a VIVC record).",
+  "rule_text": "The Wine \"KHVANCHKARA\" shall be produced exclusively with the vine varieties Aleksandrouli and Mujuretuli cultivated at the micro-zone Khvanchkara, accordingly, the usage of other varieties did not allowed in spite of exceptions provided by the Legislation of Georgia.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/19",
+    "title": "National Wine Agency of Georgia: product specification of Khvanchkara (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    450,
+    650
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/19",
+     "title": "National Wine Agency of Georgia: product specification of Khvanchkara (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-khvanchkara.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   43.05288,
+   42.54614
+  ],
+  "bbox": [
+   42.81156,
+   42.48296,
+   43.22503,
+   42.64792
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/19",
+    "title": "National Wine Agency of Georgia: product specification of Khvanchkara (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Khvanchkara, Tsesi, Kvatskhuti, Sadmeli, Ghviara, Bostana, Didi Chorjo, Patara Chorjo, Meore Tola, Pirveli Tola, Chrebalo, Chkvishi, Kvishari, Bareuli, Ghadishi, Baji, Bugeuli, Saketsia, Jvarisa, Itsa, Krikhi, Akhalsopeli, Gori, Khimshi, Abanoeti, Dzirageuli, Alpana, Orbeli). Outline: hull of the 28 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

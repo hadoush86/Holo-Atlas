@@ -83,6 +83,9 @@ def main():
     res_f = RAW / "eu_variety_resolution.json"
     if res_f.exists():
         named = {v["vivc"] for v in json.loads(res_f.read_text()).values() if v.get("vivc")}
+    nat_f = RAW / "national_variety_resolution.json"  # varieties named in non-EU specifications (e.g. Georgia)
+    if nat_f.exists():
+        named |= {v["vivc"] for v in json.loads(nat_f.read_text()).values() if v.get("vivc")}
     back = {}
     for rf in (ROOT / "data" / "regions").glob("*.json"):
         if rf.name == "index.json":

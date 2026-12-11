@@ -53,8 +53,77 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "ojaleshi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \" Salkhino Ojaleshi\" shall be prepared exclusively from the grapes of Ojaleshi, vintage takes place in the micro-zone Salkhino. Usage of other grape varieties is not permitted.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1022",
+    "title": "National Wine Agency of Georgia: product specification of Salkhino Ojaleshi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    250,
+    250
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1022",
+     "title": "National Wine Agency of Georgia: product specification of Salkhino Ojaleshi (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   40.05842,
+   43.49557
+  ],
+  "bbox": [
+   40.03842,
+   43.47557,
+   40.07842,
+   43.51557
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1022",
+    "title": "National Wine Agency of Georgia: product specification of Salkhino Ojaleshi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the appellation is named after. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
  }
 }

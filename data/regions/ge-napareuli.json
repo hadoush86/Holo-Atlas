@@ -61,8 +61,80 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi-budeshuriseburi",
+   "mtsvane-kakhuri",
+   "rkatsiteli",
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Napareuli\" red shall be prepared from Saperavi and/or Saperavi-Budeshuri-like grapes of micro-zone Napareuli, usage of other vine varieties are prohibited. Wine \"Napareuli\" white shall be prepared from Rkatsiteli grapes of micro-zone Napareuli, and can be added 15% Kakhuri Mtsvane from the same zone.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/12",
+    "title": "National Wine Agency of Georgia: product specification of Napareuli (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    400,
+    500
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/12",
+     "title": "National Wine Agency of Georgia: product specification of Napareuli (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-napareuli.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.51667,
+   42.05
+  ],
+  "bbox": [
+   45.4027,
+   42.03614,
+   45.52315,
+   42.09739
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/12",
+    "title": "National Wine Agency of Georgia: product specification of Napareuli (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 6 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

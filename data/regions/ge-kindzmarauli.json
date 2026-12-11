@@ -61,8 +61,78 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi-budeshuriseburi",
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Kindzmarauli\" shall be produced with the grapes of vine varieties Saperavi and Saperavi Budeshuri harvested in the Micro-zone Kindzmarauli, and usage of other vine varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/16",
+    "title": "National Wine Agency of Georgia: product specification of Kindzmarauli (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    250,
+    550
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/16",
+     "title": "National Wine Agency of Georgia: product specification of Kindzmarauli (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.81716,
+   41.95493
+  ],
+  "bbox": [
+   45.79716,
+   41.93493,
+   45.83716,
+   41.97493
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/16",
+    "title": "National Wine Agency of Georgia: product specification of Kindzmarauli (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "The specification gives 41.50°N 45.83°E, 50 km from the places it names; the point uses those places instead. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
  }
 }

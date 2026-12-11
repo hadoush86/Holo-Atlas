@@ -56,5 +56,77 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "tsolikouri"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (Georgian text; shares and blending limits are in the text).",
+  "rule_text": "ღვინო „ლეჩხუმი“ შეიძლება დამზადდეს მხოლოდ შესაბამის მიკროზონაში მოწეული ცოლიკოურის ჯიშის ყურძნიდან. დაუშვებელია სხვა ჯიშების გამოყენება.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1032",
+    "title": "ღვინის ეროვნული სააგენტო: ლეჩხუმი, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    400,
+    800
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/Ge/Wine/1032",
+     "title": "ღვინის ეროვნული სააგენტო: ლეჩხუმი, specification (Georgian; Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian text only; variety and place names transliterated for this app."
+    }
+   ],
+   "note": "Altitude range given in the specification."
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   42.76911,
+   42.64534
+  ],
+  "bbox": [
+   42.71911,
+   42.59534,
+   42.81911,
+   42.69534
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1032",
+    "title": "ღვინის ეროვნული სააგენტო: ლეჩხუმი, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the centre of Tsageri municipality, which the specification names as the area. The specification describes the area in words, not as a map, so there is no legal outline here."
  }
 }

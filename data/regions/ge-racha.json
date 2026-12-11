@@ -56,5 +56,82 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "alexandroouli",
+   "saperavi"
+  ],
+  "unresolved": [
+   "Mujuretuli",
+   "Kabistoni",
+   "Dzelshavi"
+  ],
+  "note": "Varieties named in the specification's section on vine varieties (Georgian text; shares and blending limits are in the text). Not linked: Mujuretuli, Kabistoni, Dzelshavi (VIVC lists Mujuretuli as a synonym of Aleksandrouli although Georgian law names them as two varieties; Kabistoni and Dzelshavi match several VIVC varieties; Chitistvala and Kakhuri Mtsvivani are not resolved to a VIVC record).",
+  "rule_text": "ღვინო „რაჭა“ შეიძლება დამზადდეს მხოლოდ რაჭის მიკროზონაში მოწეული ალექსანდროულის და მუჯურეთულის ჯიშის ყურძნიდან. დასაშვებია 15%-მდე, ჯამურად, ამავე მიკროზონის კაბისტონის, ძელშავის და საფერავის ჯიშების გამოყენებაც.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    450,
+    800
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/Ge/Wine/1033",
+     "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian text only; variety and place names transliterated for this app."
+    }
+   ],
+   "note": "Altitude range given in the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-racha.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   43.09761,
+   42.54584
+  ],
+  "bbox": [
+   42.92497,
+   42.48439,
+   43.39963,
+   42.59586
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: hull of the 31 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words)."
  }
 }

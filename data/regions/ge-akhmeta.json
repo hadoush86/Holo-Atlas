@@ -56,8 +56,79 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "mtsvane-kakhuri",
+   "khikhvi",
+   "kisi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Akhmeta\" white shall be prepared exclusively from the grapes of Kakhuri Mtsvane, vintage takes place in the micro-zone Akhmeta. Usage of other grape varieties is not permitted. Wine \"Akhmeta\" amber shall be prepared from the grapes of Kakhuri Mtsvane, and adding of Kisi and/or Khikhvi, 15 % together, from the same region, is permitted.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    400,
+    800
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1023",
+     "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-akhmeta.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.30718,
+   42.01635
+  ],
+  "bbox": [
+   45.17588,
+   41.93906,
+   45.40145,
+   42.12994
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Sakobiano, Matani, Kistauri, Arashenda, Akhshani, Akhshnisvelebi, Ingeti, Osiauri, Sachale, Ozhio, Alaverdi, Chabinaani, Khorkheli, Zemo Khodasheni, Atskuri, Akhaldaba, Charekauli, Zemo Alvani, Khorbalo, Kvemo Alvani, Maghraani, Pichkhovani, Argokhi). Outline: hull of the 23 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

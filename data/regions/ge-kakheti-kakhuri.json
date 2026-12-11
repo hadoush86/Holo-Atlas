@@ -61,8 +61,85 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi-budeshuriseburi",
+   "cabernet-sauvignon",
+   "mtsvane-kakhuri",
+   "rkatsiteli",
+   "saperavi",
+   "khikhvi",
+   "kisi"
+  ],
+  "unresolved": [
+   "Chitistvala"
+  ],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text). Not linked: Chitistvala (VIVC lists Mujuretuli as a synonym of Aleksandrouli although Georgian law names them as two varieties; Kabistoni and Dzelshavi match several VIVC varieties; Chitistvala and Kakhuri Mtsvivani are not resolved to a VIVC record).",
+  "rule_text": "Wine \"Kakheti\" shall be prepared from the grapes of viticulture zone Kakheti. Wine \"Kakheti\" white and amber shall be prepared from white grape varieties: Rkatsiteli, Kakhuri Mtsvane, Kisi, Khikhvi, Mtsvivani Kakhuri and Chitistvala. Wine \"Kakheti\" red shall be prepared from red grape varieties: Saperavi, Saperavi-Budeshuri-like and Cabernet Sauvignon. Wine \"Kakheti\" rose shall be prepared from red grape varieties: Saperavi, Saperavi-Budeshuri-like, Rkatsiteli Rose and Cabernet Sauvignon. Usage of other varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/9",
+    "title": "National Wine Agency of Georgia: product specification of Kakheti (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    200,
+    750
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/9",
+     "title": "National Wine Agency of Georgia: product specification of Kakheti (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.71667,
+   41.75
+  ],
+  "bbox": [
+   45.69667,
+   41.73,
+   45.73667,
+   41.77
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/9",
+    "title": "National Wine Agency of Georgia: product specification of Kakheti (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the appellation is named after. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
  }
 }

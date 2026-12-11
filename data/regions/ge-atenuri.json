@@ -61,8 +61,79 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "goruli-mtsvane",
+   "chinuri",
+   "aligote"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Atenuri\" shall be prepared from the grape varieties of Chinuri and/or Goruli Mtsvane and/or Aligote, vintage takes place in the micro-zone Ateni, other varieties are prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/3",
+    "title": "National Wine Agency of Georgia: product specification of Atenuri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    580,
+    750
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/3",
+     "title": "National Wine Agency of Georgia: product specification of Atenuri (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-atenuri.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   44.10849,
+   41.92263
+  ],
+  "bbox": [
+   44.07775,
+   41.89242,
+   44.14266,
+   41.95328
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/3",
+    "title": "National Wine Agency of Georgia: product specification of Atenuri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Jebiri, Gardateni, Patara Ateni, Degeula, Chechelaantubani, Didi Ateni, Pukhaantubani). Outline: hull of the 7 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

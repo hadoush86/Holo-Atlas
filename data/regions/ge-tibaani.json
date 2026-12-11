@@ -61,8 +61,79 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "mtsvane-kakhuri",
+   "rkatsiteli",
+   "khikhvi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Tibaani\" shall be prepared from the grapes of Rkatsiteli, vintage takes place in Tibaani micro-zone. It is permitted to use about 15% of Kakhuri Mtsvane and Khikhvi, vintage takes place in the same micro-zone.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/15",
+    "title": "National Wine Agency of Georgia: product specification of Tibaani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    350,
+    550
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/15",
+     "title": "National Wine Agency of Georgia: product specification of Tibaani (Download file)",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Vineyard altitude range set by the specification."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-tibaani.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   46.0,
+   41.58333
+  ],
+  "bbox": [
+   45.95527,
+   41.56054,
+   46.02031,
+   41.61096
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/15",
+    "title": "National Wine Agency of Georgia: product specification of Tibaani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 3 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
  }
 }

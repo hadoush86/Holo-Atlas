@@ -7,19 +7,38 @@
  "parent": null,
  "children": [],
  "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
+  "scheme": "Republic of Moldova: national register of geographical indications (IGP) (Law 66/2008 on the protection of geographical indications, appellations of origin and traditional specialities)",
+  "level": "IGP (indicaţie geografică protejată)",
   "eu_type": null,
-  "register_id": "UK stefan-voda",
+  "register_id": "AGEPI IG-4",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "National creation date to be sourced from the national register."
+   "value": 2013,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+     "title": "AGEPI national register of geographical indications: ŞTEFAN VODĂ (IG-4)",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3210.txt."
+    }
+   ],
+   "note": "Year of national registration (13.12.2013)."
   },
-  "governing_body": null,
-  "status_note": "UK registration 2020-12-31"
+  "governing_body": "AGEPI (register); National Office of Vine and Wine (ONVV)",
+  "status_note": "Registered 13.12.2013 (filed 07.02.2012). Product: 33 vinuri. Also protected in the UK (see second source)."
  },
  "identity_sources": [
+  {
+   "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+   "title": "AGEPI national register of geographical indications: ŞTEFAN VODĂ (IG-4)",
+   "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3210.txt."
+  },
   {
    "url": "https://www.gov.uk/protected-food-drink-names/stefan-voda",
    "title": "UK GI register: Stefan Voda",
@@ -33,10 +52,107 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "feteasca-regala",
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-franc",
+   "feteasca-alba",
+   "montepulciano",
+   "pinot-meunier",
+   "gamay-teinturier-freaux",
+   "babeasca-neagra",
+   "pinot-blanc",
+   "chardonnay-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "rkatsiteli",
+   "saperavi",
+   "viognier",
+   "aligote",
+   "viorika",
+   "legenda",
+   "cot",
+   "merlot-noir",
+   "riton",
+   "syrah"
+  ],
+  "unresolved": [
+   "Traminer roz"
+  ],
+  "note": "Varieties named in the single document (amended version where one exists). Not linked: Traminer roz (VIVC gives \"Traminer rosé\" as a synonym of both Gewürztraminer and Savagnin Rose).",
+  "rule_text": "Soiuri albe: Chardonnay, Sauvignon, Pinot Gris, Pinot Blanc, Riesling de Rhin, Aligote, Fetească Albă, Fetească Regală, Rcațiteli, Traminer roz, Muscat Ottonel, Viognier, Viorica, Legenda, Riton, Sortiment alb (care provine din diferite asamblări din soiurile albe menționate). Soiuri roşii: Cabernet Sauvignon, Cabernet Franc, Merlot, Malbec, Pinot Noir, Saperavi, Fetească Neagră, Rară Neagră, Sirah, Montepulciano, Pinot Meunier și Gammay Freaux, Sortiment roșu (care provine din diferite asamblări din soiurile roșii menționate).",
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+    "title": "AGEPI: single document (Documentul unic) for ŞTEFAN VODĂ",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_mod_3210.pdf."
+   }
+  ]
+ },
+ "viticulture": {
+  "altitude_m": {
+   "value": [
+    120,
+    160
+   ],
+   "unit": "m",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+     "title": "AGEPI: single document (Documentul unic) for ŞTEFAN VODĂ",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_mod_3210.pdf."
+    }
+   ],
+   "note": "Altitude of the area stated in the single document."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/md/md-stefan-voda.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   29.57095,
+   46.51238
+  ],
+  "bbox": [
+   28.57343,
+   46.16664,
+   30.13158,
+   46.85197
+  ],
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=3210",
+    "title": "AGEPI national register of geographical indications: ŞTEFAN VODĂ (IG-4)",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_3210.txt."
+   },
+   {
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+    "title": "Natural Earth 1:10m admin-1 states and provinces",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: the districts the register names (Ștefan Vodă, Causeni, Cimişlia, Basarabeasca), from Natural Earth admin-1. Approximate: the register defines the area as the localities of these districts set by Ministry order 105/2011, and the district lines are generalised. The register gives 10,000 ha, far less than these four districts, so the outline is the containing districts, not the legal area."
  }
 }
