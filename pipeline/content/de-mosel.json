@@ -4,7 +4,7 @@
   "by": "lead wine authority",
   "on": "2026-12-11",
   "checklist": "pipeline/expert_review.md",
-  "notes": "All statements trace to the 2011 specification or single document; amendments of 2022-2026 still to be checked."
+  "notes": "Statements trace to the 2011 specification and single document, read together with the published standard amendments AM01 (OJ C 252, 1.7.2022), AM02 (OJ C/2024/1037) and AM04 (OJ C/2026/1628), all read on 2026-12-11. No AM03 notice is listed in eAmbrosia."
  },
  "soil": {
   "main": [
@@ -86,7 +86,7 @@
    "max_yield_hl_ha": 125,
    "must_weight": [
     {
-     "term": "Qualitätswein (Riesling, Elbling)",
+     "term": "Qualitätswein (Riesling, Elbling); Dornfelder 68 °Oe as standard, 65 °Oe (8.3 % vol) in years of exceptional weather if the Schutzgemeinschaft Mosel board decides (AM01)",
      "value": 55,
      "unit": "Oechsle"
     },
@@ -121,10 +121,12 @@
      "unit": "Oechsle"
     }
    ],
-   "enrichment": "Qualitätswein may be enriched to at most 15 % vol; Prädikatswein may not be enriched.",
+   "enrichment": "Qualitätswein may be enriched to at most 15 % vol total. Wine made without any enrichment may exceed 15 % vol (AM01). Prädikatswein may not be enriched (made explicit in AM02).",
    "sweetening": "Only with grape must.",
    "prohibited_for_praedikat": "Partial dealcoholisation, concentration and oak chips.",
-   "blending": "Red and white grape products may not be blended except for Rotling (§ 32(2) WeinV)."
+   "blending": "Red and white grape products may not be blended except for Rotling (§ 32(2) WeinV).",
+   "varieties_note": "Permitted varieties were revised twice. AM02 removed synonyms and added, among others, Chenin Blanc, Viognier, Savagnin Blanc, Sauvignon Gris, Arinto, Fernão Pires, Gamay Noir, Grenache Noir, Nebbiolo, Lagrein, Tempranillo, Touriga Nacional, Primitivo and Divico. AM04 added Alvarinho, Sémillon, Blütenmuskateller, Soreli, Voltis, Levitage and Schwarzblauer Riesling, and deleted 19 white and 16 red varieties (including Blauburger, Cabernet Carbon, Deckrot, Helfensteiner and Septimer). Wines made only from new numbered strains must be sold without a variety name (AM02). The app's permitted-grape list comes from the Candiago et al. 2022 dataset, which predates AM02 and AM04.",
+   "single_vineyard": "AM04 adds provisions on the production of individual-vineyard wines (Einzellagen). The full consolidated specification text has not been read yet."
   },
   "sources": [
    {
@@ -133,7 +135,28 @@
     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
     "accessed": "2026-12-11",
     "tier": "official",
-    "note": "2011 version; later amendments published in OJ C 252 (1.7.2022), OJ C/2024/1037 and OJ C/2026/1628 not yet reviewed"
+    "note": "2011 version, read with the amendment notices listed below"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2022.252.01.0049.01.ENG",
+    "title": "Standard amendment PDO-DE-A1270-AM01 'Mosel' (OJ C 252, 1.7.2022)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2024/1037/oj",
+    "title": "Standard amendment PDO-DE-A1270-AM02 'Mosel' (C/2024/1037)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2026/1628/oj",
+    "title": "Standard amendment PDO-DE-A1270-AM04 'Mosel' (C/2026/1628)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ]
  },
@@ -245,6 +268,6 @@
   "vintage chart (no reachable published source yet)",
   "blind-tasting markers",
   "service and pairings",
-  "2022-2026 amendments"
+  "consolidated specification after AM04 (variety list in the app still from the pre-2023 dataset)"
  ]
 }
