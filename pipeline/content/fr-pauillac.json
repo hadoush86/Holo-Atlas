@@ -1,0 +1,207 @@
+{
+ "region": "fr-pauillac",
+ "reviewed": {
+  "by": "lead wine authority",
+  "on": "2026-12-11",
+  "checklist": "pipeline/expert_review.md",
+  "notes": "Statements trace to the cahier des charges (decree 2011-1746) read with the 2019 amendment (Cissac-Médoc removed from the geographical area) and the 2026 amendment (packaging deadline deleted; single document consolidated, including row spacing of up to 1.50 m)."
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Gravel terraces (graves)",
+    "lithology": "terrasses graveleuses quaternaires",
+    "geological_age": "Quaternary",
+    "origin": "Gravel terraces about ten metres thick, parallel to the Gironde estuary at 3-30 m altitude. They almost entirely cover Eocene and Oligocene marls and limestones."
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "Sand over clay in hollows",
+    "lithology": "sables éoliens (Sables des Landes) sur argiles",
+    "origin": "Wind-blown sand filling depressions"
+   },
+   {
+    "plain": "Grey and black clays of the palus",
+    "lithology": "alluvions récentes (palus)",
+    "origin": "Recent alluvium along the estuary; excluded from the parcel area together with poorly drained land"
+   }
+  ],
+  "note": "The parcel area keeps gravelly or sandy-gravel soils with little fine wind-blown sand and good permeability. Recent alluvium, thick wind-blown sand and poorly drained parcels are excluded.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "official_reference": {
+   "note": "Temperate oceanic climate moderated by the Atlantic and the Gironde. Some years bring rainy autumn depressions and others hot, sunny late seasons, which gives a marked vintage effect."
+  },
+  "influences": [
+   "Atlantic Ocean",
+   "Gironde estuary"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "topography": {
+  "alt_min_m": 3,
+  "alt_max_m": 30,
+  "aspect_note": "Low gravel ridges (croupes) cut by streams (esteys, jalles) that run perpendicular to the estuary. The commune boundaries mostly follow the main valleys.",
+  "units": [
+   "Southern ridge: Saint-Lambert and Bages (between the Juillac valley and the Gaêt valley)",
+   "Central ridge: Artigues",
+   "Northern ridge: Pouyalet (bounded by the Lafite channel and marsh, on the Saint-Estèphe boundary)"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "There are Roman-era traces of vines, but real vine-growing centres developed from the mid-13th century around the port. In the 17th century Dutch drainage brought marshland into cultivation and large estates formed. From the 18th century plantings used small-berried varieties, above all Cabernet Sauvignon, and Pauillac became the Médoc's main wine port. A judgment of the Lesparre tribunal on 29 November 1926 gave the appellation to certain parcels in neighbouring communes that had historically belonged to Pauillac's classed growths, and the AOC decree of 14 November 1936 confirmed it. A cooperative has united the small growers since 1933.",
+  "key_dates": [
+   {
+    "year": 1926,
+    "event": "Lesparre tribunal judgment (29 November)"
+   },
+   {
+    "year": 1933,
+    "event": "Cooperative cellar founded"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Pauillac decree (14 November)"
+   },
+   {
+    "year": 2019,
+    "event": "Cissac-Médoc removed from the geographical area"
+   }
+  ],
+  "expert_note": "The cahier gives about 1,250 ha, with large estates working 90 % of it, and average output of about 55,000 hl. The 1855 Médoc classification is a private trade classification and is not part of the appellation rules, so the app does not present it as an official ranking.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52019XC1031(03)",
+    "title": "Standard amendment 'Pauillac' (OJ C 370, 31.10.2019)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63,
+   "min_alcohol_pct": 11.0,
+   "min_planting_density_vines_ha": 7000,
+   "must_weight": [
+    {
+     "term": "Merlot: minimum grape sugar",
+     "value": 189,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Other varieties: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Élevage",
+     "rule": "Until at least 1 June of the year after the harvest. The cahier's link section explains that at least six months of élevage is needed to stabilise colour and soften tannins."
+    }
+   ],
+   "note": "Red only, from Cabernet Franc, Cabernet Sauvignon, Carmenère, Cot (Malbec), Merlot and Petit Verdot. Base yield 57 hl/ha; maximum 63 hl/ha. Average maximum vine load 9,500 kg/ha (8,000 kg/ha if irrigated). Médoc pruning with at most 12 buds per vine. At most 13.5 % total alcohol after enrichment; subtractive enrichment allowed within limits. Irrigation may be authorised. The 2026 amendment removed the bottling deadline (formerly 31 December of the third year).",
+   "irrigation": "may be authorised (art. D. 645-5)"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2026/6264/oj",
+    "title": "Standard amendment 'Pauillac' (C/2026/6264), with the consolidated single document",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "sommelier": {
+  "tasting": {
+   "appearance": {
+    "intensity": "deep"
+   },
+   "palate": {
+    "sweetness": "dry",
+    "body": "full"
+   },
+   "quality_readiness": "Official description: very deep colour; powerful and structured, with Cabernet Sauvignon dominant in the blend. Merlot adds roundness and fruit, and Cabernet Franc (more rarely Petit Verdot) adds structure and complexity. Remarkable ageing ability, developing a very complex bouquet after long ageing."
+  },
+  "label_terms": [
+   {
+    "term": "Grand cru classé en 1855",
+    "lang": "fr",
+    "en": "classed growth (1855)",
+    "meaning": "A reference to the private 1855 Médoc classification, not to the AOC rules."
+   },
+   {
+    "term": "Mis en bouteille au château",
+    "lang": "fr",
+    "en": "château-bottled",
+    "meaning": "Bottled at the estate."
+   }
+  ],
+  "note": {
+   "beginner": "Pauillac is a village on the Gironde estuary in Bordeaux's Médoc. It makes only red wine, mostly Cabernet Sauvignon blended with Merlot, from gravel ridges near the water.",
+   "expert": "The cahier ties quality to well-drained Quaternary gravel ridges (3-30 m) with little wind-blown sand, a density of at least 7,000 vines/ha and long macerations. Rules: 57 hl/ha base, 63 maximum, élevage to at least 1 June, and Cissac-Médoc out of the area since 2019. The 1855 ranks are commercial history, not AOC law."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5274",
+    "title": "Cahier des charges AOC Pauillac (décret 2011-1746), eAmbrosia PDO-FR-A0713",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "missing": [
+  "climate reference values",
+  "service and pairings",
+  "vintage chart",
+  "blind-tasting markers"
+ ]
+}

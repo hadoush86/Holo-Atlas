@@ -42,15 +42,16 @@
  ],
  "completeness": {
   "phase": "partial",
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
-   "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
-  ]
+   "climate reference values (none in the disciplinare)",
+   "official text after 2015 (2025 proposal; reported 2026 consolidation not read)",
+   "service and pairings",
+   "vintage chart",
+   "blind-tasting markers",
+   "MGA boundaries as child regions"
+  ],
+  "reviewed_on": "2026-12-11"
  },
  "location": {
   "boundary_file": "boundaries/it/it-barolo.geojson",
@@ -101,9 +102,39 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 56.0,
-   "max_yield_kg_ha": 8000.0,
-   "min_planting_density_vines_ha": 3500.0
+   "max_yield_hl_ha": 56,
+   "max_yield_kg_ha": 8000,
+   "min_planting_density_vines_ha": 3500.0,
+   "min_alcohol_pct": 13.0,
+   "must_weight": [
+    {
+     "term": "Barolo and Barolo riserva: minimum natural alcohol of grapes",
+     "value": 12.5,
+     "unit": "% potential alcohol"
+    },
+    {
+     "term": "With MGA + 'vigna': minimum natural alcohol of grapes",
+     "value": 13.0,
+     "unit": "% potential alcohol"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Barolo",
+     "rule": "At least 38 months, of which 18 in wood, counted from 1 November of the harvest year; release from 1 January of the fourth year after the harvest"
+    },
+    {
+     "term": "Barolo riserva",
+     "rule": "At least 62 months, of which 18 in wood; release from 1 January of the sixth year after the harvest"
+    },
+    {
+     "term": "MGA + vigna",
+     "rule": "Grape yield at most 7.2 t/ha (lower for vines under seven years old). The vigna name must be on the regional list; the wine must be vinified and stored separately, and the producer must have vinified and bottled it."
+    }
+   ],
+   "harvest": "Nebbiolo only. Grape yield at most 8 t/ha; wine yield 70 % (56 hl/ha), and 68 % after ageing (54.4 hl/ha).",
+   "note": "Total alcohol at release at least 13 % vol; total acidity at least 4.5 g/L; non-reducing extract at least 22 g/L. Winemaking and compulsory ageing must take place in the delimited area, with listed exceptions. Vineyards: espalier with Guyot pruning, at least 3,500 vines/ha for new or replanted vineyards, forcing banned. Albeisa-type or traditional dark glass bottles, from 37.5 cl (200 cl excluded). Descriptors such as extra, fine, scelto, selezionato and vecchio are banned on labels.",
+   "vineyard_practice": "Altitude 170-540 m; hillside only; no north-facing new plantings (−45° to +45°)."
   },
   "sources": [
    {
@@ -113,6 +144,164 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/32340",
+    "title": "Single document PDO-IT-A1389 'Barolo' (Ares(2015)4798346)",
+    "publisher": "European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Calcareous marl and layered sands (Tortonian)",
+    "lithology": "marne e sabbie straterellate (terreno tortoniano)",
+    "geological_age": "Tortonian (Miocene)",
+    "origin": "Sediments of the Tertiary Piedmont basin. The grey-bluish marls are not very hard and weather into low, rounded, whitish hills."
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "White tufaceous marl with limestone layers, locally with gypsum",
+    "lithology": "marna tufacea bianca; calcare e tufo con gessi",
+    "geological_age": "Tortonian and Messinian, about 7 million years ago",
+    "origin": "Dome-shaped hills left as the Po-basin sea retreated"
+   }
+  ],
+  "note": "Permitted soils: clayey, calcareous and combinations of them (art. 4). The disciplinare names Tortonian and Messinian formations only. The often-taught west/east split (Tortonian La Morra and Barolo versus older formations under Serralunga and Monforte) is not in the official text.",
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "topography": {
+  "alt_min_m": 170,
+  "alt_max_m": 540,
+  "aspect_note": "Hillside sites only. Valley floors and damp, flat or insufficiently sunny land are excluded. New plantings may not face north (between −45° and +45° of north).",
+  "units": [
+   "Whole communes: Barolo, Castiglione Falletto, Serralunga d'Alba",
+   "Parts of: Monforte d'Alba, Novello, La Morra, Verduno, Grinzane Cavour, Diano d'Alba, Cherasco, Roddi (province of Cuneo)"
+  ],
+  "named_slopes": [
+   "Menzioni geografiche aggiuntive (MGA): officially delimited named areas listed in art. 8 (for example Cannubi, Brunate, Cerequio, Rocche dell'Annunziata, Bussia, Vignarionda, Monprivato, Villero, Lazzarito, Ravera), plus one MGA per commune ('del comune di …')"
+  ],
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "The area was delimited by ministerial decree on 31 August 1933. Barolo became a DOC by DPR of 23 April 1966 and a DOCG by DPR of 1 July 1980. The disciplinare credits Camillo Benso, Count of Cavour, and Giulia Colbert Falletti, the last Marchesa di Barolo, with starting production of a rich, harmonious wine in the mid-19th century. It calls the wine the ambassador of Savoy Piedmont at the courts of Europe.",
+  "key_dates": [
+   {
+    "year": 1933,
+    "event": "Production area delimited (D.M. 31 August 1933)"
+   },
+   {
+    "year": 1966,
+    "event": "DOC (DPR 23 April 1966)"
+   },
+   {
+    "year": 1980,
+    "event": "DOCG (DPR 1 July 1980)"
+   },
+   {
+    "year": 2010,
+    "event": "Disciplinare amended (D.M. 30 September 2010)"
+   }
+  ],
+  "expert_note": "The Cavour and Falletti story is part of the official link section; it should be read as the denomination's own historical narrative.",
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "sommelier": {
+  "tasting": {
+   "appearance": {
+    "colour": "garnet (rosso granato)"
+   },
+   "nose": {
+    "intensity": "pronounced",
+    "primary": [
+     "intense and characteristic (official)"
+    ]
+   },
+   "palate": {
+    "sweetness": "dry",
+    "body": "full"
+   },
+   "quality_readiness": "Official description: garnet; intense, characteristic nose; dry, full and harmonious. The link section describes a structured, long-lived wine whose complex bouquet develops with time."
+  },
+  "label_terms": [
+   {
+    "term": "Riserva",
+    "lang": "it",
+    "en": "reserve",
+    "meaning": "At least 62 months of ageing (18 in wood); claimed at certification after the ageing period."
+   },
+   {
+    "term": "Menzione geografica aggiuntiva (MGA)",
+    "lang": "it",
+    "en": "additional geographical mention",
+    "meaning": "An officially delimited named area (for example Cannubi or Brunate), printed directly under 'Barolo' and no larger than it."
+   },
+   {
+    "term": "Vigna",
+    "lang": "it",
+    "en": "vineyard",
+    "meaning": "A named vineyard within an MGA, from the regional list. Lower yields; printed at most half the size of 'Barolo'."
+   },
+   {
+    "term": "Albeisa",
+    "lang": "it",
+    "en": "Alba bottle",
+    "meaning": "The traditional bottle shape of the Alba area, required or an equivalent traditional shape."
+   }
+  ],
+  "winemaking": [
+   {
+    "method": "wood ageing",
+    "tradition": "both",
+    "note": "At least 18 months in wood. The disciplinare does not prescribe barrel size or origin, so large casks (botti) and barriques are both permitted; the choice is a stylistic one."
+   }
+  ],
+  "note": {
+   "beginner": "Barolo is a red wine made only from Nebbiolo on the hills south-west of Alba in Piedmont. It must age at least 38 months (62 for riserva) before release, and it is known for being structured and long-lived.",
+   "expert": "Rules to know: 8 t/ha and 70 % extraction (56 hl/ha), 38 or 62 months of ageing counted from 1 November, 18 months in wood, 170-540 m, no north-facing new plantings. MGAs (single named areas) and 'vigna' (lower yield, estate-bottled) make up a Burgundy-style site hierarchy, but no MGA is ranked above another. Soils in the text are Tortonian and Messinian marls and sands; the popular east/west geology split is not in the official text."
+  },
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ]
  }
