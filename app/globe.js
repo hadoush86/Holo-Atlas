@@ -98,6 +98,7 @@ export class Globe {
           gl_FragColor = vec4(mix(vec3(.04), vC, core), ring); }` });
     this.dots = new THREE.Points(g, mat);
     this.dotRegions = pts;
+    this.baseCol = col.slice(); this.baseSize = size.slice();
     this.group.add(this.dots);
   }
 
@@ -114,6 +115,7 @@ export class Globe {
     for (let i = 0; i < pos.count; i++) {
       v.fromBufferAttribute(pos, i);
       if (v.clone().normalize().dot(camDir) < 0.15) continue;
+      if (this.filterIds && !this.filterIds.has(this.dotRegions[i].id)) continue;
       v.project(camera);
       const dx = (v.x + 1) / 2 * W - sx, dy = (1 - v.y) / 2 * H - sy, d = Math.hypot(dx, dy);
       if (d < bd) { bd = d; best = this.dotRegions[i]; }
@@ -123,6 +125,20 @@ export class Globe {
     const [lon, lat] = v2ll(hit.point);
     for (const f of this.countries) if (inGeom(lon, lat, f.geometry)) return { kind: 'country', id: f.properties.iso };
     return null;
+  }
+
+  /** Filter view: matching dots keep colour and grow slightly, the rest shrink to faint grey. null = no filter. */
+  setFilter(ids) {
+    if (!this.dots) return;
+    const c = this.dots.geometry.attributes.color, s = this.dots.geometry.attributes.size;
+    this.dotRegions.forEach((r, i) => {
+      const on = !ids || ids.has(r.id);
+      for (let k = 0; k < 3; k++) c.array[i * 3 + k] = on ? this.baseCol[i * 3 + k] : 0.32;
+      s.array[i] = !ids ? this.baseSize[i] : on ? Math.max(9, this.baseSize[i]) : 3;
+    });
+    c.needsUpdate = s.needsUpdate = true;
+    this.filterIds = ids;
+    this.onChange?.();
   }
 
   countryBBox(iso) {

@@ -5,10 +5,53 @@
  },
  "country": "FR",
  "parent": null,
- "children": [],
+ "children": [
+  "fr-nuits-saint-georges-premier-cru",
+  "fr-nuits-saint-georges-premier-cru-aux-argillas",
+  "fr-nuits-saint-georges-premier-cru-aux-boudots",
+  "fr-nuits-saint-georges-premier-cru-aux-bousselots",
+  "fr-nuits-saint-georges-premier-cru-aux-chaignots",
+  "fr-nuits-saint-georges-premier-cru-aux-champs-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-cras",
+  "fr-nuits-saint-georges-premier-cru-aux-murgers",
+  "fr-nuits-saint-georges-premier-cru-aux-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-thorey",
+  "fr-nuits-saint-georges-premier-cru-aux-vignerondes",
+  "fr-nuits-saint-georges-premier-cru-chaines-carteaux",
+  "fr-nuits-saint-georges-premier-cru-chateau-gris",
+  "fr-nuits-saint-georges-premier-cru-clos-arlot",
+  "fr-nuits-saint-georges-premier-cru-clos-saint-marc",
+  "fr-nuits-saint-georges-premier-cru-clos-de-la-marechale",
+  "fr-nuits-saint-georges-premier-cru-clos-des-argillieres",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees-pagets",
+  "fr-nuits-saint-georges-premier-cru-clos-des-forets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-clos-des-grandes-vignes",
+  "fr-nuits-saint-georges-premier-cru-clos-des-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-en-la-perriere-noblot",
+  "fr-nuits-saint-georges-premier-cru-la-richemone",
+  "fr-nuits-saint-georges-premier-cru-les-argillieres",
+  "fr-nuits-saint-georges-premier-cru-les-cailles",
+  "fr-nuits-saint-georges-premier-cru-les-chaboeufs",
+  "fr-nuits-saint-georges-premier-cru-les-crots",
+  "fr-nuits-saint-georges-premier-cru-les-damodes",
+  "fr-nuits-saint-georges-premier-cru-les-didiers",
+  "fr-nuits-saint-georges-premier-cru-les-hauts-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-perrieres",
+  "fr-nuits-saint-georges-premier-cru-les-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-les-poulettes",
+  "fr-nuits-saint-georges-premier-cru-les-proces",
+  "fr-nuits-saint-georges-premier-cru-les-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-saints-georges",
+  "fr-nuits-saint-georges-premier-cru-les-terres-blanches",
+  "fr-nuits-saint-georges-premier-cru-les-vallerots",
+  "fr-nuits-saint-georges-premier-cru-les-vaucrains",
+  "fr-nuits-saint-georges-premier-cru-ronciere",
+  "fr-nuits-saint-georges-premier-cru-rue-de-chaux"
+ ],
  "classification": {
   "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-  "level": "PDO",
+  "level": "AOC/AOP",
   "eu_type": "PDO",
   "register_id": "PDO-FR-A0579",
   "status": "registered",
@@ -17,7 +60,8 @@
    "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
  },
  "identity_sources": [
   {
@@ -30,39 +74,81 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
   "boundary_file": "boundaries/fr/fr-nuits-saint-georges.geojson",
-  "boundary_source_tier": "scholarly_municipal",
+  "boundary_source_tier": "official",
   "approx": false,
-  "resolution": "municipality",
+  "resolution": "parcel",
   "centroid": [
-   4.95185,
-   47.13542
+   4.92512,
+   47.10774
   ],
   "bbox": [
-   4.9036,
-   47.08045,
-   4.97938,
-   47.18814
+   4.92238,
+   47.10586,
+   4.9562,
+   47.15819
   ],
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
-    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
-    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
-    "accessed": "2026-12-10",
-    "tier": "scholarly",
-    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

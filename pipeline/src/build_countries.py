@@ -128,6 +128,17 @@ def main():
     brief = {iso for lst in CFG["brief_minimum"].values() for iso in lst}
     oiv_positive = {iso for iso, v in oiv.items() if v["wine"] or v["vine"]}
     target = (brief | oiv_positive) - excluded
+    uk_count = {}
+    uk_f = RAW / "uk_gi_wines.json"
+    if uk_f.exists():
+        iso_of = {"south-africa": "ZA", "switzerland": "CH", "serbia": "RS", "chile": "CL", "albania": "AL", "georgia": "GE",
+                  "liechtenstein": "LI", "united-kingdom": "GB", "canada": "CA", "moldova": "MD", "japan": "JP", "south-korea": "KR"}
+        for row in json.loads(uk_f.read_text())["rows"]:
+            iso = iso_of.get((row.get("country_of_origin") or [None])[0])
+            if row["link"].rsplit("/", 1)[-1] in (CFG.get("non_grape_gis") or {}):
+                continue  # not grape wine (see non_grape_gis)
+            if iso:
+                uk_count[iso] = uk_count.get(iso, 0) + 1
     eamb_count = {}
     for r in EAMB["results"]:
         if r["status"] == "Registered":
@@ -160,10 +171,32 @@ def main():
                 rr["note"] = reg["pending"][iso]
         elif iso == "NZ":
             rr = {"status": "official_loaded", "registers": [reg[iso]]}
+        elif iso == "CL":
+            rr = {"status": "official_loaded", "registers": ["Decreto 464 de 1994 (zonificación vitícola), consolidated text "
+                  "14-JUL-2026, LeyChile idNorma 13601"],
+                  "note": "6 wine regions, subregions, zones and areas, the Rapa Nui area and the special DO Secano Interior; "
+                          "the 61 Chilean GIs in the UK register are attached to their decree units."}
+        elif iso == "AR":
+            rr = {"status": "official_loaded", "registers": ["INV (Instituto Nacional de Vitivinicultura): Listado completo de IG y DOC, "
+                  "actualizado a septiembre 2025 - https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"],
+                  "note": "119 I.G. and 2 D.O.C. (Luján de Cuyo, San Rafael) under Ley 25.163. Boundaries and per-IG varieties pending."}
+        elif iso == "CH":
+            rr = {"status": "official_loaded", "registers": ["OFAG/BLW: Répertoire suisse des appellations d'origine contrôlée (AOC), "
+                  "situation au 1er janvier 2026 (Art. 25 Ordonnance sur le vin, RS 916.140)"],
+                  "note": "63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, "
+                          "traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending."}
+        elif iso == "GE":
+            rr = {"status": "official_loaded", "registers": ["National Wine Agency of Georgia: Protected Designations of Origin "
+                  "(appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"],
+                  "note": "33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). "
+                          "The 18 also protected in the UK are attached to their entries. Boundaries pending."}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:
             rr = {"status": "pending", "note": reg["pending"].get(iso, reg["pending"]["*"])}
+            if uk_count.get(iso):
+                rr = {"status": "official_partial", "registers": ["UK GI register (DEFRA), wine GIs protected in the UK"],
+                      "note": f"{uk_count[iso]} wine GIs as protected in the UK (trade agreements). " + reg["pending"].get(iso, reg["pending"]["*"])}
             if eamb_count.get(iso):
                 rr["status"] = "official_partial"
                 rr["registers"] = [reg["EU"]]
@@ -230,7 +263,8 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
           "|---|---|---|---|---|---|---|---|---|"]
     for c in sorted(countries, key=lambda c: c["name"]["en"]):
         o = c["oiv"]
-        notes = "; ".join(x for x in [c.get("status_note"), ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
+        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA") else None  # national registers loaded, or a register note worth showing
+        notes = "; ".join(x for x in [c.get("status_note"), national, ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
                                       "political note" if c.get("political_note") else None] if x)
         L.append(f"| {c['iso2']} | {c['name']['en']} | {c['name']['local']} | `{c['status']}` | {fmt(o['wine_production_khl'])} | "
                  f"{fmt(o['vineyard_area_ha'])} | {'yes' if c['iso2'] in brief else 'no (added from OIV)'} | "

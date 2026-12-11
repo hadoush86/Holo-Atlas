@@ -27,11 +27,13 @@
         "status_note": {"type": "string"},
         "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification"]},
         "year_created": {"$ref": "common.schema.json#/$defs/measured"},
+        "spec_version": {"type": "object", "required": ["text", "sources"], "properties": {"text": {"type": "string"}, "year": {"type": "integer"}, "note": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
         "governing_body": {"type": ["string", "null"]},
         "private_classification_note": {"type": "string", "description": "e.g. VDP Grosse Lage is a private association classification, not state law"}
       }
     },
     "identity_sources": {"$ref": "common.schema.json#/$defs/sources"},
+    "political_note": {"type": "string", "description": "Neutral note on disputed territory; no position taken"},
     "is_spirits_region": {"type": "boolean", "description": "Cognac / Armagnac vineyards: shown, flagged as grown for distillation"},
     "location": {
       "type": "object",

@@ -1,0 +1,74 @@
+{
+ "id": "ch-cornaux",
+ "name": {
+  "local": "Cornaux"
+ },
+ "country": "CH",
+ "parent": "ch-neuchatel",
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "Name protected in the UK (not a separate AOC in the federal directory)",
+  "eu_type": null,
+  "register_id": "UK cornaux",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Not in the federal AOC directory."
+  },
+  "governing_body": null,
+  "status_note": "Neuchâtel commune or locality designation, canton Neuchâtel; used together with the canton's AOC. The OFAG/BLW directory of 1 January 2026 does not list it as an AOC of its own."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/cornaux",
+   "title": "UK GI register: Cornaux",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK under the UK-Switzerland agreement."
+  },
+  {
+   "url": "https://www.blw.admin.ch/dam/it/sd-web/bQQd5jj01Ivw/AOC_KUB-AOC_DOC_1er%20janvier%202026.pdf",
+   "title": "Répertoire suisse des appellations d'origine contrôlée (AOC) / Schweizerisches Verzeichnis der KUB/AOC, situation au 1er janvier 2026",
+   "publisher": "Office fédéral de l'agriculture OFAG / Bundesamt für Landwirtschaft BLW",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Art. 25 Ordonnance sur le vin (RS 916.140); cantonal, regional and local AOCs by canton."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ch/ch-cornaux.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.01837,
+   47.03195
+  ],
+  "bbox": [
+   6.99832,
+   47.02097,
+   7.03727,
+   47.04416
+  ],
+  "sources": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/",
+    "title": "swissBOUNDARIES3D, release 2026-01 (cantons, municipalities)",
+    "publisher": "Federal Office of Topography swisstopo",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the municipality of Cornaux (Neuchâtel); the designation's legal extent in the cantonal register was not checked and covers only vineyard land."
+ }
+}

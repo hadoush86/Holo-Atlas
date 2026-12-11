@@ -1,0 +1,85 @@
+{
+ "id": "cl-valle-del-huasco",
+ "name": {
+  "local": "Valle del Huasco"
+ },
+ "country": "CL",
+ "parent": "cl-region-atacama",
+ "children": [],
+ "classification": {
+  "scheme": "Chile: Decreto 464 de 1994 (zonificación vitícola / denominación de origen)",
+  "level": "Subregión",
+  "eu_type": null,
+  "register_id": "D.464/1994 Art. 1",
+  "status": "registered",
+  "year_created": {
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+     "title": "Decreto 464 de 1994 (Ministerio de Agricultura): establece zonificación vitícola y fija normas para su utilización. Texto consolidado, última versión 14-JUL-2026",
+     "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Article 1 (regions, subregions, zones, areas) and Article 3 bis (Secano Interior)."
+    }
+   ],
+   "note": "Year of the decree that set the current text for this unit (D.464/1994); the zoning itself dates from Decreto 464 of 1994."
+  },
+  "governing_body": "Ministerio de Agricultura; Servicio Agrícola y Ganadero (SAG) controls use",
+  "status_note": "Legal limit: provincia de igual nombre. Also protected in the UK as \"Valle del Huasco\"."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+   "title": "Decreto 464 de 1994 (Ministerio de Agricultura): establece zonificación vitícola y fija normas para su utilización. Texto consolidado, última versión 14-JUL-2026",
+   "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Article 1 (regions, subregions, zones, areas) and Article 3 bis (Secano Interior)."
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/valle-del-huasco",
+   "title": "UK GI register: Valle del Huasco",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK under the UK-Chile agreement; listed in the EU-Chile labelling form."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-valle-del-huasco.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -70.53543,
+   -28.75012
+  ],
+  "bbox": [
+   -71.52562,
+   -29.53515,
+   -69.68722,
+   -27.965
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN province polygons named in the decree's legal limit."
+ }
+}

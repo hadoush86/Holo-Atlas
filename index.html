@@ -23,6 +23,7 @@
              aria-controls="results" aria-autocomplete="list" aria-expanded="false">
       <ul id="results" role="listbox" aria-label="Search results" hidden></ul>
     </div>
+    <button id="btn-filter" class="icon-btn" aria-label="Filter and compare regions"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span id="f-badge" class="dot-badge" hidden></span></button>
     <button id="btn-about" class="icon-btn" aria-label="About and data credits">i</button>
   </header>
 
@@ -35,9 +36,14 @@
       <button class="chip" data-layer="vineyards" aria-pressed="true">Vineyards</button>
       <button class="chip" data-layer="slope" aria-pressed="false">Slope</button>
       <button class="chip" data-layer="aspect" aria-pressed="false">Aspect</button>
+      <button class="chip" data-tool="profile" aria-pressed="false">Profile</button>
       <span id="exag" class="badge" title="Vertical exaggeration"></span>
     </div>
     <div id="legend" class="legend" hidden></div>
+    <div id="profile" class="profile" role="region" aria-label="Elevation profile" hidden>
+      <button class="icon-btn close sm" id="profile-close" aria-label="Close elevation profile">×</button>
+      <div id="profile-body"></div>
+    </div>
     <div id="status" role="status" aria-live="polite"></div>
   </main>
 

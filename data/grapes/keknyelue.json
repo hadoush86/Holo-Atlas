@@ -19,8 +19,9 @@
   {
    "name": "BALAFANT",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 22932",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BALATONI FEKETE",
@@ -214,10 +215,17 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "hu-badacsony",
+  "hu-balaton-felvidek",
+  "hu-etyek-buda",
+  "hu-kali",
+  "hu-kunsag"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

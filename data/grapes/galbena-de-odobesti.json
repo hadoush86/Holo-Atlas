@@ -133,8 +133,9 @@
   {
    "name": "GALBENA URIASA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 4322",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GALBINA",
@@ -560,10 +561,16 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "ro-cotesti",
+  "ro-husi",
+  "ro-odobesti",
+  "ro-panciu"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

@@ -104,8 +104,9 @@
   {
    "name": "ESPADEIRO TINTO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 24552",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "ESPADERO",
@@ -280,8 +281,9 @@
   {
    "name": "PADEIRO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 17360",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "PADEIRO DE BASTO",
@@ -389,10 +391,15 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "fr-bearn",
+  "fr-saint-mont",
+  "pt-vinho-verde"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

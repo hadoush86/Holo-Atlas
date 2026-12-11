@@ -91,8 +91,9 @@
   {
    "name": "GODELLO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 41885",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GODENHO",
@@ -121,8 +122,9 @@
   {
    "name": "GOUVEIO REAL",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 4927",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GUVEIO",
@@ -188,8 +190,9 @@
   {
    "name": "VERDELHO BRANCO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 22304",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "VERDELHO DE MADEIRA",
@@ -246,10 +249,20 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "pt-alentejo",
+  "pt-beira-interior",
+  "pt-dotejo",
+  "pt-douro",
+  "pt-porto",
+  "pt-tavora-varosa",
+  "pt-tras-os-montes",
+  "pt-vinho-verde"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

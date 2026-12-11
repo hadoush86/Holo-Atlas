@@ -20,14 +20,15 @@ export class TerrainTile {
   static async load(id) {
     const base = `data/web/tiles/${id}/`;
     const meta = await getJSON(base + 'meta.json');
-    const [hImg, img, mask, soil, vy] = await Promise.all([
-      loadImage(base + meta.files.height), loadImage(base + meta.files.image), loadImage(base + meta.files.mask),
+    const [hImg, img, soil, vy] = await Promise.all([
+      loadImage(base + meta.files.height), loadImage(base + meta.files.image),
       loadImage(base + meta.files.soil), meta.files.vineyards ? loadImage(base + meta.files.vineyards) : null]);
     const t = new TerrainTile();
-    Object.assign(t, { id, meta, img, maskImg: mask, soilImg: soil, vyImg: vy });
+    Object.assign(t, { id, meta, img, soilImg: soil, vyImg: vy });
     const W = meta.grid.width, H = meta.grid.height, hp = pixels(hImg).data;
     const h = new Float32Array(W * H);
-    for (let i = 0, k = 0; i < W * H; i++, k += 4) h[i] = ((hp[k] << 8 | hp[k + 1]) + meta.base_dm) / 10;
+    const step = meta.height_step_dm || 1;
+    for (let i = 0, k = 0; i < W * H; i++, k += 4) h[i] = ((hp[k] << 8 | hp[k + 1]) * step + meta.base_dm) / 10;
     t.h = h; t.W = W; t.H = H;
     return t;
   }
@@ -64,6 +65,22 @@ export class TerrainTile {
     this.slope = slope; this.aspect = aspect;
   }
 
+  /** Rasterise the selected appellation (lon/lat GeoJSON) onto the texture grid: dimming and outline follow it. */
+  setMember(geom) {
+    const cw = this.img.naturalWidth, ch = this.img.naturalHeight;
+    const c = Object.assign(document.createElement('canvas'), { width: cw, height: ch });
+    const g = c.getContext('2d', { willReadFrequently: true });
+    const utm = makeUTM(this.meta.crs), [x0, y0, x1, y1] = this.meta.bounds_utm;
+    g.fillStyle = '#fff'; g.beginPath();
+    const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.coordinates;
+    for (const p of polys) for (const ring of p) ring.forEach((pt, i) => {
+      const [E, N] = utm(pt[0], pt[1]); const px = (E - x0) / (x1 - x0) * cw, py = (y1 - N) / (y1 - y0) * ch;
+      i ? g.lineTo(px, py) : g.moveTo(px, py);
+    });
+    g.fill('evenodd');
+    this._mask = g.getImageData(0, 0, cw, ch).data;
+  }
+
   /** Compose the colour texture for the current layers (imagery + overlays + outside-dimming + outline). */
   compose(layers) {
     const cw = this.img.naturalWidth, ch = this.img.naturalHeight;
@@ -72,7 +89,7 @@ export class TerrainTile {
     g.globalAlpha = 1; g.drawImage(this.img, 0, 0);
     if (layers.soil) { g.globalAlpha = 0.68; g.drawImage(this.soilImg, 0, 0, cw, ch); g.globalAlpha = 1; }
     const out = g.getImageData(0, 0, cw, ch), d = out.data;
-    const mk = this._mask || (this._mask = pixels(this.maskImg, cw, ch).data);
+    const mk = this._mask || new Uint8ClampedArray(cw * ch * 4).fill(255);
     const vy = this.vyImg ? (this._vy || (this._vy = pixels(this.vyImg, cw, ch).data)) : null;
     const sx = this.W / cw, sy = this.H / ch;
     const ramp = s => { let i = 0; while (i < SLOPE_STOPS.length - 1 && s > SLOPE_STOPS[i + 1][0]) i++;
@@ -142,7 +159,7 @@ export class TerrainTile {
   dispose() {
     this.mesh?.geometry.dispose(); this.mesh?.material.dispose();
     this.colorTex?.dispose(); this.normalTex?.dispose();
-    this.mesh = this.colorTex = this.normalTex = null; this.canvas = null; this._mask = this._vy = null;
+    this.mesh = this.colorTex = this.normalTex = null; this.canvas = null; this._vy = null;
   }
 }
 

@@ -30,13 +30,16 @@
   }
  ],
  "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
+  "phase": "partial",
+  "expert_reviewed": true,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
-   "hierarchy",
-   "all content groups"
-  ]
+   "permitted-variety list split (principal/secondary)",
+   "vintage chart",
+   "blind-tasting markers",
+   "service and pairings",
+   "sub-regions (Baixo Corgo, Cima Corgo, Douro Superior) with an official boundary source"
+  ],
+  "reviewed_on": "2026-12-11"
  },
  "location": {
   "boundary_file": "boundaries/pt/pt-douro.geojson",
@@ -58,11 +61,375 @@
     "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
     "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
     "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
-    "accessed": "2026-12-10",
+    "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Schist",
+    "lithology": "xisto",
+    "origin": "Vineyards must be on soils predominantly of schist origin"
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "Granite patches",
+    "lithology": "granito",
+    "origin": "Granitic soils recognised as suitable for quality wine"
+   },
+   {
+    "plain": "Man-made terrace soils",
+    "origin": "Soils deeply worked by clearing and terracing before planting, with forced breakdown of the rock"
+   }
+  ],
+  "drainage_note": "The caderno distinguishes soils strongly shaped by human work (deep ground-breaking and terracing) from less altered ones.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "topography": {
+  "named_slopes": [],
+  "terracing": [
+   {
+    "name": "socalcos",
+    "note": "Traditional terraces built on the steepest slopes"
+   },
+   {
+    "name": "patamares",
+    "note": "Horizontal earth-banked terraces from the late 1960s/early 1970s, 1-2 rows, about 3,000-3,500 vines/ha, for mechanisation"
+   },
+   {
+    "name": "vinha ao alto",
+    "note": "Vines planted up and down the slope, a more recent alternative to patamares"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "A charter of 10 September 1756 founded the Companhia Geral da Agricultura das Vinhas do Alto Douro; the caderno calls the Douro the first demarcated and regulated wine region in the world. Alongside Port, the Douro denomination for unfortified wines was recognised in law in 1907 and fully regulated in 1982 (Portaria n.º 1080/82 of 17 November).",
+  "key_dates": [
+   {
+    "year": 1756,
+    "event": "Charter of the Companhia Geral da Agricultura das Vinhas do Alto Douro (10 September); demarcation"
+   },
+   {
+    "year": 1907,
+    "event": "Legislative recognition of the Douro denomination"
+   },
+   {
+    "year": 1982,
+    "event": "Portaria 1080/82 regulates the 'denominação vinícola de origem Douro'"
+   }
+  ],
+  "expert_note": "Claims to be the first demarcated wine region are contested: Chianti (1716 edict of Cosimo III) and Tokaj (1737 royal decree) are also cited. The caderno's wording is reported as its own claim.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "sommelier": {
+  "label_terms": [
+   {
+    "term": "Reserva",
+    "lang": "pt",
+    "en": "reserve",
+    "meaning": "Single vintage, very good quality as approved by the IVDP tasting chamber (Portuguese rule, not Spanish ageing rules)."
+   },
+   {
+    "term": "Grande Reserva",
+    "lang": "pt",
+    "en": "great reserve",
+    "meaning": "Single vintage, high quality and high ageing potential."
+   },
+   {
+    "term": "Colheita Seleccionada",
+    "lang": "pt",
+    "en": "selected harvest",
+    "meaning": "Single vintage, high quality."
+   },
+   {
+    "term": "Colheita Tardia",
+    "lang": "pt",
+    "en": "late harvest",
+    "meaning": "From over-ripe grapes; ≥ 16 % total alcohol."
+   },
+   {
+    "term": "Vinho Espumante do Douro",
+    "lang": "pt",
+    "en": "Douro sparkling wine",
+    "meaning": "Base wine must qualify for the DO Douro."
+   },
+   {
+    "term": "Moscatel do Douro",
+    "lang": "pt",
+    "en": "Douro Muscat",
+    "meaning": "Fortified (licoroso) wine from Moscatel-Galego-Branco only."
+   }
+  ],
+  "winemaking": [
+   {
+    "method": "fortification (vinho licoroso)",
+    "tradition": "traditional",
+    "note": "Moscatel do Douro; Port is a separate DO (Porto)."
+   }
+  ],
+  "note": {
+   "beginner": "The Douro is a deep, hot, dry valley of schist slopes, cut into terraces by hand and later by machine. Besides Port, it makes unfortified red and white wines under the Douro name.",
+   "expert": "The caderno's own geography explains the wines: the Marão and Montemuro ranges block Atlantic moisture, leaving very hot dry summers on schist that is largely man-made soil after terracing. Note that 'Reserva' here is a tasting-panel quality category, not an ageing term as in Spain; and that Douro DO (unfortified) and Porto are separate appellations over the same demarcated region."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "dataset": "Product specification (official reference values)",
+  "official_reference": {
+   "annual_mean_c_range": [
+    11.8,
+    16.5
+   ],
+   "note": "Very cold winters and very hot, dry summers; rain highest in December-January (in places March), lowest in July or August; sun-exposed (south-facing) sites warmer; north bank under drier southerly winds."
+  },
+  "influences": [
+   "Marão and Montemuro ranges block humid westerly winds",
+   "deep sheltered valleys",
+   "aspect (north vs south bank)"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "max_yield_hl_ha": 55,
+   "max_yield_hl_ha_white": 65,
+   "min_alcohol_pct": 11.0,
+   "min_alcohol_detail": "Acquired alcohol at least 10.5 % (white, rosé) / 11.0 % (red); 11.5 % / 12.0 % for wines judged of very good and high quality",
+   "ageing": [
+    {
+     "term": "Reserva",
+     "rule": "Single vintage (white, red, rosé) with very good aroma and palate, as judged by the IVDP tasting chamber"
+    },
+    {
+     "term": "Colheita Seleccionada / Reserva Especial / Grande Reserva",
+     "rule": "Single vintage white or red of high quality with high ageing potential"
+    },
+    {
+     "term": "Colheita Tardia",
+     "rule": "Over-ripe grapes: ≥ 11 % acquired and ≥ 16 % total alcohol, SO2 ≤ 400 mg/L, volatile acidity ≤ 30 meq/L"
+    }
+   ],
+   "note": "Maximum yield 55 hl/ha for red and rosé, 65 hl/ha for white; further rules in the IVDP statutes.",
+   "min_planting_density_vines_ha": 3000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/109033",
+    "title": "Caderno de especificações DO Douro (AM01, alteração menor), eAmbrosia PDO-PT-A1539",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP), via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "eu_categories": [
+   "Liqueur Wine",
+   "Sparkling Wine",
+   "Wine"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "alva-verdial",
+   "alvarelhao-ceitao",
+   "alvarinho",
+   "aramon-noir",
+   "arinto",
+   "avesso",
+   "baga",
+   "barca",
+   "barreto",
+   "batoca",
+   "bical",
+   "bourboulenc",
+   "branco-gouvaes",
+   "branco-guimaraes",
+   "carignan-noir",
+   "carrega-branco",
+   "carrega-tinto",
+   "casculho",
+   "castela",
+   "castelao",
+   "cayetana-blanca",
+   "cerceal-branco",
+   "chasselas-blanc",
+   "cidadelhe",
+   "cinsaut",
+   "codega-do-larinho",
+   "concieira",
+   "corbeau",
+   "cornifesto",
+   "donzelinho-branco",
+   "donzelinho-tinto",
+   "durif",
+   "engomada",
+   "espadeiro-tinto",
+   "estreito-macio",
+   "etraire-de-la-dui",
+   "fernao-pires",
+   "folgasao",
+   "folha-de-figueira",
+   "goncalo-pires",
+   "gouveio",
+   "gouveio-estimado",
+   "gouveio-real",
+   "grand-noir",
+   "grangeal",
+   "heunisch-weiss",
+   "jaen-tinto",
+   "jampal",
+   "lourela",
+   "luglienga-bianca",
+   "madeleine-royale",
+   "malandra",
+   "malvasia-fina",
+   "malvasia-parda",
+   "malvasia-preta",
+   "marufo",
+   "melra",
+   "meslier-saint-francois",
+   "moreto",
+   "moscatel-galego-branco",
+   "mourisco-de-semente",
+   "mourisco-de-trevoes",
+   "nevoeira",
+   "parraleta",
+   "patorra",
+   "peloursin-noir",
+   "pinot-noir",
+   "portugieser-blau",
+   "praca",
+   "preto-martinho",
+   "rabigato",
+   "rabigato-moreno",
+   "rabo-de-ovelha",
+   "ratinho",
+   "roseira",
+   "rufete",
+   "samarrinho",
+   "semillon",
+   "sercial",
+   "siria",
+   "tamarez",
+   "tempranillo-tinto",
+   "tinta-aguiar",
+   "tinta-barroca",
+   "tinta-carvalha",
+   "tinta-de-tabuaco",
+   "tinta-fontes",
+   "tinta-francisca",
+   "tinta-martins",
+   "tinta-mesquita",
+   "tinta-pereira",
+   "tinta-pomar",
+   "tinto-cao",
+   "tinto-sem-nome",
+   "touriga-femea",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "valdosa",
+   "varejoa",
+   "verdelho-branco",
+   "vinhao",
+   "viosinho",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   },
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   },
+   {
+    "name": "Mourisco Branco B",
+    "why": "ambiguous: [5335, 5648]"
+   },
+   {
+    "name": "Mourisco N",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   },
+   {
+    "name": "Petit Bouschet N",
+    "why": "ambiguous: [304, 1619, 1929]"
+   },
+   {
+    "name": "Pinheira Branca B",
+    "why": "ambiguous: [5662, 17676]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

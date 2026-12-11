@@ -25,8 +25,9 @@
   {
    "name": "CERCIAL",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 16437",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "JAMPAULO",
@@ -113,10 +114,21 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "pt-alenquer",
+  "pt-arruda",
+  "pt-colares",
+  "pt-dao",
+  "pt-dotejo",
+  "pt-douro",
+  "pt-encostas-d-aire",
+  "pt-obidos",
+  "pt-porto"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

@@ -199,8 +199,9 @@
   {
    "name": "LANYSZOELOE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 24619",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "LEACKA",
@@ -446,10 +447,47 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "bg-targovishte",
+  "ro-aiud",
+  "ro-alba-iulia",
+  "ro-babadag",
+  "ro-banat",
+  "ro-banu-maracine",
+  "ro-bohotin",
+  "ro-cotesti",
+  "ro-cotnari",
+  "ro-crisana",
+  "ro-dealu-bujorului",
+  "ro-dealu-mare",
+  "ro-husi",
+  "ro-iana",
+  "ro-iasi",
+  "ro-insuratei",
+  "ro-lechinta",
+  "ro-mehedinti",
+  "ro-nicoresti",
+  "ro-odobesti",
+  "ro-oltina",
+  "ro-pietroasa",
+  "ro-recas",
+  "ro-samburesti",
+  "ro-sarica-niculitel",
+  "ro-sebes-apold",
+  "ro-segarcea",
+  "ro-stefanesti",
+  "ro-tarnave",
+  "sk-juznoslovenska",
+  "sk-karpatska-perla",
+  "sk-malokarpatska",
+  "sk-nitrianska",
+  "sk-stredoslovenska",
+  "sk-vychodoslovenska"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

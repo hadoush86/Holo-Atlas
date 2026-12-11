@@ -25,8 +25,9 @@
   {
    "name": "ROSSESE BIANCO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 17215",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "UVA BIANCA ANTICA DI VIGGIANO",
@@ -77,10 +78,44 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-alcamo",
+  "it-barletta",
+  "it-brindisi",
+  "it-castel-del-monte",
+  "it-colline-joniche-tarantine",
+  "it-contessa-entellina",
+  "it-delia-nivolelli",
+  "it-erice",
+  "it-etna",
+  "it-galatina",
+  "it-gioia-del-colle",
+  "it-grottino-di-roccanova",
+  "it-leverano",
+  "it-locorotondo",
+  "it-mamertino",
+  "it-marsala",
+  "it-matera",
+  "it-menfi",
+  "it-monreale",
+  "it-pantelleria",
+  "it-riesi",
+  "it-salaparuta",
+  "it-salice-salentino",
+  "it-sambuca-di-sicilia",
+  "it-santa-margherita-di-belice",
+  "it-sciacca",
+  "it-sicilia",
+  "it-siracusa",
+  "it-squinzano",
+  "it-terra-d-otranto",
+  "it-terre-dell-alta-val-d-agri",
+  "it-vittoria"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

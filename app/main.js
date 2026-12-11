@@ -6,11 +6,12 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML } from './panel.js';
 import { getJSON, esc, makeUTM, reducedMotion } from './util.js';
+import * as X from './explore.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
 const state = { level: 'globe', country: null, region: null, layers: { soil: false, vineyards: true, slope: false, aspect: false },
-  tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false };
+  tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false, tool: null, prof: [] };
 
 // ---------------------------------------------------------------- renderer, camera, controls
 let renderer, camera, controls, globe;
@@ -121,6 +122,7 @@ async function initGlobe() {
 }
 
 async function showGlobe() {
+  endProfile();
   state.level = 'globe'; state.country = null; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-globe');
   globe.setHighlight(null);
@@ -143,6 +145,7 @@ async function showGlobe() {
 }
 
 async function showCountry(iso) {
+  endProfile();
   state.level = 'country'; state.country = iso; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-country');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
@@ -160,6 +163,7 @@ async function showCountry(iso) {
 }
 
 async function showRegion(id) {
+  endProfile();
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
@@ -172,7 +176,11 @@ async function showRegion(id) {
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
     if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.12), new THREE.Vector3());
-    setSheet(await regionSheet(id, null), r.tr || r.local);
+    else { // no mapped point yet: frame the country instead of leaving the globe where it was
+      const bb = globe?.countryBBox(r.c);
+      if (bb) await fly(ll2v((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, THREE.MathUtils.clamp(1 + Math.max(bb[2] - bb[0], bb[3] - bb[1]) / 38, 1.18, 3.2)), new THREE.Vector3());
+    }
+    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local);
     crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
     return;
   }
@@ -181,23 +189,29 @@ async function showRegion(id) {
   if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3(), 1100);
   statusEl.textContent = 'Loading terrain…';
   let tile;
-  try { tile = await tiles.get(id); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
+  try { tile = await tiles.get(r.tile); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
   statusEl.textContent = '';
   if (state.region !== id) return; // user navigated away meanwhile
   state.tile = tile;
-  buildTerrainScene(tile, r, regs);
+  await buildTerrainScene(tile, r, regs);
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
   $('#toolbar').hidden = false;
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
-  setSheet(await regionSheet(id, tile.meta), r.tr || r.local);
+  setSheet(compareBtn(id) + await regionSheet(id, tile.meta), r.tr || r.local);
+  X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
   crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
   setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
 }
 
-function buildTerrainScene(tile, r, regs) {
+async function memberGeom(id) {
+  const reg = await getJSON(`data/regions/${id}.json`);
+  return reg.location?.boundary_file ? (await getJSON('data/' + reg.location.boundary_file)).features[0].geometry : null;
+}
+
+async function buildTerrainScene(tile, r, regs) {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x0b0f14);
   scene.add(new THREE.HemisphereLight(0xffffff, 0x3a3328, 1.35));
@@ -206,11 +220,17 @@ function buildTerrainScene(tile, r, regs) {
   const south = (r.xy?.[1] ?? 1) >= 0;
   sun.position.set(-0.6, 1.1, south ? 0.9 : -0.9); scene.add(sun);
   tile.derive();
+  const geom = await memberGeom(r.id);
+  if (geom) tile.setMember(geom);
   tile.compose(state.layers);
   const lowEnd = Math.min(screen.width, screen.height) < 500 && devicePixelRatio > 2;
   const mesh = tile.mesh || tile.buildMesh(lowEnd ? 384 : 512);
   scene.add(mesh);
-  // child outlines (e.g. Bannockburn within Central Otago)
+  // outlines: children of the selected appellation (white) and the other appellations sharing this tile (thin, grey)
+  const members = Object.keys(tile.meta.members || {}).filter(m => m !== r.id && !r.kids.includes(m));
+  for (const m of members) {
+    memberGeom(m).then(g => { if (g && state.tile === tile) { const o = tile.outline(g, 0x9aa7b4); o.material.opacity = 0.55; scene.add(o); requestRender(); } }).catch(() => {});
+  }
   for (const kid of r.kids) {
     getJSON(`data/regions/${kid}.json`).then(k => k.location?.boundary_file && getJSON('data/' + k.location.boundary_file))
       .then(fc => { if (fc && state.tile === tile) { scene.add(tile.outline(fc.features[0].geometry, 0xffffff)); requestRender(); } }).catch(() => {});
@@ -264,6 +284,8 @@ function updateLegend() {
   $('#legend').hidden = false;
 }
 $('#toolbar').addEventListener('click', e => {
+  const t = e.target.closest('[data-tool]');
+  if (t && state.tile) { state.tool === 'profile' ? endProfile() : startProfile(); return; }
   const b = e.target.closest('[data-layer]'); if (!b || !state.tile) return;
   const k = b.dataset.layer, on = !state.layers[k];
   if (k === 'slope' && on) state.layers.aspect = false;
@@ -278,11 +300,12 @@ $('#toolbar').addEventListener('click', e => {
 let down = null;
 canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY, performance.now()]; });
 canvas.addEventListener('pointerup', e => {
-  if (!down || state.level === 'region') return;
+  if (!down) return;
   const moved = Math.hypot(e.clientX - down[0], e.clientY - down[1]);
   if (moved > 8 || performance.now() - down[2] > 600) return;
   const rect = canvas.getBoundingClientRect();
   const ndc = new THREE.Vector2(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
+  if (state.level === 'region') { if (state.tool === 'profile') profilePick(ndc); return; }
   const hit = globe.pick(ndc, camera, 1);
   if (hit?.kind === 'region') location.hash = `#/r/${hit.id}`;
   else if (hit?.kind === 'country') location.hash = `#/c/${hit.id}`;
@@ -357,15 +380,99 @@ q.addEventListener('keydown', e => {
 });
 document.addEventListener('click', e => { if (!e.target.closest('#search')) { results.hidden = true; q.setAttribute('aria-expanded', 'false'); } });
 
+
+// ---------------------------------------------------------------- elevation profile (tap two points on the terrain)
+const profEl = $('#profile'), profBody = $('#profile-body');
+let profGroup = null;
+function startProfile() {
+  state.tool = 'profile'; state.prof = [];
+  document.querySelector('[data-tool="profile"]').setAttribute('aria-pressed', 'true');
+  profEl.hidden = false; profBody.innerHTML = '<p>Tap two points on the terrain to draw an elevation profile.</p>';
+}
+function endProfile() {
+  state.tool = null; state.prof = [];
+  document.querySelector('[data-tool="profile"]')?.setAttribute('aria-pressed', 'false');
+  profEl.hidden = true;
+  if (profGroup) { profGroup.parent?.remove(profGroup); profGroup.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); profGroup = null; requestRender(); }
+}
+$('#profile-close').addEventListener('click', endProfile);
+function profilePick(ndc) {
+  const tile = state.tile; if (!tile?.mesh || !state.terrainScene) return;
+  const ray = new THREE.Raycaster(); ray.setFromCamera(ndc, camera);
+  const hit = ray.intersectObject(tile.mesh)[0]; if (!hit) return;
+  const res = tile.meta.grid.res_m;
+  const g = [(hit.point.x + tile.W * res / 2) / res, (hit.point.z + tile.H * res / 2) / res];
+  if (state.prof.length === 2) state.prof = [];
+  state.prof.push(g);
+  if (!profGroup) { profGroup = new THREE.Group(); state.terrainScene.add(profGroup); }
+  while (profGroup.children.length) { const o = profGroup.children.pop(); o.geometry.dispose(); o.material.dispose(); }
+  const ex = tile.meta.exaggeration, toS = ([gx, gy], lift = 4) => new THREE.Vector3(gx * res - tile.W * res / 2, (tile.height(gx, gy) + lift) * ex, gy * res - tile.H * res / 2);
+  const span = Math.max(tile.W, tile.H) * res;
+  for (const p of state.prof) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(span / 260, 12, 8), new THREE.MeshBasicMaterial({ color: 0xf2c862 }));
+    m.position.copy(toS(p, 10)); profGroup.add(m);
+  }
+  if (state.prof.length === 1) { profBody.innerHTML = '<p>Now tap the second point.</p>'; requestRender(); return; }
+  const pts = X.sampleProfile(tile, state.prof[0], state.prof[1]);
+  const n = pts.length - 1, line = [];
+  for (let i = 0; i <= n; i++) { const t = i / n; line.push(toS([state.prof[0][0] + (state.prof[1][0] - state.prof[0][0]) * t, state.prof[0][1] + (state.prof[1][1] - state.prof[0][1]) * t], 6)); }
+  profGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(line), new THREE.LineBasicMaterial({ color: 0xf2c862 })));
+  profBody.innerHTML = X.profileSVG(pts);
+  requestRender();
+}
+
+// ---------------------------------------------------------------- filter and compare
+function compareBtn(id) {
+  const on = X.compareList().includes(id);
+  return `<div class="cmp-bar"><button class="chip sm" data-compare="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>
+    ${X.compareList().length >= 2 ? '<a class="link" href="#/x">Open compare</a>' : ''}</div>`;
+}
+sheetBody.addEventListener('click', e => {
+  const c = e.target.closest('[data-compare]');
+  if (c) { X.toggleCompare(c.dataset.compare); c.parentElement.outerHTML = compareBtn(c.dataset.compare); return; }
+  const u = e.target.closest('[data-uncompare]');
+  if (u) { X.toggleCompare(u.dataset.uncompare); route(); }
+});
+async function renderFilter() {
+  const { facets, grapes } = await X.loadFacets();
+  const n = X.activeCount();
+  globe?.setFilter(n ? X.match(facets).ids : null);
+  $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
+  if (location.hash !== '#/f') return;
+  const y = sheetBody.scrollTop;
+  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare ${X.compareList().length} saved region(s)</a></p>` : ''}` + await X.filterSheet(), 'Filter');
+  sheetBody.scrollTop = y;
+  X.bindFilter(sheetBody, grapes, renderFilter);
+}
+$('#btn-filter').addEventListener('click', () => { location.hash = location.hash === '#/f' ? '#/' : '#/f'; });
+
+/** Back from a 3D terrain to the globe without a flight (filter, compare and grape pages). */
+function leaveTerrain() {
+  if (state.level !== 'region') return;
+  state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
+  $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits();
+  controls.target.set(0, 0, 0); camera.position.copy(HOME);
+  controls.update(); // re-aim the camera at the globe (damping is off under reduced motion, so the loop will not)
+  requestRender();
+}
+
 // ---------------------------------------------------------------- router
 async function route() {
   const h = location.hash || '#/';
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
+    if (h === '#/f' || h === '#/x') {
+      endProfile();
+      leaveTerrain();
+      if (h === '#/f') { crumbs([['Filter', h]]); await renderFilter(); }
+      else { setSheet(await X.compareSheet(X.compareList()), 'Compare'); crumbs([['Compare', h]]); }
+      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      return;
+    }
     if (kind === 'c') await showCountry(decodeURIComponent(id));
     else if (kind === 'r') await showRegion(decodeURIComponent(id));
     else if (kind === 'g') {
-      if (state.level === 'region') { state.level = 'globe'; $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits(); controls.target.set(0, 0, 0); camera.position.copy(HOME); requestRender(); }
+      leaveTerrain();
       const g = decodeURIComponent(id);
       setSheet(await grapeSheet(g), g);
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');

@@ -13,8 +13,9 @@
   {
    "name": "ALBILLO FORASTERO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 24859",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "FERESTIERA",
@@ -118,10 +119,57 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-alghero",
+  "it-aprilia",
+  "it-arborea",
+  "it-atina",
+  "it-aversa",
+  "it-cagliari",
+  "it-campi-flegrei",
+  "it-cannellino-di-frascati",
+  "it-castel-san-lorenzo",
+  "it-castelli-romani",
+  "it-cerveteri",
+  "it-cesanese-di-affile",
+  "it-cilento",
+  "it-circeo",
+  "it-colli-albani",
+  "it-colli-della-sabina",
+  "it-colli-etruschi-viterbesi",
+  "it-colli-lanuvini",
+  "it-cori",
+  "it-costa-d-amalfi",
+  "it-est-est-est-di-montefiascone",
+  "it-falanghina-del-sannio",
+  "it-falerno-del-massico",
+  "it-frascati-superiore",
+  "it-galluccio",
+  "it-genazzano",
+  "it-irpinia",
+  "it-ischia",
+  "it-malvasia-di-bosa",
+  "it-mandrolisai",
+  "it-marino",
+  "it-moscato-di-sardegna",
+  "it-moscato-di-sorso",
+  "it-nettuno",
+  "it-nuragus-di-cagliari",
+  "it-penisola-sorrentina",
+  "it-roma",
+  "it-sannio",
+  "it-sardegna-semidano",
+  "it-tarquinia",
+  "it-terracina",
+  "it-velletri",
+  "it-vermentino-di-gallura",
+  "it-vermentino-di-sardegna",
+  "it-vignanello"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

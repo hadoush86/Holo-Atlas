@@ -139,8 +139,9 @@
   {
    "name": "GAMAY BLANC",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 4363",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GOUT FORT",
@@ -503,10 +504,67 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "be-cotes-de-sambre-et-meuse",
+  "bg-targovishte",
+  "fr-anjou",
+  "fr-anjou-coteaux-de-la-loire",
+  "fr-bergerac",
+  "fr-bonnezeaux",
+  "fr-cheverny",
+  "fr-chinon",
+  "fr-coteaux-de-l-aubance",
+  "fr-coteaux-de-saumur",
+  "fr-coteaux-du-layon",
+  "fr-coteaux-du-loir",
+  "fr-coteaux-du-vendomois",
+  "fr-cotes-de-bergerac",
+  "fr-cotes-de-duras",
+  "fr-cotes-de-millau",
+  "fr-coulee-de-serrant",
+  "fr-cremant-de-limoux",
+  "fr-cremant-de-loire",
+  "fr-entraygues-le-fel",
+  "fr-estaing",
+  "fr-fiefs-vendeens",
+  "fr-jasnieres",
+  "fr-limoux",
+  "fr-monbazillac",
+  "fr-montlouis-sur-loire",
+  "fr-quarts-de-chaume",
+  "fr-saumur",
+  "fr-saussignac",
+  "fr-savennieres",
+  "fr-savennieres-roche-aux-moines",
+  "fr-touraine",
+  "fr-tursan",
+  "fr-vouvray",
+  "it-alcamo",
+  "it-contessa-entellina",
+  "it-delia-nivolelli",
+  "it-erice",
+  "it-etna",
+  "it-mamertino",
+  "it-menfi",
+  "it-monreale",
+  "it-pantelleria",
+  "it-riesi",
+  "it-salaparuta",
+  "it-sambuca-di-sicilia",
+  "it-santa-margherita-di-belice",
+  "it-sciacca",
+  "it-sicilia",
+  "it-siracusa",
+  "it-vittoria",
+  "mt-gozo",
+  "mt-malta",
+  "pt-dotejo",
+  "pt-madeirense"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

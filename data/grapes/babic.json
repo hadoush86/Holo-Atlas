@@ -55,8 +55,9 @@
   {
    "name": "BABICA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 23110",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BABICA CRNI",
@@ -286,10 +287,17 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "hr-dalmatinska-zagora",
+  "hr-hrvatsko-primorje",
+  "hr-primorska-hrvatska",
+  "hr-sjeverna-dalmacija",
+  "hr-srednja-i-juzna-dalmacija"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

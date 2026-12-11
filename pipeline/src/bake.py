@@ -176,7 +176,9 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
     # Stream each scene into an on-disk uint8 stack (0 = masked), then take the median strip by strip (low RAM).
     tmpdir = RAW / "bakecache" / "_s2tmp"
     tmpdir.mkdir(parents=True, exist_ok=True)
-    mm = np.lib.format.open_memmap(tmpdir / "stack.npy", mode="w+", dtype=np.uint8, shape=(len(chosen), 3, h, w))
+    import os
+    stack_f = tmpdir / f"stack_{os.getpid()}.npy"   # one file per process: parallel workers must never share it
+    mm = np.lib.format.open_memmap(stack_f, mode="w+", dtype=np.uint8, shape=(len(chosen), 3, h, w))
     n = 0
     with rasterio.Env(**ENV):
         for it in chosen:
@@ -227,7 +229,7 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
                 warnings.simplefilter("ignore", RuntimeWarning)
                 comp[:, y0:y0 + strip, :] = np.nanmedian(blk, axis=0)
     del mm
-    (tmpdir / "stack.npy").unlink(missing_ok=True)
+    stack_f.unlink(missing_ok=True)
     stack = range(n)
     holes = ~np.isfinite(comp).all(0)
     comp = np.nan_to_num(comp, nan=0.0)
@@ -249,18 +251,15 @@ SOIL_PROPS = {"clay": ("clay", 0.1, "%"), "sand": ("sand", 0.1, "%"), "silt": ("
 DEPTHS = (("0-5cm", 5), ("5-15cm", 10), ("15-30cm", 15))
 
 
-def bake_soil(grid, mask):
+def soil_rasters(grid):
+    """SoilGrids rasters on the tile grid: WRB class (uint8, 255 = none) and 0-30 cm depth-weighted properties."""
     base = "/vsicurl/https://files.isric.org/soilgrids/latest/data"
-    out = {}
     wrb = np.full((grid["height"], grid["width"]), 255, dtype=np.uint8)
+    props = {}
     with rasterio.Env(**ENV):
         with rasterio.open(f"{base}/wrb/MostProbable.vrt") as s:
             reproject(rasterio.band(s, 1), wrb, dst_transform=grid["transform"], dst_crs=grid["crs"],
                       resampling=Resampling.nearest, dst_nodata=255)
-        vals, counts = np.unique(wrb[mask & (wrb != 255)], return_counts=True)
-        tot = counts.sum()
-        out["wrb_shares"] = [{"class": WRB[str(int(v))], "share_pct": round(100 * c / tot, 1)}
-                             for v, c in sorted(zip(vals, counts), key=lambda x: -x[1]) if str(int(v)) in WRB]
         for prop, (label, f, unit) in SOIL_PROPS.items():
             acc = np.zeros(wrb.shape, dtype=np.float64)
             wsum = np.zeros(wrb.shape, dtype=np.float64)
@@ -270,23 +269,49 @@ def bake_soil(grid, mask):
                     reproject(rasterio.band(s, 1), a, dst_transform=grid["transform"], dst_crs=grid["crs"],
                               resampling=Resampling.bilinear, src_nodata=s.nodata if s.nodata is not None else -32768,
                               dst_nodata=np.nan)
-                ok = np.isfinite(a) & (a > 0 if prop != "phh2o" else a > 0)
+                ok = np.isfinite(a) & (a > 0)
                 acc[ok] += a[ok] * wgt
                 wsum[ok] += wgt
-            v = np.where(wsum > 0, acc / np.maximum(wsum, 1e-9), np.nan) * f
-            sel = v[mask & np.isfinite(v)]
-            out[prop] = ({"label": label, "unit": unit, "depth": "0-30 cm (depth-weighted)", "mean": round(float(sel.mean()), 1),
-                          "p10": round(float(np.percentile(sel, 10)), 1), "p90": round(float(np.percentile(sel, 90)), 1)}
-                         if sel.size else {"label": label, "value": None, "note": "no SoilGrids data in area"})
+            props[prop] = (np.where(wsum > 0, acc / np.maximum(wsum, 1e-9), np.nan) * f).astype(np.float32)
+    return wrb, props
+
+
+def soil_summary(wrb, props, mask):
+    out = {}
+    vals, counts = np.unique(wrb[mask & (wrb != 255)], return_counts=True)
+    tot = counts.sum()
+    out["wrb_shares"] = [{"class": WRB[str(int(v))], "share_pct": round(100 * c / tot, 1)}
+                         for v, c in sorted(zip(vals, counts), key=lambda x: -x[1]) if str(int(v)) in WRB]
+    for prop, (label, f, unit) in SOIL_PROPS.items():
+        v = props[prop]
+        sel = v[mask & np.isfinite(v)]
+        out[prop] = ({"label": label, "unit": unit, "depth": "0-30 cm (depth-weighted)", "mean": round(float(sel.mean()), 1),
+                      "p10": round(float(np.percentile(sel, 10)), 1), "p90": round(float(np.percentile(sel, 90)), 1)}
+                     if sel.size else {"label": label, "value": None, "note": "no SoilGrids data in area"})
+    return out
+
+
+def soil_rgba(wrb, mask=None):
     rgba = np.zeros((*wrb.shape, 4), dtype=np.uint8)
     for v, col in WRB_COLOURS.items():
         m = wrb == v
         rgba[m, :3] = col
         rgba[m, 3] = 255
-    rgba[~mask, 3] = 0
-    legend = [{"class": WRB[str(v)], "color": "#%02x%02x%02x" % WRB_COLOURS[v]} for v in sorted(WRB_COLOURS)
-              if any(x["class"] == WRB[str(v)] for x in out["wrb_shares"])]
-    return rgba, out, legend
+    if mask is not None:
+        rgba[~mask, 3] = 0
+    return rgba
+
+
+def soil_legend(wrb):
+    present = set(np.unique(wrb).tolist())
+    return [{"class": WRB[str(v)], "color": "#%02x%02x%02x" % WRB_COLOURS[v]} for v in sorted(WRB_COLOURS) if v in present]
+
+
+def bake_soil(grid, mask):
+    wrb, props = soil_rasters(grid)
+    out = soil_summary(wrb, props, mask)
+    legend = [x for x in soil_legend(wrb) if any(x["class"] == w["class"] for w in out["wrb_shares"])]
+    return soil_rgba(wrb, mask), out, legend
 
 
 # ----------------------------------------------------------------------------------------- Vineyard parcels (OSM)
@@ -326,17 +351,21 @@ def _fetch_vineyards_once(bbox_ll):
     w, s_, e, n = bbox_ll
     q = (f'[out:json][timeout:180];(way["landuse"="vineyard"]({s_},{w},{n},{e});'
          f'relation["landuse"="vineyard"]({s_},{w},{n},{e}););out geom;')
-    last = None
-    for ep in OVERPASS:
-        try:
-            r = requests.post(ep, data={"data": q}, headers=UA, timeout=240)
-            if r.status_code == 200 and r.headers.get("content-type", "").startswith("application/json"):
-                js = r.json()
-                break
-            last = f"{ep}: HTTP {r.status_code}"
-        except requests.RequestException as ex:
-            last = f"{ep}: {type(ex).__name__}"
-    else:
+    last, js, ep = None, None, None
+    for rnd in range(3):  # public Overpass servers are often busy (429/504): rotate and back off
+        for ep in OVERPASS:
+            try:
+                r = requests.post(ep, data={"data": q}, headers=UA, timeout=240)
+                if r.status_code == 200 and r.headers.get("content-type", "").startswith("application/json"):
+                    js = r.json()
+                    break
+                last = f"{ep}: HTTP {r.status_code}"
+            except (requests.RequestException, ValueError) as ex:
+                last = f"{ep}: {type(ex).__name__}"
+        if js is not None:
+            break
+        time.sleep(30 * (rnd + 1))
+    if js is None:
         return None, {"error": last}
     polys = []
     for el in js["elements"]:

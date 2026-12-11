@@ -211,8 +211,9 @@
   {
    "name": "CHASSELAS ROUGE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 17272",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSELAS ROUGE ROYAL",
@@ -259,8 +260,9 @@
   {
    "name": "CHASSELAS VIOLET",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 2501",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSRLAS ROSSO",
@@ -945,10 +947,20 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "fr-alsace",
+  "si-bela-krajina",
+  "si-bizeljcan",
+  "si-bizeljsko-sremic",
+  "si-cvicek",
+  "si-dolenjska",
+  "si-prekmurje",
+  "si-stajerska-slovenija"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

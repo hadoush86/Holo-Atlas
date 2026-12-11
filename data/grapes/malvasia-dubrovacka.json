@@ -43,8 +43,9 @@
   {
    "name": "GREC BLANC DE SEMIS",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 27238",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GRECA",
@@ -61,8 +62,9 @@
   {
    "name": "GRECO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 41805",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GRECO BIANCO",
@@ -194,7 +196,7 @@
    "name": "MALVASIA",
    "source": "vivc",
    "search": false,
-   "conflicts_with": "VIVC 22968",
+   "conflicts_with": "VIVC 15675",
    "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
@@ -212,8 +214,9 @@
   {
    "name": "MALVASIA CANDIDA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 25523",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "MALVASIA DE BANYALBUFAR",
@@ -477,10 +480,46 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "hr-primorska-hrvatska",
+  "hr-srednja-i-juzna-dalmacija",
+  "it-alcamo",
+  "it-alghero",
+  "it-arborea",
+  "it-cagliari",
+  "it-contessa-entellina",
+  "it-delia-nivolelli",
+  "it-erice",
+  "it-etna",
+  "it-grottino-di-roccanova",
+  "it-malvasia-delle-lipari",
+  "it-malvasia-di-bosa",
+  "it-mamertino",
+  "it-mandrolisai",
+  "it-matera",
+  "it-menfi",
+  "it-monreale",
+  "it-moscato-di-sardegna",
+  "it-moscato-di-sorso",
+  "it-nuragus-di-cagliari",
+  "it-pantelleria",
+  "it-riesi",
+  "it-salaparuta",
+  "it-sambuca-di-sicilia",
+  "it-santa-margherita-di-belice",
+  "it-sardegna-semidano",
+  "it-sciacca",
+  "it-sicilia",
+  "it-siracusa",
+  "it-terre-dell-alta-val-d-agri",
+  "it-vermentino-di-gallura",
+  "it-vermentino-di-sardegna",
+  "it-vittoria"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

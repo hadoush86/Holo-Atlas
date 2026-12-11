@@ -5,19 +5,83 @@
  },
  "country": "FR",
  "parent": null,
- "children": [],
+ "children": [
+  "fr-givry-premier-cru",
+  "fr-givry-premier-cru-a-vigne-rouge",
+  "fr-givry-premier-cru-champ-nalot",
+  "fr-givry-premier-cru-clos-charle",
+  "fr-givry-premier-cru-clos-jus",
+  "fr-givry-premier-cru-clos-marceaux",
+  "fr-givry-premier-cru-clos-marole",
+  "fr-givry-premier-cru-clos-salomon",
+  "fr-givry-premier-cru-clos-de-la-baraude",
+  "fr-givry-premier-cru-clos-du-cellier-aux-moines",
+  "fr-givry-premier-cru-clos-du-cras-long",
+  "fr-givry-premier-cru-clos-du-vernoy",
+  "fr-givry-premier-cru-clos-saint-paul",
+  "fr-givry-premier-cru-clos-saint-pierre",
+  "fr-givry-premier-cru-crausot",
+  "fr-givry-premier-cru-cremillons",
+  "fr-givry-premier-cru-en-choue",
+  "fr-givry-premier-cru-en-veau",
+  "fr-givry-premier-cru-la-brulee",
+  "fr-givry-premier-cru-la-grande-berge",
+  "fr-givry-premier-cru-la-matrosse",
+  "fr-givry-premier-cru-la-petite-berge",
+  "fr-givry-premier-cru-la-plante",
+  "fr-givry-premier-cru-le-champ-lalot",
+  "fr-givry-premier-cru-le-medenchot",
+  "fr-givry-premier-cru-le-paradis",
+  "fr-givry-premier-cru-le-petit-pretan",
+  "fr-givry-premier-cru-le-pied-de-chaume",
+  "fr-givry-premier-cru-le-pied-du-clou",
+  "fr-givry-premier-cru-le-vigron",
+  "fr-givry-premier-cru-les-bois-chevaux",
+  "fr-givry-premier-cru-les-bois-gautiers",
+  "fr-givry-premier-cru-les-combes",
+  "fr-givry-premier-cru-les-galaffres",
+  "fr-givry-premier-cru-les-grandes-vignes",
+  "fr-givry-premier-cru-les-grands-pretans",
+  "fr-givry-premier-cru-petit-marole",
+  "fr-givry-premier-cru-servoisine"
+ ],
  "classification": {
   "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-  "level": "PDO",
+  "level": "AOC/AOP",
   "eu_type": "PDO",
   "register_id": "PDO-FR-A0578",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "value": 1946,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3546",
+     "title": "Cahier des charges (PDO-FR-A0578, eAmbrosia attachment 3546)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 8 février 1946 (cahier des charges, chapter I)"
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1497 of 9 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3546",
+     "title": "Cahier des charges (PDO-FR-A0578, eAmbrosia attachment 3546)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
  },
  "identity_sources": [
   {
@@ -30,39 +94,81 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
   "boundary_file": "boundaries/fr/fr-givry.geojson",
-  "boundary_source_tier": "scholarly_municipal",
+  "boundary_source_tier": "official",
   "approx": false,
-  "resolution": "municipality",
+  "resolution": "parcel",
   "centroid": [
-   4.72344,
-   46.77686
+   4.73154,
+   46.76449
   ],
   "bbox": [
-   4.62678,
-   46.74255,
-   4.80923,
-   46.81119
+   4.70787,
+   46.76169,
+   4.75486,
+   46.79839
   ],
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
-    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
-    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
-    "accessed": "2026-12-10",
-    "tier": "scholarly",
-    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels, including the parcels of its complementary geographical names."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.0,
+   "min_planting_density_vines_ha": 8000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

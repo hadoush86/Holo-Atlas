@@ -25,8 +25,9 @@
   {
    "name": "BETTLERTRAUBE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 1296",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BLAUER AFFENTHALER",
@@ -113,10 +114,14 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "de-hessische-bergstrasse",
+  "de-rheingau"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

@@ -78,6 +78,19 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob("*.json"):
         f.unlink()
+    # varieties named in appellation rules (always included) and region back-links
+    named = set()
+    res_f = RAW / "eu_variety_resolution.json"
+    if res_f.exists():
+        named = {v["vivc"] for v in json.loads(res_f.read_text()).values() if v.get("vivc")}
+    back = {}
+    for rf in (ROOT / "data" / "regions").glob("*.json"):
+        if rf.name == "index.json":
+            continue
+        rr = json.loads(rf.read_text())
+        for gid in (rr.get("grapes") or {}).get("permitted", []):
+            back.setdefault(gid, []).append(rr["id"])
+    wd_ids = {int(r["vivc"]) for r in WD["rows"] if r["vivc"].isdigit()}
     index, ids, skipped = [], set(), []
     for f in sorted((RAW / "vivc").glob("*.json"), key=lambda p: int(p.stem)):
         rec = json.loads(f.read_text())
@@ -101,7 +114,10 @@ def main():
         if "Utilization" in raw_syn:
             util = raw_syn[raw_syn.index("Utilization") + 1] if raw_syn.index("Utilization") + 1 < len(raw_syn) else None
         wild_species = p["Prime name"].startswith("VITIS ")
-        if (util is not None and "WINE" not in util.upper()) or wild_species:
+        is_named = vid in named
+        if not is_named and vid not in wd_ids:
+            continue  # fetched while resolving names but not selected; not a candidate on its own
+        if not is_named and ((util is not None and "WINE" not in util.upper()) or wild_species):
             skipped.append((vid, p["Prime name"], util or ("wild Vitis species" if wild_species else None)))
             continue
         confirmed = p.get("Pedigree confirmed by markers")
@@ -125,8 +141,9 @@ def main():
                        "year_crossed": int(year) if year and year.isdigit() else None,
                        "sources": [src]},
             "identity_sources": [src] + ([wd_src] if wd_src else []),
-            "regions": [],
-            "inclusion": {"reasons": ["wikidata_vivc_candidate"] + ([] if util else ["utilization_unknown"])},
+            "regions": sorted(back.get(gid, [])),
+            "inclusion": {"reasons": (["wikidata_vivc_candidate"] if vid in wd_ids else []) + (["named_in_appellation"] if is_named else [])
+                          + ([] if util else ["utilization_unknown"])},
             "completeness": {"phase": "index", "expert_reviewed": False,
                              "missing": ["commercial-use filter (VIVC area table / national catalogues)", "synonym curation",
                                          "viticulture", "wine", "regions", "area_by_country", "sommelier"]},
@@ -134,7 +151,7 @@ def main():
         (OUT / f"{gid}.json").write_text(json.dumps(g, ensure_ascii=False, indent=1))
         index.append({"id": gid, "prime": g["prime_name"], "name": g["display_name"], "vivc": vid,
                       "colour": g["berry_colour"], "origin": g["origin"]["country"], "species": g["species_class"],
-                      "syn": [s["name"] for s in g["synonyms"] if s["search"]]})
+                      "syn": [s["name"] for s in g["synonyms"] if s["search"]], "n_regions": len(g["regions"])})
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (ROOT / "pipeline" / "grapes_excluded_non_wine.json").write_text(json.dumps(
         [{"vivc": v, "prime": n, "vivc_utilization": u} for v, n, u in skipped], ensure_ascii=False, indent=0))

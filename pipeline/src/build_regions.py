@@ -131,8 +131,76 @@ def nz_records():
     return recs
 
 
+UK_ISO = {"south-africa": "ZA", "switzerland": "CH", "serbia": "RS", "chile": "CL", "albania": "AL", "georgia": "GE",
+          "liechtenstein": "LI", "united-kingdom": "GB", "canada": "CA", "moldova": "MD", "japan": "JP", "south-korea": "KR",
+          "brazil": "BR", "ukraine": "UA"}
+UK_LEVEL = {"protected-designation-of-origin-pdo": "PDO", "protected-geographical-indication-pgi": "PGI",
+            "geographical-indication-gi": "GI"}
+
+
+NON_GRAPE = []
+
+
+def uk_records(existing_names):
+    """Wine GIs in the UK register (DEFRA) for countries not covered by eAmbrosia/IPONZ (official, as protected in the UK)."""
+    d = json.loads((RAW / "uk_gi_wines.json").read_text())
+    recs = []
+    for row in d["rows"]:
+        cc = (row.get("country_of_origin") or [None])[0]
+        iso = UK_ISO.get(cc)
+        if not iso or iso in EXCLUDED or iso in ("CL", "GE", "CH"):  # national sources: cl_decreto464.py, ge_nwa.py, ch_blw.py
+            continue
+        title = re.sub(r"\s+", " ", row["title"]).strip()
+        key = row["link"].rsplit("/", 1)[-1]
+        if key in (CFG.get("non_grape_gis") or {}):
+            NON_GRAPE.append({"register_id": "UK " + key, "title": title, "country": iso, "reason": CFG["non_grape_gis"][key],
+                              "source": "https://www.gov.uk" + row["link"]})
+            continue
+        if (iso, title.lower()) in existing_names:
+            continue  # already loaded from eAmbrosia (e.g. Brazil, Ukraine)
+        # split "<native script> <Latin>" titles (e.g. Georgian) and "A / B" alternatives
+        parts = [x.strip() for x in title.split(" / ")]
+        m = re.match(r"^([^A-Za-z]+?)\s+([A-Za-z].*)$", parts[0])
+        n = {"local": m.group(1).strip(), "translit": m.group(2).strip()} if m else {"local": parts[0]}
+        if parts[1:]:
+            n["alt"] = parts[1:]
+        level = UK_LEVEL.get(row.get("protection_type"), row.get("protection_type"))
+        src = {"url": "https://www.gov.uk" + row["link"], "title": f"UK GI register: {title}",
+               "publisher": "DEFRA, UK geographical indications register (GOV.UK)", "accessed": d["accessed"], "tier": "official",
+               "note": "Protected in the UK (includes third-country GIs protected under trade agreements); "
+                       "the country's own national register is the primary reference."}
+        status = {"registered": "registered", "applied-for": "applied"}.get(row.get("status"), "registered")
+        recs.append({"id": f"{iso.lower()}-{slug(n.get('translit') or n['local'])}", "name": n, "country": iso, "parent": None,
+                     "children": [],
+                     "classification": {"scheme": "As protected in the UK GI register", "level": level, "eu_type": None,
+                                        "register_id": "UK " + row["link"].rsplit("/", 1)[-1], "status": status,
+                                        "year_created": {"value": None, "note": "National creation date to be sourced from the national register."},
+                                        "governing_body": None,
+                                        **({"status_note": f"UK registration {row['date_registration']}"} if row.get("date_registration") else {})},
+                     "identity_sources": [src],
+                     "completeness": {"phase": "index", "expert_reviewed": False,
+                                      "missing": ["national register cross-check", "hierarchy", "boundary", "all content groups"]}})
+    return recs
+
+
 def main():
-    recs = eu_records() + nz_records()
+    from ar_inv import ar_records  # Argentina: INV I.G./D.O.C. list
+    from cl_decreto464 import cl_records  # Chile: Decreto 464 zoning (UK register rows attached as second source)
+    uk = json.loads((RAW / "uk_gi_wines.json").read_text())
+    cl, unmatched = cl_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "chile"], uk)
+    if unmatched:
+        sys.exit(f"Chilean UK rows not matched to Decreto 464: {unmatched}")
+    from ge_nwa import ge_records  # Georgia: National Wine Agency appellation list (UK register rows attached)
+    ge, unmatched = ge_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "georgia"], uk)
+    if unmatched:
+        sys.exit(f"Georgian UK rows not matched to the NWA list: {unmatched}")
+    from ch_blw import ch_records  # Switzerland: OFAG/BLW federal AOC directory (UK register rows attached or kept, labelled)
+    ch, unmatched = ch_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "switzerland"], uk)
+    if unmatched:
+        sys.exit(f"Swiss UK rows not placed: {unmatched}")
+    recs = eu_records() + nz_records() + ar_records() + cl + ge + ch
+    recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
+    (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}
     for r in recs:
         if r["id"] in seen:
@@ -140,6 +208,10 @@ def main():
             r["id"] = f"{r['id']}-{r['classification']['eu_type'] or 'gi'}".lower()
         else:
             seen[r["id"]] = 1
+    for r in recs:
+        note = (CFG.get("region_political_notes") or {}).get(r["id"])
+        if note:
+            r["political_note"] = note
     ids = [r["id"] for r in recs]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:

@@ -139,8 +139,9 @@
   {
    "name": "VERNACCINA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 24952",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "VERNANZINA",
@@ -239,10 +240,31 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-arcole",
+  "it-asolo-montello",
+  "it-asolo-prosecco",
+  "it-colli-di-conegliano",
+  "it-conegliano-valdobbiadene-prosecco",
+  "it-delle-venezie",
+  "it-garda",
+  "it-lison",
+  "it-lison-pramaggiore",
+  "it-lugana",
+  "it-merlara",
+  "it-piave",
+  "it-prosecco",
+  "it-recioto-di-soave",
+  "it-san-martino-della-battaglia",
+  "it-soave",
+  "it-soave-superiore",
+  "it-valdadige-terradeiforti",
+  "it-venezia"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

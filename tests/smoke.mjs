@@ -17,7 +17,7 @@ const server = createServer(async (req, res) => {
   try { const b = await readFile(p.endsWith('/') ? p + 'index.html' : p); res.writeHead(200, { 'content-type': types[extname(p)] || 'application/octet-stream' }); res.end(b); }
   catch { res.writeHead(404); res.end(); }
 }).listen(0);
-const base = `http://127.0.0.1:${server.address().port}/`;
+const base = process.env.BASE_URL || `http://127.0.0.1:${server.address().port}/`;
 const outDir = join(root, 'tests', 'screenshots');
 await mkdir(outDir, { recursive: true });
 

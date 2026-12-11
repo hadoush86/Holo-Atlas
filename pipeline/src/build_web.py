@@ -83,7 +83,15 @@ def countries():
 
 
 def regions():
-    tiles = {p.name for p in (DATA / "tiles").iterdir() if (p / "meta.json").exists()} if (DATA / "tiles").exists() else set()
+    built = {p.name for p in (WEB / "tiles").iterdir() if (p / "meta.json").exists()} if (WEB / "tiles").exists() else set()
+    tile_of = {}
+    plan = json.loads((DATA / "tiles_plan.json").read_text()) if (DATA / "tiles_plan.json").exists() else []
+    for t in plan:
+        if t["id"] in built:
+            for m in t["members"]:
+                tile_of[m] = t["id"]
+    for tid in built:  # single-region trial tiles
+        tile_of.setdefault(tid, tid)
     out = []
     for f in sorted((DATA / "regions").glob("*.json")):
         if f.name == "index.json":
@@ -97,9 +105,9 @@ def regions():
                     "eu": r["classification"].get("eu_type"), "st": r["classification"]["status"],
                     "parent": r.get("parent"), "kids": r.get("children") or [],
                     "xy": loc.get("centroid"), "bbox": loc.get("bbox"), "bsrc": loc.get("boundary_source_tier"),
-                    "tile": r["id"] in tiles})
+                    "tile": tile_of.get(r["id"])})
     (WEB / "regions.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
-    print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(x["tile"] for x in out))
+    print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(1 for x in out if x["tile"]))
     return out
 
 
@@ -119,9 +127,68 @@ def search(regs):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
         origin = (g["origin"] or "").title()
         items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or '?'} · {origin}".strip(" ·"),
-                      "n": sorted(k for k in keys if k)})
+                      "n": sorted(k for k in keys if k), "w": g.get("n_regions", 0)})
     (WEB / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")))
     print("search items:", len(items), "keys:", sum(len(i["n"]) for i in items))
+
+
+def grapes():
+    """Compact grape lookup for the app: id -> display name, colour, number of linked regions."""
+    out = {g["id"]: [g["name"], g["colour"], g.get("n_regions", 0)]
+           for g in json.loads((DATA / "grapes" / "index.json").read_text())}
+    (WEB / "grapes.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("grapes:", len(out))
+
+
+CAT_FIX = {"Liquer Wine": "Liqueur Wine", "Wine From Overripe Grapes": "Wine Of Overripe Grapes"}
+SKIN = {"blanc": "white", "noir": "black", "rouge": "black", "rose": "grey/pink", "gris": "grey/pink"}
+
+
+def facets(regs):
+    """Per-region filter facets. Only values that exist in the data: climate, soil and altitude
+    come from baked terrain tiles (TerraClimate / SoilGrids / Copernicus DEM); grape lists from
+    the product specifications. Absent = not yet known (never guessed)."""
+    world = {c["iso"]: c.get("world") for c in json.loads((WEB / "countries.json").read_text())}
+    gcol = {g["id"]: SKIN.get(g["colour"]) for g in json.loads((DATA / "grapes" / "index.json").read_text())}
+    members = {}
+    for mf in (WEB / "tiles").glob("*/meta.json"):
+        for rid, mv in json.loads(mf.read_text()).get("members", {}).items():
+            members[rid] = mv
+    out = {}
+    for r in regs:
+        rec = json.loads((DATA / "regions" / f"{r['id']}.json").read_text())
+        f = {"lvl": r["lvl"], "w": world.get(r["c"])}
+        gl = (rec.get("grapes") or {}).get("permitted") or []
+        if gl:
+            f["g"] = gl
+            f["sk"] = sorted({gcol[g] for g in gl if gcol.get(g)})
+        cats = sorted({CAT_FIX.get(x, x) for x in ((rec.get("styles") or {}).get("eu_categories") or [])})
+        if cats:
+            f["cat"] = cats
+        cols = (rec.get("styles") or {}).get("colours")
+        if cols:
+            f["col"] = cols
+        m = members.get(r["id"])
+        if m:
+            cl = m.get("climate") or {}
+            for k, src in (("gdd", "gdd_winkler"), ("hi", "huglin"), ("gst", "gst_c"), ("rain", "rain_annual_mm"), ("kop", "koppen")):
+                if cl.get(src) is not None:
+                    f[k] = cl[src]
+            es = m.get("elevation_stats") or {}
+            v = es.get("vineyard") or {}
+            if v.get("alt_mean_m") is not None:
+                f["alt"], f["alt_src"] = v["alt_mean_m"], "vineyards"
+                f["slope"] = v.get("slope_mean_deg")
+            elif es.get("alt_mean_m") is not None:
+                f["alt"], f["alt_src"] = es["alt_mean_m"], "area"
+                f["slope"] = es.get("slope_mean_deg")
+            sh = (m.get("soil_summary") or {}).get("wrb_shares") or []
+            if sh and sh[0].get("share_pct"):
+                f["soil"] = sh[0]["class"]
+        out[r["id"]] = f
+    (WEB / "facets.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("facets:", len(out), "with climate:", sum(1 for x in out.values() if "gdd" in x),
+          "with grapes:", sum(1 for x in out.values() if "g" in x))
 
 
 def tiles():
@@ -150,21 +217,25 @@ def tiles():
         if fi < 1:
             im = im.resize((round(im.width * fi), round(im.height * fi)), Image.LANCZOS)
         im.save(o / "image.webp", quality=80, method=6)
-        for name, mx in (("soil.png", 1024), ("mask.png", 1024), ("vineyards.png", 2048)):
+        for name, mx in (("soil.png", 1024), ("vineyards.png", 2048)):
             if (d / name).exists():
                 x = Image.open(d / name)
                 fx = min(1.0, mx / max(x.size))
                 if fx < 1:
                     x = x.resize((round(x.width * fx), round(x.height * fx)), Image.NEAREST)
                 x.save(o / name, optimize=True)
-        wm = {k: m[k] for k in ("region", "bounds", "crs", "bounds_utm", "exaggeration", "base_dm", "sea_level_dm",
-                                "z_range_m", "dem", "climate", "elevation_stats", "baked_at", "sources")}
+        wm = {k: m[k] for k in ("bounds", "crs", "bounds_utm", "exaggeration", "base_dm", "sea_level_dm",
+                                "z_range_m", "dem", "baked_at", "sources")}
         wm["imagery"] = {k: m["imagery"][k] for k in ("product", "date_range", "n_used", "mgrs_tiles", "composite")}
-        wm["soil"] = {"legend": m["soil"]["legend"], "summary": m["soil"]["summary"]}
+        wm["soil"] = {"legend": m["soil"]["legend"]}
+        wm["tile"] = m["region"]
+        wm["members"] = {m["region"]: {"climate": m["climate"], "elevation_stats": m["elevation_stats"],
+                                       "soil_summary": m["soil"]["summary"]}}
         wm["grid"] = {"width": int(h.shape[1]), "height": int(h.shape[0]),
                       "res_m": round((m["bounds_utm"][2] - m["bounds_utm"][0]) / h.shape[1], 2)}
         wm["height_encoding"] = "lossless WebP RGB: value = R*256 + G (decimetres above base_dm)"
-        wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png", "mask": "mask.png",
+        wm["height_step_dm"] = 1
+        wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png",
                        **({"vineyards": "vineyards.png"} if (o / "vineyards.png").exists() else {})}
         (o / "meta.json").write_text(json.dumps(wm, ensure_ascii=False, separators=(",", ":")))
         size = sum(p.stat().st_size for p in o.iterdir()) / 1e6
@@ -177,4 +248,7 @@ if __name__ == "__main__":
     countries()
     regs = regions()
     search(regs)
-    tiles()
+    grapes()
+    facets(regs)
+    if "--no-tiles" not in __import__("sys").argv:
+        tiles()

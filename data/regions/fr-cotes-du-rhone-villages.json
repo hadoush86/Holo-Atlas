@@ -5,19 +5,65 @@
  },
  "country": "FR",
  "parent": null,
- "children": [],
+ "children": [
+  "fr-cotes-du-rhone-villages-chusclan",
+  "fr-cotes-du-rhone-villages-gadagne",
+  "fr-cotes-du-rhone-villages-massif-d-uchaux",
+  "fr-cotes-du-rhone-villages-nyons",
+  "fr-cotes-du-rhone-villages-plan-de-dieu",
+  "fr-cotes-du-rhone-villages-puymeras",
+  "fr-cotes-du-rhone-villages-roaix",
+  "fr-cotes-du-rhone-villages-rochegude",
+  "fr-cotes-du-rhone-villages-rousset-les-vignes",
+  "fr-cotes-du-rhone-villages-sablet",
+  "fr-cotes-du-rhone-villages-saint-andeol",
+  "fr-cotes-du-rhone-villages-saint-gervais",
+  "fr-cotes-du-rhone-villages-saint-maurice",
+  "fr-cotes-du-rhone-villages-saint-pantaleon-les-vignes",
+  "fr-cotes-du-rhone-villages-sainte-cecile",
+  "fr-cotes-du-rhone-villages-signargues",
+  "fr-cotes-du-rhone-villages-suze-la-rousse",
+  "fr-cotes-du-rhone-villages-seguret",
+  "fr-cotes-du-rhone-villages-vaison-la-romaine",
+  "fr-cotes-du-rhone-villages-valreas"
+ ],
  "classification": {
   "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-  "level": "PDO",
+  "level": "AOC/AOP",
   "eu_type": "PDO",
   "register_id": "PDO-FR-A0664",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "value": 1966,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+     "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 2 novembre 1966 (cahier des charges, chapter I)"
   },
   "governing_body": null,
-  "eu_protection_date": "2011-12-14"
+  "eu_protection_date": "2011-12-14",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1351 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+     "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
  },
  "identity_sources": [
   {
@@ -30,39 +76,96 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
   "boundary_file": "boundaries/fr/fr-cotes-du-rhone-villages.geojson",
-  "boundary_source_tier": "scholarly_municipal",
+  "boundary_source_tier": "official",
   "approx": false,
-  "resolution": "municipality",
+  "resolution": "parcel",
   "centroid": [
-   4.85424,
-   44.16795
+   4.9214,
+   44.18326
   ],
   "bbox": [
-   4.45712,
-   43.83626,
-   5.24045,
-   44.49941
+   4.47137,
+   43.84146,
+   5.16709,
+   44.44911
   ],
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
-    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
-    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
-    "accessed": "2026-12-10",
-    "tier": "scholarly",
-    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

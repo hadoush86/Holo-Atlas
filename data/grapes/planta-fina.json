@@ -19,8 +19,9 @@
   {
    "name": "ALICANTE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 42178",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "ALICANTE BLANC",
@@ -563,10 +564,39 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-alcamo",
+  "it-contessa-entellina",
+  "it-delia-nivolelli",
+  "it-erice",
+  "it-etna",
+  "it-mamertino",
+  "it-marsala",
+  "it-menfi",
+  "it-monreale",
+  "it-pantelleria",
+  "it-riesi",
+  "it-salaparuta",
+  "it-sambuca-di-sicilia",
+  "it-santa-margherita-di-belice",
+  "it-sciacca",
+  "it-sicilia",
+  "it-siracusa",
+  "it-vittoria",
+  "pt-alenquer",
+  "pt-alentejo",
+  "pt-arruda",
+  "pt-beira-interior",
+  "pt-dao",
+  "pt-dotejo",
+  "pt-encostas-d-aire",
+  "pt-obidos",
+  "pt-torres-vedras"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

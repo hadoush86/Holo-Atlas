@@ -8,7 +8,7 @@
  "children": [],
  "classification": {
   "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-  "level": "PDO",
+  "level": "AOC/AOP",
   "eu_type": "PDO",
   "register_id": "PDO-FR-03408",
   "status": "applied",
@@ -16,7 +16,8 @@
    "value": null,
    "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
   },
-  "governing_body": null
+  "governing_body": null,
+  "status_note": "INAO categories: Vin tranquille"
  },
  "identity_sources": [
   {
@@ -37,5 +38,31 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-laudun.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.68962,
+   44.08243
+  ],
+  "bbox": [
+   4.5732,
+   44.05609,
+   4.70653,
+   44.13983
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
  }
 }

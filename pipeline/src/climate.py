@@ -126,7 +126,8 @@ def _weights(band_mask, grid, lat, lon):
     return wgt
 
 
-def terraclimate(band_mask, grid, lat_ref, bbox, years=range(1991, 2021)):
+def terraclimate_fetch(bbox, lat_ref, years=range(1991, 2021)):
+    """Download TerraClimate tmax/tmin/ppt for the bbox once (30 years x 12 months) and precompute per-year indices."""
     w, s, e, n = bbox
     pad = 0.05
     bb = (w - pad, s - pad, e + pad, n + pad)
@@ -137,34 +138,54 @@ def terraclimate(band_mask, grid, lat_ref, bbox, years=range(1991, 2021)):
             a, lat, lon = _ncss_grid(var, y, bb)
             yrs.append(a)  # (12, nlat, nlon)
         stacks[var] = np.stack(yrs)  # (30, 12, nlat, nlon)
-    wgt = _weights(band_mask, grid, lat, lon)
-    valid = np.isfinite(stacks["tmax"]).all((0, 1)) & (wgt > 0)
-    if not valid.any():
-        raise RuntimeError("TerraClimate: no valid cells in the viticultural band")
-    wv = wgt[valid] / wgt[valid].sum()
-
     # Per-year indices on calendar years; for the southern hemisphere the Oct-Apr season therefore combines
     # Jan-Apr and Oct-Dec of the same calendar year. The 30-year mean is unaffected; the year-to-year SD is approximate.
     tx = np.moveaxis(stacks["tmax"], 1, -1)   # (30, nlat, nlon, 12)
     tn = np.moveaxis(stacks["tmin"], 1, -1)
     pr = np.moveaxis(stacks["ppt"], 1, -1)
     ix = indices(tx, tn, pr, lat_ref)          # arrays (30, nlat, nlon)
+    return {"lat": lat, "lon": lon, "ix": ix, "tm_norm": ((tx + tn) / 2).mean(0), "pr_norm": pr.mean(0),
+            "finite": np.isfinite(stacks["tmax"]).all((0, 1)), "lat_ref": lat_ref}
+
+
+def terraclimate_weighted(tcf, band_mask, grid):
+    wgt = _weights(band_mask, grid, tcf["lat"], tcf["lon"])
+    valid = tcf["finite"] & (wgt > 0)
+    if not valid.any():
+        # very small appellation (e.g. a Burgundy climat of a few hectares): use the climate cell nearest its centre
+        rows, cols = np.nonzero(band_mask)
+        if not len(rows):
+            raise RuntimeError("TerraClimate: empty appellation mask")
+        x, y = rasterio.transform.xy(grid["transform"], int(np.median(rows)), int(np.median(cols)))
+        from pyproj import Transformer
+        lon, lat = Transformer.from_crs(grid["crs"], 4326, always_xy=True).transform(x, y)
+        i, j = int(np.abs(tcf["lat"] - lat).argmin()), int(np.abs(tcf["lon"] - lon).argmin())
+        wgt = np.zeros_like(wgt)
+        wgt[i, j] = 1.0
+        valid = tcf["finite"] & (wgt > 0)
+        if not valid.any():
+            raise RuntimeError("TerraClimate: no valid cell near the appellation")
+    wv = wgt[valid] / wgt[valid].sum()
     out = {}
     for k in ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm"):
-        per_year = (ix[k][:, valid] * wv).sum(-1)
+        per_year = (tcf["ix"][k][:, valid] * wv).sum(-1)
         out[k] = round(float(per_year.mean()), 1 if k == "gst_c" else 0)
         out[k + "_sd"] = round(float(per_year.std()), 1 if k == "gst_c" else 0)
-    tm_norm = ((tx + tn) / 2).mean(0)[valid].T @ wv
-    pr_norm = pr.mean(0)[valid].T @ wv
+    tm_norm = tcf["tm_norm"][valid].T @ wv
+    pr_norm = tcf["pr_norm"][valid].T @ wv
     out = {k: (int(v) if isinstance(v, float) and v.is_integer() and k != "gst_c" else v) for k, v in out.items()}
-    out["koppen"] = koppen(tm_norm, pr_norm, lat_ref)
+    out["koppen"] = koppen(tm_norm, pr_norm, tcf["lat_ref"])
     out["monthly_tmean_c"] = [round(float(x), 1) for x in tm_norm]
     out["monthly_precip_mm"] = [round(float(x)) for x in pr_norm]
     out["cells"] = int(valid.sum())
     return out
 
 
-def chelsa(band_mask, grid, lat_ref, bbox):
+def terraclimate(band_mask, grid, lat_ref, bbox, years=range(1991, 2021)):
+    return terraclimate_weighted(terraclimate_fetch(bbox, lat_ref, years), band_mask, grid)
+
+
+def chelsa_fetch(bbox, lat_ref):
     w, s, e, n = bbox
     res = 1 / 120
     nx, ny = int(np.ceil((e - w) / res)) + 2, int(np.ceil((n - s) / res)) + 2
@@ -180,19 +201,30 @@ def chelsa(band_mask, grid, lat_ref, bbox):
                     a = np.where(a == 0, np.nan, a * ds.scales[0] + ds.offsets[0])
                     months.append(a)
             data[v] = np.stack(months, -1)  # (ny, nx, 12)
+    ix = indices(data["tasmax"], data["tasmin"], data["pr"], lat_ref)  # pr in CHELSA is kg m-2 month-1 = mm
+    return {"tr": tr, "shape": (ny, nx), "ix": ix, "pr": data["pr"], "finite": np.isfinite(data["tasmax"]).all(-1),
+            "lat_ref": lat_ref}
+
+
+def chelsa_weighted(chf, band_mask, grid):
+    ny, nx = chf["shape"]
     wgt = np.zeros((ny, nx), dtype=np.float32)
     reproject(band_mask.astype(np.float32), wgt, src_transform=grid["transform"], src_crs=grid["crs"],
-              dst_transform=tr, dst_crs="EPSG:4326", resampling=Resampling.average)
-    valid = np.isfinite(data["tasmax"]).all(-1) & (wgt > 0)
+              dst_transform=chf["tr"], dst_crs="EPSG:4326", resampling=Resampling.average)
+    valid = chf["finite"] & (wgt > 0)
+    if not valid.any():
+        raise RuntimeError("CHELSA: no valid cells in the viticultural band")
     wv = wgt[valid] / wgt[valid].sum()
-    ix = indices(data["tasmax"], data["tasmin"], data["pr"], lat_ref)  # pr in CHELSA is kg m-2 month-1 = mm
+    ix = chf["ix"]
     out = {k: round(float((ix[k][valid] * wv).sum()), 1 if k == "gst_c" else 0) for k in
            ("gst_c", "gdd_winkler", "huglin", "rain_annual_mm", "rain_gs_mm")}
-    tm = (ix["tm"][valid].T @ wv)
-    prm = (data["pr"][valid].T @ wv)
-    out["koppen"] = koppen(tm, prm, lat_ref)
+    out["koppen"] = koppen(ix["tm"][valid].T @ wv, chf["pr"][valid].T @ wv, chf["lat_ref"])
     out["cells"] = int(valid.sum())
     return out
+
+
+def chelsa(band_mask, grid, lat_ref, bbox):
+    return chelsa_weighted(chelsa_fetch(bbox, lat_ref), band_mask, grid)
 
 
 def compare(primary, check):

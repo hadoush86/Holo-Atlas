@@ -91,11 +91,12 @@ registers:
   pending:
     GB: "UK GI register (DEFRA, post-Brexit UK GI scheme); eAmbrosia still lists pre-2021 UK registrations"
     CH: "OFAG/BLW Swiss AOC register (cantonal AOC lists)"
-    ZA: "Wine of Origin scheme, Wine and Spirit Board / SAWIS (sawis.co.za currently unreachable from this environment)"
+    ZA: "Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown."
     CA: "VQA Ontario Regulation 406/00 (DVAs), BC Wine Authority (GIs and sub-GIs), Nova Scotia, Québec IGP"
     AR: "INV (Instituto Nacional de Vitivinicultura) IG/DOC register"
     CL: "SAG / Decreto 464 (1994) and amendments, DO regions, sub-regions, zones and areas"
     GE: "Sakpatenti register of appellations of origin (wine)"
+    KR: "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists. The only Korean GI in the UK 'wines' register (Gochang bokbunja-ju) is a black-raspberry wine, not grape wine, and is excluded."
     MD: "ONVV / AGEPI PGI register (Codru, Ștefan Vodă, Valul lui Traian, Divin)"
     "*": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
 
@@ -122,3 +123,14 @@ local_name_overrides:
   MK:
     local: "Северна Македонија / Maqedonia e Veriut"
     source: {url: "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280514bb9", title: "Final Agreement for the settlement of the differences ... (Prespa Agreement), in force 12 Feb 2019", publisher: "United Nations Treaty Collection", tier: official}
+
+# Neutral notes on individual regions (no position taken).
+region_political_notes:
+  ua-novyj-svit-novy-svet: "Located in Crimea, annexed by Russia in 2014; the annexation is not recognised by most UN member states. Listed here as registered under Ukraine in the source register."
+  ua-soniachna-dolyna-soniachna-dolina: "Located in Crimea, annexed by Russia in 2014; the annexation is not recognised by most UN member states. Listed here as registered under Ukraine in the source register."
+
+# GIs listed in a "wines" register that are not grape wine (OIV International Code of Oenological Practices:
+# wine is exclusively the product of fermenting fresh grapes or grape must). Kept out of the region list; recorded in
+# pipeline/regions_excluded_non_grape.json.
+non_grape_gis:
+  gocangbogbunjaju-gochang-black-raspberry-wine-slash-gochang-bokbunjaj: "Gochang bokbunja-ju is fermented from Korean black raspberry (Rubus coreanus), not grapes. Listed in the UK 'wines' register under the UK-Korea trade agreement."

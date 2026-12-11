@@ -25,8 +25,9 @@
   {
    "name": "MALVASIA NERA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 7271",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   }
  ],
  "origin": {
@@ -65,10 +66,31 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-barletta",
+  "it-brindisi",
+  "it-castel-del-monte",
+  "it-castel-del-monte-bombino-nero",
+  "it-castel-del-monte-nero-di-troia-riserva",
+  "it-castel-del-monte-rosso-riserva",
+  "it-colline-joniche-tarantine",
+  "it-galatina",
+  "it-grottino-di-roccanova",
+  "it-leverano",
+  "it-matera",
+  "it-negroamaro-di-terra-d-otranto",
+  "it-primitivo-di-manduria",
+  "it-salice-salentino",
+  "it-san-severo",
+  "it-squinzano",
+  "it-tavoliere-delle-puglie",
+  "it-terra-d-otranto",
+  "it-terre-dell-alta-val-d-agri"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

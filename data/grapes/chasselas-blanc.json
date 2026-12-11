@@ -37,8 +37,9 @@
   {
    "name": "ALBILLO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 41866",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "ALBILLOIDEA",
@@ -343,8 +344,9 @@
   {
    "name": "CHASSELAS CIOUTAT",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 2476",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSELAS COMMUN",
@@ -361,8 +363,9 @@
   {
    "name": "CHASSELAS CROQUANT",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 2477",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSELAS D'AUBIN DU DOUBS",
@@ -691,8 +694,9 @@
   {
    "name": "CHASSELAS MUSQUE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 2489",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSELAS PATRUNJEL",
@@ -739,8 +743,9 @@
   {
    "name": "CHASSELAS ROUGE",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 17272",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "CHASSELAS ROUSARD",
@@ -1498,7 +1503,7 @@
    "name": "MALVASIA",
    "source": "vivc",
    "search": false,
-   "conflicts_with": "VIVC 22968",
+   "conflicts_with": "VIVC 15675",
    "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
@@ -2525,10 +2530,49 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "be-cotes-de-sambre-et-meuse",
+  "de-baden",
+  "de-franken",
+  "de-hessische-bergstrasse",
+  "de-mittelrhein",
+  "de-pfalz",
+  "de-rheingau",
+  "de-rheinhessen",
+  "de-saale-unstrut",
+  "de-sachsen",
+  "de-wurttemberg",
+  "fr-alsace",
+  "fr-alsace-grand-cru-altenberg-de-bergheim",
+  "fr-pouilly-fume",
+  "fr-pouilly-sur-loire",
+  "fr-seyssel",
+  "fr-vin-de-savoie",
+  "gb-english",
+  "gb-welsh",
+  "hu-balaton",
+  "hu-balatonboglar",
+  "hu-bukk",
+  "hu-eger",
+  "hu-etyek-buda",
+  "hu-kunsag",
+  "hu-matra",
+  "pt-alentejo",
+  "pt-douro",
+  "pt-porto",
+  "si-bela-krajina",
+  "si-belokranjec",
+  "si-bizeljcan",
+  "si-bizeljsko-sremic",
+  "si-cvicek",
+  "si-dolenjska",
+  "si-prekmurje",
+  "si-stajerska-slovenija"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {
