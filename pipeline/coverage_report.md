@@ -108,7 +108,7 @@ Generated 2026-12-11 03:24 UTC by `pipeline/src/build_countries.py`.
 | PT | Portugal | Portugal | `wine` | 5,956 (2025) | 171,349 (2025) | yes | `official_loaded` |  |
 | QA | Qatar | قطر | `viticulture_only` | — | 1 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |
 | CV | Republic of Cabo Verde | Cabo Verde / Kabu Verdi | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
-| KR | Republic of Korea | 대한민국 | `wine_unverified` | — | 15,908 (2025) | yes | `official_partial` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
+| KR | Republic of Korea | 대한민국 | `wine_unverified` | — | 15,908 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. The only Korean GI in the UK "wines" register (Gochang bokbunja-ju) is black-raspberry wine, not grape wine, and is excluded. |
 | RO | Romania | România | `wine` | 3,265 (2025) | 187,154 (2025) | yes | `official_loaded` |  |
 | RU | Russian Federation | Россия | `wine` | 5,721 (2025) | 110,214 (2025) | yes | `pending` |  |
 | RE | Réunion | La Réunion | `wine_unverified` | — | 41 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; overseas, shown with FR |

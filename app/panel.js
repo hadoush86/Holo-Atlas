@@ -75,7 +75,7 @@ function terrainBlock(st, meta) {
       ${v ? `<dt>Vineyards (OSM)</dt><dd>${v.alt_min_m}–${v.alt_max_m} m, p10–p90 ${v.alt_p10_m}–${v.alt_p90_m}, mean ${v.alt_mean_m} m</dd>
       <dt>Vineyard slope</dt><dd>mean ${v.slope_mean_deg}°, p90 ${v.slope_p90_deg}°</dd>
       <dt>Vineyard aspect</dt><dd>${asp(v)}</dd>
-      <dt>Parcels</dt><dd>${fmt(v.osm.features)} OSM polygons (${esc((v.osm.osm_timestamp || '').slice(0, 10))})</dd>` : ''}
+      ${v.osm ? `<dt>Parcels</dt><dd>${fmt(v.osm.features)} OSM polygons (${esc((v.osm.osm_timestamp || '').slice(0, 10))})</dd>` : ''}` : ''}
       <dt>Appellation</dt><dd>${st.alt_min_m}–${st.alt_max_m} m, mean ${st.alt_mean_m} m, slope ${st.slope_mean_deg}°</dd>
       <dt>Terrain model</dt><dd>${esc(meta.dem.product)}, ${meta.grid.res_m} m grid, vertical ×${meta.exaggeration}</dd>
       <dt>Imagery</dt><dd>Sentinel-2 L2A median of ${meta.imagery.n_used} scenes, ${esc(meta.imagery.date_range)}</dd>

@@ -38,6 +38,7 @@ export function query(q, limit = 12) {
       out.push({ ...it, score: best + kindBoost, via: viaSynonym ? via : null });
     }
   }
-  out.sort((a, b) => b.score - a.score || a.t.localeCompare(b.t));
+  // ties (e.g. a synonym shared by several VIVC varieties): the grape used in more appellations first
+  out.sort((a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.t.localeCompare(b.t));
   return out.slice(0, limit);
 }

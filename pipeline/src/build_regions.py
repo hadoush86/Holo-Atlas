@@ -138,6 +138,9 @@ UK_LEVEL = {"protected-designation-of-origin-pdo": "PDO", "protected-geographica
             "geographical-indication-gi": "GI"}
 
 
+NON_GRAPE = []
+
+
 def uk_records(existing_names):
     """Wine GIs in the UK register (DEFRA) for countries not covered by eAmbrosia/IPONZ (official, as protected in the UK)."""
     d = json.loads((RAW / "uk_gi_wines.json").read_text())
@@ -148,6 +151,11 @@ def uk_records(existing_names):
         if not iso or iso in EXCLUDED:
             continue
         title = re.sub(r"\s+", " ", row["title"]).strip()
+        key = row["link"].rsplit("/", 1)[-1]
+        if key in (CFG.get("non_grape_gis") or {}):
+            NON_GRAPE.append({"register_id": "UK " + key, "title": title, "country": iso, "reason": CFG["non_grape_gis"][key],
+                              "source": "https://www.gov.uk" + row["link"]})
+            continue
         if (iso, title.lower()) in existing_names:
             continue  # already loaded from eAmbrosia (e.g. Brazil, Ukraine)
         # split "<native script> <Latin>" titles (e.g. Georgian) and "A / B" alternatives
@@ -178,6 +186,7 @@ def uk_records(existing_names):
 def main():
     recs = eu_records() + nz_records()
     recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
+    (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}
     for r in recs:
         if r["id"] in seen:

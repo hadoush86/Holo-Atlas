@@ -135,6 +135,8 @@ def main():
                   "liechtenstein": "LI", "united-kingdom": "GB", "canada": "CA", "moldova": "MD", "japan": "JP", "south-korea": "KR"}
         for row in json.loads(uk_f.read_text())["rows"]:
             iso = iso_of.get((row.get("country_of_origin") or [None])[0])
+            if row["link"].rsplit("/", 1)[-1] in (CFG.get("non_grape_gis") or {}):
+                continue  # not grape wine (see non_grape_gis)
             if iso:
                 uk_count[iso] = uk_count.get(iso, 0) + 1
     eamb_count = {}

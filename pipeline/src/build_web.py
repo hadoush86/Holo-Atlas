@@ -127,7 +127,7 @@ def search(regs):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
         origin = (g["origin"] or "").title()
         items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or '?'} · {origin}".strip(" ·"),
-                      "n": sorted(k for k in keys if k)})
+                      "n": sorted(k for k in keys if k), "w": g.get("n_regions", 0)})
     (WEB / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")))
     print("search items:", len(items), "keys:", sum(len(i["n"]) for i in items))
 
@@ -138,6 +138,57 @@ def grapes():
            for g in json.loads((DATA / "grapes" / "index.json").read_text())}
     (WEB / "grapes.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("grapes:", len(out))
+
+
+CAT_FIX = {"Liquer Wine": "Liqueur Wine", "Wine From Overripe Grapes": "Wine Of Overripe Grapes"}
+SKIN = {"blanc": "white", "noir": "black", "rouge": "black", "rose": "grey/pink", "gris": "grey/pink"}
+
+
+def facets(regs):
+    """Per-region filter facets. Only values that exist in the data: climate, soil and altitude
+    come from baked terrain tiles (TerraClimate / SoilGrids / Copernicus DEM); grape lists from
+    the product specifications. Absent = not yet known (never guessed)."""
+    world = {c["iso"]: c.get("world") for c in json.loads((WEB / "countries.json").read_text())}
+    gcol = {g["id"]: SKIN.get(g["colour"]) for g in json.loads((DATA / "grapes" / "index.json").read_text())}
+    members = {}
+    for mf in (WEB / "tiles").glob("*/meta.json"):
+        for rid, mv in json.loads(mf.read_text()).get("members", {}).items():
+            members[rid] = mv
+    out = {}
+    for r in regs:
+        rec = json.loads((DATA / "regions" / f"{r['id']}.json").read_text())
+        f = {"lvl": r["lvl"], "w": world.get(r["c"])}
+        gl = (rec.get("grapes") or {}).get("permitted") or []
+        if gl:
+            f["g"] = gl
+            f["sk"] = sorted({gcol[g] for g in gl if gcol.get(g)})
+        cats = sorted({CAT_FIX.get(x, x) for x in ((rec.get("styles") or {}).get("eu_categories") or [])})
+        if cats:
+            f["cat"] = cats
+        cols = (rec.get("styles") or {}).get("colours")
+        if cols:
+            f["col"] = cols
+        m = members.get(r["id"])
+        if m:
+            cl = m.get("climate") or {}
+            for k, src in (("gdd", "gdd_winkler"), ("hi", "huglin"), ("gst", "gst_c"), ("rain", "rain_annual_mm"), ("kop", "koppen")):
+                if cl.get(src) is not None:
+                    f[k] = cl[src]
+            es = m.get("elevation_stats") or {}
+            v = es.get("vineyard") or {}
+            if v.get("alt_mean_m") is not None:
+                f["alt"], f["alt_src"] = v["alt_mean_m"], "vineyards"
+                f["slope"] = v.get("slope_mean_deg")
+            elif es.get("alt_mean_m") is not None:
+                f["alt"], f["alt_src"] = es["alt_mean_m"], "area"
+                f["slope"] = es.get("slope_mean_deg")
+            sh = (m.get("soil_summary") or {}).get("wrb_shares") or []
+            if sh and sh[0].get("share_pct"):
+                f["soil"] = sh[0]["class"]
+        out[r["id"]] = f
+    (WEB / "facets.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("facets:", len(out), "with climate:", sum(1 for x in out.values() if "gdd" in x),
+          "with grapes:", sum(1 for x in out.values() if "g" in x))
 
 
 def tiles():
@@ -198,5 +249,6 @@ if __name__ == "__main__":
     regs = regions()
     search(regs)
     grapes()
+    facets(regs)
     if "--no-tiles" not in __import__("sys").argv:
         tiles()

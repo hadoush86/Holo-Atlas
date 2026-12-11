@@ -127,3 +127,9 @@ local_name_overrides:
 region_political_notes:
   ua-novyj-svit-novy-svet: "Located in Crimea, annexed by Russia in 2014; the annexation is not recognised by most UN member states. Listed here as registered under Ukraine in the source register."
   ua-soniachna-dolyna-soniachna-dolina: "Located in Crimea, annexed by Russia in 2014; the annexation is not recognised by most UN member states. Listed here as registered under Ukraine in the source register."
+
+# GIs listed in a "wines" register that are not grape wine (OIV International Code of Oenological Practices:
+# wine is exclusively the product of fermenting fresh grapes or grape must). Kept out of the region list; recorded in
+# pipeline/regions_excluded_non_grape.json.
+non_grape_gis:
+  gocangbogbunjaju-gochang-black-raspberry-wine-slash-gochang-bokbunjaj: "Gochang bokbunja-ju is fermented from Korean black raspberry (Rubus coreanus), not grapes. Listed in the UK 'wines' register under the UK-Korea trade agreement."
