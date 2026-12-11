@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-11 12:18 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-11 14:25 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -119,7 +119,7 @@ Generated 2026-12-11 12:18 UTC by `pipeline/src/build_countries.py`.
 | SI | Slovenia | Slovenija | `wine` | 485 (2025) | 14,131 (2025) | yes | `official_loaded` |  |
 | ZA | South Africa | South Africa / Suid-Afrika | `wine` | 10,204 (2025) | 108,820 (2025) | yes | `official_partial` | 102 wine GIs as protected in the UK (trade agreements). Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown. |
 | SE | Sweden | Sverige | `wine_unverified` | — | 150 (2025) | yes | `none_exists` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
-| CH | Switzerland | Schweiz / Suisse / Svizzera / Svizra | `wine` | 820 (2025) | 15,570 (2025) | yes | `official_partial` |  |
+| CH | Switzerland | Schweiz / Suisse / Svizzera / Svizra | `wine` | 820 (2025) | 15,570 (2025) | yes | `official_loaded` | 63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending. |
 | SY | Syria | سوريا | `wine` | 1 (2017) | 46,991 (2025) | yes | `pending` |  |
 | TW | Taiwan | 中華民國 | `wine_unverified` | — | 2,362 (2025) | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.; political note |
 | TJ | Tajikistan | Тоҷикистон | `wine` | 2 (2024) | 38,485 (2025) | yes | `pending` |  |

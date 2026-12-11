@@ -175,6 +175,8 @@ def main():
     cl_boundaries.main()
     import ar_boundaries  # Argentina: IGN departments/provinces and BAHRA points for the INV I.G.s (flagged approx)
     ar_boundaries.main()
+    import ch_boundaries  # Switzerland: swisstopo cantons/municipalities (flagged approx)
+    ch_boundaries.main()
     n = sum(1 for f in REG.glob("*.json") if f.name != "index.json" and "location" in json.loads(f.read_text()))
     print(f"regions with location: {n}/{len(regs)}")
 

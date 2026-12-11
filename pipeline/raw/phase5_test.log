@@ -1,12 +1,12 @@
 PASS [iphone-se] globe: top bar and sheet do not overlap
 PASS [iphone-se] all 111 country pages load (111 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 56 random regions load (56 ok, 29 in 3D)
+PASS [iphone-se] 58 random regions load (58 ok, 32 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
 PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 34.7)
 PASS [iphone-se] filter controls stay inside the sheet (ok)
-PASS [iphone-se] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
+PASS [iphone-se] filter grape=Nebbiolo narrows 3061 -> 89 and lists Barolo
 PASS [iphone-se] + GDD Winkler II narrows to 18
 PASS [iphone-se] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-se] clear all filters restores the full count
@@ -22,6 +22,7 @@ PASS [iphone-se] search "santorini" finds Santorini (top: Santorini | Aidani Mav
 PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [iphone-se] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [iphone-se] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
+PASS [iphone-se] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
 PASS [iphone-se] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [iphone-se] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [iphone-se] touch targets >= 36 px on globe page (small: none)
@@ -33,12 +34,12 @@ PASS [iphone-se] no console errors
 PASS [iphone-pro-max] globe: top bar and sheet do not overlap
 PASS [iphone-pro-max] all 111 country pages load (111 ok)
 PASS [iphone-pro-max] country: top bar and sheet do not overlap
-PASS [iphone-pro-max] 56 random regions load (56 ok, 29 in 3D)
+PASS [iphone-pro-max] 58 random regions load (58 ok, 32 in 3D)
 PASS [iphone-pro-max] elevation profile: two taps draw a profile chart
 PASS [iphone-pro-max] elevation profile panel does not overlap sheet or toolbar
-PASS [iphone-pro-max] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 35.8)
+PASS [iphone-pro-max] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 35.9)
 PASS [iphone-pro-max] filter controls stay inside the sheet (ok)
-PASS [iphone-pro-max] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
+PASS [iphone-pro-max] filter grape=Nebbiolo narrows 3061 -> 89 and lists Barolo
 PASS [iphone-pro-max] + GDD Winkler II narrows to 18
 PASS [iphone-pro-max] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-pro-max] clear all filters restores the full count
@@ -54,6 +55,7 @@ PASS [iphone-pro-max] search "santorini" finds Santorini (top: Santorini | Aidan
 PASS [iphone-pro-max] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [iphone-pro-max] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [iphone-pro-max] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
+PASS [iphone-pro-max] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
 PASS [iphone-pro-max] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [iphone-pro-max] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [iphone-pro-max] touch targets >= 36 px on globe page (small: none)
@@ -65,12 +67,12 @@ PASS [iphone-pro-max] no console errors
 PASS [landscape] globe: top bar and sheet do not overlap
 PASS [landscape] all 111 country pages load (111 ok)
 PASS [landscape] country: top bar and sheet do not overlap
-PASS [landscape] 56 random regions load (56 ok, 29 in 3D)
+PASS [landscape] 58 random regions load (58 ok, 32 in 3D)
 PASS [landscape] elevation profile: two taps draw a profile chart
 PASS [landscape] elevation profile panel does not overlap sheet or toolbar
-PASS [landscape] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 33.4)
+PASS [landscape] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 33.3)
 PASS [landscape] filter controls stay inside the sheet (ok)
-PASS [landscape] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
+PASS [landscape] filter grape=Nebbiolo narrows 3061 -> 89 and lists Barolo
 PASS [landscape] + GDD Winkler II narrows to 18
 PASS [landscape] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [landscape] clear all filters restores the full count
@@ -86,6 +88,7 @@ PASS [landscape] search "santorini" finds Santorini (top: Santorini | Aidani Mav
 PASS [landscape] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [landscape] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [landscape] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
+PASS [landscape] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
 PASS [landscape] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [landscape] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [landscape] touch targets >= 36 px on globe page (small: none)
@@ -97,12 +100,12 @@ PASS [landscape] no console errors
 PASS [foldable] globe: top bar and sheet do not overlap
 PASS [foldable] all 111 country pages load (111 ok)
 PASS [foldable] country: top bar and sheet do not overlap
-PASS [foldable] 56 random regions load (56 ok, 29 in 3D)
+PASS [foldable] 58 random regions load (58 ok, 32 in 3D)
 PASS [foldable] elevation profile: two taps draw a profile chart
 PASS [foldable] elevation profile panel does not overlap sheet or toolbar
 PASS [foldable] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 49.8)
 PASS [foldable] filter controls stay inside the sheet (ok)
-PASS [foldable] filter grape=Nebbiolo narrows 3051 -> 89 and lists Barolo
+PASS [foldable] filter grape=Nebbiolo narrows 3061 -> 89 and lists Barolo
 PASS [foldable] + GDD Winkler II narrows to 18
 PASS [foldable] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [foldable] clear all filters restores the full count
@@ -118,6 +121,7 @@ PASS [foldable] search "santorini" finds Santorini (top: Santorini | Aidani Mavr
 PASS [foldable] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
 PASS [foldable] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [foldable] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
+PASS [foldable] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
 PASS [foldable] search "Bannockburn" finds Bannockburn (top: Bannockburn)
 PASS [foldable] search "barolo" finds Barolo (top: Barolo | Nebbiolo | Bourgogne Gros)
 PASS [foldable] touch targets >= 36 px on globe page (small: none)
@@ -128,5 +132,5 @@ PASS [foldable] WCAG AA text contrast on #/f (all pass)
 PASS [foldable] no console errors
 
 ALL PASSED
-sample: fr-beaune-premier-cru-les-tuvilains, it-cannellino-di-frascati, fr-blagny-premier-cru-sous-le-dos-d-ane, it-terre-di-veleja, it-bagnoli-di-sopra, fr-floc-de-gascogne, fr-nuits-saint-georges-premier-cru-rue-de-chaux, fr-beaujolais-marchampt, ar-zonda, it-verdicchio-di-matelica, bg-brestnik, de-baden, fr-nuits-saint-georges-premier-cru-les-vaucrains, gr-geraneia, cl-valle-del-malleco, it-spoleto, fr-morey-saint-denis-premier-cru-clos-sorbe, fr-haut-montravel, jp-shan-xing, bg-sungurlare, za-klaasvoogds, fr-estaing, it-colli-maceratesi, fr-volnay-premier-cru-clos-de-la-barre, fr-vin-de-savoie-chautagne, fr-morey-saint-denis-premier-cru-la-bussiere, za-jonkershoek-valley, fr-meursault-premier-cru, fr-pays-des-bouches-du-rhone, fr-beaujolais-les-ardillats, fr-chassagne-montrachet-premier-cru-en-virondot, it-matera, fr-alsace-grand-cru-altenberg-de-bergbieten, fr-macon-bray, za-groenekloof, fr-beaune-premier-cru-pertuisots, nz-canterbury, fr-chassagne-montrachet-premier-cru-guerchere, fr-monthelie-premier-cru-les-champs-fulliots, fr-cheverny, nl-limburg, fr-puligny-montrachet-premier-cru-le-cailleret, fr-l-etoile, fr-vin-de-savoie-ayze, ch-la-beroche, cz-novosedelske-slamove-vino, bg-trakiyska-nizina, cl-til-til, it-grignolino-d-asti, fr-chassagne-montrachet-premier-cru-les-fairendes, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi
-timing (s): {"iphone-se":66,"iphone-pro-max":69,"landscape":63,"foldable":72}
+sample: fr-beaune-premier-cru-les-montrevenots, it-canelli, fr-bellet, it-terre-di-pisa, it-aversa, fr-fixin-premier-cru-clos-napoleon, fr-nuits-saint-georges-premier-cru-les-saints-georges, fr-beaujolais-emeringes, ar-zonda, it-verdicchio-di-matelica-riserva, bg-chernomorski-rayon, cz-moravske, fr-nuits-saint-georges-premier-cru-les-proces, gr-evros, cl-valle-del-claro, it-sovana, fr-montrachet, fr-graves, jp-shan-li, bg-svishtov, za-klaasvoogds, fr-crozes-hermitage, it-colli-euganei-fior-d-arancio, fr-vire-clesse, fr-vin-de-savoie-abymes-ou-les-abymes, fr-morey-saint-denis-premier-cru-aux-cheseaux, za-hout-bay, fr-meursault-premier-cru-les-santenots-du-milieu, fr-patrimonio, fr-beaujolais-charentay, fr-chassagne-montrachet-premier-cru-chassagne, it-marsala, fr-alpes-de-haute-provence, fr-loupiac, za-groenekloof, fr-beaune-premier-cru-les-seurey, nz-bannockburn, fr-chassagne-montrachet-premier-cru-dent-de-chien, fr-monthelie-premier-cru-le-clos-gauthey, fr-chassagne-montrachet, nl-groningen, fr-puligny-montrachet-premier-cru-clos-de-la-mouchere, fr-irancy, fr-vin-de-corse-sartene-ou-corse-sartene, ch-glarus, cy-vouni-panagias-ampelitis, bg-varbitsa, cl-san-rafael, it-gravina, fr-chassagne-montrachet-premier-cru-les-champs-gain, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant
+timing (s): {"iphone-se":65,"iphone-pro-max":72,"landscape":72,"foldable":76}

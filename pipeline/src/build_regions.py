@@ -148,7 +148,7 @@ def uk_records(existing_names):
     for row in d["rows"]:
         cc = (row.get("country_of_origin") or [None])[0]
         iso = UK_ISO.get(cc)
-        if not iso or iso in EXCLUDED or iso in ("CL", "GE"):  # Chile: Decreto 464 (cl_decreto464.py); Georgia: NWA list (ge_nwa.py)
+        if not iso or iso in EXCLUDED or iso in ("CL", "GE", "CH"):  # national sources: cl_decreto464.py, ge_nwa.py, ch_blw.py
             continue
         title = re.sub(r"\s+", " ", row["title"]).strip()
         key = row["link"].rsplit("/", 1)[-1]
@@ -194,7 +194,11 @@ def main():
     ge, unmatched = ge_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "georgia"], uk)
     if unmatched:
         sys.exit(f"Georgian UK rows not matched to the NWA list: {unmatched}")
-    recs = eu_records() + nz_records() + ar_records() + cl + ge
+    from ch_blw import ch_records  # Switzerland: OFAG/BLW federal AOC directory (UK register rows attached or kept, labelled)
+    ch, unmatched = ch_records([r for r in uk["rows"] if (r.get("country_of_origin") or [None])[0] == "switzerland"], uk)
+    if unmatched:
+        sys.exit(f"Swiss UK rows not placed: {unmatched}")
+    recs = eu_records() + nz_records() + ar_records() + cl + ge + ch
     recs += uk_records({(r["country"], r["name"]["local"].lower()) for r in recs})
     (ROOT / "pipeline" / "regions_excluded_non_grape.json").write_text(json.dumps(NON_GRAPE, ensure_ascii=False, indent=1))
     seen = {}

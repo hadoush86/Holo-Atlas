@@ -4,39 +4,71 @@
   "local": "Coteau de Chevrens"
  },
  "country": "CH",
- "parent": null,
+ "parent": "ch-geneve",
  "children": [],
  "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
+  "scheme": "Switzerland: AOC (Ordonnance sur le vin, RS 916.140; cantonal registers, federal directory)",
+  "level": "AOC locale",
   "eu_type": null,
-  "register_id": "UK coteau-de-chevrens",
+  "register_id": "OFAG/BLW AOC GE",
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date to be sourced from the national register."
+   "note": "Creation date is in the cantonal register; not in the federal directory."
   },
-  "governing_body": null,
-  "status_note": "UK registration 2020-12-31"
+  "governing_body": "Canton Genève (cantonal AOC register); OFAG/BLW keeps the federal directory",
+  "status_note": "Canton: Genève. Also protected in the UK as \"Coteau de Chevrens\"."
  },
  "identity_sources": [
+  {
+   "url": "https://www.blw.admin.ch/dam/it/sd-web/bQQd5jj01Ivw/AOC_KUB-AOC_DOC_1er%20janvier%202026.pdf",
+   "title": "Répertoire suisse des appellations d'origine contrôlée (AOC) / Schweizerisches Verzeichnis der KUB/AOC, situation au 1er janvier 2026",
+   "publisher": "Office fédéral de l'agriculture OFAG / Bundesamt für Landwirtschaft BLW",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Art. 25 Ordonnance sur le vin (RS 916.140); cantonal, regional and local AOCs by canton."
+  },
   {
    "url": "https://www.gov.uk/protected-food-drink-names/coteau-de-chevrens",
    "title": "UK GI register: Coteau de Chevrens",
    "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
    "accessed": "2026-12-11",
    "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+   "note": "Protected in the UK under the UK-Switzerland agreement."
   }
  ],
  "completeness": {
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.14666,
+   46.223
+  ],
+  "bbox": [
+   5.9559,
+   46.12855,
+   6.31028,
+   46.36458
+  ],
+  "sources": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/",
+    "title": "swissBOUNDARIES3D, release 2026-01 (cantons, municipalities)",
+    "publisher": "Federal Office of Topography swisstopo",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "No outline; framed by the canton of Genève."
  }
 }

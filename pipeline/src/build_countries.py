@@ -180,6 +180,11 @@ def main():
             rr = {"status": "official_loaded", "registers": ["INV (Instituto Nacional de Vitivinicultura): Listado completo de IG y DOC, "
                   "actualizado a septiembre 2025 - https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"],
                   "note": "119 I.G. and 2 D.O.C. (Luján de Cuyo, San Rafael) under Ley 25.163. Boundaries and per-IG varieties pending."}
+        elif iso == "CH":
+            rr = {"status": "official_loaded", "registers": ["OFAG/BLW: Répertoire suisse des appellations d'origine contrôlée (AOC), "
+                  "situation au 1er janvier 2026 (Art. 25 Ordonnance sur le vin, RS 916.140)"],
+                  "note": "63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, "
+                          "traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending."}
         elif iso == "GE":
             rr = {"status": "official_loaded", "registers": ["National Wine Agency of Georgia: Protected Designations of Origin "
                   "(appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"],
@@ -258,7 +263,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
           "|---|---|---|---|---|---|---|---|---|"]
     for c in sorted(countries, key=lambda c: c["name"]["en"]):
         o = c["oiv"]
-        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "KR", "ZA") else None  # national registers loaded, or a register note worth showing
+        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA") else None  # national registers loaded, or a register note worth showing
         notes = "; ".join(x for x in [c.get("status_note"), national, ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
                                       "political note" if c.get("political_note") else None] if x)
         L.append(f"| {c['iso2']} | {c['name']['en']} | {c['name']['local']} | `{c['status']}` | {fmt(o['wine_production_khl'])} | "
