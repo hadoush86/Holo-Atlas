@@ -13,8 +13,9 @@
   {
    "name": "ABRUNHAL",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 31",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BASTARDINHA",
@@ -25,8 +26,9 @@
   {
    "name": "BASTARDINHO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 1025",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BASTARDIO CHICO",
@@ -409,10 +411,16 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "fr-arbois",
+  "fr-cotes-du-jura",
+  "fr-cremant-du-jura",
+  "fr-macvin-du-jura"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

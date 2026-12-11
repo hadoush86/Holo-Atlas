@@ -56,8 +56,9 @@
   {
    "name": "ALBILLO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 41866",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "ALBILLO BLANCO",
@@ -98,8 +99,9 @@
   {
    "name": "ALBILLO DE GRANADA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 248",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "ALBILLO DE HUEBLA",
@@ -374,7 +376,8 @@
  "regions": [],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

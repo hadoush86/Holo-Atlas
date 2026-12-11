@@ -1041,7 +1041,7 @@
 "base": "Belina Hižakovo",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -1208,7 +1208,7 @@
 "base": "Bilan Bijeli",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -1870,7 +1870,7 @@
 "base": "Bílý Portugal",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -1879,7 +1879,7 @@
 "base": "Băbeasacă Gri",
 "colour_code": "G",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -1888,7 +1888,7 @@
 "base": "Băbeasacă Neagră",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -2137,7 +2137,7 @@
 "base": "Caiño Longo",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -2166,7 +2166,7 @@
 "base": "Caldoc Noir",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -2271,13 +2271,14 @@
 "verified": "prime-name match"
 },
 "Cannonau N": {
-"vivc": null,
+"vivc": 4461,
 "base": "Cannonau",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous: [4461, 17230]",
+"how": "expert curation",
+"why": "Cannonau is the Sardinian name of Garnacha Tinta (Grenache). The female-flowered Grenache biotype (VIVC 17230) is a separate accession, not the variety named in the Cannonau di Sardegna specification.",
 "searched": true,
-"prime": null
+"prime": "GARNACHA TINTA",
+"verified": "curated"
 },
 "Cantaro B": {
 "vivc": 2065,
@@ -2354,7 +2355,7 @@
 "base": "Carenyena",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -2860,7 +2861,7 @@
 "base": "Cipro",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -3144,13 +3145,14 @@
 "verified": "prime-name match"
 },
 "Corvina N": {
-"vivc": null,
+"vivc": 2863,
 "base": "Corvina",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous: [2863, 22682, 24567]",
+"how": "expert curation",
+"why": "The Valpolicella, Bardolino and Garda specifications mean Corvina Veronese. Corvinone is a different variety that the specifications list separately.",
 "searched": true,
-"prime": null
+"prime": "CORVINA VERONESE",
+"verified": "curated"
 },
 "Corvinone N": {
 "vivc": 2864,
@@ -3257,7 +3259,7 @@
 "base": "Croatina Crna",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -3322,13 +3324,14 @@
 "verified": "unique in VIVC"
 },
 "Cserszegi Füszeres B": {
-"vivc": null,
+"vivc": 3277,
 "base": "Cserszegi Füszeres",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "CSERSZEGI FUESZERES",
+"verified": "prime-name match"
 },
 "Csomorika B": {
 "vivc": 3281,
@@ -3528,20 +3531,21 @@
 "verified": "prime-name match"
 },
 "Dišeci Traminec B": {
-"vivc": null,
+"vivc": 12609,
 "base": "Dišeci Traminec",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "GEWUERZTRAMINER",
+"verified": "unique in VIVC"
 },
 "Dišeća Belina Bijela": {
 "vivc": null,
 "base": "Dišeća Belina Bijela",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -4149,7 +4153,7 @@
 "base": "Fetească Neagrăn",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -4502,13 +4506,14 @@
 "prime": null
 },
 "Frühroter Veltliner B": {
-"vivc": null,
+"vivc": 16157,
 "base": "Frühroter Veltliner",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "VELTLINER FRUEHROT",
+"verified": "unique in VIVC"
 },
 "Fuella Nera N": {
 "vivc": 4281,
@@ -4554,7 +4559,7 @@
 "base": "Gagarin Blue",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -4857,13 +4862,14 @@
 "verified": "prime-name match"
 },
 "Gewürztraminer B": {
-"vivc": null,
+"vivc": 12609,
 "base": "Gewürztraminer",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "GEWUERZTRAMINER",
+"verified": "prime-name match"
 },
 "Gewürztraminer Rs": {
 "vivc": 12609,
@@ -5185,13 +5191,14 @@
 "verified": "unique in VIVC"
 },
 "Grauer Burgunder B": {
-"vivc": null,
+"vivc": 9275,
 "base": "Grauer Burgunder",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PINOT GRIS",
+"verified": "unique in VIVC"
 },
 "Grecanico Dorato B": {
 "vivc": 4419,
@@ -5753,7 +5760,7 @@
 "base": "Incrocio Manzoni 2-14",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -5782,7 +5789,7 @@
 "base": "Incrocio Terzi 1",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -6167,13 +6174,14 @@
 "verified": "prime-name match"
 },
 "Korai Piros Veltelíni B": {
-"vivc": null,
+"vivc": 16157,
 "base": "Korai Piros Veltelíni",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "VELTLINER FRUEHROT",
+"verified": "unique in VIVC"
 },
 "Korinthiaki N": {
 "vivc": 6410,
@@ -6196,13 +6204,14 @@
 "verified": "prime-name match"
 },
 "Kraljevina B": {
-"vivc": null,
+"vivc": 24904,
 "base": "Kraljevina",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "KRALJEVINA",
+"verified": "prime-name match"
 },
 "Kraljevina Crvena Rs": {
 "vivc": null,
@@ -6615,7 +6624,7 @@
 "base": "Leányka",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -7360,14 +7369,14 @@
 "prime": null
 },
 "Mammolo N": {
-"vivc": null,
+"vivc": 10837,
 "base": "Mammolo",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous homonym in VIVC: COJONA (26365); SCIACCARELLO (10837)",
+"how": "expert curation",
+"why": "Mammolo of Tuscany (Chianti, Vino Nobile di Montepulciano) is identical to Sciaccarello of Corsica by DNA profiling, as recorded in VIVC.",
 "searched": false,
 "prime": "SCIACCARELLO",
-"verified": "homonym"
+"verified": "curated"
 },
 "Mandilaria N": {
 "vivc": 7300,
@@ -7393,7 +7402,7 @@
 "base": "Manseng",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -7512,7 +7521,7 @@
 "base": "Marcelan",
 "colour_code": "R",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -7860,7 +7869,7 @@
 "base": "Melnim Ybileen 1300",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8045,20 +8054,21 @@
 "verified": "unique in VIVC"
 },
 "Milia B": {
-"vivc": null,
+"vivc": 22818,
 "base": "Milia",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "MILIA",
+"verified": "prime-name match"
 },
 "Minnella Bianca B": {
 "vivc": null,
 "base": "Minnella Bianca",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8126,7 +8136,7 @@
 "base": "Mladen",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8165,7 +8175,7 @@
 "base": "Modrava",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8514,7 +8524,7 @@
 "base": "Moscatel Aromática (Maybe Synonym Of Moscatel De Alejandria?)",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8533,7 +8543,7 @@
 "base": "Moscatel De Grano Menudo",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8596,14 +8606,14 @@
 "prime": null
 },
 "Moscato Bianco B": {
-"vivc": null,
+"vivc": 8193,
 "base": "Moscato Bianco",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous homonym in VIVC: MOSCATO GIALLO (8056); MUSCAT A PETITS GRAINS BLANCS (8193)",
+"how": "expert curation",
+"why": "\"Moscato Bianco\" (Asti, Moscato d'Asti, etc.) is Muscat à Petits Grains Blancs. Moscato Giallo is a different variety that the specifications list separately.",
 "searched": false,
-"prime": "MOSCATO GIALLO",
-"verified": "homonym"
+"prime": "MUSCAT A PETITS GRAINS BLANCS",
+"verified": "curated"
 },
 "Moscato D Amburgo N": {
 "vivc": 8226,
@@ -8679,7 +8689,7 @@
 "base": "Moschato Alexandreias",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -8752,22 +8762,24 @@
 "prime": null
 },
 "Mourvedre N": {
-"vivc": null,
+"vivc": 7915,
 "base": "Mourvedre",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous: [5898, 7915]",
+"how": "expert curation",
+"why": "Mourvèdre is the French name of Monastrell (VIVC prime, origin Spain). VIVC's Kadarka homonym does not apply in any French PDO.",
 "searched": true,
-"prime": null
+"prime": "MONASTRELL",
+"verified": "curated"
 },
 "Mourvèdre N": {
-"vivc": null,
+"vivc": 7915,
 "base": "Mourvèdre",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous: [5898, 7915]",
+"how": "expert curation",
+"why": "As \"Mourvedre N\": the French name of Monastrell.",
 "searched": true,
-"prime": null
+"prime": "MONASTRELL",
+"verified": "curated"
 },
 "Mouyssaguès N": {
 "vivc": 8093,
@@ -8830,22 +8842,24 @@
 "verified": "prime-name match"
 },
 "Muscat": {
-"vivc": null,
+"vivc": 42189,
 "base": "Muscat",
 "colour_code": null,
-"how": null,
-"why": "ambiguous: [8053, 8186, 8193, 8198, 8241]",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": null,
+"searched": false,
+"prime": "MUSCAT NOIR",
+"verified": "prime-name match"
 },
 "Muscat Blanc B": {
-"vivc": null,
+"vivc": 8193,
 "base": "Muscat Blanc",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous: [7698, 8193, 16417]",
+"how": "expert curation",
+"why": "In French specifications \"Muscat blanc\" is short for Muscat blanc à petits grains. Muscat blanc de Meynieu and Bertille Seyve 2758 are not authorised wine varieties in those PDOs.",
 "searched": true,
-"prime": null
+"prime": "MUSCAT A PETITS GRAINS BLANCS",
+"verified": "curated"
 },
 "Muscat Blanc À Petits Grains": {
 "vivc": 8193,
@@ -9181,7 +9195,7 @@
 "base": "Negroamaro Precoce",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -9286,14 +9300,14 @@
 "verified": "unique in VIVC"
 },
 "Nero D'Avola N": {
-"vivc": null,
+"vivc": 1986,
 "base": "Nero D'Avola",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous homonym in VIVC: CALABRESE (1986); CALABRESE DI MONTENUOVO (22315)",
+"how": "expert curation",
+"why": "Nero d'Avola is Calabrese (VIVC prime). Calabrese di Montenuovo is a different variety, known as a parent of Merlot.",
 "searched": false,
 "prime": "CALABRESE",
-"verified": "homonym"
+"verified": "curated"
 },
 "Neronet N": {
 "vivc": 13980,
@@ -9729,7 +9743,7 @@
 "base": "Ošljevina Bijela",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -9754,13 +9768,14 @@
 "verified": "prime-name match"
 },
 "Palava B": {
-"vivc": null,
+"vivc": 8875,
 "base": "Palava",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PALAVA",
+"verified": "prime-name match"
 },
 "Pallagrello Bianco B": {
 "vivc": 26783,
@@ -9817,7 +9832,7 @@
 "base": "Pamig",
 "colour_code": "Rg",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -10210,14 +10225,14 @@
 "verified": "prime-name match"
 },
 "Petit Verdot N": {
-"vivc": null,
+"vivc": 12974,
 "base": "Petit Verdot",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous homonym in VIVC: PETIT VERDOT FAUX (41966); VERDOT PETIT (12974)",
+"how": "expert curation",
+"why": "Petit Verdot (VIVC prime VERDOT PETIT), the Bordeaux variety. \"Petit Verdot faux\" is an unrelated homonym.",
 "searched": false,
 "prime": "VERDOT PETIT",
-"verified": "homonym"
+"verified": "curated"
 },
 "Petite Arvine B": {
 "vivc": null,
@@ -10320,7 +10335,7 @@
 "base": "Piculit-Neri",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -10350,7 +10365,7 @@
 "colour_code": "N",
 "how": "expert curation",
 "why": "Listed only by Lombardy (Valtellina / Sondrio) appellations, where \"Pignola\" is the local variety Pignola Valtellinese (VIVC 9252). VIVC also uses the name for Pinot Noir, Forsellina and a white Pignola, which do not apply in Valtellina.",
-"searched": false,
+"searched": true,
 "prime": "PIGNOLA VALTELLINESE",
 "verified": "curated"
 },
@@ -10463,13 +10478,14 @@
 "verified": "unique in VIVC"
 },
 "Pinot Gris B": {
-"vivc": null,
+"vivc": 9275,
 "base": "Pinot Gris",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PINOT GRIS",
+"verified": "prime-name match"
 },
 "Pinot Gris G": {
 "vivc": 9275,
@@ -10532,13 +10548,14 @@
 "verified": "prime-name match"
 },
 "Pintes B": {
-"vivc": null,
+"vivc": 1146,
 "base": "Pintes",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "BEQUIGNOL GRIS",
+"verified": "unique in VIVC"
 },
 "Pintosa B": {
 "vivc": 9290,
@@ -11020,13 +11037,14 @@
 "verified": "unique in VIVC"
 },
 "Pálava B": {
-"vivc": null,
+"vivc": 8875,
 "base": "Pálava",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PALAVA",
+"verified": "prime-name match"
 },
 "Pálava Gr": {
 "vivc": 8875,
@@ -11138,13 +11156,14 @@
 "verified": "prime-name match"
 },
 "Radames B": {
-"vivc": null,
+"vivc": 23089,
 "base": "Radames",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "RADAMES",
+"verified": "prime-name match"
 },
 "Radgonska Ranina B": {
 "vivc": 1625,
@@ -11211,7 +11230,7 @@
 "base": "Ranuše Muškátová",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -11454,13 +11473,14 @@
 "verified": "unique in VIVC"
 },
 "Riesling Italico B": {
-"vivc": null,
+"vivc": 13217,
 "base": "Riesling Italico",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous: [10077, 13217]",
+"how": "expert curation",
+"why": "\"Riesling Italico\" is the Italian legal name of Welschriesling. It is unrelated to Riesling (Riesling Weiss), which Italian specifications call \"Riesling\" or \"Riesling Renano\".",
 "searched": true,
-"prime": null
+"prime": "WELSCHRIESLING",
+"verified": "curated"
 },
 "Riesling Renano B": {
 "vivc": 10077,
@@ -11865,7 +11885,7 @@
 "base": "Roter Räuschling",
 "colour_code": "Rg",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -11894,7 +11914,7 @@
 "base": "Roter Vetliner",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -12053,7 +12073,7 @@
 "base": "Rufete Serrano Blanco",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -12122,7 +12142,7 @@
 "base": "Rulenka",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -12171,7 +12191,7 @@
 "base": "Rušljin Crni",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -12190,7 +12210,7 @@
 "base": "Ryzlink Buketový",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -12434,13 +12454,14 @@
 "verified": "prime-name match"
 },
 "Sauvignon Gris B": {
-"vivc": null,
+"vivc": 10792,
 "base": "Sauvignon Gris",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "SAUVIGNON GRIS",
+"verified": "prime-name match"
 },
 "Sauvignon Gris G": {
 "vivc": 10792,
@@ -12720,13 +12741,14 @@
 "verified": "prime-name match"
 },
 "Septimer B": {
-"vivc": null,
+"vivc": 11494,
 "base": "Septimer",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "SEPTIMER",
+"verified": "prime-name match"
 },
 "Serbina N": {
 "vivc": 2826,
@@ -12908,13 +12930,14 @@
 "verified": "prime-name match"
 },
 "Sivi Pinot B": {
-"vivc": null,
+"vivc": 9275,
 "base": "Sivi Pinot",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PINOT GRIS",
+"verified": "unique in VIVC"
 },
 "Slarina N": {
 "vivc": 2372,
@@ -12997,13 +13020,14 @@
 "verified": "unique in VIVC"
 },
 "Souvignier Gris B": {
-"vivc": null,
+"vivc": 22629,
 "base": "Souvignier Gris",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "SOUVIGNIER GRIS",
+"verified": "prime-name match"
 },
 "Souvignier Gris Rs": {
 "vivc": 22629,
@@ -13204,13 +13228,14 @@
 "verified": "prime-name match"
 },
 "Szürkebarát B": {
-"vivc": null,
+"vivc": 9275,
 "base": "Szürkebarát",
 "colour_code": "B",
-"how": null,
-"why": "colour mismatch",
-"searched": true,
-"prime": null
+"how": "vivc cache",
+"why": "listed as white (B); VIVC records a grey/pink skin",
+"searched": false,
+"prime": "PINOT GRIS",
+"verified": "unique in VIVC"
 },
 "Sárfehér B": {
 "vivc": 24611,
@@ -13710,23 +13735,24 @@
 "verified": "prime-name match"
 },
 "Tocai Friulano B": {
-"vivc": null,
+"vivc": 12543,
 "base": "Tocai Friulano",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous homonym in VIVC: FRIULANO (12543); FURMINT (4292)",
+"how": "expert curation",
+"why": "Tocai Friulano is Friulano (Sauvignonasse), renamed in Italy after the 2007 Tokaj agreement. It is not Furmint.",
 "searched": false,
 "prime": "FRIULANO",
-"verified": "homonym"
+"verified": "curated"
 },
 "Tocai Rosso N": {
-"vivc": null,
+"vivc": 4461,
 "base": "Tocai Rosso",
 "colour_code": "N",
-"how": null,
-"why": "ambiguous: [4461, 17230]",
+"how": "expert curation",
+"why": "Tocai Rosso (Tai Rosso) of the Colli Berici and Vicenza is Garnacha Tinta (Grenache); VIVC lists the name as a synonym of the prime variety.",
 "searched": true,
-"prime": null
+"prime": "GARNACHA TINTA",
+"verified": "curated"
 },
 "Torbato B": {
 "vivc": 12590,
@@ -13852,7 +13878,7 @@
 "base": "Traminer Alb",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -13861,7 +13887,7 @@
 "base": "Traminer Aromat",
 "colour_code": null,
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -13870,7 +13896,7 @@
 "base": "Traminer Aromat Alb",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14115,7 +14141,7 @@
 "base": "Trnjak",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14124,7 +14150,7 @@
 "base": "Trojšćina Crvena",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14231,7 +14257,7 @@
 "base": "Tămâioasă Roză",
 "colour_code": "Rs",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14246,13 +14272,14 @@
 "verified": "prime-name match"
 },
 "Ugni Blanc B": {
-"vivc": null,
+"vivc": 12628,
 "base": "Ugni Blanc",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous: [8864, 12628, 13127]",
+"how": "expert curation",
+"why": "Ugni Blanc is the French name of Trebbiano Toscano, the Cognac and Armagnac grape. The other VIVC homonyms (Douradinha, Viura) are not meant in French specifications.",
 "searched": true,
-"prime": null
+"prime": "TREBBIANO TOSCANO",
+"verified": "curated"
 },
 "Uva Cão B": {
 "vivc": 12812,
@@ -14279,7 +14306,7 @@
 "base": "Uva Del Tunde'",
 "colour_code": "N",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14417,7 +14444,7 @@
 "base": "Veltliner Roter",
 "colour_code": "Rs",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14671,7 +14698,7 @@
 "base": "Vermentino B----Asprinio Bianco",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -14700,7 +14727,7 @@
 "base": "Vernaccia Di S. Giminiano",
 "colour_code": "B",
 "how": null,
-"why": "colour mismatch",
+"why": "not found in VIVC",
 "searched": true,
 "prime": null
 },
@@ -15012,13 +15039,14 @@
 "verified": "prime-name match"
 },
 "Weißer Burgunder B": {
-"vivc": null,
+"vivc": 9272,
 "base": "Weißer Burgunder",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous: [2455, 2473, 6312, 7615, 9272]",
+"how": "expert curation",
+"why": "\"Weißer Burgunder\" (Weißburgunder) is the German and Austrian legal name of Pinot Blanc. Historic synonym overlaps with Chardonnay, Chasselas, Melon and Knipperlé do not apply to current German or Austrian specifications, which list Chardonnay separately.",
 "searched": true,
-"prime": null
+"prime": "PINOT BLANC",
+"verified": "curated"
 },
 "Weißer Elbling B": {
 "vivc": 3865,
@@ -15051,13 +15079,14 @@
 "verified": "unique in VIVC"
 },
 "Weißer Riesling B": {
-"vivc": null,
+"vivc": 10077,
 "base": "Weißer Riesling",
 "colour_code": "B",
-"how": null,
-"why": "ambiguous: [10077, 13217]",
+"how": "expert curation",
+"why": "\"Weißer Riesling\" is the German legal variety name of Riesling (VIVC prime RIESLING WEISS). It is never Welschriesling.",
 "searched": true,
-"prime": null
+"prime": "RIESLING WEISS",
+"verified": "curated"
 },
 "Weißer Räuschling B": {
 "vivc": 9874,

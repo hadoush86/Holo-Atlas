@@ -312,9 +312,19 @@
     }
    ],
    "harvest": "Grapes harvested at good ripeness; the harvest must be protected from rain during transport and reception",
-   "note": "Still dry white wine from Chardonnay B only. Base yield 60 hl/ha. The maximum yield (rendement butoir) rose from 70 to 75 hl/ha under AM01 (OJ C/2025/2447), which cites climate-related shortfalls. Natural alcohol at least 10 %; at most 13 % total after enrichment. Residual sugar at most 3 g/L, or 4 g/L if total acidity is at least 4.13 g/L as tartaric. Oak pieces (chips) are banned, as are continuous presses and irrigation. Planting density at least 5,500 vines/ha; average row spacing at most 1.2 m (1.6 m on slopes of 40 % or more), and never above 2 m under AM01. Pruning: cordon de Royat, single or double Guyot, or the traditional taille Chablis."
+   "note": "Still dry white wine from Chardonnay B only. Base yield 60 hl/ha. The maximum yield (rendement butoir) rose from 70 to 75 hl/ha under AM01 (OJ C/2025/2447), which cites climate-related shortfalls. Natural alcohol at least 10 %; at most 13 % total after enrichment. Residual sugar at most 3 g/L, or 4 g/L if total acidity is at least 4.13 g/L as tartaric. Oak pieces (chips) are banned, as are continuous presses and irrigation. Planting density at least 5,500 vines/ha; average row spacing at most 1.2 m (1.6 m on slopes of 40 % or more), and never above 2 m under AM01. Pruning: cordon de Royat, single or double Guyot, or the traditional taille Chablis.",
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "prohibited"
   },
   "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5287",
     "title": "Cahier des charges AOC Chablis (décret 2011-1752), eAmbrosia PDO-FR-A0736",
@@ -335,6 +345,26 @@
     "publisher": "Official Journal of the European Union",
     "accessed": "2026-12-11",
     "tier": "official"
+   }
+  ],
+  "eu_categories": [
+   "Wine"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
  }

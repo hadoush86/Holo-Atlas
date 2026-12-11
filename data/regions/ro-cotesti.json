@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,87 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "crimposie-selectionata",
+   "feteasca-alba",
+   "feteasca-regala",
+   "francuse",
+   "furmint",
+   "galbena-de-odobesti",
+   "kadarka-kek",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "negru-aromat",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sarba",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Băbeasacă Gri G",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 135.0,
+   "max_yield_kg_ha": 21500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

@@ -31,8 +31,9 @@
   {
    "name": "GRECO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 41805",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "GRECO AD ACINI PICCOLI",
@@ -164,10 +165,33 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-amelia",
+  "it-assisi",
+  "it-castelli-di-jesi-verdicchio-riserva",
+  "it-colli-altotiberini",
+  "it-colli-del-trasimeno",
+  "it-colli-maceratesi",
+  "it-colli-martani",
+  "it-colli-perugini",
+  "it-colli-pesaresi",
+  "it-esino",
+  "it-falerio",
+  "it-lago-di-corbara",
+  "it-montefalco",
+  "it-offida",
+  "it-orvieto",
+  "it-spoleto",
+  "it-terre-di-offida",
+  "it-todi",
+  "it-torgiano",
+  "it-verdicchio-di-matelica",
+  "it-verdicchio-di-matelica-riserva"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

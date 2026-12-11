@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,97 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarelhao",
+   "alvarinho",
+   "amaral",
+   "arinto",
+   "avesso",
+   "azal-branco",
+   "baga",
+   "batoca",
+   "borracal",
+   "branco-escola",
+   "caino-blanco",
+   "cascal",
+   "docal-tinto",
+   "doce",
+   "esganinho",
+   "esganoso",
+   "espadeiro-tinto",
+   "fernao-pires",
+   "folgasao",
+   "gouveio",
+   "grand-noir",
+   "labrusco",
+   "lameiro",
+   "loureiro-blanco",
+   "malvasia-fina",
+   "manseng-noir",
+   "padeiro",
+   "pedral",
+   "piquepoul-noir",
+   "rabo-de-anho",
+   "sao-mamede",
+   "semillon",
+   "sercial",
+   "touriga-nacional",
+   "trajadura",
+   "trincadeira",
+   "verdelho-tinto",
+   "verdial-tinto",
+   "vinhao"
+  ],
+  "unresolved": [
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   },
+   {
+    "name": "Mourisco N",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   },
+   {
+    "name": "Tália B",
+    "why": "ambiguous: [8864, 12628, 15684]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 13500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

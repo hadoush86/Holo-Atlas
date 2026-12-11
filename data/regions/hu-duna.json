@@ -33,12 +33,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -67,5 +70,75 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "csaba-gyoengye",
+   "cserszegi-fueszeres",
+   "ezerjo",
+   "feteasca-regala",
+   "irsai-oliver",
+   "izsaki-sarfeher",
+   "kadarka-kek",
+   "karat",
+   "koevidinka",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "nektar",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "veltliner-gruen",
+   "welschriesling",
+   "zefir",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

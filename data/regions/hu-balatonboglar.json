@@ -33,12 +33,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -67,5 +70,87 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cot",
+   "csaba-gyoengye",
+   "cserszegi-fueszeres",
+   "csoka-szoeloe",
+   "csomorika",
+   "feteasca-regala",
+   "furmint",
+   "harslevelue",
+   "irsai-oliver",
+   "kadarka-kek",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "semillon",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Gohér B",
+    "why": "ambiguous homonym in VIVC: GRASA DE COTNARI (4948); AUGSTER WEISS (767)"
+   },
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Aerated Semi-Sparkling Wine",
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

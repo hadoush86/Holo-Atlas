@@ -107,18 +107,26 @@ def vivc_search(name):
 
 def pick(cands, code, info, country):
     """Choose one VIVC id from (vid, how) candidates using colour, then prime-name preference, then origin country."""
+    if not cands:
+        return None, "not found in VIVC"
+    note = None
     c = [(v, h) for v, h in cands if code is None or info.get(v, {}).get("colour") in COLOUR.get(code, set())]
+    if not c and code == "B":
+        # The OIV code "B" marks varieties used for white wine; grey- and pink-skinned grapes (Grauburgunder,
+        # Szürkebarát, Roter Veltliner, Souvignier Gris) are listed as B but VIVC records the skin as GRIS/ROSE.
+        c = [(v, h) for v, h in cands if info.get(v, {}).get("colour") in {"GRIS", "ROSE"}]
+        note = "listed as white (B); VIVC records a grey/pink skin"
     if not c:
         return None, "colour mismatch"
     ids = {v for v, _ in c}
     if len(ids) == 1:
-        return ids.pop(), None
+        return ids.pop(), note
     primes = {v for v, h in c if h == "prime"}
     if len(primes) == 1:
-        return primes.pop(), None
+        return primes.pop(), note
     same = {v for v in ids if (info.get(v, {}).get("country") or "") == country}
     if len(same) == 1:
-        return same.pop(), None
+        return same.pop(), note
     return None, f"ambiguous: {sorted(ids)}"
 
 
@@ -152,7 +160,7 @@ def resolve_all(rows):
         how = "vivc cache"
         if vid is None and prev.get("how") == "vivc search" and prev.get("vivc"):
             continue  # keep an earlier exact-name VIVC search result
-        if vid is not None and prev.get("vivc") not in (None, vid):
+        if vid is not None and prev.get("vivc") not in (None, vid) and prev.get("verified") != "curated":
             changed.append((n, prev.get("prime"), info.get(vid, {}).get("prime")))
         if vid is None:
             try:

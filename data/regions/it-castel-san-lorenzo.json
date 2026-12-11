@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,124 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "barbera-nera",
+   "barbera-sarda",
+   "biancolella",
+   "bombino-bianco",
+   "bombino-nero",
+   "bovale",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "caddiu",
+   "calabrese",
+   "canaiolo-nero",
+   "carignan-noir",
+   "cesanese-comune",
+   "coda-di-volpe-bianca",
+   "cot",
+   "croatina",
+   "dolcetto",
+   "fenile",
+   "fiano",
+   "fiudedda",
+   "forastera",
+   "gaglioppo",
+   "garnacha-tinta",
+   "ginestra",
+   "giro-nero",
+   "graciano",
+   "greco",
+   "gregu-nieddu",
+   "lagorthi",
+   "malvasia-bianca",
+   "marzemino",
+   "medrulinu",
+   "merlot-noir",
+   "molinera",
+   "monica-nera",
+   "montepulciano",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "nera-del-ponte",
+   "nieddera",
+   "nieddu-mannu",
+   "nigheddu-polchinu",
+   "pascale-di-cagliari",
+   "pepella",
+   "piedirosso",
+   "pinot-noir",
+   "primitivo",
+   "procu-nieddu",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "ripolo",
+   "saluda-e-passa",
+   "sangiovese",
+   "sciaccarello",
+   "sciascinoso",
+   "syrah",
+   "teroldego",
+   "tintore",
+   "trebbiano-toscano",
+   "tronto"
+  ],
+  "unresolved": [
+   {
+    "name": "Bovale Grande N",
+    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); NIEDDU MANNU (8546)"
+   },
+   {
+    "name": "Caricagiola N",
+    "why": "ambiguous: [761, 8951]"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

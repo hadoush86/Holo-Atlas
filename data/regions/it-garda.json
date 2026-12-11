@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,188 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "aspiran-bouschet",
+   "barbera-nera",
+   "bellagna",
+   "bianchetta-trevigiana",
+   "blaufraenkisch",
+   "brugnara",
+   "bussanello",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "chardonnay-blanc",
+   "corbeau",
+   "corbina",
+   "cortese",
+   "corvina-veronese",
+   "corvinone-veronese",
+   "croatina",
+   "dindarella",
+   "dolcetto",
+   "durella",
+   "erbaluce-bianca",
+   "erbamat",
+   "fleurtai",
+   "forsellina",
+   "fortana-nera",
+   "freisa",
+   "friulano",
+   "gamay-noir",
+   "garganega",
+   "goldtraminer",
+   "gosen",
+   "grapariol",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "helios",
+   "iasma-eco-1",
+   "iasma-eco-2",
+   "iasma-eco-3",
+   "iasma-eco-4",
+   "invernenga",
+   "johanniter",
+   "julius",
+   "kerner",
+   "lagrein",
+   "lambrusco-a-foglia-frastagliata",
+   "lambrusco-del-casetta",
+   "lambrusco-di-sorbara",
+   "lambrusco-grasparossa",
+   "lambrusco-maestri",
+   "lambrusco-marani",
+   "lambrusco-salamino",
+   "lambrusco-viadanese",
+   "maiolina",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "marselan",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "molinara",
+   "montepulciano",
+   "moradella",
+   "mornasca",
+   "moscato-di-scanzo",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "nosiola",
+   "oseleta",
+   "palava",
+   "pignola-valtellinese",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "prior",
+   "raboso-veronese",
+   "rebo",
+   "regent",
+   "riesling-weiss",
+   "rondinella",
+   "rossignola",
+   "rossola-nera",
+   "sangiovese",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "schiava-lombarda",
+   "semillon",
+   "sennen",
+   "silvaner-gruen",
+   "solaris",
+   "soreli",
+   "souvignier-gris",
+   "syrah",
+   "teroldego",
+   "terzi-1",
+   "timorasso",
+   "trebbiano-giallo",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "turchetta",
+   "uva-rara",
+   "veltliner-gruen",
+   "verdea",
+   "verdese",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vespolina",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   },
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Negrara N",
+    "why": "ambiguous: [8448, 8449, 22682]"
+   },
+   {
+    "name": "Schiava N",
+    "why": "ambiguous: [10823, 10825]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 74.8,
+   "max_yield_kg_ha": 16000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

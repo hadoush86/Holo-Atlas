@@ -114,7 +114,7 @@ def main():
     rids = {r["id"] for r in regions}
     missing_g, missing_back = [], []
     for r in regions:
-        for k in ("principal", "secondary"):
+        for k in ("principal", "secondary", "permitted"):
             for gid in r.get("grapes", {}).get(k, []):
                 if gid not in gids:
                     missing_g.append((r["id"], gid))
@@ -124,8 +124,8 @@ def main():
                 missing_back.append((g["id"], rid))
     if missing_g or missing_back:
         fails.append(f"grape cross-links broken: {missing_g[:10]} {missing_back[:10]}")
-    linked = sum(1 for r in regions if r.get("grapes"))
-    report.append(f"[crosslink] regions with grape lists: {linked} (filled in Phase 4); broken links: {len(missing_g) + len(missing_back)}")
+    linked = sum(1 for r in regions if (r.get("grapes") or {}).get("permitted") or (r.get("grapes") or {}).get("principal"))
+    report.append(f"[crosslink] regions with grape lists: {linked}; broken links: {len(missing_g) + len(missing_back)}")
 
     if "--skip-boundaries" in sys.argv:
         report.append("[boundary] skipped (--skip-boundaries)")

@@ -37,8 +37,9 @@
   {
    "name": "NIEDDERA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 8545",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "NIURU",
@@ -166,10 +167,34 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-alcamo",
+  "it-alto-adige",
+  "it-contea-di-sclafani",
+  "it-contessa-entellina",
+  "it-delia-nivolelli",
+  "it-eloro",
+  "it-erice",
+  "it-lago-di-caldaro",
+  "it-mamertino",
+  "it-marsala",
+  "it-menfi",
+  "it-monreale",
+  "it-noto",
+  "it-riesi",
+  "it-salaparuta",
+  "it-sambuca-di-sicilia",
+  "it-santa-margherita-di-belice",
+  "it-sciacca",
+  "it-sicilia",
+  "it-siracusa",
+  "it-valdadige",
+  "it-vittoria"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

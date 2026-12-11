@@ -91,8 +91,9 @@
   {
    "name": "PALLAGRELLO BIANCO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 26783",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   }
  ],
  "origin": {
@@ -128,10 +129,30 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-aversa",
+  "it-barletta",
+  "it-campi-flegrei",
+  "it-castel-san-lorenzo",
+  "it-cilento",
+  "it-costa-d-amalfi",
+  "it-falanghina-del-sannio",
+  "it-falerno-del-massico",
+  "it-fiano-di-avellino",
+  "it-galluccio",
+  "it-gioia-del-colle",
+  "it-greco-di-tufo",
+  "it-irpinia",
+  "it-ischia",
+  "it-penisola-sorrentina",
+  "it-san-severo",
+  "it-sannio",
+  "it-vesuvio"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

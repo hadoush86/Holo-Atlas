@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,142 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "albana-bianca",
+   "albarola",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "barsaglina",
+   "biancone",
+   "bonamico",
+   "bracciola-nera",
+   "bruni-54",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "caloria",
+   "canaiolo-nero",
+   "canina-nera",
+   "carignan-noir",
+   "carmenere",
+   "cesanese-d-affile",
+   "ciliegiolo",
+   "clairette-blanche",
+   "colombana-nera",
+   "cot",
+   "durella",
+   "fiano",
+   "foglia-tonda",
+   "gamay-noir",
+   "gralima",
+   "grand-noir",
+   "grechetto-bianco",
+   "greco",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "lambrusco-maestri",
+   "maiolica",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "malvasia-nera-di-brindisi",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mazzese",
+   "merlese",
+   "merlot-noir",
+   "monastrell",
+   "mondeuse-noire",
+   "montepulciano",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "nocchianello-nero",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "pinot-noir",
+   "pollera-nera",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "roussin",
+   "sagrantino",
+   "sangiovese",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "sciaccarello",
+   "semillon",
+   "syrah",
+   "tempranillo-tinto",
+   "teroldego",
+   "terzi-1",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vermentino-nero",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   },
+   {
+    "name": "Vernaccia Di S. Giminiano B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

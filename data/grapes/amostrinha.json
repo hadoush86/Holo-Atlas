@@ -1,0 +1,97 @@
+{
+ "id": "amostrinha",
+ "prime_name": "AMOSTRINHA",
+ "display_name": "Amostrinha",
+ "vivc": 7451,
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AMOSTRINHA NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PRETO MARTINHO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 9685",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "PRETO MARTINHO (AVEIRAS)",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PRETO MARTINHO (RIBATEJO)",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PRETO MARTINHO DO OESTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "PORTUGAL",
+  "parents": [
+   "CAYETANA BLANCA"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7451",
+    "title": "VIVC passport 7451 — AMOSTRINHA",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7451",
+   "title": "VIVC passport 7451 — AMOSTRINHA",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "pt-alenquer",
+  "pt-carcavelos",
+  "pt-dotejo",
+  "pt-encostas-d-aire",
+  "pt-obidos"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

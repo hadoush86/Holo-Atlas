@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,103 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albaranzeuli-bianco",
+   "alvarega",
+   "ansonica",
+   "argu-mannu",
+   "arneis",
+   "arvesiniadu",
+   "bianca-addosa",
+   "bianca-remungia",
+   "biancolella",
+   "clairette-blanche",
+   "codronisca",
+   "cortese",
+   "cranaccia-arussa",
+   "cuccuau",
+   "doronadu",
+   "fiano",
+   "forastera",
+   "friulano",
+   "garganega",
+   "greco",
+   "guarnaccia",
+   "heben",
+   "licronaxu",
+   "malvasia-bianca-di-candia",
+   "malvasia-dubrovacka",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "mara-bianca",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nasco",
+   "nuragus",
+   "pinot-blanc",
+   "retagliado-bianco",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "selezione-vedele",
+   "semidano",
+   "silvaner-gruen",
+   "sinnidanu",
+   "tourbat",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verduzzo-friulano",
+   "vermentino",
+   "vernaccia-di-oristano",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Vernaccia Di S. Giminiano B",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Aniga Bragia B",
+    "why": "colour mismatch"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 16000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

@@ -79,8 +79,9 @@
   {
    "name": "CSOMORIKA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 3281",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "DUENNSCHALIGE",
@@ -513,10 +514,19 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "hu-eger",
+  "hu-etyek-buda",
+  "hu-kali",
+  "hu-neszmely",
+  "hu-pannon",
+  "hu-pecs",
+  "hu-somloi"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

@@ -115,8 +115,9 @@
   {
    "name": "PECORELLO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 9071",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "PECORELLO DI ROGLIANO",
@@ -332,10 +333,63 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-abruzzo",
+  "it-amelia",
+  "it-aprilia",
+  "it-assisi",
+  "it-atina",
+  "it-cannellino-di-frascati",
+  "it-castelli-di-jesi-verdicchio-riserva",
+  "it-castelli-romani",
+  "it-cerveteri",
+  "it-cesanese-di-affile",
+  "it-circeo",
+  "it-colli-albani",
+  "it-colli-altotiberini",
+  "it-colli-del-trasimeno",
+  "it-colli-della-sabina",
+  "it-colli-etruschi-viterbesi",
+  "it-colli-lanuvini",
+  "it-colli-maceratesi",
+  "it-colli-martani",
+  "it-colli-perugini",
+  "it-colli-pesaresi",
+  "it-controguerra",
+  "it-cori",
+  "it-esino",
+  "it-est-est-est-di-montefiascone",
+  "it-falerio",
+  "it-frascati-superiore",
+  "it-genazzano",
+  "it-grottino-di-roccanova",
+  "it-lago-di-corbara",
+  "it-marino",
+  "it-matera",
+  "it-montefalco",
+  "it-nettuno",
+  "it-offida",
+  "it-ortona",
+  "it-orvieto",
+  "it-roma",
+  "it-spoleto",
+  "it-tarquinia",
+  "it-terracina",
+  "it-terre-dell-alta-val-d-agri",
+  "it-terre-di-offida",
+  "it-terre-tollesi",
+  "it-todi",
+  "it-torgiano",
+  "it-trebbiano-d-abruzzo",
+  "it-velletri",
+  "it-verdicchio-di-matelica",
+  "it-verdicchio-di-matelica-riserva",
+  "it-vignanello"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

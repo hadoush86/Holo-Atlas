@@ -350,9 +350,18 @@
    "note": "Yields are set in kilograms of grapes, not hectolitres: base yield 10,400 kg/ha and upper limit (rendement butoir) 15,500 kg/ha. Pressing is limited to 102 L of settled must per 160 kg of grapes, with the cuvée and taille fractions vinified separately. Second fermentation in glass bottles only, with tirage from 1 January after the harvest. At most 13 % total alcohol after enrichment. Oak pieces are banned. Wine must be sold in the bottle it fermented in, except formats under 75 cl or over 150 cl (2023; previously 37.5 cl and 300 cl). Bottles must be bought new. Rosé may be made by blending white and red wine before tirage, or by maceration or saignée. Reserve: set-aside volumes are capped at 10,000 kg/ha (2024; previously 8,000).",
    "varieties_note": "Main varieties: Arbane B, Chardonnay B, Meunier N, Petit Meslier B, Pinot Blanc B, Pinot Gris G and Pinot Noir N. Chardonnay Rose was added in 2026. Voltis B, a disease-resistant variety 'of interest for adaptation', was added in 2023 with limits: at most 5 % of the holding's plantings (from 2024, plantings within 20 m of dwellings do not count towards this) and at most 10 % of a blend, never alone.",
    "vineyard_practice": "Density (2023): rows at most 2.0 m apart, vines 0.70-1.50 m apart in the row, and the two spacings may sum to at most 3.0 m. Pruning: Chablis, Cordon de Royat, Vallée de la Marne or Guyot, with at most 18 buds per m². Since 2023, inter-row cover is required from 30 November to 31 January. Since 2026, chemical weeding is allowed only on a strip up to 40 cm either side of the row.",
-   "max_yield_kg_ha": 15500
+   "max_yield_kg_ha": 15500,
+   "irrigation": "prohibited"
   },
   "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
     "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
@@ -387,6 +396,32 @@
     "publisher": "Official Journal of the European Union",
     "accessed": "2026-12-11",
     "tier": "official"
+   }
+  ],
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "arbane",
+   "chardonnay-blanc",
+   "meslier-petit",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
  }

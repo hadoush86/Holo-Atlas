@@ -43,8 +43,9 @@
   {
    "name": "MALVASIA ROSA",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 16361",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   }
  ],
  "origin": {
@@ -82,10 +83,38 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-alba",
+  "it-alta-langa",
+  "it-barbera-d-asti",
+  "it-brachetto-d-acqui",
+  "it-calosso",
+  "it-canavese",
+  "it-carema",
+  "it-cisterna-d-asti",
+  "it-colli-tortonesi",
+  "it-collina-torinese",
+  "it-colline-novaresi",
+  "it-colline-saluzzesi",
+  "it-coste-della-sesia",
+  "it-dolcetto-di-ovada",
+  "it-freisa-di-chieri",
+  "it-langhe",
+  "it-malvasia-di-castelnuovo-don-bosco",
+  "it-monferrato",
+  "it-piemonte",
+  "it-pinerolese",
+  "it-roero",
+  "it-sizzano",
+  "it-terre-alfieri",
+  "it-valli-ossolane",
+  "it-valsusa",
+  "it-verduno-pelaverga"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

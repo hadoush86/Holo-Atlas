@@ -33,12 +33,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -67,5 +70,122 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bela-dinka",
+   "bianchetta-trevigiana",
+   "boschera",
+   "chardonnay-blanc",
+   "cividin-bianco",
+   "cortese",
+   "dorona-veneziana",
+   "durella",
+   "erbamat",
+   "flavis",
+   "fleurtai",
+   "friulano",
+   "garganega",
+   "glera",
+   "goldtraminer",
+   "grapariol",
+   "helios",
+   "iasma-eco-3",
+   "iasma-eco-4",
+   "italica",
+   "johanniter",
+   "kerner",
+   "lagarino-bianco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-2-3",
+   "manzoni-bianco",
+   "maor",
+   "marzemina-bianca",
+   "montagna",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "nosiola",
+   "palava",
+   "pedevenda",
+   "perera-gialla",
+   "picolit",
+   "pinella",
+   "pinot-blanc",
+   "pinot-gris",
+   "ribolla-gialla",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "sciaglin",
+   "semillon",
+   "silvaner-gruen",
+   "solaris",
+   "soreli",
+   "souvignier-gris",
+   "terlaner",
+   "trebbiano-giallo",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "ucelut",
+   "veltliner-gruen",
+   "verdicchio-bianco",
+   "verdiso",
+   "verduzzo-friulano",
+   "verduzzo-trevigiano",
+   "vespaiola",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Vitouska B",
+    "why": "ambiguous: [16017, 24412]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 126.0,
+   "max_yield_kg_ha": 18000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }

@@ -13,8 +13,9 @@
   {
    "name": "BALAFANT",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "conflicts_with": "VIVC 22932",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
   },
   {
    "name": "BLAUSTINGL WEISS",
@@ -236,10 +237,23 @@
    "tier": "secondary"
   }
  ],
- "regions": [],
+ "regions": [
+  "it-carso",
+  "it-colli-orientali-del-friuli-picolit",
+  "it-collio-goriziano",
+  "it-delle-venezie",
+  "it-friuli",
+  "it-friuli-annia",
+  "it-friuli-colli-orientali",
+  "it-friuli-latisana",
+  "it-lison",
+  "it-lison-pramaggiore",
+  "it-rosazzo"
+ ],
  "inclusion": {
   "reasons": [
-   "wikidata_vivc_candidate"
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
   ]
  },
  "completeness": {

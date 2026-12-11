@@ -30,12 +30,15 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
    "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "all content groups"
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
   ]
  },
  "location": {
@@ -64,5 +67,96 @@
    }
   ],
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "ancellotta",
+   "avana",
+   "avarengo",
+   "barbera-nera",
+   "brachetto",
+   "bragat-rosa",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cellerina",
+   "chatus",
+   "ciliegiolo",
+   "cornarea",
+   "croatina",
+   "dolcetto",
+   "doux-d-henri",
+   "durasa",
+   "freisa",
+   "gamay-noir",
+   "gamba-rossa",
+   "grignolino",
+   "lambrusca-di-alessandria",
+   "malvasia-di-casorzo",
+   "malvasia-di-schierano",
+   "malvasia-nera-lunga",
+   "merlot-noir",
+   "montanera",
+   "moscato-nero-di-acqui",
+   "nebbiolo",
+   "ner-d-ala",
+   "neretta-cuneese",
+   "neretto-di-bairo",
+   "passau",
+   "pelaverga",
+   "pelaverga-piccolo",
+   "persan",
+   "pinot-noir",
+   "plassa",
+   "quagliano",
+   "ruche",
+   "sangiovese",
+   "syrah",
+   "teroldego",
+   "uva-rara",
+   "uvalino",
+   "verdot-petit",
+   "vespolina"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
  }
 }
