@@ -49,7 +49,7 @@ export function startEntry(host, { id, name, country, code, year, reduced }) {
   const T = seenBefore(id) ? 1000 : 2600;
   markSeen(id);
   const el = document.createElement('div');
-  el.id = 'entry'; el.setAttribute('role', 'presentation');
+  el.id = 'entry';
   el.style.setProperty('--T', `${T}ms`);
   const fs = Math.max(26, Math.min(64, Math.round(1150 / Math.max(8, name.length))));
   el.innerHTML = `

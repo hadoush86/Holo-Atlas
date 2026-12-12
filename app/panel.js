@@ -352,7 +352,7 @@ export async function grapeSheet(id) {
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
     <dl><dt>Country/area</dt><dd>${esc(o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : 'not recorded')}</dd>
-      ${o.parents?.length ? `<dt>Parents (DNA)</dt><dd>${o.parents.map(esc).join(' × ')}</dd>` : ''}
+      ${o.parents?.length ? `<dt>Parents (DNA)</dt><dd>${o.parents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : ''}
       ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
       ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}</dl>
     <h2>Synonyms (${syn.length})</h2>

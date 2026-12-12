@@ -283,7 +283,7 @@ async function showCountry(iso) {
   if (state.country !== iso) return;
   const regs = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy);
   setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${r.tr || r.local}, ${r.lvl}` })));
-  crumbs([[iso, `#/c/${iso}`]]);
+  crumbs([[cname || iso, `#/c/${iso}`]]);
 }
 
 async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
@@ -293,6 +293,7 @@ async function showRegion(id) {
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
   const cn = await countryName(r.c);
+  state.region = id; state.country = r.c;
   // wine-label entry effect while the camera flies in (needs the 3D view; off under reduced motion)
   let fx = null;
   if (renderer && r.xy) {
@@ -305,7 +306,6 @@ async function showRegion(id) {
     const p = fly(to, new THREE.Vector3(), ms);
     return fx ? Promise.race([p, fx.skipped.then(() => { cancelAnim(); camera.position.copy(to); controls.update(); requestRender(); })]) : p;
   };
-  state.region = id; state.country = r.c;
   globe?.setHighlight(r.c);
   if (!r.tile || !renderer) {
     // no 3D tile yet: zoom the globe to the region point
@@ -328,7 +328,7 @@ async function showRegion(id) {
   tileP.catch(() => {});
   if (r.xy) await flyIn(ll2v(r.xy[0], r.xy[1], 1.06));
   if (state.region !== id) return;
-  if (!fx) statusEl.textContent = 'Loading terrain…';
+  if (!fx || !document.getElementById('entry')) statusEl.textContent = 'Loading terrain…';
   let tile;
   try { tile = await tileP; } catch (e) { fx?.remove(); console.error('Terrain failed', r.tile, e); showError('The 3D terrain did not load. Check your connection and try again.'); return; }
   statusEl.textContent = '';
@@ -469,7 +469,7 @@ function placeCountryLabels() {
 // wine region names beside their markers: top-level official regions first, sub-appellations appear as you zoom
 // in (same level of detail as the markers), following the official parent/child hierarchy; a name that would
 // overlap a country name or a more senior region is left out until there is room
-let rOrder = null;
+let rOrder = null, rPos = null;
 const rEls = new Map();
 function placeRegionLabels(placed) {
   const box = $('#rlabels');
@@ -478,6 +478,7 @@ function placeRegionLabels(placed) {
   if (state.level === 'region' || d > 2.45) { box.hidden = true; return; }
   box.hidden = false;
   const regs = globe.dotRegions, depth = globe.dotDepth;
+  if (!rPos) rPos = regs.map(r => ll2v(r.xy[0], r.xy[1], 1.003));
   if (!rOrder) rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0)
     || (regs[b].kids?.length || 0) - (regs[a].kids?.length || 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
   const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3(), eye = camera.position.clone().normalize();
@@ -491,8 +492,8 @@ function placeRegionLabels(placed) {
     if (globe.filterIds && d > 1.9 && depth[i] > .5 && !state.country) continue;
     if (depth[i] > minDepthOK) continue;
     if (state.country && r.c !== state.country && d < 2.2) continue;
-    const p = ll2v(r.xy[0], r.xy[1], 1.003);
-    if (p.clone().normalize().dot(eye) < 0.4) continue;
+    const p = rPos[i];
+    if ((p.x * eye.x + p.y * eye.y + p.z * eye.z) / 1.003 < 0.4) continue;
     v.copy(p).project(camera);
     const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
     let l = rEls.get(i);

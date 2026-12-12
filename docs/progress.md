@@ -1,0 +1,78 @@
+# Terroir Atlas: progress on the 12 December 2026 requests
+
+Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
+folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-0`.
+
+## Blocked in the cloud workspace (needs the Claude Code session on Hadoush's machine)
+
+The cloud workspace that did this round cannot reach the official EU register, the satellite and terrain services or
+the national legal sites (the network refuses those hosts). So these were not done here:
+
+1. **Translations of official texts.** The translation cache in the repo holds 587 of 1,424 single documents; all 587
+   are now applied (586 regions carry official texts, up from 153). The other ~837 need
+   `pipeline/src/fetch_specs.py` (eAmbrosia, `ec.europa.eu`) and then `official_texts.py translate` and `apply`.
+   `pipeline/raw/specs/` is gitignored and was not in the repo, so the fetch has to run again.
+2. **Terrain bakes.** `data/tiles_plan.json` has 483 tiles, all baked. 650 regions with a map point have no tile:
+   GR 111, IT 103, CL 77, AR 70, FR 69, DE 26, CH 21, NL 12, PT 9, RO 9, BR 7, ZA 7, GE 6, HU 5, MD 5, CY 4, DK 4,
+   AT 3, SI 3, BG 2, CZ 2, BE 2, GB 2, SK 1, MT 1. An incremental plan that keeps the 483 tiles and adds 561 new ones
+   was drafted (not committed; it is a small change to `plan_tiles.py`: plan only regions not yet covered).
+   Baking needs earth-search.aws.element84.com, registry.opendata.aws, files.isric.org, overpass-api.de and the
+   TerraClimate/CHELSA hosts. **Size warning:** tiles are ~1 MB each; the site is 719 MB now, so ~561 more tiles would
+   pass the 950 MB limit in `tools/deploy_pages.sh`. Decide first: lower tile resolution, host tiles elsewhere, or bake
+   only the most important regions.
+3. **CHECK items and official-source additions** (national tiers from MASAF/Weinverordnung/DAC/IVV/INAO, grape roles
+   with percentages, rules with conditions, Burgundy premier crus, Chablis climats, Mosel must weights, Bordeaux
+   density, Chile Decreto 464, Bannockburn Köppen, "Les Petis Monts"): none verified, data left as it was.
+4. **Browser tests** (`tests/phase5.mjs`, `tests/smoke.mjs`, new `tests/nogl.mjs`) need Chromium, which could not be
+   downloaded here. Only syntax checks and a Node render of 125 region pages, 3 grape pages and the filter ran.
+   Run all three before the next deploy.
+
+## Done
+
+- **Pending work:** 587 cached translations applied; translation cleanup (doubled bullets, Genache, "allows him/his",
+  repeated words; colour words kept). Rest blocked, see above.
+- **Must-fix 1, no WebGL:** every globe/controls/renderer call guarded, sheets render before the globe moves, a 2D
+  background with a note, pins list. Test `tests/nogl.mjs` (WebGL stubbed, 503 on a region file, Retry).
+- **Must-fix 2:** plain error with a Retry button, details to the console, status cleared at every route.
+- **Must-fix 3:** Beginner region page leads with "At a glance" (what it is, colour, style, main grapes, Sommelier's
+  note), then grapes, then terroir; modelled data and the official text folded. Expert order unchanged.
+- **Part 1 A:** region names beside markers, top-level first, sub-appellations as you zoom (same level-of-detail rule
+  as the markers), no overlap with country names or each other, only the current country's names when zoomed in.
+- **Part 1 B:** wine-label entry effect (`app/entry.js`): clouds part, gold hand-lettered name, country beneath,
+  seal with the stamp code and year (national creation year, else "EU since" the EU protection date; omitted when
+  neither exists). 2.6 s, 1 s for regions opened before (localStorage `ta-seen`), any tap or key skips, off under
+  reduced motion. Terrain now loads during the flight.
+- **Part 1 C:** "‹ Country" button in the 3D toolbar goes to the region's country view.
+- **Audit 4:** Köppen, Winkler, Huglin and growing-season classes in words, WRB soils in plain words (codes in
+  tooltips); soil filter grouped into plain families.
+- **Audit 5:** aspect only when mean slope > 5° and one direction leads by 8+ points; soil boilerplate removed; empty
+  "Key rules" hidden; status tags and irrigation in words; duplicated names ("Tupungato Tupungato Valley") removed.
+- **Audit 6:** translation cleanup (see above); Mosel "Steilstlagen" glossed. Original-text toggle kept.
+- **Audit 7 / E3 names:** grapes shown under the specification's own names with the international name in brackets
+  (`pipeline/src/spec_grape_names.py`, 1,064 EU PDOs, from Candiago et al. PDO_EU_id.csv). Fixes Ugni Blanc,
+  Alvarinho, Grenache, Mourvèdre, Kövérszölö, Weißer Riesling etc.
+- **Audit 8:** grape pages grouped by country name with counts, home country first, folded, "Show all" past 30;
+  display names in title and crumb; Grapes crumb opens the filter; synonyms and parents title-cased.
+- **Audit 9:** Back follows in-app history (entries stamped with depth), fallback one level up; search debounced
+  120 ms, trigrams precomputed, grape synonym matches rank below regions, box cleared after a pick.
+- **Audit 10:** failed fetches are no longer cached.
+- **Audit 11:** two-tone focus ring; arrows/+/-/Enter on the map; country pins at globe level; 44 px chips and mode
+  buttons; labels 12.5 px or more.
+- **Audit 13:** phone sheet opens at half; handle tap goes peek, half, full.
+- **Audit 14:** tour says "Pinch or scroll to zoom" with a zoom icon.
+- **E1 (display only):** French EU PDOs all read AOC/AOP; Serbia and Albania read "Geographical indication (as
+  protected in the UK register)" instead of PGI. National tiers themselves are blocked (see above).
+- **E5:** Chianti Classico boundary flagged on its page (source lists 76 municipalities; Vin Santo del Chianti
+  Classico lists 8). Other large municipal outlines worth checking: Monferrato, Barbera del Monferrato (and
+  Superiore), Barbera d'Asti (all ~255 × 165 km).
+- **E8 (part):** climate class names and the "unvalidated" label on the page. Cool night index, dryness index and
+  diurnal range not added (need daily or tmin data processing from TerraClimate, not done here).
+- **Map note:** the globe says the USA, Spain, Australia and Israel are left out by choice.
+
+## Left
+
+- Audit 12 (heavy first load): not started.
+- E2, E4, E6, E7, additions 1-12: need official sources (blocked here) except where noted above.
+- Grape roles for Bordeaux VIFA varieties and accessory grapes (E3): need the cahiers.
+- Decide whether to replace the Chianti Classico outline with the 8-municipality union (same communes as Vin Santo
+  del Chianti Classico) or wait for the official delimitation.
