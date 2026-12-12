@@ -85,6 +85,13 @@ export async function countrySheet(iso) {
     ${srcList(c.sources)}`;
 }
 
+// Köppen C/D boundary: Beck et al. 2018 (used in the pipeline) put it at 0 °C for the coldest month, Köppen's original at -3 °C.
+function koppenBorder(cl) {
+  const t = cl.monthly_tmean_c?.length === 12 ? Math.min(...cl.monthly_tmean_c) : null;
+  if (t == null || !/^D/.test(cl.koppen || '') || t <= -3) return '';
+  return `<p class="note">Borderline climate type: the coldest month averages ${t} °C. With the 0 °C boundary used here (Beck et al. 2018) that makes it ${esc(cl.koppen)}; with Köppen's original −3 °C boundary it would be ${esc('C' + cl.koppen.slice(1))}.</p>`;
+}
+
 function climateBlock(cl) {
   const x = cl.cross_check;
   const flags = [...(cl.review?.notes || [])];
@@ -93,6 +100,7 @@ function climateBlock(cl) {
       about <b>${fmt(cl.rain_annual_mm)} mm</b> of rain a year, ${fmt(cl.rain_gs_mm)} mm of it in the growing season. Climate type: ${koppen(cl.koppen)}.
       ${gstCls(cl.gst_c) ? `In wine terms the growing season is <b>${gstCls(cl.gst_c)}</b> (Winkler ${winkler(cl.gdd_winkler)}).` : ''}</p>
     ${cl.review?.status === 'unvalidated' ? '<p class="note">Unvalidated: these climate figures have not yet been cross-checked against a second dataset.</p>' : ''}
+    ${koppenBorder(cl)}
     <dl class="expert-only">
       <dt>Growing-season mean</dt><dd>${cl.gst_c} °C (σ ${cl.interannual_sd?.gst_c ?? '—'})${gstCls(cl.gst_c) ? `, ${gstCls(cl.gst_c)} (Jones 2006)` : ''}</dd>
       <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})${winkler(cl.gdd_winkler) ? `, ${winkler(cl.gdd_winkler)}` : ''}</dd>
