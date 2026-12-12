@@ -91,7 +91,7 @@ registers:
   pending:
     GB: "UK GI register (DEFRA, post-Brexit UK GI scheme); eAmbrosia still lists pre-2021 UK registrations"
     CH: "OFAG/BLW Swiss AOC register (cantonal AOC lists)"
-    ZA: "Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown."
+    ZA: "Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy is loaded from the production-areas list published by WOSA instead (see build_countries)."
     CA: "VQA Ontario Regulation 406/00 (DVAs), BC Wine Authority (GIs and sub-GIs), Nova Scotia, Québec IGP"
     AR: "INV (Instituto Nacional de Vitivinicultura) IG/DOC register"
     CL: "SAG / Decreto 464 (1994) and amendments, DO regions, sub-regions, zones and areas"

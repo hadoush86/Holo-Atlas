@@ -4,20 +4,20 @@
   "local": "Sutherland-Karoo"
  },
  "country": "ZA",
- "parent": null,
+ "parent": "za-karoo-hoogland",
  "children": [],
  "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO district",
   "eu_type": null,
   "register_id": "UK sutherland-karoo",
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date to be sourced from the national register."
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
   },
-  "governing_body": null,
-  "status_note": "UK registration 2020-12-31"
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Also protected in the UK (UK registration 2020-12-31)."
  },
  "identity_sources": [
   {
@@ -27,14 +27,20 @@
    "accessed": "2026-12-11",
    "tier": "official",
    "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  },
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
   }
  ],
  "completeness": {
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
    "all content groups"
   ]

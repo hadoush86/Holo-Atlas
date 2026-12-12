@@ -1,0 +1,82 @@
+{
+ "id": "za-cape-town",
+ "name": {
+  "local": "Cape Town",
+  "alt": [
+   "Kaapstad"
+  ]
+ },
+ "country": "ZA",
+ "parent": "za-coastal-region",
+ "children": [
+  "za-constantia",
+  "za-durbanville",
+  "za-hout-bay",
+  "za-philadelphia"
+ ],
+ "identity_sources": [
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO district",
+  "eu_type": null,
+  "register_id": null,
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Listed in the February 2026 list of production areas."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   18.42322,
+   -33.92584
+  ],
+  "bbox": [
+   18.36322,
+   -33.97584,
+   18.48322,
+   -33.87584
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "title": "GeoNames gazetteer, South Africa (ZA.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the unit is named after (GeoNames: Cape Town, feature P.PPLA), not the WO boundary, which is set by the Wine Certification Authority and could not be reached."
+ }
+}

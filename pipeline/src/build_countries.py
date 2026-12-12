@@ -201,6 +201,15 @@ def main():
                   "indications - http://www.db.agepi.md/GeogrIndications/SearchGI.aspx"],
                   "note": "7 wine names: DOP Romăneşti, Ciumai, Dealul Craveţ, Tigheci; IGP Codru, Valul lui Traian, Ştefan Vodă "
                           "(Divin IGP is a brandy). Grapes from the single documents; locations approximate."}
+        elif iso == "ZA":
+            rr = {"status": "official_partial", "registers": ["Production areas defined in terms of the Wine of Origin Scheme "
+                  "(Liquor Products Act 60 of 1989), February 2026 - published by Wines of South Africa (WOSA): "
+                  "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa",
+                  "UK GI register (DEFRA), wine GIs protected in the UK"],
+                  "note": "Full Wine of Origin hierarchy: Greater Cape, 7 geographical units, Cape Coast, 6 regions, 32 districts and "
+                          "102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the "
+                          "official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were "
+                          "reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate."}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:

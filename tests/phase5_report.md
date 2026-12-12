@@ -142,6 +142,16 @@ Screenshots: `tests/screenshots/phase5/`.
       - Where the sheet gives extreme coordinates, the named municipalities are clipped to that box.
       - These outlines are 2–3 times larger than the legal area, and each note gives both areas.
   - Permitted varieties are set in each IG's *Caderno de Especificações Técnicas* (linked on its page) and are not parsed yet.
+- **South Africa, Wine of Origin scheme**:
+  - The official SAWIS site (sawis.co.za) is still blocked: it serves an incomplete TLS certificate chain, and the network proxy refuses it. Also unreachable: nda.gov.za, dalrrd.gov.za, daff.gov.za, wsb.org.za and wineandspiritboard.co.za. gov.za is reachable, but its search needs JavaScript.
+  - Source used instead: *Production areas defined in terms of the Wine of Origin Scheme* (February 2026), the official list of WO units, as published by Wines of South Africa (WOSA), the industry's trade body. It is labelled **secondary** for that reason.
+  - Loaded: the full hierarchy of 149 units (Greater Cape; 7 geographical units; Cape Coast; 6 regions; 32 districts; 102 wards). That matches WOSA's own count of 32 districts and some 102 wards. 98 units match WO names already in the UK register; 51 are new.
+  - Four UK-protected names are not in the February 2026 list: Boberg, Cape Point, Stilbaai East and Tygerberg. They are kept, with a note saying so.
+  - No official WO boundaries were reachable, so all locations are approximate:
+    - The 7 geographical units use province outlines (Natural Earth).
+    - 63 of 140 regions, districts and wards have a point at the place they are named after (GeoNames, CC BY 4.0). A point is used only if it is in the right province and near its parent's point.
+    - The remaining 77 units have no location yet.
+  - The estate-units list (May 2026) was downloaded but is not used.
 - **Not reached**:
   - Moldova's ONVV site (onvv.md) is unreachable from this environment (proxy: connect unreachable). Nothing was taken from it.
   - Uruguay: not started. INAVI's regional zoning is not a GI register, and there is no INPI-style list to read.

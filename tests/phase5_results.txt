@@ -4,13 +4,13 @@ PASS [iphone-se] tour does not reopen on the next visit
 PASS [iphone-se] globe: top bar and sheet do not overlap
 PASS [iphone-se] all 111 country pages load (111 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 18 random regions load (18 ok, 6 in 3D)
+PASS [iphone-se] 21 random regions load (21 ok, 6 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
 PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 201.7)
 PASS [iphone-se] filter controls stay inside the sheet (ok)
-PASS [iphone-se] filter grape=Nebbiolo narrows 3074 -> 89 and lists Barolo
-PASS [iphone-se] + GDD Winkler II narrows to 21
+PASS [iphone-se] filter grape=Nebbiolo narrows 3125 -> 89 and lists Barolo
+PASS [iphone-se] + GDD Winkler II narrows to 22
 PASS [iphone-se] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-se] clear all filters restores the full count
 PASS [iphone-se] compare table shows 3 regions (3)
@@ -22,7 +22,7 @@ PASS [iphone-se] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Pelo
 PASS [iphone-se] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [iphone-se] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
 PASS [iphone-se] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
-PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Devon Valley | Tupungato)
+PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Cango Valley | Devon Valley)
 PASS [iphone-se] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [iphone-se] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
 PASS [iphone-se] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
@@ -47,5 +47,5 @@ PASS [iphone-se] WCAG AA text contrast, dark, on #/g/pinot-noir (all pass)
 PASS [iphone-se] no console errors
 
 ALL PASSED
-sample: fr-beaune-premier-cru-les-avaux, it-campidano-di-terralba, fr-beaune-premier-cru-les-toussaints, it-terre-di-offida, it-assisi, fr-entre-deux-mers, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha
-timing (s): {"iphone-se":40}
+sample: fr-beaune-premier-cru-les-sceaux, it-circeo, fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne, it-valtellina-rosso, it-brachetto-d-acqui, fr-gaillac, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha, za-stellenbosch, za-hemel-en-aarde-ridge, za-greater-cape
+timing (s): {"iphone-se":39}

@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-11 18:33 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-12 04:02 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -117,7 +117,7 @@ Generated 2026-12-11 18:33 UTC by `pipeline/src/build_countries.py`.
 | RS | Serbia | Србија | `wine` | 508 (2025) | 18,201 (2025) | yes | `official_partial` |  |
 | SK | Slovakia | Slovensko | `wine` | 318 (2025) | 13,003 (2025) | yes | `official_loaded` |  |
 | SI | Slovenia | Slovenija | `wine` | 485 (2025) | 14,131 (2025) | yes | `official_loaded` |  |
-| ZA | South Africa | South Africa / Suid-Afrika | `wine` | 10,204 (2025) | 108,820 (2025) | yes | `official_partial` | 102 wine GIs as protected in the UK (trade agreements). Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown. |
+| ZA | South Africa | South Africa / Suid-Afrika | `wine` | 10,204 (2025) | 108,820 (2025) | yes | `official_partial` | Full Wine of Origin hierarchy: Greater Cape, 7 geographical units, Cape Coast, 6 regions, 32 districts and 102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate. |
 | SE | Sweden | Sverige | `wine_unverified` | — | 150 (2025) | yes | `none_exists` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CH | Switzerland | Schweiz / Suisse / Svizzera / Svizra | `wine` | 820 (2025) | 15,570 (2025) | yes | `official_loaded` | 63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending. |
 | SY | Syria | سوريا | `wine` | 1 (2017) | 46,991 (2025) | yes | `pending` |  |
