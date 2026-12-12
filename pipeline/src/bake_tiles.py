@@ -270,6 +270,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--skip-country", nargs="*", default=[])
+    ap.add_argument("--skip-tile", nargs="*", default=[], help="leave these tile ids out (e.g. one too large to bake in one go)")
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
     ap.add_argument("--skip-vineyards", action="store_true", help="bake without the OSM vineyard layer (marked for --refresh-vineyards)")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
@@ -309,6 +310,8 @@ def main():
         if k % sn != si:
             continue
         if a.only and t["id"] not in a.only:
+            continue
+        if t["id"] in a.skip_tile:
             continue
         if t["country"] in a.skip_country or (a.country and t["country"] not in a.country):
             continue

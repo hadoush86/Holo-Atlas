@@ -5,7 +5,7 @@ import { Globe, ll2v } from './globe.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML } from './panel.js';
-import { getJSON, esc, makeUTM, reducedMotion } from './util.js';
+import { getJSON, esc, makeUTM, reducedMotion, tileBase } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -316,7 +316,7 @@ async function showRegion(id) {
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
     // without WebGL a baked region still has its terrain, climate and soil statistics: read them from the tile's meta.json
-    const meta = r.tile ? await getJSON(`data/web/tiles/${r.tile}/meta.json`).catch(() => null) : null;
+    const meta = r.tile ? await getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : null;
     if (state.region !== id) return;
     setSheet(compareBtn(id) + await regionSheet(id, meta), r.tr || r.local, ['r', id, r.tr || r.local]);
     crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);

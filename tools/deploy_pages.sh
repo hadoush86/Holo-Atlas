@@ -7,9 +7,12 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${TMPDIR:-/tmp}/terroir-atlas-site"
 rm -rf "$OUT" && mkdir -p "$OUT/data"
 cd "$ROOT"
+python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second site serves
 cp -r index.html manifest.webmanifest sw.js app vendor icons "$OUT/"
 cp -r data/web data/regions data/grapes data/boundaries data/countries.json "$OUT/data/"
 find "$OUT/data/web/tiles" -maxdepth 1 -name "*.partial" -exec rm -rf {} +   # tiles still being baked
+# tiles served by the second site (tools/deploy_tiles.sh) stay out of this one
+python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || continue; rm -rf "$OUT/data/web/tiles/$t"; done
 touch "$OUT/.nojekyll"   # serve files as-is (no Jekyll processing)
 du -sh "$OUT"
 SIZE_MB=$(du -sm "$OUT" | cut -f1)

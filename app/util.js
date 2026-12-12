@@ -9,6 +9,14 @@ export function getJSON(url) {
   }
   return cache.get(url);
 }
+/** Folder of a terrain tile. Tiles that did not fit on the main GitHub Pages site (1 GB limit) are served by a second
+ * Pages site of the same account (same origin, so the service worker caches them like any other tile); the list is
+ * data/web/tile_sites.json, written by tools/tile_sites.py. Anywhere else (local copy, tests) every tile is local. */
+export async function tileBase(id) {
+  const sites = await getJSON('data/web/tile_sites.json').catch(() => null);
+  const remote = sites && location.hostname.endsWith('github.io') && sites.remote_base && (sites.remote || []).includes(id);
+  return remote ? `${sites.remote_base}${id}/` : `data/web/tiles/${id}/`;
+}
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 /** Accent-insensitive, case-insensitive form; matches pipeline/src/build_web.py:norm(). */
