@@ -267,6 +267,8 @@ def main():
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
     ap.add_argument("--redo-imagery", nargs="*", help="rebuild the imagery of these baked tiles (or all batch tiles if none given)")
     ap.add_argument("--worker", default="1", help="label of this worker in the pool (logs only)")
+    ap.add_argument("--max-site-mb", type=int, default=0,
+                    help="stop claiming new tiles once the deployed site (as tools/deploy_pages.sh assembles it) would reach this size")
     ap.add_argument("--shard", default="0/1", help="i/n: bake only every n-th tile starting at i (parallel workers)")
     a = ap.parse_args()
     if a.redo_imagery is not None:
@@ -302,6 +304,9 @@ def main():
             continue
         if t.get("baked_trial") or (WEB / t["id"] / "meta.json").exists():
             continue
+        if a.max_site_mb and site_mb() >= a.max_site_mb:
+            print(f"site is {site_mb()} MB, at the --max-site-mb {a.max_site_mb} cap: stopping", flush=True)
+            break
         # a tile that already failed during this pool run (another worker) is left for an explicit --only retry
         if t["id"] in failed_since(RUN_START):
             continue
@@ -334,6 +339,16 @@ def main():
         done += 1
         if a.limit and done >= a.limit:
             break
+
+
+def site_mb():
+    """Size in MB of what tools/deploy_pages.sh copies, plus 2 MB per tile being baked right now (in-flight work)."""
+    import subprocess
+    parts = ["index.html", "manifest.webmanifest", "sw.js", "app", "vendor", "icons", "data/web", "data/regions", "data/grapes",
+             "data/boundaries", "data/countries.json"]
+    out = subprocess.run(["du", "-smc", *[str(ROOT / p) for p in parts]], capture_output=True, text=True).stdout
+    total = int(out.strip().splitlines()[-1].split()[0])
+    return total + 2 * len(list(WEB.glob("*.partial")))
 
 
 if __name__ == "__main__":

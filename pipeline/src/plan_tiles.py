@@ -29,8 +29,17 @@ def union_bbox(a, b):
     return (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
 
 
-def main(only_countries=None):
-    """only_countries: re-plan just these countries and keep every other tile (and its id) from the existing plan."""
+# --add-uncovered: order of the new tiles (appellations before the broad PGI-type areas, then by country)
+NEW_COUNTRY_ORDER = ["GE", "CH", "CL", "AR", "ZA", "IT", "FR", "PT", "DE", "AT", "HU", "MD", "BR", "GR", "SI", "RO", "CY",
+                     "DK", "BG", "CZ", "BE", "GB", "SK", "MT", "NL"]
+BROAD_LEVELS = {"PGI", "IGP (indicaţie geografică protejată)"}
+
+
+def main(only_countries=None, add_uncovered=False):
+    """only_countries: re-plan just these countries and keep every other tile (and its id) from the existing plan.
+    add_uncovered: keep every existing tile (and its id) and plan new tiles only for regions no tile covers yet."""
+    old_plan = json.loads((ROOT / "data" / "tiles_plan.json").read_text()) if add_uncovered else []
+    covered = {m for t in old_plan for m in t["members"]}
     regs = []
     for f in sorted(REG.glob("*.json")):
         if f.name == "index.json":
@@ -41,9 +50,12 @@ def main(only_countries=None):
             continue
         if only_countries and r["country"] not in only_countries:
             continue
+        if r["id"] in covered:
+            continue
         g = shape(json.loads((ROOT / "data" / loc["boundary_file"]).read_text())["features"][0]["geometry"])
         regs.append({"id": r["id"], "country": r["country"], "bbox": g.bounds, "c": g.representative_point().coords[0],
-                     "ext": km_extent(g.bounds)})
+                     "ext": km_extent(g.bounds),
+                     "broad": (r.get("classification") or {}).get("level") in BROAD_LEVELS})
     tiles = []
     small = [r for r in regs if r["ext"] <= MAX_KM]
     for r in regs:
@@ -74,7 +86,7 @@ def main(only_countries=None):
             members.append(r)
             del left[r["id"]]
         n += 1
-        if only_countries:
+        if only_countries or add_uncovered:
             tid = members[0]["id"] if len(members) == 1 else f"t-{sorted(m['id'] for m in members)[0]}"
         else:
             tid = members[0]["id"] if len(members) == 1 else f"t-{seed['country'].lower()}-{n:04d}"
@@ -88,7 +100,16 @@ def main(only_countries=None):
     if only_countries:
         old = json.loads((ROOT / "data" / "tiles_plan.json").read_text())
         tiles = [t for t in old if t["country"] not in only_countries] + tiles
-    tiles.sort(key=lambda t: (t["priority"], -len(t["members"]), t["id"]))
+    if add_uncovered:
+        broad = {r["id"] for r in regs if r["broad"]}
+        cr = {c: i for i, c in enumerate(NEW_COUNTRY_ORDER)}
+        for t in tiles:  # appellation tiles first, then the broad areas; within each, by country, then larger clusters
+            t["priority"] = 100 + (len(NEW_COUNTRY_ORDER) + 1 if all(m in broad for m in t["members"]) else 0) + cr.get(t["country"], len(NEW_COUNTRY_ORDER))
+        tiles.sort(key=lambda t: (t["priority"], -len(t["members"]), t["id"]))
+        print(f"kept {len(old_plan)} tiles, new {len(tiles)}")
+        tiles = old_plan + tiles
+    else:
+        tiles.sort(key=lambda t: (t["priority"], -len(t["members"]), t["id"]))
     (ROOT / "data" / "tiles_plan.json").write_text(json.dumps(tiles, indent=0))
     sizes = [len(t["members"]) for t in tiles]
     print(f"regions with boundary: {len(regs)} -> tiles: {len(tiles)} (single {sizes.count(1)}, "
@@ -97,4 +118,5 @@ def main(only_countries=None):
 
 if __name__ == "__main__":
     import sys
-    main(set(sys.argv[sys.argv.index("--countries") + 1].split(",")) if "--countries" in sys.argv else None)
+    main(set(sys.argv[sys.argv.index("--countries") + 1].split(",")) if "--countries" in sys.argv else None,
+         add_uncovered="--add-uncovered" in sys.argv)
