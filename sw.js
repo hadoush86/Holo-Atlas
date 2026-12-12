@@ -1,5 +1,5 @@
 // Terroir Atlas service worker: precache the app shell (fetched with cache: 'reload' so an update never stores stale files); cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v8-2';
+const VERSION = 'ta-v8-3';
 const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/globe.js', 'app/terrain.js', 'app/panel.js', 'app/search.js',
   'app/util.js', 'app/entry.js', 'app/explore.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'vendor/three/three.module.min.js', 'vendor/three/OrbitControls.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'data/web/countries.json', 'data/web/countries.geojson', 'data/web/regions.json',
