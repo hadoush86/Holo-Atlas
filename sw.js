@@ -1,5 +1,5 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v8-10';
+const VERSION = 'ta-v8-11';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
 // with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
 // downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).

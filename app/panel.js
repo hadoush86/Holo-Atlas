@@ -371,12 +371,13 @@ async function regionLinks(ids, home) {
 const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
 
 const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
-function grapePic(p, name, colour) {
+function grapePic(p, name, colour, search) {
   if (!p) {
     // Owner's decision (12 Dec 2026): where no photo or drawing of the variety itself exists, show a drawing in the
     // variety's berry colour from VIVC, labelled as an illustration. VIVC gives no bunch shape, so the shape is standard.
     const none = `No freely licensed picture of ${esc(name)} has been found yet.`;
-    if (!SKIN_WORD[colour]) return `<p class="note grape-nopic">${none}</p>`;
+    // 12 Dec 2026: the grapes still without a colour were searched again; say where, so the gap is not a guess.
+    if (!SKIN_WORD[colour]) return `<p class="note grape-nopic">${none}${search ? ` No source gives its berry colour either (checked ${esc(search.accessed)}: ${search.checked.map(esc).join('; ')}), so there is no colour drawing.` : ''}</p>`;
     return `<figure class="grape-pic colour-drawing"><img src="app/img/cluster-${colour}.svg" width="480" height="520"
         alt="Illustration of a grape bunch in ${SKIN_WORD[colour]} berry colour, not a photo of ${esc(name)}">
       <figcaption>Illustration, not a photo: berry colour of ${esc(name)} from VIVC, ${SKIN_WORD[colour]}; standard bunch shape. ${none}</figcaption></figure>`;
@@ -399,7 +400,7 @@ export async function grapeSheet(id) {
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
   const pics = await getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})); // one small file per first letter (audit 12)
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
-    ${grapePic(pics[id], g.display_name, g.berry_colour)}
+    ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
@@ -428,7 +429,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v8-10';
+export const APP_VERSION = 'ta-v8-11';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
