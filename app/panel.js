@@ -210,14 +210,33 @@ function grapeBlock(r, gn = {}) {
       .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}`).join(', ')}</p>
       ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
     ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
-    ${g?.note ? `<p class="note">${esc(g.note)}</p>` : ''}
+    ${grapeRoles(g)}
+    ${g?.note && !g?.roles ? `<p class="note">${esc(g.note)}</p>` : ''}
     ${keyRules(r)}
-    ${srcList((g?.sources || []).concat(st?.sources || []))}`;
+    ${srcList((g?.sources || []).concat(st?.sources || [], g?.roles_source ? [g.roles_source] : [], st?.rules?.yields_source ? [st.rules.yields_source] : [],
+      st?.rules?.irrigation_source && st.rules.irrigation_source !== st?.rules?.yields_source ? [st.rules.irrigation_source] : []))}`;
 }
+const wineLabel = (en, fr) => en ? en.charAt(0).toUpperCase() + en.slice(1) : `“${fr}” (as written in the cahier)`;
+// principal / complementary / accessory varieties per wine, from the cahier des charges (fr_cahier_rules.py; review E3)
+function grapeRoles(g) {
+  if (!g?.roles?.length) return '';
+  const names = l => l.map(x => x.id ? `<a class="link" href="#/g/${esc(x.id)}">${esc(x.name)}</a>` : esc(x.name)).join(', ');
+  const ROLE = [['principal', 'principal'], ['complementary', 'complementary'], ['accessory', 'accessory (minor share)'], ['other', 'permitted']];
+  return `<h3>Grape roles</h3><ul class="list">${g.roles.map(x => `<li><b>${esc(wineLabel(x.wine_en, x.wine))}</b>: ${ROLE.filter(([k]) => x[k]?.length)
+    .map(([k, lab]) => `${lab} ${names(x[k])}`).join('; ')}</li>`).join('')}</ul>
+    ${g.roles_not_in_version?.length ? `<p class="note">Also permitted (role not read from this cahier): ${g.roles_not_in_version.map(id => `<a class="link" href="#/g/${esc(id)}">${esc(g.spec_names?.[id] || id.replace(/-\d+$/, '').replace(/-/g, ' '))}</a>`).join(', ')}.</p>` : ''}
+    <p class="note">As the cahier des charges${g.roles_version ? ` homologated on ${esc(g.roles_version)}` : ''} lists them; later amendments may differ. Accessory varieties may only make up a minor share of the vineyard or blend.</p>
+    ${g.proportion_rules ? `<p class="note expert-only">Proportion rules, in the cahier's French: ${esc(g.proportion_rules.text)}</p>` : ''}`;
+}
+function yieldRows(ru) {
+  return `<dt>Yield</dt><dd>${ru.yields.map(y => `${esc(wineLabel(y.wine_en, y.wine))}: ${y.base_hl_ha} hl/ha${y.ceiling_hl_ha !== y.base_hl_ha ? `, ceiling ${y.ceiling_hl_ha}` : ' (no higher ceiling)'}`).join('; ')}
+    <span class="src">Base yield (rendement) and ceiling (rendement butoir) from the cahier des charges${ru.yields_source?.note ? '. ' + esc(ru.yields_source.note) : ''}</span></dd>`;
+}
+
 function keyRules(r) {
   const st = r.styles, ru = st?.rules || {};
   const rows = `${st?.eu_categories?.length ? `<dt>EU categories</dt><dd>${st.eu_categories.map(esc).join(', ')}</dd>` : ''}
-      ${ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}</dd>`
+      ${ru.yields?.length ? yieldRows(ru) : ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}${ru.note ? '' : ' <span class="src">highest limit in the specification; a colour or wine type may have a lower one</span>'}</dd>`
         : ru.max_yield_kg_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_kg_ha.toLocaleString('en')} kg of grapes/ha</dd>` : ''}
       ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
       ${ru.max_yield_by_variety?.length ? `<dt>Maximum yield</dt><dd>${ru.max_yield_by_variety.map(v => `${esc(v.variety)} ${v.kg_ha.toLocaleString('en')} kg/ha`).join('; ')}</dd>` : ''}

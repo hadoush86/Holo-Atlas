@@ -316,3 +316,4 @@ details.fold details.more > summary { cursor: pointer; min-height: var(--tap); d
 #app:not(.level-globe) #mapnote { display: none; }
 @media (max-width: 719px) { #mapnote { bottom: auto; top: calc(var(--top) + var(--safe-t) + 8px); max-width: 70vw; } }
 #app.no-gl #mapnote { display: none; }
+#sheet h3 { font-size: 14px; margin: 12px 0 4px; }
