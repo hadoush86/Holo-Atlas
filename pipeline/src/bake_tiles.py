@@ -195,6 +195,16 @@ def bake_tile(t, max_px, img_px):
         listed = set()
         for g_ in (30, 90):
             lf = RAW / "bakecache" / f"copdem_{g_}_tileList.txt"
+            if not lf.exists():
+                try:
+                    import requests
+                    r = requests.get(f"https://copernicus-dem-{g_}m.s3.amazonaws.com/tileList.txt", timeout=60,
+                                     headers={"User-Agent": "TerroirAtlas-pipeline/0.1 (open-data research)"})
+                    r.raise_for_status()
+                    lf.parent.mkdir(parents=True, exist_ok=True)
+                    lf.write_text(r.text)
+                except Exception:
+                    pass  # no list: every absent square counts as land and the bake stops, as before
             listed |= set(lf.read_text().split()) if lf.exists() else set()
         land = [m for m in missing if not listed or m in listed or m.replace("_COG_10_", "_COG_30_") in listed]
         if land:
