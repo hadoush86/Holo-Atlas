@@ -1,13 +1,13 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Live version: `ta-v8-6` (deployed 12 Dec, about 13:35 UTC), at
+folder (summarised here by its own numbering). Live version: `ta-v8-7` (deployed 12 Dec, about 14:05 UTC), at
 https://hadoush86.github.io/Terroir-Atlas/ (the repository was renamed from Holo-Atlas on 12 Dec; the old address no
 longer works). Extra terrain tiles are served from the second site https://hadoush86.github.io/Terroir-Atlas-Tiles/
 (repository hadoush86/Terroir-Atlas-Tiles). The newest section is first; older sections below are the record of the earlier
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
-## Second cloud session, part 4 (12 Dec, from about 12:50 UTC; still running when this was written)
+## Second cloud session, part 4 (12 Dec, from about 12:50 UTC)
 
 - **Renamed:** Hadoush renamed the repositories on 12 Dec: `hadoush86/Holo-Atlas` is now `hadoush86/Terroir-Atlas`
   (app at https://hadoush86.github.io/Terroir-Atlas/) and `Holo-Atlas-Tiles` is now `Terroir-Atlas-Tiles`. Set your
@@ -22,11 +22,25 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - **Portugal national tier:** DOC on all 30 Portuguese PDOs, from the IVV glossary ("DOC ou Denominação de Origem
   Controlada", DL 212/2004 art. 8 a)), www.ivv.gov.pt/glossario/, accessed 2026-12-12 (`pipeline/src/pt_tiers.py`,
   pages in `pipeline/raw/ivv/`, commit be9a9cc). PGIs left as they were.
-- **Translations:** running with `ARGOS_CHUNK_TYPE=MINISBD` (Argos's default sentence splitter, stanza, downloads from
-  huggingface.co, which this workspace can't reach). Use the same variable on Monday.
+- **Translations: done.** The remaining 837 single documents were translated offline with Argos (run with
+  `ARGOS_CHUNK_TYPE=MINISBD`, because Argos's default sentence splitter, stanza, downloads from huggingface.co, which
+  this workspace can't reach) and applied: 1,416 regions now show official texts (commit 860cab7, live in ta-v8-7).
+- **Chianti Classico (Hadoush's decision):** the outline is now the union of the 8 municipalities that the Chianti
+  Classico single document itself names (4 wholly, the others partly inside; legal zone 71,800 ha), copied from the
+  Vin Santo del Chianti Classico record of the same dataset. The page says which communes are only partly inside.
+  The oversized tile `it-chianti-classico` (161 km) was removed; its terrain, soil and climate figures are now
+  computed on tile `t-it-0161` (`reuse_tiles.add_members`). Reproducible via `pipeline/src/boundary_overrides.py`
+  (runs after `build_boundaries.py` in `pipeline/build_data.sh`). Live in ta-v8-7, checked on the page.
 - **Grape photos:** Commons rate-limits this network to a few searches a minute, so a search per grape (1,386 without
-  a photo) would take about two days. `pipeline/src/grape_image_search.py` now reads Commons' grape-variety categories
-  in bulk instead (`--name-search` still runs the per-grape search).
+  a photo) would take about two days. `pipeline/src/grape_image_search.py` reads each variety's own Commons category
+  instead (Wikidata P373 categories, and categories under Commons' grape-variety parents). `grape_images.py` uses a
+  category file only when its title names the variety, says it shows grapes, names no other variety and is not a
+  drawing or book page; two ambiguous ones were left out by hand (Malvasia, Terret). Result: 12 drawings replaced by
+  photos and 3 new photos (534 grapes with a picture, 411 photos). The per-variety name search keeps running with
+  `--name-search` (it saves as it goes).
+- **Terrain:** up to 8 bake workers (they mostly wait on downloads). New tiles are deployed to Terroir-Atlas-Tiles.
+  Tiles built this session are not committed to git (they live on the tiles site and in the workspace); the
+  main-site tiles stay in git as before.
 - **Hosts this session:** reachable: argos-net.com, commons.wikimedia.org, www.wikidata.org, query.wikidata.org,
   ec.europa.eu, earth-search, Copernicus DEM and Sentinel S3, SoilGrids, TerraClimate, www.ivv.gov.pt,
   www.masaf.gov.it, www.gazzettaufficiale.it. Refused: upload.wikimedia.org, huggingface.co, overpass-api.de,
@@ -34,33 +48,37 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Start here (for the Claude Code session, Monday 15 Dec)
 
-Two cloud sessions worked on 12 Dec. Pull `feature/phase5-app`, then:
+Three cloud sessions worked on 12 Dec. The repository is now **hadoush86/Terroir-Atlas** (renamed from Holo-Atlas):
+`git remote set-url origin https://github.com/hadoush86/Terroir-Atlas`, pull `feature/phase5-app`, then:
 
-1. **Translations of official texts (~837 left).** The untranslated single documents are already downloaded:
-   `/mnt/project-files/terroir-atlas/specs-sd/` holds 837 `*_sd0.txt` texts and 912 `*.json` GI records (from
-   eAmbrosia, 12 Dec). On a machine without that folder, run `pipeline/src/fetch_specs.py --sd-only --missing-translations`
-   (needs ec.europa.eu). Copy them into `pipeline/raw/specs/` (gitignored), then run
-   `.venv/bin/python pipeline/src/official_texts.py translate 3` and `.venv/bin/python pipeline/src/official_texts.py apply`.
-   Argos models come from argos-net.com (allowed for new cloud sessions from 12 Dec 09:35 UTC). Then
-   `pipeline/build_data.sh` (or at least `build_web.py --no-tiles`), validate, deploy.
-2. **Grape photos.** 1,251 of 1,782 grapes show the generic drawing. Source: Wikimedia Commons, where JKI (VIVC)
-   gave its field photos under CC BY-SA 4.0. Run `pipeline/src/grape_images.py` (needs commons.wikimedia.org,
-   www.wikidata.org, query.wikidata.org). Keep the credit line under each photo.
-3. **Terrain builds still waiting** (see "Terrain" below): `bake_tiles.py --shard 0/1 --max-site-mb 900
-   --skip-vineyards --worker N` with 4 workers. Stops itself at the size cap.
-   467 tiles for 490 regions wait (part 3 below); about 140 fit under the cap. Skip or split `cl-region-austral`.
+1. **Translations of official texts: done.** All 1,424 single documents are translated (cache committed in
+   `pipeline/raw/specs_en/`); 1,416 regions show official texts. Croatian has no Argos model, so the 16 Croatian
+   regions show the original text. When re-running `official_texts.py translate`, set `ARGOS_CHUNK_TYPE=MINISBD`
+   if huggingface.co is not reachable.
+2. **Grape photos:** 534 of 1,782 grapes have a picture, 411 of them photos (123 Viala & Vermorel drawings). Commons
+   has few correctly named photos for the rest. `pipeline/src/grape_image_search.py --name-search` searches Commons
+   per variety (very slow on a rate-limited network; it saves as it goes, then run `pipeline/src/grape_images.py`).
+   A photo is used only when its title names the variety, says it shows grapes and names no other variety.
+3. **Terrain:** 588 tiles built at 14:05 UTC, 438 still to build (all at full quality, same settings as
+   before); 8 workers were running in the cloud workspace. Whatever is built when that workspace stops is deployed.
+   New tiles go to the second site (Terroir-Atlas-Tiles) automatically: run `tools/deploy_tiles.sh`, then
+   `tools/deploy_pages.sh`. To continue: `bake_tiles.py --shard 0/1 --skip-vineyards --skip-tile cl-region-austral
+   --worker N` with several workers (they wait on downloads, so 8 workers ran on 4 CPUs). `cl-region-austral` is
+   still too large to bake in one go.
 4. **OSM vineyard layer** for tiles baked without it: `bake_tiles.py --refresh-vineyards` (needs overpass-api.de,
    which the cloud workspace could not reach on 12 Dec). It refreshes every tile whose meta has a `vineyards.error`,
    including the regions added to built tiles (they say so in `added_members`).
-5. **Browser tests** (`tests/phase5.mjs`, `tests/smoke.mjs`, `tests/nogl.mjs`) still need Chromium; run them before the
-   next deploy. Also `node tests/version.mjs` and `.venv/bin/python tests/tile_codec_test.py`.
+5. **Browser tests** (`tests/phase5.mjs`, `tests/smoke.mjs`, `tests/nogl.mjs`) still need Chromium (its download
+   hosts were refused in the cloud workspace); run them on Monday. Also `node tests/version.mjs` and
+   `.venv/bin/python tests/tile_codec_test.py`.
+6. **Italian irrigation wording** still needs the MASAF disciplinari (7z archives; no 7z tool in the cloud workspace).
 
-Open decisions for Hadoush (not made by any session):
-- **Chianti Classico outline:** replace with the 8-municipality union (same communes as Vin Santo del Chianti
-  Classico), or wait for the official delimitation.
-- **Room for the remaining terrain regions (about 350 after the next ~140 tiles):** the GitHub Pages site has a 950 MB limit
-  (`tools/deploy_pages.sh`). A second GitHub Pages site for the remaining tiles was suggested; not approved.
-- **Three.js trimming** needs an approved install of esbuild (npm) in the workspace that does it.
+Decisions Hadoush made on 12 Dec:
+- **Chianti Classico outline:** use the 8-commune outline (done in ta-v8-7, `pipeline/config/boundary_overrides.json`).
+- **Second free GitHub Pages site** for the extra terrain tiles at full quality (done: Terroir-Atlas-Tiles).
+- **Rename** both repositories to Terroir-Atlas and Terroir-Atlas-Tiles (done by Hadoush).
+
+Still open: **Three.js trimming** needs an approved install of esbuild (npm) in the workspace that does it.
 
 ## Second cloud session, part 3 (12 Dec, about 11:15 to 12:40 UTC)
 
