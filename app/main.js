@@ -75,6 +75,7 @@ function loop(t) {
   if (!scene) return;
   renderer.render(scene, camera);
   placeLabels();
+  placeCountryLabels();
   // adaptive pixel ratio: if frames are slow while interacting, step resolution down (never below 1)
   const dt = t - last; last = t;
   if (dt < 200) { frames.push(dt); if (frames.length > 40) frames.shift(); }
@@ -156,6 +157,7 @@ async function initGlobe() {
   globe = new Globe(renderer, requestRender);
   statusEl.textContent = 'Loading globe…';
   await globe.init();
+  buildCountryLabels();
   statusEl.textContent = '';
   globeLimits();
   requestRender();
@@ -171,7 +173,7 @@ async function showGlobe() {
   const dist = Math.max(camera.position.length(), 2.8);
   await fly(camera.position.clone().normalize().multiplyScalar(dist), new THREE.Vector3());
   const cs = await getJSON('data/web/countries.json');
-  const wine = cs.filter(c => c.status !== 'viticulture_only');
+  const wine = cs; // countries without current wine production are left out at build time
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a dot on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
     Gold dots open in 3D: ${(globe?.regions || []).filter(r => r.tile).length} regions so far.</p>
@@ -325,6 +327,42 @@ function placeLabels() {
     if (vis) { l.el.style.left = `${(v.x + 1) / 2 * W}px`; l.el.style.top = `${(1 - v.y) / 2 * H}px`; }
   }
 }
+// country names on the globe: Natural Earth label points; larger countries first, more appear as you zoom in,
+// names on the far side or overlapping a larger one are hidden
+let cLabels = [];
+function buildCountryLabels() {
+  const box = $('#clabels'); box.innerHTML = ''; box.hidden = false; // measured while shown
+  cLabels = globe.countries.filter(f => f.properties.lbl).map(f => {
+    const [lon, lat, rank] = f.properties.lbl, el = document.createElement('div');
+    el.className = 'clbl'; el.textContent = f.properties.name; box.appendChild(el);
+    return { el, rank, iso: f.properties.iso, pos: ll2v(lon, lat, 1.003), w: el.offsetWidth, h: el.offsetHeight };
+  }).sort((a, b) => a.rank - b.rank || b.w - a.w);
+  box.hidden = state.level === 'region';
+}
+function placeCountryLabels() {
+  const box = $('#clabels');
+  if (!cLabels.length) return;
+  if (state.level === 'region') { box.hidden = true; return; }
+  box.hidden = false;
+  const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3();
+  const d = camera.position.length(), maxRank = d > 3.2 ? 3 : d > 2.4 ? 4 : d > 1.7 ? 6 : 10;
+  const eye = camera.position.clone().normalize(), placed = [];
+  for (const l of cLabels) {
+    const sel = l.iso === state.country;
+    let vis = (sel || l.rank <= maxRank) && l.pos.clone().normalize().dot(eye) > 0.35;
+    let x = 0, y = 0;
+    if (vis) {
+      v.copy(l.pos).project(camera);
+      x = (v.x + 1) / 2 * W; y = (1 - v.y) / 2 * H;
+      const r = [x - l.w / 2 - 4, y - l.h / 2 - 2, x + l.w / 2 + 4, y + l.h / 2 + 2];
+      vis = r[2] > 0 && r[0] < W && r[3] > 0 && r[1] < H && (sel || !placed.some(p => r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1]));
+      if (vis) placed.push(r);
+    }
+    l.el.style.display = vis ? '' : 'none';
+    if (vis) { l.el.style.transform = `translate(${x - l.w / 2}px, ${y - l.h / 2}px)`; l.el.classList.toggle('on', sel); }
+  }
+}
+
 function setPins(list) {
   $('#pins').innerHTML = list.map(p => `<li><a href="#/r/${esc(p.id)}" aria-label="Map pin: ${esc(p.label)}">${esc(p.label)}</a></li>`).join('');
 }

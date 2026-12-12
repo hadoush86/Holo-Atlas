@@ -53,22 +53,27 @@ def globe():
         "publisher": "NASA Earth Observatory (Reto Stöckli), public domain"}, indent=1))
 
 
+NO_WINE = ("viticulture_only", "historical_wine")  # no current wine production: kept in data/countries.json, left out of the app
+
+
 def countries():
-    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text())}
+    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text()) if c["status"] not in NO_WINE}
     r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
-    feats, geoms = [], {}
+    feats, geoms, lab = [], {}, {}
     for sr in r.iterShapeRecords():
         d = sr.record.as_dict()
         iso = d["ISO_A2_EH"] if d["ISO_A2_EH"] not in ("-99", None) else d["ISO_A2"]
         if iso in EXCL or iso not in cs:
             continue
         g = shape(sr.shape.__geo_interface__).buffer(0)
+        if iso not in lab or g.area > lab[iso][0]:  # Natural Earth label point and rank of the main record
+            lab[iso] = (g.area, round(d["LABEL_X"], 2), round(d["LABEL_Y"], 2), d["LABELRANK"])
         geoms[iso] = geoms[iso].union(g) if iso in geoms else g
     for iso, g in geoms.items():
         c = cs[iso]
         g = g.simplify(0.03, preserve_topology=True)
         feats.append({"type": "Feature", "properties": {"iso": iso, "name": c["name"]["en"], "local": c["name"]["local"],
-                      "status": c["status"]}, "geometry": json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), 3))})
+                      "status": c["status"], "lbl": list(lab[iso][1:])}, "geometry": json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), 3))})
     missing = sorted(set(cs) - set(geoms))
     (WEB / "countries.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats,
         "attribution": "Natural Earth (public domain)", "no_polygon": missing}, separators=(",", ":"), ensure_ascii=False))
