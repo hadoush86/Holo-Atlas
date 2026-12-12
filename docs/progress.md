@@ -1,7 +1,7 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-1`.
+folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-2` (12 Dec, about 09:35 UTC).
 
 ## Blocked in the cloud workspace (needs the Claude Code session on Hadoush's machine)
 
@@ -122,3 +122,35 @@ that change can reach them. Start a new session and pick up in this order:
 If a host is still refused in the new session, note it here and leave that item for the Claude Code session on
 Hadoush's machine. Run the browser tests before the next deploy, bump `VERSION` in sw.js, deploy with
 `tools/deploy_pages.sh`. Decisions still open: Chianti Classico outline; how to fit more tiles under 950 MB.
+
+## Second cloud session (12 Dec, from about 09:10 UTC)
+
+**Deployed `ta-v8-2`.** New releases now take over without a manual refresh: the page reloads itself once when a new
+service worker takes control (`controllerchange` in `app/main.js`), and checks for an update each time the tab comes
+back into view. Only pages already running `ta-v8-2` or later do this, so a device still on `ta-v8-1` needs one refresh.
+The version shows at the bottom of Settings ("…" button, top right). `tests/version.mjs` checks that `sw.js` VERSION and
+`APP_VERSION` in `app/panel.js` match and that the auto-update code is there: bump both together.
+
+Live recheck of the audit fixes (cloud browser, no WebGL, 1440 px wide). Worked: no-WebGL 2D fallback, Back button,
+search ranking and clearing, Beginner page order, grape spec names with international name. Found broken and fixed,
+then confirmed on the live `ta-v8-2`: home said "0 regions so far" without WebGL (now "2005 regions have 3D terrain on
+devices that can show it"); breadcrumb unreadable over the map (now on a glass pill); map pins list kept the previous
+country's regions after a search; Mosel said "No 3D terrain baked" without WebGL though it has a tile; long "Rules in
+detail" labels pushed the sheet sideways; grape pages kept the old tab title or the slug. Not testable without WebGL:
+3D entry effect, region labels, ‹ Country button, globe keyboard controls.
+
+**Refused in this session:** argos-net.com (Argos language models, so no machine translation here), commons.wikimedia.org
+and www.vivc.de (grape pictures), objects.githubusercontent download host for Playwright's Chromium (browser tests).
+EUR-Lex answers every scripted request with a robot check, so it was not used; Légifrance returns 403.
+
+**Official texts:** `fetch_specs.py` gained `--sd-only`, `--missing-translations` and `--shard i/n`. The single documents
+for the 912 GIs without a translation were being downloaded into `pipeline/raw/specs/` (gitignored); a copy goes to
+the project folder `terroir-atlas/specs-sd/` so a session that can reach argos-net.com can run
+`official_texts.py translate` and `apply` without fetching again. Many French GIs have no single document on eAmbrosia.
+
+**Grape pictures (request 12 Dec):** 531 of 1,782 grapes have a picture (396 photos, 135 Viala & Vermorel plates);
+1,251 show the generic drawing. Best source: Wikimedia Commons. JKI, which runs VIVC, gave its field photos to Commons
+under CC BY-SA 4.0 with a confirmed permission ticket (credit "www.vivc.de" and the JKI photographer); earlier searches
+found 73 of them by VIVC number, and 381 grapes have a Commons category not yet searched for photos. The VIVC site
+itself is JKI copyright with no open licence. Needs commons.wikimedia.org (and www.wikidata.org / query.wikidata.org)
+allowed; images keep loading from upload.wikimedia.org in the reader's browser with the credit under each photo.
