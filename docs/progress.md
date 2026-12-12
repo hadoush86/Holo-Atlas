@@ -39,6 +39,12 @@ real photo exists, a hand illustration close to the real grape's colour and shap
   Dodecanese, Zuid-Holland, Jylland, Dobrogea). `bake_tiles.py` now checks Copernicus' own tile lists (GLO-30 and
   GLO-90 `tileList.txt`, fetched when missing): a square absent from both lists is sea; any other absent square still
   stops the bake. Those tiles now build.
+- **Colour drawings (Hadoush's decision, 18:17 UTC, ta-v8-10):** offered drawings in each grape's true berry colour with a
+  standard bunch shape for the grapes without a picture, and he chose them ("Add colour drawings"). 1,224 grapes now
+  show one of five drawings (`app/img/cluster-{blanc,noir,rouge,rose,gris}.svg`, made for this app, CC0) captioned
+  "Illustration, not a photo: berry colour of X from VIVC …; standard bunch shape". VIVC gives no bunch or berry shape,
+  so the shape is the same for all. The 50 grapes with no recorded colour keep the plain "no picture" line. Real photos
+  (366) and drawings of the variety itself (142) still come first. Checked live on Abbuoto, Chardonnay Rose and Amos.
 - **Left over:** branch `grape-review` on GitHub (a temporary review page) could not be deleted from here; it can be
   deleted. The per-variety name search (`grape_image_search.py --name-search`) was at 530 of 1,369 grapes; new hits go
   through the same rules, and any new pick should be looked at before it ships.
@@ -92,7 +98,8 @@ Three cloud sessions worked on 12 Dec. The repository is now **hadoush86/Terroir
    regions show the original text. When re-running `official_texts.py translate`, set `ARGOS_CHUNK_TYPE=MINISBD`
    if huggingface.co is not reachable.
 2. **Grape pictures:** every picture was checked by eye on 12 Dec (part 5 above). 1,782 grapes: 366 real photos,
-   142 illustrations of the named variety, 1,274 with no picture (the page says so; no generic drawings any more).
+   142 illustrations of the named variety, 1,224 with a drawing in the variety's berry colour (standard
+   bunch shape, captioned as an illustration; Hadoush's choice), 50 with no picture (no colour recorded).
    Wrong pictures are listed in `pipeline/raw/commons/grape_images_rejected.json`. `grape_image_search.py
    --name-search` (slow on a rate-limited network; it saves as it goes) and `grape_drawings.py` feed
    `grape_images.py`; look at any new pick before shipping it.
