@@ -375,6 +375,9 @@ export function legendHTML(layers, meta) {
   return '<div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
 }
 
+/** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
+export const APP_VERSION = 'ta-v8-2';
+
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
     .map(([k, l]) => `<button role="radio" aria-checked="${k === themePref}" data-theme-pref="${k}">${l}</button>`).join('');
@@ -406,5 +409,6 @@ export function aboutHTML(themePref = 'system') {
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain).
   Where no free picture exists, a generic cluster drawing (made for this app, CC0) is shown and labelled as such.</li></ul>
   <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
-  Climate values describe 1–4 km grid cells, not individual slopes.</p>`;
+  Climate values describe 1–4 km grid cells, not individual slopes.</p>
+  <p class="src" id="app-version">Version ${APP_VERSION}</p>`;
 }
