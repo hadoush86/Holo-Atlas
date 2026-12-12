@@ -1,12 +1,17 @@
 """Download product specifications and single documents for registered EU wine GIs (eAmbrosia attachments API),
 and extract their text. Resumable; 1 request/second.
 
+Options: --sd-only downloads only the single documents (what official_texts.py needs);
+--missing-translations skips GIs that already have a translation in pipeline/raw/specs_en/;
+--shard i/n takes every n-th GI starting at i (run n processes side by side).
+
 Writes pipeline/raw/specs/<fileName>.json: {fileName, id, docs:[{kind, title, uri, url, accessed, pages, text_file}],
 publications:[...]} and the extracted text as <fileName>_<kind><n>.txt.
 """
 import io
 import json
 import pathlib
+import sys
 import time
 
 import pdfplumber
@@ -45,6 +50,13 @@ def text_of(pdf_bytes):
 def main():
     d = json.loads((RAW / "eambrosia_wine.json").read_text())["results"]
     todo = [r for r in d if r["status"] == "Registered" and not set((r["countryId"] or "").split(",")) & EXCL]
+    sd_only = "--sd-only" in sys.argv
+    if "--missing-translations" in sys.argv:
+        have = {p.stem for p in (RAW / "specs_en").glob("*.json")}
+        todo = [r for r in todo if r["fileName"] not in have]
+    if "--shard" in sys.argv:
+        i, n_sh = map(int, sys.argv[sys.argv.index("--shard") + 1].split("/"))
+        todo = todo[i::n_sh]
     print("registered wine GIs:", len(todo), flush=True)
     for n, r in enumerate(todo):
         f = OUT / f"{r['fileName']}.json"
@@ -57,7 +69,7 @@ def main():
             continue
         det = det.json()
         docs = []
-        for kind, lst in (("spec", det.get("productSpecifications") or []), ("sd", det.get("singleDocTechFile") or [])):
+        for kind, lst in (("spec", [] if sd_only else det.get("productSpecifications") or []), ("sd", det.get("singleDocTechFile") or [])):
             for k, att in enumerate(lst):
                 url = f"{API}/v1/attachments/{att['uri']}"
                 resp = get(url)
