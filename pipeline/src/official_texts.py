@@ -110,6 +110,17 @@ LANGNAME = {"de": "German", "it": "Italian", "fr": "French", "el": "Greek", "pt"
             "sk": "Slovak", "sl": "Slovenian", "bg": "Bulgarian", "nl": "Dutch", "da": "Danish", "pl": "Polish", "hr": "Croatian", "en": "English"}
 
 
+# Fixed renderings of wine terms the offline model gets wrong (applied to the English text only, whole words).
+GLOSSARY = [(r"\bquiet (red|white|rosé|rosy|wines?)\b", r"still \1"), (r"\bQuiet (red|white|rosé|rosy|wines?)\b", r"Still \1"), (r"\brosy wines?\b", "rosé wines"),
+            (r"\brosy\b(?= and| or| wine)", "rosé"), (r"\bsparkling quality wines?\b", "quality sparkling wine")]
+
+
+def fix_terms(t):
+    for a, b in GLOSSARY:
+        t = re.sub(a, b, t)
+    return t.replace("still rosy", "still rosé")
+
+
 def apply():
     n = 0
     for p in REG.glob("*.json"):
@@ -131,10 +142,10 @@ def apply():
                "accessed": "2026-12-12", "tier": "official", "note": f"Text saved as pipeline/raw/specs/{t['file']}. {how}"}
         ot = {}
         if t["desc"]:
-            ot["wine"] = {"text": t["desc_en"] or t["desc"], "original": t["desc"] if t["translated"] else None, "lang": t["lang"],
+            ot["wine"] = {"text": fix_terms(t["desc_en"]) if t["desc_en"] else t["desc"], "original": t["desc"] if t["translated"] else None, "lang": t["lang"],
                           "machine_translated": t["translated"], "translated_by": "argos" if t["translated"] else None, "sources": [src]}
         if t["link"]:
-            ot["link"] = {"text": t["link_en"] or t["link"], "original": t["link"] if t["translated"] else None, "lang": t["lang"],
+            ot["link"] = {"text": fix_terms(t["link_en"]) if t["link_en"] else t["link"], "original": t["link"] if t["translated"] else None, "lang": t["lang"],
                           "machine_translated": t["translated"], "translated_by": "argos" if t["translated"] else None, "sources": [src]}
         r["official_texts"] = ot
         p.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n")

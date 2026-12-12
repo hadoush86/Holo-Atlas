@@ -167,3 +167,18 @@ Screenshots: `tests/screenshots/phase5/`.
 - **EU PGIs** (382 with a single document on file): main grape varieties from section 6 of each eAmbrosia single document (339 regions). Names are matched only to the verified EU name list or an exact VIVC prime name; 2,373 names stay unmatched, mostly varieties not in the atlas grape list or ambiguous names. Locations: 377 PGIs are drawn as the NUTS areas their single document names (GISCO NUTS, matched by code and name across the 2006–2021 versions). All are marked approximate, because the demarcated area can be smaller. Three codes did not match a NUTS version (Dealurile Olteniei RO415, Dealurile Munteniei RO313, Tejo PT185), and Bergamasca lists no NUTS area.
 - **French premiers crus and other DGCs** (915): they take the permitted varieties of their parent appellation, whose specification governs them. A note says so, and that the specification can restrict a named unit further.
 - **Brazil**: authorised varieties for all 13 wine GIs, from Art. 2 or Art. 6 of each INPI Caderno. Five were text PDFs; eight were scans, read by OCR and checked by eye. 181 names were mapped by hand to VIVC grapes; 17 are left unmatched with a reason, for example Brazilian Moscato Branco, Peverella, Goethe Primo, and the generic "Malvasias".
+
+## Official texts, every listed country confirmed, the Middle East
+
+- **Israel excluded** by project rule at the owner's request, like the USA, Spain and Australia: not drawn, listed or searched. No grape in the atlas has Israel as its origin.
+- **Countries named in the brief without OIV wine data**: all 26 were checked on the web on 2026-12-12. Every one has named producers making grape wine today, for example Lusca (Ireland), Arilds Vingård (Sweden), Hatten Wines (Bali), Stone Castle (Kosovo) and Bodegas Pomar (Venezuela). So none was removed. Each is now plain "wine", with a note naming the producers and two secondary sources (news, tourism or trade pages). OIV still records no production for them.
+- **Middle East**:
+  - No Middle East country outside Turkey has a wine appellation law that could be reached.
+  - Lebanon (Bekaa Valley, Batroun, Mount Lebanon, Jezzine), Jordan (Mafraq, Madaba, Jerash), Palestine (Cremisan near Bethlehem, Taybeh), Syria (Domaine de Bargylus, Jebel al-Ansariyeh), Egypt (Alexandria hinterland, Beni Hasan, Luxor) and Iraq (Shaqlawa) now have wine-growing areas. They come from secondary sources (encyclopedia, news), carry the status "unregulated", and are shown as approximate GeoNames points with Arabic and English names.
+  - **Turkey**: the TÜRKPATENT GI register (reachable) holds one Turkish wine GI, *Avşa Adakarası Şarabı* (mahreç işareti No 1735, 2025, Avşa island). It is added with its official description, translated from Turkish by the assistant (the offline translation was unusable) and labelled as such. The register's many "… Üzümü" grape GIs are table or drying grapes and are left out.
+- **The wine and the place (official texts)**:
+  - For EU appellations with a single document on file, section 2 (description of the wine) and the "link with the geographical area" section (history, land, people) are shown.
+  - They are machine-translated offline with Argos Translate. They are labelled as machine translations, with the original text one tap away. English translations from EUR-Lex were not reachable: it answers automated requests with a bot challenge.
+  - Croatian has no offline model, so Croatian texts are shown in Croatian.
+  - The old "Phase 4 / lead wine authority" placeholders are gone. Where no official text exists, the panel says so in one line.
+  - **Food pairings** and sommelier notes have no official or openly licensed source, so they are not shown rather than written by hand.

@@ -2,14 +2,14 @@ PASS [iphone-se] first run: the guided tour opens
 PASS [iphone-se] tour: 5 steps, then closes and is remembered
 PASS [iphone-se] tour does not reopen on the next visit
 PASS [iphone-se] globe: top bar and sheet do not overlap
-PASS [iphone-se] all 99 country pages load (99 ok)
+PASS [iphone-se] all 98 country pages load (98 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 21 random regions load (21 ok, 6 in 3D)
+PASS [iphone-se] 21 random regions load (21 ok, 5 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
 PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
 PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 203.8)
 PASS [iphone-se] filter controls stay inside the sheet (ok)
-PASS [iphone-se] filter grape=Nebbiolo narrows 3125 -> 120 and lists Barolo
+PASS [iphone-se] filter grape=Nebbiolo narrows 3140 -> 120 and lists Barolo
 PASS [iphone-se] + GDD Winkler II narrows to 23
 PASS [iphone-se] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-se] clear all filters restores the full count
@@ -47,5 +47,5 @@ PASS [iphone-se] WCAG AA text contrast, dark, on #/g/pinot-noir (all pass)
 PASS [iphone-se] no console errors
 
 ALL PASSED
-sample: fr-beaune-premier-cru-les-sceaux, it-circeo, fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne, it-valtellina-rosso, it-brachetto-d-acqui, fr-gaillac, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha, za-stellenbosch, za-hemel-en-aarde-ridge, za-greater-cape
-timing (s): {"iphone-se":35}
+sample: fr-beaune-premier-cru-les-seurey, it-colli-berici, fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne, it-verdicchio-di-matelica, it-cagliari, fr-gers, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha, za-stellenbosch, za-hemel-en-aarde-ridge, za-greater-cape
+timing (s): {"iphone-se":46}
