@@ -115,9 +115,18 @@ GLOSSARY = [(r"\bquiet (red|white|rosé|rosy|wines?)\b", r"still \1"), (r"\bQuie
             (r"\brosy\b(?= and| or| wine)", "rosé"), (r"\bsparkling quality wines?\b", "quality sparkling wine")]
 
 
+# Cleanup of slips the offline model makes (audit item 6): doubled bullets, a misspelt grape, "him/his" for a place,
+# and words it repeats ("total total", "stone stone stone"); colour words are kept because "[white white]" renders
+# a French term (blanc de blancs) that a cleanup would lose.
+GLOSSARY += [(r"•\s*·|·\s*•|••", "•"), (r"\bGenache N\b", "Grenache N"),
+             (r"\ballows him to express his\b", "allows it to express its"), (r"\bgives him\b", "gives it")]
+KEEP_DOUBLE = {"white", "black", "red", "rosé"}
+
+
 def fix_terms(t):
     for a, b in GLOSSARY:
         t = re.sub(a, b, t)
+    t = re.sub(r"\b([a-z]{4,})(?: \1\b)+", lambda m: m.group(0) if m.group(1) in KEEP_DOUBLE else m.group(1), t)
     return t.replace("still rosy", "still rosé")
 
 
