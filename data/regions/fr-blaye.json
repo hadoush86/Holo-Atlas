@@ -108,7 +108,53 @@
    "merlot-noir": "Merlot",
    "verdot-petit": "Petit Verdot"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "La proportion des cépages principaux est supérieure ou égale à 50 % de l'encépagement. La proportion de l'ensemble des cépages carmenère N et petit verdot N est inférieure ou égale à 15 % de l'encépagement. La proportion du cépage carmenère N est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15394",
+   "title": "Cahier des charges (PDO-FR-A0712, eAmbrosia attachment 15394)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -116,7 +162,23 @@
   ],
   "rules": {
    "max_yield_hl_ha": 60.0,
-   "min_planting_density_vines_ha": 6000.0
+   "min_planting_density_vines_ha": 6000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 48.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15394",
+    "title": "Cahier des charges (PDO-FR-A0712, eAmbrosia attachment 15394)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 2 décembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

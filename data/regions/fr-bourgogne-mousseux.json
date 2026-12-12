@@ -105,7 +105,74 @@
    "pinot-gris": "Pinot Gris",
    "pinot-noir": "Pinot Noir"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir N et"
+     },
+     {
+      "name": "Pour le seul département de l'Yonne"
+     },
+     {
+      "name": "Le cépage césar"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Gamay de Bouze",
+      "id": "gamay-teinturier-de-bouze"
+     },
+     {
+      "name": "Gamay de Chaudenay",
+      "id": "gamay-teinturier-de-chaudenay"
+     },
+     {
+      "name": "Melon",
+      "id": "melon"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cesar",
+   "pinot-noir"
+  ],
+  "roles_version": "9 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion des cépages accessoires, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement ; c) - Les cépages accessoires chardonnay B, pinot blanc B et pinot gris G sont également autorisés en mélange de plants dans les vignes ; leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5262",
+   "title": "Cahier des charges (PDO-FR-A0737, eAmbrosia attachment 5262)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -114,7 +181,31 @@
   "rules": {
    "max_yield_hl_ha": 69.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 64.0,
+     "ceiling_hl_ha": 69.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5262",
+    "title": "Cahier des charges (PDO-FR-A0737, eAmbrosia attachment 5262)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 9 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5262",
+    "title": "Cahier des charges (PDO-FR-A0737, eAmbrosia attachment 5262)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

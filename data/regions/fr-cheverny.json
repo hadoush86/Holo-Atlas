@@ -128,7 +128,98 @@
    "sauvignon-blanc": "Sauvignon",
    "sauvignon-gris": "Sauvignon Gris"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Orbois"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 septembre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins blancs - La proportion de l'ensemble des cépages principaux est comprise entre 60 % et 84 % de l'encépagement. - La proportion de l'ensemble des cépages complémentaires est comprise entre 16 % et 40 % de l'encépagement. b) - Vins rouges - La proportion du cépage pinot noir N est comprise entre 60 % et 84 % de l'encépagement. - La proportion du cépage gamay N est comprise entre 16 % et 40 % de l'encépagement. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. c) - Vins rosés - La proportion du cépage pinot noir N est comprise entre 60 % et 84 % de l'encépagement. - La proportion du cépage gamay N est comprise entre 16 % et 40 % de l'encépagement. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 25 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+   "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -136,7 +227,29 @@
   ],
   "rules": {
    "max_yield_hl_ha": 72.0,
-   "min_planting_density_vines_ha": 4500.0
+   "min_planting_density_vines_ha": 4500.0,
+   "yields": [
+    {
+     "wine": "Vins blancs",
+     "wine_en": "white wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    },
+    {
+     "wine": "Vins rouges et rosés",
+     "wine_en": "red and rosé wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+    "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 septembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

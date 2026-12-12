@@ -115,7 +115,41 @@
    "roussanne": "Roussanne",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ]
+   }
+  ],
+  "roles_version": "25 octobre 2011",
+  "proportion_rules": {
+   "text": "a) - Pour les vins rouges, la proportion du cépage syrah N est supérieure ou égale à 90 % de l'encépagement de l'exploitation. La présence des cépages accessoires est autorisée en mélange de plants dans les parcelles plantées en cépage syrah N, dans la limite d'une proportion de 10 % des pieds. b) - La conformité de l'encépagement de l'exploitation est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée, et en prenant en compte la situation des parcelles complantées en cépage blanc.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+   "title": "Cahier des charges (PDO-FR-A0200, eAmbrosia attachment 2374)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

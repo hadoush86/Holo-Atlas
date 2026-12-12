@@ -170,7 +170,197 @@
    "trebbiano-toscano": "Ugni Blanc",
    "viognier": "Viognier"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "4 a) - La conformité de l'encépagement est appréciée pour la couleur considérée, sur les parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - Vins blancs : La proportion de l'ensemble des cépages principaux est supérieure ou égale à 80 % de l'encépagement. c) - Vins rouges et rosés : - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 80 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement, - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 20 % ; - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production et exploitant moins de 1,50 hectare en appellation d'origine contrôlée « Côtes du Rhône Villages».",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+   "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -178,7 +368,37 @@
   ],
   "rules": {
    "max_yield_hl_ha": 50.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 44.0,
+     "ceiling_hl_ha": 50.0
+    },
+    {
+     "wine": "susceptibles de bénéficier d'une dénomination géographique complémentaire",
+     "wine_en": null,
+     "base_hl_ha": 41.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+    "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+    "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

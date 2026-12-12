@@ -107,7 +107,45 @@
    "syrah": "Syrah",
    "tannat": "Tannat"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ]
+   }
+  ],
+  "roles_version": "4 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion du cépage syrah N est supérieure ou égale à 40% ; - La proportion du cépage tannat N est supérieure ou égale à 20% ; - La proportion du cépage merlot N est inférieure ou égale à 15%. b) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. c) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation présente un encépagement comportant au moins 2 cépages dont 1 cépage principal.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4059",
+   "title": "Cahier des charges (PDO-FR-A0408, eAmbrosia attachment 4059)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -116,7 +154,23 @@
   "rules": {
    "max_yield_hl_ha": 63.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4059",
+    "title": "Cahier des charges (PDO-FR-A0408, eAmbrosia attachment 4059)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 4 novembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

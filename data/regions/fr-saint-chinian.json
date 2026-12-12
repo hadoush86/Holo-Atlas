@@ -133,7 +133,15 @@
   "rules": {
    "max_yield_hl_ha": 60.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2024",
+    "title": "Cahier des charges (PDO-FR-A0203, eAmbrosia attachment 2024)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

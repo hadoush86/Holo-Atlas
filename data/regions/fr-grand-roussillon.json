@@ -123,7 +123,59 @@
    "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
    "tourbat": "Tourbat"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Tourbat",
+      "id": "tourbat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Muscat à petits grains"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "roles_version": "1er décembre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4697",
+   "title": "Cahier des charges (PDO-FR-A0721, eAmbrosia attachment 4697)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

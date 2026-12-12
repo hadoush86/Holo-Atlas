@@ -127,7 +127,95 @@
    "sauvignon-blanc": "Sauvignon",
    "tannat": "Tannat"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Gros manseng",
+      "id": "manseng-gros-blanc"
+     },
+     {
+      "name": "Petit manseng",
+      "id": "manseng-petit-blanc"
+     },
+     {
+      "name": "Raffiat de Moncade",
+      "id": "raffiat-de-moncade"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Camaralet de Lasseube"
+     },
+     {
+      "name": "Courbu",
+      "id": "courbu-blanc"
+     },
+     {
+      "name": "Lauzet",
+      "id": "lauzet"
+     },
+     {
+      "name": "Petit courbu",
+      "id": "courbu-petit"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Courbu noir",
+      "id": "courbu-noir"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Manseng"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "camaralet",
+   "manseng-noir"
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des par- celles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) – Vins rouges : Pour les vins rouges, la proportion des cépages principaux est supérieure ou égale à 80% de l'encépagement ; - La proportion du cépage tannat N est supérieure à 50 %. - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur pro- duction, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation res- pecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement. c) – Vins rosés : La proportion des cépages accessoires est inférieure ou égale à 30 % de l'encépagement. d) – Vins blancs : - La proportion des cépages accessoires est inférieure ou égale à 30 % de l'encépagement. - Le cépage raffiat de Moncade B est obligatoirement présent dans l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5645",
+   "title": "Cahier des charges (PDO-FR-A0597, eAmbrosia attachment 5645)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -136,7 +224,15 @@
   "rules": {
    "max_yield_hl_ha": 60.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5645",
+    "title": "Cahier des charges (PDO-FR-A0597, eAmbrosia attachment 5645)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

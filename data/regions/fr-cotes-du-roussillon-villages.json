@@ -124,7 +124,91 @@
    "monastrell": "Mourvèdre",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "monastrell",
+   "syrah"
+  ],
+  "roles_version": "7 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6337",
+   "title": "Cahier des charges (PDO-FR-A0999, eAmbrosia attachment 6337)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -133,7 +217,15 @@
   "rules": {
    "max_yield_hl_ha": 54.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6337",
+    "title": "Cahier des charges (PDO-FR-A0999, eAmbrosia attachment 6337)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

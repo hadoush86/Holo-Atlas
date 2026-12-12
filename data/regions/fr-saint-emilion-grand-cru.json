@@ -121,7 +121,49 @@
    "merlot-noir": "Merlot",
    "verdot-petit": "Petit Verdot"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "5 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5903",
+   "title": "Cahier des charges (PDO-FR-A0993, eAmbrosia attachment 5903)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -130,7 +172,32 @@
   "rules": {
    "max_yield_hl_ha": 55.0,
    "min_planting_density_vines_ha": 5500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 46.0,
+     "ceiling_hl_ha": 55.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5903",
+    "title": "Cahier des charges (PDO-FR-A0993, eAmbrosia attachment 5903)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 5 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5903",
+    "title": "Cahier des charges (PDO-FR-A0993, eAmbrosia attachment 5903)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   "note": "Saint-Émilion Grand Cru is an appellation (AOC) of its own, separate from the Saint-Émilion classification. The terms \"grand cru classé\" and \"premier grand cru classé\" may be added only by estates listed in an official classification, approved by joint order of the agriculture and consumer ministers on INAO's proposal; \"premier grand cru classé\" wines may also receive an A or B distinction. Classified wines must still meet this appellation's rules. The cahier recalls that the first classification was made in 1955, completed in 1958 and meant to be revised every ten years, and that since 1984 only the appellations Saint-Émilion and Saint-Émilion Grand Cru remain, the classified growths belonging to the latter."
   },
   "sources": [
    {
@@ -140,6 +207,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5903",
+    "title": "Cahier des charges (PDO-FR-A0993, eAmbrosia attachment 5903), chapter I sections I and XII, and the link section",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree n° 2011-1779 of 5 December 2011. The current list of classified estates is not reproduced here."
    }
   ]
  },

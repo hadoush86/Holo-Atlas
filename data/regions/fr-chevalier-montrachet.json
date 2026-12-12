@@ -120,7 +120,31 @@
   "rules": {
    "max_yield_hl_ha": 54.0,
    "min_planting_density_vines_ha": 9000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 48.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3677",
+    "title": "Cahier des charges (PDO-FR-A0573, eAmbrosia attachment 3677)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 9 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3677",
+    "title": "Cahier des charges (PDO-FR-A0573, eAmbrosia attachment 3677)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

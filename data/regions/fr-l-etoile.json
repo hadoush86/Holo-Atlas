@@ -115,7 +115,43 @@
    "poulsard-noir": "Poulsard",
    "savagnin-blanc": "Savagnin Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Savagnin"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Poulsard",
+      "id": "poulsard-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "savagnin-blanc"
+  ],
+  "roles_version": "9 septembre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages principaux est supérieure ou égale à 80 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+   "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -124,7 +160,29 @@
   ],
   "rules": {
    "max_yield_hl_ha": 72.0,
-   "min_planting_density_vines_ha": 5000.0
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    },
+    {
+     "wine": "susceptibles de bénéficier de la mention « vin de paille »",
+     "wine_en": "wines labelled \"vin de paille\"",
+     "base_hl_ha": 20.0,
+     "ceiling_hl_ha": 20.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+    "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 9 septembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

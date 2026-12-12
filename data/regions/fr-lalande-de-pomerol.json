@@ -121,7 +121,53 @@
    "merlot-noir": "Merlot",
    "verdot-petit": "Petit Verdot"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+   "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -130,7 +176,23 @@
   "rules": {
    "max_yield_hl_ha": 65.0,
    "min_planting_density_vines_ha": 5500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+    "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

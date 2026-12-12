@@ -124,7 +124,114 @@
    "sauvignon-blanc": "Sauvignon",
    "sauvignon-gris": "Sauvignon Gris"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Sauvignon gris G. a) – Disposition générale :"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir N. b) – Disposition particulière :"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet- « gamay » sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chardonnay-blanc",
+   "grolleau-gris",
+   "pineau-d-aunis",
+   "pinot-gris",
+   "pinot-meunier",
+   "sauvignon-gris"
+  ],
+  "roles_version": "23 novembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4049",
+   "title": "Cahier des charges (PDO-FR-A0501, eAmbrosia attachment 4049)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

@@ -129,7 +129,65 @@
    "pineau-d-aunis": "Pineau D'Aunis",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chenin B (ou pineau de la"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Chenin B (ou pineau de la"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     },
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chenin-blanc",
+   "cot",
+   "gamay-noir",
+   "grolleau-gris"
+  ],
+  "roles_version": "15 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. APPELLATION D'ORIGINE CONTRÔLEE, REGLES DE PROPORTION A TYPE ET COULEUR DES VINS L'EXPLOITATION AOC « Anjou » La proportion des cépages accessoires est Vins tranquilles blancs inférieure ou égale à 20 % de l'encépagement - La proportion des cépages accessoires est inférieure ou égale à 30 % de l'encépagement ; Vins tranquilles rouges - La proportion du cépage grolleau N est inférieure ou égale à 10 % de l'encépagement La proportion du cépage chardonnay B est Vins mousseux blancs inférieure ou égale à 20 % de l'encépagement",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+   "title": "Cahier des charges (PDO-FR-A0820, eAmbrosia attachment 5342)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -139,7 +197,15 @@
   "rules": {
    "max_yield_hl_ha": 76.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+    "title": "Cahier des charges (PDO-FR-A0820, eAmbrosia attachment 5342)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

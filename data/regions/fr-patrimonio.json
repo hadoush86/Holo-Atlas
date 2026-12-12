@@ -103,7 +103,53 @@
    "sciaccarello": "Sciacarello",
    "vermentino": "Vermentino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Nielluccio",
+      "id": "sangiovese"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Sciaccarello",
+      "id": "sciaccarello"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "other": [
+     {
+      "name": "Vermentino B . b) Les vins rouges"
+     },
+     {
+      "name": "Rosés sont issus des cépages suivants:"
+     }
+    ]
+   }
+  ],
+  "roles_version": null,
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. . .",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2088",
+   "title": "Cahier des charges (PDO-FR-A0157, eAmbrosia attachment 2088)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -112,7 +158,31 @@
   "rules": {
    "max_yield_hl_ha": 55.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 55.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2088",
+    "title": "Cahier des charges (PDO-FR-A0157, eAmbrosia attachment 2088)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2088",
+    "title": "Cahier des charges (PDO-FR-A0157, eAmbrosia attachment 2088)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

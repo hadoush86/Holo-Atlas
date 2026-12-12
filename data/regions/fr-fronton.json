@@ -127,7 +127,65 @@
    "negrette": "Négrette",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Mérille",
+      "id": "merille"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_version": "30 novembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion du cépage négrette N est supérieure ou égale à 50 % de l'encépagement. - La proportion du cépage syrah N est inférieure ou égale à 40 % de l'encépagement. 1/11 - La proportion du cépage cot N est inférieure ou égale à 25 % de l'encépagement. - La proportion du cépage fer N est inférieure ou égale à 25 % de l'encépagement. - La proportion des cépages cabernet franc N et de cabernet-sauvignon N, ensembles ou séparément, est inférieure ou égale à 25 % de l'encépagement. - La proportion du cépage gamay N est inférieure ou égale à 15 % de l'encépagement. - La proportion des cépages cinsaut N et mérille N, ensembles ou séparément, est inférieure ou égale à 5 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+   "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -136,7 +194,15 @@
   "rules": {
    "max_yield_hl_ha": 60.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+    "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

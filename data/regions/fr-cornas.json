@@ -119,7 +119,23 @@
   ],
   "rules": {
    "max_yield_hl_ha": 46.0,
-   "min_planting_density_vines_ha": 4400.0
+   "min_planting_density_vines_ha": 4400.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 46.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
+    "title": "Cahier des charges (PDO-FR-A0697, eAmbrosia attachment 6021)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 7 décembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

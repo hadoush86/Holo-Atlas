@@ -127,7 +127,67 @@
    "syrah": "Syrah",
    "terret-noir": "Terret Noir"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledonner pelut"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Rivairenc",
+      "id": "aspiran-noir"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "garnacha-peluda"
+  ],
+  "roles_version": "6 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion des cépages principaux est supérieure ou égale à 60 % ; b) - La proportion des cépages mourvèdre N et syrah N, ensemble ou séparément, est supérieure ou égale à 40 %.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+   "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -136,7 +196,15 @@
   "rules": {
    "max_yield_hl_ha": 51.0,
    "min_planting_density_vines_ha": 4200.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+    "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

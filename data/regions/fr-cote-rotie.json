@@ -113,7 +113,37 @@
    "syrah": "Syrah",
    "viognier": "Viognier"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion du cépage syrah N est supérieure ou égale à 80% de l'encépagement de l'exploitation ; b) - La présence du cépage accessoire est autorisée en mélange de plants dans les parcelles plantées en cépage syrah N, dans la limite d'une proportion de 20 % des pieds ; c) - La conformité de l'encépagement de l'exploitation est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée, et en prenant en compte la situation des parcelles complantées en cépage blanc.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
+   "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -121,7 +151,23 @@
   ],
   "rules": {
    "max_yield_hl_ha": 46.0,
-   "min_planting_density_vines_ha": 6000.0
+   "min_planting_density_vines_ha": 6000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 46.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
+    "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

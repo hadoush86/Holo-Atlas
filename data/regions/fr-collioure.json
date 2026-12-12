@@ -141,7 +141,92 @@
    "tourbat": "Tourbat",
    "vermentino": "Vermentino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Carignan blanc",
+      "id": "carignan-blanc"
+     },
+     {
+      "name": "Muscat petits grains"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "roussanne",
+   "syrah",
+   "tourbat",
+   "vermentino"
+  ],
+  "roles_version": "7 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+   "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -150,7 +235,31 @@
   "rules": {
    "max_yield_hl_ha": 48.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 48.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+    "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 7 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+    "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

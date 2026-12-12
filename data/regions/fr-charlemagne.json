@@ -113,7 +113,37 @@
    "chardonnay-blanc": "Chardonnay",
    "pinot-blanc": "Pinot Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ]
+   }
+  ],
+  "roles_version": "28 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion du cépage pinot blanc B est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5297",
+   "title": "Cahier des charges (PDO-FR-A0492, eAmbrosia attachment 5297)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -122,7 +152,31 @@
   "rules": {
    "max_yield_hl_ha": 54.0,
    "min_planting_density_vines_ha": 9000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 48.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5297",
+    "title": "Cahier des charges (PDO-FR-A0492, eAmbrosia attachment 5297)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 28 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5297",
+    "title": "Cahier des charges (PDO-FR-A0492, eAmbrosia attachment 5297)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

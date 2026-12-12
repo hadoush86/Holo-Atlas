@@ -133,7 +133,87 @@
    "vermentino": "Vermentino",
    "viognier": "Viognier"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "6 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins rouges et rosés : - la proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement; - la proportion des cépages grenache N et lledoner pelut N, ensembles ou séparément, est supérieure ou égale à 20 % de l'encépagement ; - la proportion du cépage syrah N est supérieure ou égale 15 % de l'encépagement ; - la proportion du cépage mourvèdre N est supérieure ou égale à 5 % de l'encépagement ; - la proportion du cépage carignan N est comprise entre 10 % et 40 % de l'encépagement ; - la proportion du cépage cinsaut N est inférieure ou égale à 20 % de l'encépagement. b) - Vins blancs : - la proportion de chacun des cépages principaux est inférieure ou égale à 70 % de l'encépagement ; - la proportion du cépage roussanne B est supérieure ou égale à 30 % de l'encépagement ; - la proportion des cépages accessoires, ensembles ou séparément, est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+   "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -142,7 +222,37 @@
   "rules": {
    "max_yield_hl_ha": 57.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "Vins rosés",
+     "wine_en": "rosé wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 57.0
+    },
+    {
+     "wine": "Vins rouges et vins blancs",
+     "wine_en": "red and wines white wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+    "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 6 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+    "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

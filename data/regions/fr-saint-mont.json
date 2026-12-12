@@ -128,7 +128,83 @@
    "tannat": "Tannat",
    "tardif": "Tardif"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     },
+     {
+      "name": "Gros manseng",
+      "id": "manseng-gros-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Arrufiac",
+      "id": "arrufiac"
+     },
+     {
+      "name": "Petit courbu",
+      "id": "courbu-petit"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Merlot N. b) – Vins blancs :"
+     },
+     {
+      "name": "Courbu",
+      "id": "courbu-blanc"
+     },
+     {
+      "name": "Petit manseng",
+      "id": "manseng-petit-blanc"
+     }
+    ],
+    "other": [
+     {
+      "name": "A) – Vins rouges"
+     },
+     {
+      "name": "Rosés :"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "manseng-noir",
+   "merlot-noir",
+   "tardif"
+  ],
+  "roles_version": "4 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) – Vins rouges et rosés : - La proportion du cépage tannat N est supérieure ou égale à 60 % de l'encépagement ; - La proportion de l'ensemble des cépages complémentaires est supérieure ou égale à 20 % de l'encépagement ; - Pour les vins rosés, l'encépagement pourra, en outre, comporter les cépages listés au 1° b) ci-dessus pour la production des vins blancs, dans une proportion inférieure ou égale à 10 % de l'encépagement. b) – Vins blancs : - La proportion du cépage gros manseng B est supérieure ou égale à 50 % de l'encépagement ; - La proportion de l'ensemble des cépages complémentaires est supérieure ou égale à 20 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3164",
+   "title": "Cahier des charges (PDO-FR-A0711, eAmbrosia attachment 3164)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -137,7 +213,15 @@
   "rules": {
    "max_yield_hl_ha": 69.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3164",
+    "title": "Cahier des charges (PDO-FR-A0711, eAmbrosia attachment 3164)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

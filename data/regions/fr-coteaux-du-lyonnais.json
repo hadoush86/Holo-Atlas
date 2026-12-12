@@ -97,7 +97,61 @@
    "gamay-noir": "Gamay",
    "pinot-blanc": "Pinot Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay de Bouze",
+      "id": "gamay-teinturier-de-bouze"
+     },
+     {
+      "name": "Gamay de Chaudenay",
+      "id": "gamay-teinturier-de-chaudenay"
+     }
+    ]
+   }
+  ],
+  "roles_version": "8 septembre 2011",
+  "proportion_rules": {
+   "text": "2 La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : Le cépage pinot blanc B est autorisé uniquement en mélange de plants dans les vignes, et sa proportion totale est limitée à 30 % au sein de chaque parcelle. b) - Vins rouges et rosés : La proportion des cépages accessoires gamay de Bouze N et gamay de Chaudenay N, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2424",
+   "title": "Cahier des charges (PDO-FR-A0202, eAmbrosia attachment 2424)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

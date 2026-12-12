@@ -137,7 +137,93 @@
    "vermentino": "Vermentino",
    "viognier": "Viognier"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "7 octobre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins rouges et rosés : - La proportion de l'ensemble des cépages grenache N, mourvèdre N et syrah N est supérieure ou égale à 60 % de l'encépagement ; - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 20 % de l'encépagement ; - La proportion du cépage marselan N est inférieure ou égale à 10 % de l'encépagement ; - L'encépagement des vins rosés pourra, en outre, comporter les cépages visés pour la production des vins blancs, dans une proportion inférieure ou égale à 20 % de l'encépagement. b) - Vins blancs : - Deux cépages principaux, au moins, sont présents dans l'encépagement. La proportion de chacun de ces cépages est inférieure ou égale à 80 % de l'encépagement ; - La proportion des cépages principaux est supérieure ou égale à 50 % de l'encépagement ; - La proportion du cépage viognier B est inférieure ou égale à 20 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2652",
+   "title": "Cahier des charges (PDO-FR-A0161, eAmbrosia attachment 2652)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -146,7 +232,15 @@
   "rules": {
    "max_yield_hl_ha": 70.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2652",
+    "title": "Cahier des charges (PDO-FR-A0161, eAmbrosia attachment 2652)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

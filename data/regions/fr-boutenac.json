@@ -117,7 +117,47 @@
    "monastrell": "Mourvèdre",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "- L'encépagement comporte au moins 2 cépages ; - La proportion de l'ensemble des cépages carignan N, grenache N et mourvèdre N est supérieure ou égale à 70 % de l'encépagement ; - La proportion du cépage carignan N est comprise entre 30 % et 50 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5605",
+   "title": "Cahier des charges (PDO-FR-A0670, eAmbrosia attachment 5605)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

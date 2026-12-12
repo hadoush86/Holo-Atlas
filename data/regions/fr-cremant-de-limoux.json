@@ -117,7 +117,45 @@
    "mauzac-blanc": "Mauzac",
    "pinot-noir": "Pinot Noir"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   }
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion du cépage principal chardonnay B et du cépage complémentaire chenin B est inférieure ou égale à 90 % de l'encépagement ; b). – La proportion du cépage chardonnay B est supérieure ou égale à 50%. c) - La proportion du cépage complémentaire chenin B est comprise entre 10 % et 40 % de l'encépagement ; - La proportion de l'ensemble des cépages complémentaires mauzac B et pinot noir N est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage pinot noir N est inférieure ou égale à 15 % de l'encépagement. d) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, et dont l'exploitation : - dispose d'une superficie classée au sein de l'aire parcellaire délimitée inférieure à 1,50 hectare ; et - respecte une proportion, pour le cépage chardonnay B, supérieure ou égale à 50 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6481",
+   "title": "Cahier des charges (PDO-FR-A1003, eAmbrosia attachment 6481)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -126,7 +164,31 @@
   "rules": {
    "max_yield_hl_ha": 78.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 70.0,
+     "ceiling_hl_ha": 78.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6481",
+    "title": "Cahier des charges (PDO-FR-A1003, eAmbrosia attachment 6481)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 5 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6481",
+    "title": "Cahier des charges (PDO-FR-A1003, eAmbrosia attachment 6481)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

@@ -135,7 +135,71 @@
    "semillon": "Semillon",
    "trebbiano-toscano": "Ugni Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Colombard",
+      "id": "colombard"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir"
+  ],
+  "roles_version": "26 octobre 2011",
+  "proportion_rules": {
+   "text": "- La proportion du cépage colombard B est inférieure ou égale à 10 % de l'encépagement. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 25 % de l'encépagement et est inférieure ou égale à la proportion de l'ensemble des cépages sauvignon B et sauvignon gris G. La proportion de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2384",
+   "title": "Cahier des charges (PDO-FR-A0165, eAmbrosia attachment 2384)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -144,7 +208,15 @@
   "rules": {
    "max_yield_hl_ha": 72.0,
    "min_planting_density_vines_ha": 3300.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2384",
+    "title": "Cahier des charges (PDO-FR-A0165, eAmbrosia attachment 2384)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

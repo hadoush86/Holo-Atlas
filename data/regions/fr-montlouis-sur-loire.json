@@ -121,7 +121,29 @@
   ],
   "rules": {
    "max_yield_hl_ha": 78.0,
-   "min_planting_density_vines_ha": 6250.0
+   "min_planting_density_vines_ha": 6250.0,
+   "yields": [
+    {
+     "wine": "tranquilles",
+     "wine_en": "still wines",
+     "base_hl_ha": 52.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "mousseux et les vins pétillants",
+     "wine_en": "sparkling and wines semi-sparkling",
+     "base_hl_ha": 65.0,
+     "ceiling_hl_ha": 78.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3033",
+    "title": "Cahier des charges (PDO-FR-A0169, eAmbrosia attachment 3033)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 11 octobre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

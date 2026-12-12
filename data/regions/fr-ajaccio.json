@@ -137,7 +137,97 @@
    "trebbiano-toscano": "Ugni Blanc",
    "vermentino": "Vermentino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Biancu gentile",
+      "id": "biancu-gentile"
+     },
+     {
+      "name": "Codivarta",
+      "id": "cudiverta"
+     },
+     {
+      "name": "Genovese",
+      "id": "genovese"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Nielluccio",
+      "id": "sangiovese"
+     },
+     {
+      "name": "Sciaccarello",
+      "id": "sciaccarello"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aleatico",
+      "id": "aleatico"
+     },
+     {
+      "name": "Carcajolo",
+      "id": "parraleta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Morrastel",
+      "id": "graciano"
+     }
+    ]
+   }
+  ],
+  "roles_version": "8 septembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : - La proportion du cépage vermentino B (malvoisie de Corse) est supérieure ou égale à 80 % de l'encépagement ; - La proportion de l'ensemble des cépages biancu gentile B, codivarta B et genovese B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges et rosés : - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion du cépage sciaccarello N est supérieure ou égale à 40 % de l'encépagement ; - La proportion de cépage carignan N est inférieure ou égale à 15 % de l'encépagement ; - La proportion de l'ensemble des cépages aleatico N, carcajolo N et morrastel N (minustello) est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+   "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -146,7 +236,23 @@
   "rules": {
    "max_yield_hl_ha": 50.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed/prohibited"
+   "irrigation": "allowed/prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+    "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 8 septembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

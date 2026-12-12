@@ -127,7 +127,66 @@
    "syrah": "Syrah",
    "viognier": "Viognier"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "marsanne"
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "REGLES DE PROPORTION A COULEUR DES VINS L'EXPLOITATION - La proportion du cépage grenache N est supérieure ou égale à 30 % de l'encépagement ; - La proportion du cépage syrah N est supérieure Vins rouges ou égale à 40 % de l'encépagement ; - La proportion des cépages accessoires, est inférieure ou égale à 10 % de l'encépagement. - La proportion du cépage grenache N est comprise entre 60 % et 80 % de l'encépagement ; - La proportion du cépage syrah N est supérieure Vins rosés ou égale à 10 % de l'encépagement ; - La proportion des cépages accessoires, est inférieure ou égale à 10 % de l'encépagement. - La proportion du cépage grenache blanc B est supérieure ou égale à 50 % de l'encépagement ; - La proportion des cépages complémentaires est Vins blancs supérieure ou égale à 30 % de l'encépagement ; - La proportion des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3796",
+   "title": "Cahier des charges (PDO-FR-A0390, eAmbrosia attachment 3796)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -136,7 +195,31 @@
   "rules": {
    "max_yield_hl_ha": 60.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 52.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3796",
+    "title": "Cahier des charges (PDO-FR-A0390, eAmbrosia attachment 3796)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 septembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3796",
+    "title": "Cahier des charges (PDO-FR-A0390, eAmbrosia attachment 3796)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

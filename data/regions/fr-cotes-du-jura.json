@@ -119,7 +119,78 @@
    "savagnin-blanc": "Savagnin Blanc",
    "trousseau-noir": "Trousseau"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Savagnin"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Poulsard",
+      "id": "poulsard-noir"
+     },
+     {
+      "name": "Trousseau",
+      "id": "trousseau-noir"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Poulsard",
+      "id": "poulsard-noir"
+     },
+     {
+      "name": "Trousseau",
+      "id": "trousseau-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Savagnin"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "savagnin-blanc"
+  ],
+  "roles_version": "23 septembre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages principaux est supérieure ou égale à 80 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2428",
+   "title": "Cahier des charges (PDO-FR-A0155, eAmbrosia attachment 2428)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

@@ -121,7 +121,53 @@
    "ondenc": "Ondenc",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Len de l'El",
+      "id": "len-de-l-el"
+     },
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Mauzac rose",
+      "id": "mauzac-rose"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     }
+    ]
+   }
+  ],
+  "roles_version": "15 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+   "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -130,7 +176,31 @@
   "rules": {
    "max_yield_hl_ha": 54.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+    "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 15 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+    "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

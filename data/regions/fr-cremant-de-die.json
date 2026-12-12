@@ -101,7 +101,31 @@
    "clairette-blanche": "Clairette",
    "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "aligote",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "roles_version": null,
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5076",
+   "title": "Cahier des charges (PDO-FR-A0487, eAmbrosia attachment 5076)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -109,7 +133,31 @@
   ],
   "rules": {
    "max_yield_hl_ha": 70.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 70.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5076",
+    "title": "Cahier des charges (PDO-FR-A0487, eAmbrosia attachment 5076)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5076",
+    "title": "Cahier des charges (PDO-FR-A0487, eAmbrosia attachment 5076)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

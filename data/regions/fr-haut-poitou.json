@@ -115,7 +115,48 @@
    "sauvignon-blanc": "Sauvignon",
    "sauvignon-gris": "Sauvignon Gris"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Gamay de"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "gamay-teinturier-de-bouze",
+   "gamay-teinturier-de-chaudenay",
+   "merlot-noir",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris"
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "COULEUR DES VINS REGLES DE PROPORTION La proportion du cépage sauvignon B est Vins blancs supérieure ou égale à 60% de l'encépagement. La proportion du cépage principal est supérieure Vins rouges ou égale à 60% de l'encépagement. - Les 3 cépages sont obligatoirement présents dans l'encépagement ; - La proportion du cépage cabernet franc N est Vins rosés supérieure ou égale à 40% de l'encépagement ; - La proportion de chacun des cépages gamay N et pinot noir N est supérieure ou égale à 20% de l'encépagement",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2887",
+   "title": "Cahier des charges (PDO-FR-A0726, eAmbrosia attachment 2887)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -124,7 +165,15 @@
   "rules": {
    "max_yield_hl_ha": 72.0,
    "min_planting_density_vines_ha": 4200.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2887",
+    "title": "Cahier des charges (PDO-FR-A0726, eAmbrosia attachment 2887)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

@@ -135,7 +135,87 @@
    "terret-noir": "Terret Noir",
    "trebbiano-toscano": "Ugni Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc B (dénommé"
+     },
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "bourboulenc",
+   "pascal-blanc",
+   "sauvignon-blanc",
+   "terret-blanc",
+   "trebbiano-toscano"
+  ],
+  "roles_version": "10 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. COULEUR DES VINS REGLES DE PROPORTION - La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion du cépage marsanne B est Vins blancs comprise entre 30 % et 80 % de l'encépagement ; - La proportion du cépage terret blanc B est inférieure ou égale à 5 % de l'encépagement. - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 70 % de l'encépagement ; - La proportion de l'ensemble des cépages Vins rosés bourboulenc B, clairette B, marsanne B, pascal B, sauvignon B et ugni blanc B est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage terret noir N est inférieure ou égale à 5 % de l'encépagement. - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 70 % de Vins rouges l'encépagement ; - La proportion du cépage terret noir N est inférieure ou égale à 5 % de l'encépagement. 2",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+   "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -143,7 +223,31 @@
   ],
   "rules": {
    "max_yield_hl_ha": 45.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+    "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 10 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+    "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

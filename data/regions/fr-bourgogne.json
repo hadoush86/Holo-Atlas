@@ -123,7 +123,137 @@
    "pinot-gris": "Pinot Gris",
    "pinot-noir": "Pinot Noir"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris G et"
+     },
+     {
+      "name": "Le cépage césar"
+     },
+     {
+      "name": "Pour le seul département de l'Yonne"
+     },
+     {
+      "name": "Le cépage gamay"
+     },
+     {
+      "name": "Pour les seuls vins issus des aires parcellaires délimitées des appellations d'origine contrôlées « Brouilly »"
+     },
+     {
+      "name": "« Chénas »"
+     },
+     {
+      "name": "« Chiroubles »"
+     },
+     {
+      "name": "« Côtes de Brouilly »"
+     },
+     {
+      "name": "« Fleurie »"
+     },
+     {
+      "name": "« Juliénas »"
+     },
+     {
+      "name": "« Morgon »"
+     },
+     {
+      "name": "« Moulin-à-Vent »"
+     },
+     {
+      "name": "« Régnié »"
+     },
+     {
+      "name": "« Saint-Amour »"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pour le seul département de l'Yonne"
+     },
+     {
+      "name": "Le cépage césar"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cesar",
+   "gamay-noir"
+  ],
+  "roles_version": "22 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : La proportion du cépage pinot gris G est inférieure ou égale à 30 % de l'encépagement. b) - Vins rouges : - La proportion du cépage césar N est inférieure ou égale à 10 % de l'encépagement ; - La proportion du cépage gamay N est inférieure ou égale à 30 % de l'encépagement ; - Les autres cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes ; leur proportion totale est limitée à 15 % au sein de chaque parcelle. c) - Vins rosés : - La proportion du cépage césar N est inférieure ou égale à 10 % de l'encépagement ; - Les autres cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes ; leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5674",
+   "title": "Cahier des charges (PDO-FR-A0650, eAmbrosia attachment 5674)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -132,7 +262,15 @@
   "rules": {
    "max_yield_hl_ha": 75.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5674",
+    "title": "Cahier des charges (PDO-FR-A0650, eAmbrosia attachment 5674)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

@@ -164,7 +164,136 @@
    "teoulier-noir": "Téoulier",
    "trebbiano-toscano": "Ugni Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Araignan"
+     },
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aragnan"
+     },
+     {
+      "name": "Colombaud",
+      "id": "colombaud"
+     },
+     {
+      "name": "Furmint",
+      "id": "furmint"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Muscat à petits grains"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Brun fourca",
+      "id": "brun-fourca"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Castet"
+     },
+     {
+      "name": "Durif",
+      "id": "durif"
+     },
+     {
+      "name": "Muscat à petits grains Rg"
+     },
+     {
+      "name": "Muscat de Hambourg",
+      "id": "muscat-hamburg"
+     },
+     {
+      "name": "Petit brun"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Téoulier",
+      "id": "teoulier-noir"
+     },
+     {
+      "name": "Terret gris",
+      "id": "terret-gris"
+     },
+     {
+      "name": "Tibouren",
+      "id": "tibouren"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "castets",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges",
+   "muscat-of-alexandria",
+   "pascal-blanc",
+   "piquepoul-blanc",
+   "trebbiano-toscano"
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs - La proportion des cépages principaux est supérieure ou égale à 55 % de l'encépagement ; - La proportion du cépage terret gris G est inférieure ou égale à 20 % de l'encépagement. b) - Vins rouges et rosés - La proportion des cépages principaux est supérieure ou égale à 50 % de l'encépagement ; - La proportion de chacun des cépages principaux est inférieure ou égale à 80 % de l'encépagement ; - La proportion du cépage mourvèdre N est supérieure ou égale à 10 % de l'encépagement ; - L'encépagement destiné à la production de vins rosés peut, en outre, comporter les cépages énumérés pour la production des vins blancs, dans une proportion inférieure ou égale à 15 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+   "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -173,7 +302,23 @@
   "rules": {
    "max_yield_hl_ha": 45.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed/prohibited"
+   "irrigation": "allowed/prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+    "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

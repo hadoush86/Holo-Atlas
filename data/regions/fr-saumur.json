@@ -107,7 +107,42 @@
    "pinot-noir": "Pinot Noir",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "gamay-noir",
+   "grolleau-gris",
+   "grolleau-noir",
+   "pineau-d-aunis",
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "roles_version": null,
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. APPELLATION D'ORIGINE CONTRÔLEE, REGLES DE PROPORTION A COULEUR DES VINS, DENOMINATION L'EXPLOITATION GEOGRAPHIQUE COMPLÉMENTAIRE La proportion des cépages accessoires est AOC « Saumur » (vins tranquilles rouges) inférieure ou égale à 30 % de l'encépagement Dénomination géographique complémentaire « La proportion du cépage accessoire est inférieure Puy-Notre-Dame » ou égale à 15 % de l'encépagement. 8",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21717",
+   "title": "Cahier des charges (PDO-FR-A0260, eAmbrosia attachment 21717)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -117,7 +152,15 @@
   "rules": {
    "max_yield_hl_ha": 76.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21717",
+    "title": "Cahier des charges (PDO-FR-A0260, eAmbrosia attachment 21717)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

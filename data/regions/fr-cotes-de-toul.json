@@ -104,7 +104,29 @@
   "rules": {
    "max_yield_hl_ha": 72.0,
    "min_planting_density_vines_ha": 4500.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "blancs et gris",
+     "wine_en": "white and gris (pale rosé) wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    },
+    {
+     "wine": "rouges",
+     "wine_en": "red wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5385",
+    "title": "Cahier des charges (PDO-FR-A0709, eAmbrosia attachment 5385)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 septembre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

@@ -133,7 +133,73 @@
    "trebbiano-toscano": "Ugni Blanc",
    "vermentino": "Vermentino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Tibouren N. clairette"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Ugni"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "clairette-blanche",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. RÈGLES DE PROPORTION A COULEUR DES VINS L'EXPLOITATION DISPOSITIONS GENERALES - La proportion de cépages principaux est supérieure ou égale à 80 % de l'encépagement ; - 2 cépages principaux au moins sont présents dans l'encépagement, la proportion de chacun de ces cépages est inférieure ou égale à 90 % de Vins rouges et rosés l'encépagement ; - L'encépagement des parcelles destinées à la production des vins rosés pourra en outre comporter les cépages énumérés dans la production des vins blancs dans une proportion inférieure ou égale à 20 % de l'encépagement. - La proportion du cépage vermentino B est supérieure ou égale à 30 % de l'encépagement ; - La proportion du cépage semillon B est inférieure Vins blancs ou égale à 30 % de l'encépagement ; - La proportion du cépage ugni blanc B est inférieure ou égale à 25 % de l'encépagement. DISPOSITION PARTICULIERE Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement pour la couleur considérée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+   "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -142,7 +208,31 @@
   "rules": {
    "max_yield_hl_ha": 60.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+    "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 5 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+    "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {

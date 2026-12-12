@@ -145,7 +145,70 @@
    "touriga-nacional": "Touriga Nacional",
    "trebbiano-toscano": "Ugni Blanc"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Colombard",
+      "id": "colombard"
+     },
+     {
+      "name": "Merlot blanc",
+      "id": "merlot-blanc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "arinarnoa",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "castets",
+   "cot",
+   "liliorila",
+   "marselan",
+   "merlot-noir",
+   "touriga-nacional",
+   "verdot-petit"
+  ],
+  "roles_version": "12 octobre 2011",
+  "proportion_rules": {
+   "text": "La proportion des cépages accessoires est inférieure ou égale à 30 % de l'encépagement de l'exploitation, pour les vins blancs.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2065",
+   "title": "Cahier des charges (PDO-FR-A0306, eAmbrosia attachment 2065)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -153,7 +216,29 @@
   ],
   "rules": {
    "max_yield_hl_ha": 66.0,
-   "min_planting_density_vines_ha": 3300.0
+   "min_planting_density_vines_ha": 3300.0,
+   "yields": [
+    {
+     "wine": "blancs",
+     "wine_en": "white wines",
+     "base_hl_ha": 49.0,
+     "ceiling_hl_ha": 60.0
+    },
+    {
+     "wine": "rouges",
+     "wine_en": "red wines",
+     "base_hl_ha": 59.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2065",
+    "title": "Cahier des charges (PDO-FR-A0306, eAmbrosia attachment 2065)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 12 octobre 2011; later amendments may change these figures."
+   }
   },
   "sources": [
    {

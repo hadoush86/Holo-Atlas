@@ -121,7 +121,72 @@
    "grolleau-noir": "Grolleau",
    "pineau-d-aunis": "Pineau D'Aunis"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chenin-blanc"
+  ],
+  "roles_version": "7 octobre 2011",
+  "proportion_rules": {
+   "text": "Pour les vins rouges et rosés, la proportion du cépage pineau d'Aunis N est supérieure ou égale à 65 % de l'encépagement. La proportion de chacun des cépages accessoires est inférieure ou égale à 30 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3104",
+   "title": "Cahier des charges (PDO-FR-A0299, eAmbrosia attachment 3104)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

@@ -113,7 +113,121 @@
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs tranquilles et les vins mousseux blancs",
+    "wine_en": "white still and wines sparkling white",
+    "principal": [
+     {
+      "name": "Len de l'el",
+      "id": "len-de-l-el"
+     },
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Mauzac rose",
+      "id": "mauzac-rose"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Duras",
+      "id": "duras"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Prunelard",
+      "id": "prunelard"
+     }
+    ]
+   },
+   {
+    "wine": "susceptibles de bénéficier de la mention « vendanges tardives »",
+    "wine_en": "wines labelled \"vendanges tardives\"",
+    "principal": [
+     {
+      "name": "Len de l'el",
+      "id": "len-de-l-el"
+     },
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Mauzac rose",
+      "id": "mauzac-rose"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée, pour la couleur et le type de produit considéré. a) - Vins blancs tranquilles et vins mousseux blancs: La proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement. b) - Vins rouges et rosés : - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - Les cépages duras N et fer N sont obligatoirement présents dans l'encépagement ; la proportion de ces cépages, pris ensemble ou séparément, est supérieure ou égale à 40 % de l'encépagement et la proportion de chacun est supérieure ou égale à 10 % de l'encépagement ; - La proportion du cépage prunelard N est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3542",
+   "title": "Cahier des charges (PDO-FR-A0502, eAmbrosia attachment 3542)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [

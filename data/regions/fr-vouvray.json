@@ -102,7 +102,42 @@
   "spec_names": {
    "chenin-blanc": "Chenin"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Orbois B. b) Sont interdites les plantations"
+     },
+     {
+      "name": "Replantations réalisées avec les clones du cépage chenin B suivants: 417"
+     },
+     {
+      "name": "278"
+     }
+    ]
+   }
+  ],
+  "roles_version": null,
+  "proportion_rules": {
+   "text": "La proportion du cépage orbois B est inférieure ou égale à 5% de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3037",
+   "title": "Cahier des charges (PDO-FR-A0146, eAmbrosia attachment 3037)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -112,7 +147,29 @@
   ],
   "rules": {
    "max_yield_hl_ha": 78.0,
-   "min_planting_density_vines_ha": 6000.0
+   "min_planting_density_vines_ha": 6000.0,
+   "yields": [
+    {
+     "wine": "tranquilles",
+     "wine_en": "still wines",
+     "base_hl_ha": 52.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "mousseux ou pétillants",
+     "wine_en": "sparkling or semi-sparkling wines",
+     "base_hl_ha": 65.0,
+     "ceiling_hl_ha": 78.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3037",
+    "title": "Cahier des charges (PDO-FR-A0146, eAmbrosia attachment 3037)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   }
   },
   "sources": [
    {

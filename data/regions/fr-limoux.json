@@ -127,7 +127,57 @@
    "merlot-noir": "Merlot",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet- sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "mauzac-blanc",
+   "syrah"
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "a) COULEUR DES VINS, TYPE DE PRODUIT, RÈGLES DE PROPORTION À MENTIONS COMPLEMENTAIRES L'EXPLOITATION - la proportion du cépage merlot N est supérieure ou égale à 50 % de l'encépagement ; Vins rouges - La proportion des cépages grenache N, cot N, syrah N, ensemble ou séparément, est supérieure ou égale à 30 % de l'encépagement Vins mousseux susceptibles de bénéficier de la La proportion du cépage mauzac B est supérieure mention « blanquette de Limoux » ou égale à 90 % de l'encépagement b) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, et dont l'exploitation : - dispose d'une superficie classée au sein de l'aire parcellaire délimitée inférieure à 1,50 hectare ; et - respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+   "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -137,7 +187,15 @@
   "rules": {
    "max_yield_hl_ha": 70.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+    "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
   },
   "sources": [
    {
