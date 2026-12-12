@@ -857,3 +857,79 @@
 {"tile": "gr-achaia", "ok": true, "seconds": 327, "members": 1, "at": "2026-12-12T16:33:55+00:00"}
 {"tile": "de-landwein-rhein-neckar", "ok": true, "seconds": 497, "members": 1, "at": "2026-12-12T16:34:07+00:00"}
 {"tile": "gr-agio-oros", "ok": true, "seconds": 356, "members": 1, "at": "2026-12-12T16:35:21+00:00"}
+{"tile": "gr-agora", "ok": true, "seconds": 365, "members": 1, "at": "2026-12-12T16:36:29+00:00"}
+{"tile": "de-nahegauer-landwein", "ok": true, "seconds": 370, "members": 1, "at": "2026-12-12T16:36:32+00:00"}
+{"tile": "de-mecklenburger-landwein", "ok": true, "seconds": 405, "members": 1, "at": "2026-12-12T16:36:34+00:00"}
+{"tile": "de-pfalzer-landwein", "ok": true, "seconds": 363, "members": 1, "at": "2026-12-12T16:36:59+00:00"}
+{"tile": "gr-argolida", "ok": true, "seconds": 347, "members": 1, "at": "2026-12-12T16:38:15+00:00"}
+{"tile": "de-rheinischer-landwein", "ok": true, "seconds": 395, "members": 1, "at": "2026-12-12T16:39:19+00:00"}
+{"tile": "de-rheingauer-landwein", "ok": true, "seconds": 431, "members": 1, "at": "2026-12-12T16:39:36+00:00"}
+{"tile": "de-mitteldeutscher-landwein", "ok": true, "seconds": 582, "members": 1, "at": "2026-12-12T16:39:51+00:00"}
+{"tile": "gr-arkadia", "ok": true, "seconds": 376, "members": 1, "at": "2026-12-12T16:40:12+00:00"}
+{"tile": "de-schleswig-holsteinischer-landwein", "ok": true, "seconds": 435, "members": 1, "at": "2026-12-12T16:40:38+00:00"}
+{"tile": "gr-anavyssos", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:40:45+00:00"}
+{"tile": "gr-attiki", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:41:00+00:00"}
+{"tile": "gr-chalikouna", "ok": true, "seconds": 285, "members": 1, "at": "2026-12-12T16:41:13+00:00"}
+{"tile": "gr-avdira", "ok": true, "seconds": 410, "members": 1, "at": "2026-12-12T16:42:11+00:00"}
+{"tile": "de-schwabischer-landwein", "ok": true, "seconds": 530, "members": 1, "at": "2026-12-12T16:42:57+00:00"}
+{"tile": "gr-dodekanisos", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E028_00_DEM', 'Copernicus_DSM_COG_30_N35_00_E029_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E028_00_DEM', 'Copernicus_DSM_COG_30_N35_00_E029_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:43:06+00:00"}
+{"tile": "de-starkenburger-landwein", "ok": true, "seconds": 449, "members": 1, "at": "2026-12-12T16:44:01+00:00"}
+{"tile": "gr-chalkidiki", "ok": true, "seconds": 352, "members": 1, "at": "2026-12-12T16:44:07+00:00"}
+{"tile": "hu-duna-tisza-kozi", "ok": true, "seconds": 478, "members": 1, "at": "2026-12-12T16:44:58+00:00"}
+{"tile": "at-weinland", "ok": true, "seconds": 504, "members": 1, "at": "2026-12-12T16:44:58+00:00"}
+{"tile": "gr-chios", "ok": true, "seconds": 272, "members": 1, "at": "2026-12-12T16:45:32+00:00"}
+{"tile": "gr-chania", "ok": true, "seconds": 321, "members": 1, "at": "2026-12-12T16:45:33+00:00"}
+{"tile": "gr-geraneia", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:45:38+00:00"}
+{"tile": "md-codru", "ok": true, "seconds": 392, "members": 1, "at": "2026-12-12T16:46:23+00:00"}
+{"tile": "hu-dunantuli", "ok": true, "seconds": 462, "members": 1, "at": "2026-12-12T16:47:01+00:00"}
+{"tile": "gr-ilion", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:47:07+00:00"}
+{"tile": "hu-felso-magyarorszag", "ok": true, "seconds": 464, "members": 1, "at": "2026-12-12T16:47:21+00:00"}
+{"tile": "gr-drama", "ok": true, "seconds": 385, "members": 1, "at": "2026-12-12T16:47:38+00:00"}
+{"tile": "gr-elassona", "ok": true, "seconds": 362, "members": 1, "at": "2026-12-12T16:48:13+00:00"}
+{"tile": "gr-epanomi", "ok": true, "seconds": 355, "members": 1, "at": "2026-12-12T16:49:00+00:00"}
+{"tile": "gr-evros", "ok": true, "seconds": 354, "members": 1, "at": "2026-12-12T16:49:55+00:00"}
+{"tile": "gr-florina", "ok": true, "seconds": 313, "members": 1, "at": "2026-12-12T16:50:10+00:00"}
+{"tile": "gr-grevena", "ok": true, "seconds": 289, "members": 1, "at": "2026-12-12T16:50:22+00:00"}
+{"tile": "gr-evvoia", "ok": true, "seconds": 409, "members": 1, "at": "2026-12-12T16:50:56+00:00"}
+{"tile": "gr-fthiotida", "ok": true, "seconds": 383, "members": 1, "at": "2026-12-12T16:51:21+00:00"}
+{"tile": "gr-ileia", "ok": true, "seconds": 323, "members": 1, "at": "2026-12-12T16:51:47+00:00"}
+{"tile": "gr-imathia", "ok": true, "seconds": 339, "members": 1, "at": "2026-12-12T16:52:47+00:00"}
+{"tile": "gr-ioannina", "ok": true, "seconds": 346, "members": 1, "at": "2026-12-12T16:53:07+00:00"}
+{"tile": "gr-ikaria", "ok": true, "seconds": 468, "members": 1, "at": "2026-12-12T16:53:26+00:00"}
+{"tile": "gr-irakleio", "ok": true, "seconds": 314, "members": 1, "at": "2026-12-12T16:53:27+00:00"}
+{"tile": "gr-ismaros", "ok": true, "seconds": 278, "members": 1, "at": "2026-12-12T16:53:38+00:00"}
+{"tile": "gr-kos", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E028_00_DEM', 'Copernicus_DSM_COG_30_N35_00_E029_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E028_00_DEM', 'Copernicus_DSM_COG_30_N35_00_E029_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:53:45+00:00"}
+{"tile": "gr-ipeiros", "ok": true, "seconds": 391, "members": 1, "at": "2026-12-12T16:54:09+00:00"}
+{"tile": "gr-karditsa", "ok": true, "seconds": 291, "members": 1, "at": "2026-12-12T16:54:47+00:00"}
+{"tile": "gr-kastoria", "ok": true, "seconds": 321, "members": 1, "at": "2026-12-12T16:55:43+00:00"}
+{"tile": "gr-kerkyra", "ok": true, "seconds": 267, "members": 1, "at": "2026-12-12T16:55:48+00:00"}
+{"tile": "gr-kavala", "ok": true, "seconds": 333, "members": 1, "at": "2026-12-12T16:56:29+00:00"}
+{"tile": "gr-kissamos", "ok": true, "seconds": 314, "members": 1, "at": "2026-12-12T16:57:00+00:00"}
+{"tile": "gr-karystos", "ok": true, "seconds": 423, "members": 1, "at": "2026-12-12T16:57:13+00:00"}
+{"tile": "gr-klimenti", "ok": true, "seconds": 311, "members": 1, "at": "2026-12-12T16:57:57+00:00"}
+{"tile": "gr-korinthos", "ok": true, "seconds": 303, "members": 1, "at": "2026-12-12T16:58:29+00:00"}
+{"tile": "gr-koilada-atalantis", "ok": true, "seconds": 370, "members": 1, "at": "2026-12-12T16:59:16+00:00"}
+{"tile": "gr-krania", "ok": true, "seconds": 338, "members": 1, "at": "2026-12-12T16:59:23+00:00"}
+{"tile": "gr-kozani", "ok": true, "seconds": 360, "members": 1, "at": "2026-12-12T16:59:27+00:00"}
+{"tile": "gr-markopoulo", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T16:59:30+00:00"}
+{"tile": "gr-krannona", "ok": true, "seconds": 333, "members": 1, "at": "2026-12-12T16:59:42+00:00"}
+{"tile": "gr-kriti", "ok": true, "seconds": 377, "members": 1, "at": "2026-12-12T17:01:03+00:00"}
+{"tile": "gr-lasithi", "ok": true, "seconds": 282, "members": 1, "at": "2026-12-12T17:01:11+00:00"}
+{"tile": "gr-lefkada", "ok": true, "seconds": 262, "members": 1, "at": "2026-12-12T17:01:23+00:00"}
+{"tile": "gr-lakonia", "ok": true, "seconds": 347, "members": 1, "at": "2026-12-12T17:01:35+00:00"}
+{"tile": "gr-pallini", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T17:01:42+00:00"}
+{"tile": "gr-lesvos", "ok": true, "seconds": 366, "members": 1, "at": "2026-12-12T17:03:19+00:00"}
+{"tile": "gr-parnassos", "ok": false, "error": "GEOSException: TopologyException: side location conflict at 22.581536333917406 38.559560931418154. This can occur if the input geometry is invalid.", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 180, in bake_tile\n    union = unary_union([g for _, g in mem.values()])\n  File \"/home/claude/holo-atlas/.venv/lib/python3.13/site-packages/shapely/ops.py\", line 123, in unary_union\n    return shapely.union_all(geoms, axis=None)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/home/claude/holo-atlas/.venv/lib/python3.13/site-packages/shapely/decorators.py\", line 184, in wrapper\n    result = func(*args, **kwargs)\n  File \"/home/claude/holo-atlas/.venv/lib/python3.13/site-packages/shapely/set_operations.py\", line 545, in union_all\n    return lib.unary_union(collections, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nshapely.errors.GEOSException: TopologyException: side location conflict at 22.581536333917406 38.559560931418154. This can occur if the input geometry is invalid.\n", "at": "2026-12-12T17:03:19+00:00"}
+{"tile": "gr-kyklades", "ok": true, "seconds": 476, "members": 1, "at": "2026-12-12T17:03:39+00:00"}
+{"tile": "gr-letrinoi", "ok": true, "seconds": 348, "members": 1, "at": "2026-12-12T17:03:45+00:00"}
+{"tile": "gr-messinia", "ok": true, "seconds": 325, "members": 1, "at": "2026-12-12T17:04:55+00:00"}
+{"tile": "gr-lilantio-pedio", "ok": true, "seconds": 388, "members": 1, "at": "2026-12-12T17:04:57+00:00"}
+{"tile": "gr-magnisia", "ok": true, "seconds": 364, "members": 1, "at": "2026-12-12T17:05:20+00:00"}
+{"tile": "gr-martino", "ok": true, "seconds": 371, "members": 1, "at": "2026-12-12T17:05:39+00:00"}
+{"tile": "gr-meteora", "ok": true, "seconds": 360, "members": 1, "at": "2026-12-12T17:05:42+00:00"}
+{"tile": "gr-nea-mesimvria", "ok": true, "seconds": 327, "members": 1, "at": "2026-12-12T17:06:39+00:00"}
+{"tile": "gr-metsovo", "ok": true, "seconds": 343, "members": 1, "at": "2026-12-12T17:06:47+00:00"}
+{"tile": "gr-pangaio", "ok": true, "seconds": 324, "members": 1, "at": "2026-12-12T17:07:06+00:00"}
+{"tile": "gr-opountia-lokridas", "ok": true, "seconds": 368, "members": 1, "at": "2026-12-12T17:07:30+00:00"}
+{"tile": "gr-plagies-pentelikou", "ok": false, "error": "RuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile", "trace": "Traceback (most recent call last):\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 338, in main\n    m = bake_tile(t, a.max_px, a.img_px)\n  File \"/home/claude/holo-atlas/pipeline/src/bake_tiles.py\", line 191, in bake_tile\n    raise RuntimeError(f\"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile\")\nRuntimeError: no DEM data over the appellation (absent tiles ['Copernicus_DSM_COG_30_N35_00_E022_00_DEM']); not baking a flat tile\n", "at": "2026-12-12T17:07:37+00:00"}
+{"tile": "gr-pella", "ok": true, "seconds": 318, "members": 1, "at": "2026-12-12T17:08:37+00:00"}
