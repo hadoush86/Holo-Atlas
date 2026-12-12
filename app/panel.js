@@ -18,14 +18,49 @@ function officialText(t) {
     <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>` : ''}${srcList(t.sources)}`;
 }
 
+// Plain words for codes (audit item 4); the code stays in a tooltip. Class bounds are the published definitions:
+// Köppen-Geiger (Beck et al. 2018), Winkler regions (Amerine & Winkler 1944, Ia from Jones et al. 2010),
+// Huglin classes (Tonietto & Carbonneau 2004), growing-season temperature classes (Jones 2006).
+const KOPPEN = { Af: 'tropical rainforest', Am: 'tropical monsoon', Aw: 'tropical savanna', As: 'tropical savanna', BWh: 'hot desert', BWk: 'cold desert',
+  BSh: 'hot semi-arid', BSk: 'cold semi-arid', Csa: 'Mediterranean, hot summer', Csb: 'Mediterranean, warm summer', Csc: 'Mediterranean, cool summer',
+  Cwa: 'humid subtropical, dry winter', Cwb: 'subtropical highland', Cwc: 'subtropical highland, cold', Cfa: 'humid subtropical', Cfb: 'temperate oceanic',
+  Cfc: 'subpolar oceanic', Dsa: 'continental, hot dry summer', Dsb: 'continental, warm dry summer', Dsc: 'continental, cool dry summer',
+  Dwa: 'continental, hot summer, dry winter', Dwb: 'continental, warm summer, dry winter', Dfa: 'continental, hot summer', Dfb: 'continental, warm summer',
+  Dfc: 'subarctic', ET: 'tundra' };
+const cls = (v, bands) => { if (v == null) return null; for (const [max, l] of bands) if (v < max) return l; return null; };
+const winkler = v => cls(v, [[850, 'below region Ia (very cool)'], [1111, 'region Ia (very cool)'], [1389, 'region Ib (cool)'], [1667, 'region II (moderately cool)'],
+  [1944, 'region III (warm)'], [2222, 'region IV (moderately hot)'], [2700, 'region V (hot)'], [1e9, 'above region V (very hot)']]);
+const huglinCls = v => cls(v, [[1500, 'very cool'], [1800, 'cool'], [2100, 'temperate'], [2400, 'warm temperate'], [3000, 'warm'], [1e9, 'very warm']]);
+const gstCls = v => cls(v, [[13, 'too cool for most wine grapes'], [15, 'cool'], [17, 'intermediate'], [19, 'warm'], [21, 'hot'], [24, 'very hot'], [1e9, 'too hot']]);
+const koppen = k => `<abbr title="Köppen-Geiger ${esc(k)}">${esc(KOPPEN[k] || k)}</abbr>`;
+// WRB reference soil groups in plain words (FAO/IUSS WRB 2022 definitions, shortened)
+const WRB_PLAIN = { Acrisols: 'weathered acid clay soils', Alisols: 'acid clay soils', Andosols: 'volcanic soils', Anthrosols: 'man-made soils', Arenosols: 'sandy soils',
+  Calcisols: 'lime-rich soils', Cambisols: 'young brown soils', Chernozems: 'black humus-rich soils', Cryosols: 'frozen soils', Durisols: 'silica-cemented soils',
+  Ferralsols: 'deeply weathered red soils', Fluvisols: 'river-deposit soils', Gleysols: 'waterlogged soils', Gypsisols: 'gypsum-rich soils', Histosols: 'peat soils',
+  Kastanozems: 'dark steppe soils', Leptosols: 'thin stony soils', Lixisols: 'weathered clay soils', Luvisols: 'clay-enriched soils', Nitisols: 'deep red clay soils',
+  Phaeozems: 'dark humus-rich soils', Planosols: 'soils over a dense subsoil', Plinthosols: 'iron-mottled soils', Podzols: 'acid sandy soils',
+  Regosols: 'loose weakly developed soils', Retisols: 'soils with tongued clay', Solonchaks: 'salty soils', Solonetz: 'sodium-rich soils',
+  Stagnosols: 'soils with stagnant water', Technosols: 'artificial soils', Umbrisols: 'dark acid soils', Vertisols: 'swelling clay soils' };
+export const wrbPlain = c => WRB_PLAIN[c] || c;
+const STATUS_LABEL = { registered: 'Registered', national_only: 'National name (no separate EU registration)', unregulated: 'Not regulated',
+  applied: 'Application pending', published: 'Published, not yet registered' };
+const statusLabel = s => STATUS_LABEL[s] || s;
+const IRRIGATION = { allowed: 'Allowed (conditions in the specification)', prohibited: 'Not allowed', 'allowed/prohibited': 'Depends on the wine (see the specification)' };
+function irrigationText(v, country) {
+  // French AOC wines: irrigation is banned unless authorised for a vintage under art. D. 645-5 of the Rural Code
+  if (v === 'allowed' && country === 'FR') return 'May be authorised in dry years (art. D. 645-5 of the Rural Code)';
+  return IRRIGATION[v] || v;
+}
+const sameName = (a, b) => !a || !b || a.toLowerCase().includes(b.toLowerCase()) || b.toLowerCase().includes(a.toLowerCase());
+
 let regionsP = null;
 const regions = () => (regionsP ||= getJSON('data/web/regions.json'));
 const countries = () => getJSON('data/web/countries.json');
 
 function regionButton(r, cname) {
   const n = r.tr || r.local;
-  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : r.en && r.en !== n ? ` <span class="src">${esc(r.en)}</span>` : ''}
-    <span class="src"> · ${esc(r.lvl)}${r.st !== 'registered' ? ' (' + esc(r.st) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
+  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
+    <span class="src"> · ${esc(r.lvl)}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
 }
 
 export async function countrySheet(iso) {
@@ -55,14 +90,17 @@ function climateBlock(cl) {
   const flags = [...(cl.review?.notes || [])];
   return `<h2>Climate (${esc(cl.period || '')})</h2>
     <p class="beginner-only">Growing-season average <b>${cl.gst_c} °C</b>; heat summation (Winkler) <b>${fmt(cl.gdd_winkler)}</b> degree-days;
-      about <b>${fmt(cl.rain_annual_mm)} mm</b> of rain a year, ${fmt(cl.rain_gs_mm)} mm of it in the growing season. Climate type ${esc(cl.koppen)}.</p>
+      about <b>${fmt(cl.rain_annual_mm)} mm</b> of rain a year, ${fmt(cl.rain_gs_mm)} mm of it in the growing season. Climate type: ${koppen(cl.koppen)}.
+      ${gstCls(cl.gst_c) ? `In wine terms the growing season is <b>${gstCls(cl.gst_c)}</b> (Winkler ${winkler(cl.gdd_winkler)}).` : ''}</p>
+    ${cl.review?.status === 'unvalidated' ? '<p class="note">Unvalidated: these climate figures have not yet been cross-checked against a second dataset.</p>' : ''}
     <dl class="expert-only">
-      <dt>Growing-season mean</dt><dd>${cl.gst_c} °C (σ ${cl.interannual_sd?.gst_c ?? '—'})</dd>
-      <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})</dd>
-      <dt>Huglin index</dt><dd>${fmt(cl.huglin)} (σ ${fmt(cl.interannual_sd?.huglin)})</dd>
+      <dt>Growing-season mean</dt><dd>${cl.gst_c} °C (σ ${cl.interannual_sd?.gst_c ?? '—'})${gstCls(cl.gst_c) ? `, ${gstCls(cl.gst_c)} (Jones 2006)` : ''}</dd>
+      <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})${winkler(cl.gdd_winkler) ? `, ${winkler(cl.gdd_winkler)}` : ''}</dd>
+      <dt>Huglin index</dt><dd>${fmt(cl.huglin)} (σ ${fmt(cl.interannual_sd?.huglin)})${huglinCls(cl.huglin) ? `, ${huglinCls(cl.huglin)} (Tonietto &amp; Carbonneau 2004)` : ''}</dd>
+      <dt>Validation</dt><dd>${esc(({ unvalidated: 'unvalidated (single dataset)', cross_checked_agree: 'cross-checked, datasets agree', disagreement: 'datasets disagree' })[cl.review?.status] || cl.review?.status || '—')}</dd>
       <dt>Rain, annual</dt><dd>${fmt(cl.rain_annual_mm)} mm</dd>
       <dt>Rain, growing season</dt><dd>${fmt(cl.rain_gs_mm)} mm</dd>
-      <dt>Köppen</dt><dd>${esc(cl.koppen)}</dd>
+      <dt>Köppen</dt><dd>${esc(cl.koppen)} (${esc(KOPPEN[cl.koppen] || '?')})</dd>
       <dt>Dataset</dt><dd>${esc(cl.dataset)}</dd>
       <dt>Weighting</dt><dd>${esc(cl.method?.weighting || '')}</dd>
       ${x ? `<dt>Cross-check</dt><dd>${esc(x.dataset)}: GDD ${fmt(x.gdd_winkler)}, Huglin ${fmt(x.huglin)}, rain ${fmt(x.rain_annual_mm)} mm
@@ -73,12 +111,18 @@ function climateBlock(cl) {
     ${srcList(cl.sources.concat(x ? x.sources : []))}`;
 }
 
+/** State a facing only when slopes are steep enough to matter (mean above 5°) and one direction clearly leads. */
+function aspectWords(v) {
+  const sh = Object.entries(v.aspect_shares_pct || {}).sort((a, b) => b[1] - a[1]);
+  if (v.slope_mean_deg > 5 && sh.length && sh[0][1] >= 25 && sh[0][1] - (sh[1]?.[1] || 0) >= 8) return `mostly facing ${esc(sh[0][0])}`;
+  return v.slope_mean_deg <= 5 ? 'gentle enough that no facing dominates' : 'with no dominant direction';
+}
 function terrainBlock(st, meta) {
   const v = st.vineyard && st.vineyard.alt_min_m != null ? st.vineyard : null;
   const asp = (s) => Object.entries(s.aspect_shares_pct).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, p]) => `${k} ${p}%`).join(', ');
   return `<h2>Topography</h2>
     ${v ? `<p class="beginner-only">Vines grow mostly between <b>${v.alt_p10_m}</b> and <b>${v.alt_p90_m} m</b>, on slopes averaging ${v.slope_mean_deg}°,
-      mostly facing ${esc(v.aspect_main)}.</p>` : ''}
+      ${aspectWords(v)}.</p>` : ''}
     <dl class="expert-only">
       ${v ? `<dt>Vineyards (OSM)</dt><dd>${v.alt_min_m}–${v.alt_max_m} m, p10–p90 ${v.alt_p10_m}–${v.alt_p90_m}, mean ${v.alt_mean_m} m</dd>
       <dt>Vineyard slope</dt><dd>mean ${v.slope_mean_deg}°, p90 ${v.slope_p90_deg}°</dd>
@@ -95,8 +139,7 @@ function terrainBlock(st, meta) {
 function soilBlock(soil) {
   const s = soil.summary, top = s.wrb_shares.filter(x => x.share_pct >= 1);
   return `<h2>Soil (modelled)</h2>
-    <p class="beginner-only">Satellite-and-model soil map: mostly ${top.slice(0, 2).map(x => `<b>${esc(x.class)}</b>`).join(' and ')}.
-      Local vineyard soils (for example slate, schist or terraces) need a geological source, which is not loaded yet.</p>
+    <p class="beginner-only">Satellite-and-model soil map: mostly ${top.slice(0, 2).map(x => `<b><abbr title="WRB ${esc(x.class)}">${esc(wrbPlain(x.class))}</abbr></b>`).join(' and ')}.</p>
     <dl class="expert-only">
       <dt>WRB groups</dt><dd>${top.map(x => `${esc(x.class)} ${x.share_pct}%`).join(', ')}</dd>
       ${['clay', 'sand', 'silt', 'phh2o', 'soc'].map(k => s[k]?.mean != null ? `<dt>${esc(s[k].label)}</dt><dd>${s[k].mean} ${esc(s[k].unit)} (p10–p90 ${s[k].p10}–${s[k].p90}), ${esc(s[k].depth)}</dd>` : '').join('')}
@@ -115,18 +158,27 @@ function memberBlocks(id, meta) {
 function glanceBlock(r, c, gn) {
   const cl = r.classification, st = r.styles, g = r.grapes, sm = r.sommelier;
   const rows = [];
-  rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
+  rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
   if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(esc).join(', ')}</dd>`);
   if (st?.eu_categories?.length) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
-  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.map(x => esc(gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
+  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   else if (g?.permitted?.length) rows.push(`<dt>Grapes</dt><dd>${g.permitted.length} permitted (list below)</dd>`);
   return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${sm?.note ? `<h2>Sommelier's note</h2><p>${esc(sm.note.beginner)}</p>` : ''}`;
 }
 const STYLE_WORD = { 'Wine': 'Still wine', 'Sparkling wine': 'Sparkling wine', 'Quality sparkling wine': 'Quality sparkling wine', 'Liqueur wine': 'Fortified (liqueur) wine',
   'Wine of overripe grapes': 'Wine from overripe grapes', 'Wine from raisined grapes': 'Wine from dried grapes', 'Semi-sparkling wine': 'Semi-sparkling wine' };
+/** The level as shown: France's EU PDOs all read AOC/AOP (audit E1: one term, not two); a GI known only from the UK
+ *  register (Serbia, Albania) is not called PGI, which would read as an EU registration. */
+export function levelLabel(cl, country) {
+  if (country === 'FR' && cl.level === 'PDO' && cl.eu_type === 'PDO') return 'AOC/AOP';
+  if (!cl.eu_type && /UK GI register/.test(cl.scheme || '') && (cl.level === 'PGI' || cl.level === 'PDO')) return 'Geographical indication (as protected in the UK register)';
+  return cl.level;
+}
 /** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
-export function tierLabel(cl) {
+export function tierLabel(cl, country) {
+  const lv = levelLabel(cl, country);
+  if (lv !== cl.level) return lv === 'AOC/AOP' ? 'AOC/AOP (EU protected designation of origin)' : lv;
   if (cl.national_tier) return cl.national_tier + (cl.eu_type && cl.eu_type !== cl.national_tier ? ` (EU ${cl.eu_type})` : '');
   return cl.level === 'PDO' || cl.level === 'PGI' ? `${cl.level === 'PDO' ? 'Protected designation of origin' : 'Protected geographical indication'} (${cl.level})` : cl.level;
 }
@@ -137,19 +189,24 @@ const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
   if (!g && !st) return `<h2>Grapes, styles and rules</h2>${NO_GRAPES}`;
-  const ru = st?.rules || {};
   return `${g ? `<h2>Permitted grapes${g.permitted ? ` (${g.permitted.length})` : ''}</h2>` : ''}
-    ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, gn[x]?.[0] || x.replace(/-/g, ' ')]).sort((a, b) => a[1].localeCompare(b[1]))
-      .map(([x, n]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>`).join(', ')}</p>` : ''}
+    ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' '), gn[x]?.[0]])
+      .sort((a, b) => a[1].localeCompare(b[1]))
+      .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}`).join(', ')}</p>
+      ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
     ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
     ${g?.note ? `<p class="note">${esc(g.note)}</p>` : ''}
-    <h2>Key rules</h2><dl>
-      ${st?.eu_categories?.length ? `<dt>EU categories</dt><dd>${st.eu_categories.map(esc).join(', ')}</dd>` : ''}
+    ${keyRules(r)}
+    ${srcList((g?.sources || []).concat(st?.sources || []))}`;
+}
+function keyRules(r) {
+  const st = r.styles, ru = st?.rules || {};
+  const rows = `${st?.eu_categories?.length ? `<dt>EU categories</dt><dd>${st.eu_categories.map(esc).join(', ')}</dd>` : ''}
       ${ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}</dd>`
         : ru.max_yield_kg_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_kg_ha.toLocaleString('en')} kg of grapes/ha</dd>` : ''}
       ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
-      ${ru.irrigation ? `<dt>Irrigation</dt><dd>${esc(ru.irrigation)}</dd>` : ''}</dl>
-    ${srcList((g?.sources || []).concat(st?.sources || []))}`;
+      ${ru.irrigation ? `<dt>Irrigation</dt><dd>${esc(irrigationText(ru.irrigation, r.country))}</dd>` : ''}`;
+  return rows.trim() ? `<h2>Key rules</h2><dl>${rows}</dl>` : '';
 }
 
 function contentBlocks(r, opt = {}) {
@@ -221,14 +278,15 @@ export async function regionSheet(id, meta) {
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? rs.find(x => x.id === r.parent) : null;
   const loc = r.location || {};
   return `<h1>${esc(name)}</h1>
-    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : r.name.en && r.name.en !== name ? esc(r.name.en) + ' · ' : ''}${esc(cl.level)} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
+    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
-    <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(cl.status)}</span>
+    <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
     ${r.political_note ? `<p class="note">${esc(r.political_note)}</p>` : ''}
     ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${esc(cl.status_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
+    ${loc.boundary_warning ? `<p class="flag">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
     <div class="beginner-only">
@@ -248,17 +306,25 @@ export async function regionSheet(id, meta) {
     <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;
 }
 
-async function regionLinks(ids) {
-  const rs = await regions();
-  const by = new Map(rs.map(r => [r.id, r]));
+/** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
+ *  Each group is folded; long groups show the first 30 and keep the rest behind "Show all". */
+async function regionLinks(ids, home) {
+  const [rs, cs] = await Promise.all([regions(), countries()]);
+  const by = new Map(rs.map(r => [r.id, r])), cname = new Map(cs.map(c => [c.iso, c.name]));
   const groups = {};
   for (const id of ids) { const r = by.get(id); if (r) (groups[r.c] ||= []).push(r); }
-  return Object.entries(groups).sort((a, b) => b[1].length - a[1].length).map(([c, list]) =>
-    `<p><b>${esc(c)}</b> (${list.length}): ${list.sort((a, b) => (a.tr || a.local).localeCompare(b.tr || b.local))
-      .map(r => `<a class="link" href="#/r/${esc(r.id)}">${esc(r.tr || r.local)}</a>`).join(', ')}</p>`).join('');
+  const homeIso = home ? cs.find(c => c.name.toLowerCase() === home.toLowerCase())?.iso : null;
+  const link = r => `<a class="link" href="#/r/${esc(r.id)}">${esc(r.tr || r.local)}</a>`;
+  return Object.entries(groups).sort((a, b) => (b[0] === homeIso) - (a[0] === homeIso) || b[1].length - a[1].length).map(([c, list], i) => {
+    list.sort((a, b) => (a.tr || a.local).localeCompare(b.tr || b.local));
+    const head = list.slice(0, 30), rest = list.slice(30);
+    return `<details class="fold"${i === 0 ? ' open' : ''}><summary>${esc(cname.get(c) || c)} (${list.length})${c === homeIso ? ' · home country' : ''}</summary>
+      <p>${head.map(link).join(', ')}</p>
+      ${rest.length ? `<details class="more"><summary>Show all ${list.length}</summary><p>${rest.map(link).join(', ')}</p></details>` : ''}</details>`;
+  }).join('');
 }
+const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
 
-/** Commons picture with the attribution its licence requires (author, licence, link to the file page). */
 const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
 function grapePic(p, name, colour) {
   if (!p) {
@@ -280,7 +346,7 @@ export async function grapeSheet(id) {
   const o = g.origin;
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
   const pics = await getJSON('data/web/grape_images.json').catch(() => ({}));
-  return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(g.prime_name)} · VIVC ${g.vivc}</p>
+  return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
     ${grapePic(pics[id], g.display_name, g.berry_colour)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
@@ -291,11 +357,11 @@ export async function grapeSheet(id) {
       ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}</dl>
     <h2>Synonyms (${syn.length})</h2>
     <p class="note">From VIVC, not yet curated by the lead wine authority.</p>
-    <p class="beginner-only">${syn.slice(0, 12).map(s => esc(s.name)).join(', ')}${syn.length > 12 ? '…' : ''}</p>
-    <p class="expert-only">${syn.map(s => esc(s.name)).join(', ')}</p>
-    ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
+    <p class="beginner-only">${syn.slice(0, 12).map(s => esc(titleCase(s.name))).join(', ')}${syn.length > 12 ? '…' : ''}</p>
+    <p class="expert-only">${syn.map(s => esc(titleCase(s.name))).join(', ')}</p>
+    ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
-    ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
+    ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
     ${srcList(g.identity_sources)}`;
 }

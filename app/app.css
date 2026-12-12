@@ -305,3 +305,4 @@ details.fold > summary { cursor: pointer; min-height: var(--tap); display: flex;
 @keyframes ta-lift { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-40px) scale(.96); } }
 @media (max-width: 560px) { #entry .seal { width: 62px; height: 62px; right: -6px; top: -26px; } #entry .seal b { font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { #entry { display: none; } }
+details.fold details.more > summary { cursor: pointer; min-height: var(--tap); display: flex; align-items: center; color: var(--link); }
