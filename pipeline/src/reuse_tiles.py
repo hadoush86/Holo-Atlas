@@ -116,37 +116,33 @@ def add_members(tid, ids):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--dry-run", action="store_true", help="list what would move, change nothing")
+    ap.add_argument("--plan", action="store_true", help="write the shortened plan and the assignments, add nothing yet")
+    ap.add_argument("--add", action="store_true", help="add the assigned regions to their built tiles")
     ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
+    af = DATA.parent / "pipeline" / "raw" / "reuse_assign.json"
+    if a.add:
+        assign = json.loads(af.read_text())
+        for tid, ids in sorted(assign.items()):
+            if a.only and tid not in a.only:
+                continue
+            try:
+                print(f"{tid}: +{add_members(tid, ids)} members", flush=True)
+            except Exception as e:  # these regions are out of the plan: put them back with --restore
+                print(f"{tid}: FAILED {type(e).__name__}: {e}", flush=True)
+        return
     plan = json.loads((DATA / "tiles_plan.json").read_text())
     built = built_tiles()
     assign, new_plan = plan_assignments(plan, built)
     n = sum(len(v) for v in assign.values())
     print(f"{n} waiting regions fit {len(assign)} built tiles; plan {len(plan)} -> {len(new_plan)} tiles", flush=True)
-    if a.dry_run:
-        for tid, ids in sorted(assign.items()):
-            print(f"  {tid} ({built[tid]['grid']['res_m']} m): {', '.join(ids)}")
-        return
-    done = set()
     for tid, ids in sorted(assign.items()):
-        if a.only and tid not in a.only:
-            continue
-        try:
-            k = add_members(tid, ids)
-            done.update(ids)
-            print(f"{tid}: +{k} members", flush=True)
-        except Exception as e:
-            print(f"{tid}: FAILED {type(e).__name__}: {e}", flush=True)
-    # only regions actually added leave the plan
-    out = []
-    for t in plan:
-        keep = [r for r in t["members"] if r not in done]
-        if not keep:
-            continue
-        out.append({**t, "members": keep, **({"reused_out": sorted(set(t["members"]) - set(keep))} if len(keep) < len(t["members"]) else {})})
-    (DATA / "tiles_plan.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-    print(f"plan {len(plan)} -> {len(out)} tiles")
+        print(f"  {tid} ({built[tid]['grid']['res_m']} m): {', '.join(ids)}")
+    if a.plan:
+        af.write_text(json.dumps(assign, indent=1) + "\n")
+        (DATA / "tiles_plan.json").write_text(json.dumps(new_plan, indent=0))
+        print("plan written; now run --add")
 
 
 if __name__ == "__main__":
