@@ -1,7 +1,7 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Live version: `ta-v8-3` (deployed 12 Dec, about 11:10 UTC), at
+folder (summarised here by its own numbering). Live version: `ta-v8-5` (deployed 12 Dec, about 12:35 UTC), at
 https://hadoush86.github.io/Holo-Atlas/. The newest section is first; older sections below are the record of the earlier
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
@@ -21,6 +21,7 @@ Two cloud sessions worked on 12 Dec. Pull `feature/phase5-app`, then:
    www.wikidata.org, query.wikidata.org). Keep the credit line under each photo.
 3. **Terrain builds still waiting** (see "Terrain" below): `bake_tiles.py --shard 0/1 --max-site-mb 900
    --skip-vineyards --worker N` with 4 workers. Stops itself at the size cap.
+   467 tiles for 490 regions wait (part 3 below); about 140 fit under the cap. Skip or split `cl-region-austral`.
 4. **OSM vineyard layer** for tiles baked without it: `bake_tiles.py --refresh-vineyards` (needs overpass-api.de,
    which the cloud workspace could not reach on 12 Dec). It refreshes every tile whose meta has a `vineyards.error`,
    including the regions added to built tiles (they say so in `added_members`).
@@ -30,8 +31,94 @@ Two cloud sessions worked on 12 Dec. Pull `feature/phase5-app`, then:
 Open decisions for Hadoush (not made by any session):
 - **Chianti Classico outline:** replace with the 8-municipality union (same communes as Vin Santo del Chianti
   Classico), or wait for the official delimitation.
-- **Room for the last ~200 terrain regions:** the GitHub Pages site has a 950 MB limit
+- **Room for the remaining terrain regions (about 350 after the next ~140 tiles):** the GitHub Pages site has a 950 MB limit
   (`tools/deploy_pages.sh`). A second GitHub Pages site for the remaining tiles was suggested; not approved.
+- **Three.js trimming** needs an approved install of esbuild (npm) in the workspace that does it.
+
+## Second cloud session, part 3 (12 Dec, about 11:15 to 12:40 UTC)
+
+Live version now **`ta-v8-5`** (deployed about 12:35 UTC; checked live: service worker version, `countries.q.json`,
+`grape_images/a.json`, and the Saint-Émilion Grand Cru page showing its grape roles and 46/55 hl/ha yields).
+Commits on `feature/phase5-app`, in order: d9fb4cb, d8be12f, 5b8fb0a, 73c8fa6, f623a89, 182e34b, e3b2b51.
+
+### Terrain: stopped for this session (d9fb4cb)
+
+- Final count: **559 tiles, 2,165 of 3,140 regions with 3D terrain** (2,005 before 12 Dec). `data/web` is 585 MB;
+  the deployed site is 781 MB, so about 120 MB (roughly 140 tiles at 0.85 MB) is left under the 900 MB bake cap.
+- The bake workers were stopped on purpose to leave room for the translations. The last worker was stuck on
+  `cl-region-austral` (about 1,950 km long; it never finished); it was stopped and its partial tile deleted. That tile
+  is too large for one bake and should be split or skipped by the next session.
+- Waiting: **467 planned tiles for 490 regions**: GR 109, IT 91, AR 68, FR 67, CL 27, DE 26, NL 12, RO 9, PT 8,
+  ZA 7, BR 6, MD 5, HU 5, CY 4, DK 4, SI 3, AT 2, BG 2, CZ 2, SK 1, plus 9 tiles for 32 broad PGI-type areas.
+  Resume with the same command as in "Start here" step 3; it continues in plan order and stops at the cap.
+- CHECK: the Quillón outline (`cl-quillon`, Itata) has a stray part near Santiago (lon −70.61 to −70.44,
+  lat −33.57 to −33.49). Not changed; needs the official Decreto 464 description.
+
+### Heavy first load, audit item 12 (d8be12f)
+
+- Country outlines: `data/web/countries.q.json`, the same coordinates as `countries.geojson` stored as integer
+  deltas (exact, because the outlines were already rounded to 3 decimals). 321 → 184 kB gzipped. Built by
+  `countries_q()` in `pipeline/src/build_web.py`, decoded by `decodeCountries()` in `app/globe.js`, checked point by
+  point by `tests/countries_q_test.mjs` (56,877 points, no difference).
+- Grape pictures list split by first letter: `data/web/grape_images/<letter>.json` (25 files) written by
+  `grape_images.py` (`split_manifest()`, or `--split-only`); a grape page loads only its letter
+  (`grapeBucket()` in `app/panel.js`). `grape_images.json` stays as the full list for the pipeline.
+- Service worker (`sw.js`): app code is fetched fresh at install; the first-view files (three.js, controls, icon,
+  outlines, region list, globe image) are cached from the browser's own cache, so they are not downloaded twice.
+- Already lazy before today: `search.json` loads only when the search box gets focus, `facets.json` only in Explore.
+- **Not done: trimming three.js** (tree-shaking with esbuild). Installing esbuild with npm was refused in this
+  workspace; it needs an approved install. three.module.min.js is the largest file on first load.
+
+### Wine-expert review: French rules from the official cahiers des charges (5b8fb0a, 73c8fa6, f623a89, e3b2b51)
+
+Source: every registered French wine PDO's cahier des charges, as attached to its eAmbrosia record (European
+Commission, ec.europa.eu, accessed 12 Dec). `pipeline/src/fetch_fr_cahiers.py` downloads them (365 cahiers) into
+`pipeline/raw/fr_cahiers/` (gitignored); `pipeline/src/fr_cahier_rules.py` reads them and writes the data;
+`pipeline/build_data.sh` runs it before `rule_notes.py`. Schema fields added in `schema/region.schema.json`.
+
+- **Yields (127 PDOs):** base (rendement) and ceiling (rendement butoir) per wine, in `styles.rules.yields` with
+  `yields_source`. Example: Saint-Émilion Grand Cru 46 base, 55 ceiling (the reviewer was right that 55 is the
+  ceiling); Pauillac 57/63; Chambertin 42/49. A yield is written only when the old figure (Candiago) is one of the
+  parsed numbers; 7 PDOs disagree and were left as they were: Haut-Montravel, Roussette du Bugey, La Livinière,
+  Boutenac, Bourgueil, Crémant du Jura, Estaing.
+- **Grape roles (166 PDOs):** principal, complementary and accessory varieties per wine (`grapes.roles`), the
+  French proportion rules in the expert view (`grapes.proportion_rules`), and permitted varieties the cahier does not
+  name in a role listed as "role not read from this cahier". Example: Chambertin red, Pinot noir principal with
+  Chardonnay, Pinot blanc and Pinot gris accessory.
+- **Irrigation (188 PDOs):** "prohibited" or "may be authorised in dry years (art. D. 645-5)" (`irrigation_rule`).
+  3 PDOs disagree with the old data and were left: Coteaux du Giennois, Floc de Gascogne, Muscat de Rivesaltes.
+- **Safety checks:** eAmbrosia sometimes attaches another AOC's cahier (Saint-Émilion's record carries the
+  Saint-Émilion Grand Cru cahier), so a cahier is used only when its own title names the region. Skipped for that
+  reason: Cabernet de Saumur, Anjou Brissac, Pouilly-sur-Loire, Saint-Émilion, Cabernet d'Anjou, Rosé d'Anjou,
+  Duché d'Uzès and all 51 Alsace grands crus (their cahier has no title name to check).
+- Every value says which cahier version it comes from ("homologated by decree of …; later amendments may change
+  these figures"), because the attached versions date mostly from 2011.
+- Not parsed (data left as it was): Bordeaux and Sauternes (no matching sentence; Bordeaux keeps its rule note),
+  Châteauneuf-du-Pape roles (flat list in its cahier; its yield 35/35 and D. 645-5 irrigation were read), Chablis
+  and Champagne yields (irrigation prohibited was read).
+- **Saint-Émilion Grand Cru (E6):** a rule note says it is an AOC of its own, separate from the Saint-Émilion
+  classification, and that "grand cru classé" and "premier grand cru classé" (A and B) are reserved for estates in
+  the official classification approved by joint ministerial order on INAO's proposal (cahier PDO-FR-A0993,
+  decree 2011-1779). `pipeline/config/rule_notes.json`.
+- Panel: a "Grape roles" list under the grape list, a "Yield" row with base and ceiling per wine, and each source
+  document listed once.
+
+### Review items still open
+
+- E1/E2 already done earlier on 12 Dec: PDO labels (AOC/AOP), Burgundy premier cru climats, all 40 Chablis premier
+  cru climats, "Les Petis Monts" (INAO's own spelling, kept with a note).
+- E2: grand crus as a tier linked to their village; Corton lieux-dits.
+- E3: Bordeaux VIFA caps and Bordeaux and Sauternes roles (their cahiers did not parse); Italian roles and
+  percentages (Chianti Classico 80 % Sangiovese) need the MASAF disciplinari, which come as 7z archives that this
+  workspace could not open (installing py7zr was refused). Italian irrigation wording waits on the same files.
+- E4: Tokaj yields by wine type; Alsace grand cru yields and roles.
+- E5: Chianti Classico outline: Hadoush's decision (see Open decisions).
+- E6: Sauternes 1855 and Barsac; Port categories and grading; nesting Médoc, Haut-Médoc and Pauillac under Bordeaux.
+- E7: Brazil (Vale dos Vinhedos rules); altitude for Mendoza and the other Argentine areas comes with their terrain
+  tiles (68 Argentine tiles still waiting).
+- E8: cool night index, dryness index and diurnal range need TerraClimate minimum and maximum temperatures fetched
+  again (only the means are kept); class names for Jones and Huglin.
+- Additions 6 to 12 and the map note on the USA, Spain, Australia and Israel: not started.
 
 ## Second cloud session, part 2 (12 Dec, about 09:40 to 11:15 (bakes continuing) UTC)
 
@@ -283,3 +370,5 @@ itself is JKI copyright with no open licence. Needs commons.wikimedia.org (and w
 allowed; images keep loading from upload.wikimedia.org in the reader's browser with the credit under each photo.
 
 Terrain progress: 528 tiles at 11:15 UTC (ta-v8-3). Bakes running.
+
+Terrain progress: stopped at 559 tiles, 12:05 UTC (ta-v8-5). Session part 3 ended 12:40 UTC.
