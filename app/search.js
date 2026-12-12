@@ -7,7 +7,8 @@ const tri = s => { const t = new Set(), p = `  ${s} `; for (let i = 0; i < p.len
 export async function load() {
   if (items) return items;
   const raw = await getJSON('data/web/search.json');
-  items = raw.map(x => ({ ...x, tris: null }));
+  // trigrams computed once here, not on every keystroke (audit item 9)
+  items = raw.map(x => ({ ...x, tris: x.n.map(k => tri(k)) }));
   return items;
 }
 
@@ -19,14 +20,15 @@ export function query(q, limit = 12) {
   const out = [];
   for (const it of items) {
     let best = 0, via = null;
-    for (const k of it.n) {
+    for (let j = 0; j < it.n.length; j++) {
+      const k = it.n[j];
       let s = 0;
       if (k === nq) s = 100;
       else if (k.startsWith(nq)) s = 80 - Math.min(10, (k.length - nq.length) / 4);
       else if (k.includes(' ' + nq)) s = 70;
       else if (k.includes(nq)) s = 55;
       else if (nq.length >= 4 && Math.abs(k.length - nq.length) <= 6) {
-        const kt = tri(k); let inter = 0; for (const t of qt) if (kt.has(t)) inter++;
+        const kt = it.tris[j]; let inter = 0; for (const t of qt) if (kt.has(t)) inter++;
         const dice = 2 * inter / (qt.size + kt.size);
         if (dice >= 0.45) s = 30 + 20 * dice;
       }
@@ -35,7 +37,9 @@ export function query(q, limit = 12) {
     if (best) {
       const kindBoost = it.k === 'country' ? 3 : it.k === 'region' ? 2 : 1;
       const viaSynonym = norm(it.t) !== via;
-      out.push({ ...it, score: best + kindBoost, via: viaSynonym ? via : null });
+      // a grape found only through one of its synonyms ranks below regions and countries with the same match
+      const synPenalty = it.k === 'grape' && viaSynonym ? 8 : 0;
+      out.push({ ...it, tris: undefined, score: best + kindBoost - synPenalty, via: viaSynonym ? via : null });
     }
   }
   // ties (e.g. a synonym shared by several VIVC varieties): the grape used in more appellations first

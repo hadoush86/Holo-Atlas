@@ -550,6 +550,28 @@ canvas.addEventListener('pointerup', e => {
   else if (hit?.kind === 'country') location.hash = `#/c/${hit.id}`;
 });
 
+// keyboard on the map (audit item 11): arrows rotate, + and - zoom, Enter opens the marker or country at the centre
+canvas.addEventListener('keydown', e => {
+  if (!controls) return;
+  const k = e.key, off = camera.position.clone().sub(controls.target);
+  const sph = new THREE.Spherical().setFromVector3(off);
+  const step = state.level === 'region' ? 0.12 : 0.08 * Math.max(0.15, off.length() - 0.95);
+  if (k === 'ArrowLeft') sph.theta -= step * 2; else if (k === 'ArrowRight') sph.theta += step * 2;
+  else if (k === 'ArrowUp') sph.phi = Math.max(0.15, sph.phi - step * 2); else if (k === 'ArrowDown') sph.phi = Math.min(Math.PI - 0.15, sph.phi + step * 2);
+  else if (k === '+' || k === '=' || k === '-' || k === '_') {
+    const f = k === '+' || k === '=' ? 0.85 : 1 / 0.85;
+    sph.radius = THREE.MathUtils.clamp(sph.radius * f, controls.minDistance, controls.maxDistance);
+  } else if (k === 'Enter' && globe && state.level !== 'region') {
+    const hit = globe.pick(new THREE.Vector2(0, 0), camera, 1);
+    if (hit?.kind === 'region') location.hash = `#/r/${hit.id}`;
+    else if (hit?.kind === 'country') location.hash = `#/c/${hit.id}`;
+    e.preventDefault(); return;
+  } else return;
+  e.preventDefault(); cancelAnim();
+  camera.position.copy(controls.target).add(off.setFromSpherical(sph));
+  controls.update(); tuneGlobeSpeed?.(); requestRender();
+});
+
 // ---------------------------------------------------------------- sheet, mode, crumbs, about
 function setSheet(html, title, fav) {
   sheetBody.innerHTML = html;
@@ -581,7 +603,9 @@ const sheet = $('#sheet');
 new ResizeObserver(() => frameVisible()).observe(sheet);
 sheet.addEventListener('transitionend', frameVisible);
 $('#sheet-handle').addEventListener('click', () => {
-  const exp = sheet.classList.toggle('expanded'); sheet.classList.remove('collapsed');
+  // tap cycles peek -> half -> full -> half
+  const wasCollapsed = sheet.classList.contains('collapsed');
+  const exp = wasCollapsed ? false : sheet.classList.toggle('expanded'); sheet.classList.remove('collapsed');
   $('#sheet-handle').setAttribute('aria-expanded', String(exp));
 });
 let sy = null;
@@ -644,7 +668,9 @@ onTheme(() => {
 const q = $('#q'), results = $('#results');
 let sel = -1, current = [];
 q.addEventListener('focus', () => Search.load());
-q.addEventListener('input', async () => {
+let qTimer = 0;
+q.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(runSearch, 120); });
+async function runSearch() {
   await Search.load();
   current = Search.query(q.value);
   sel = -1;
@@ -652,10 +678,12 @@ q.addEventListener('input', async () => {
       <span class="k">${r.k}${r.via ? ' · matched “' + esc(r.via) + '”' : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
     || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match</span></li>' : '');
   results.hidden = !results.innerHTML; q.setAttribute('aria-expanded', String(!results.hidden));
-});
+}
 function choose(i) {
   const r = current[i]; if (!r) return;
+  clearTimeout(qTimer);
   results.hidden = true; q.setAttribute('aria-expanded', 'false'); q.blur();
+  q.value = ''; current = []; results.innerHTML = ''; q.removeAttribute('aria-activedescendant');
   location.hash = r.k === 'country' ? `#/c/${r.id}` : r.k === 'region' ? `#/r/${r.id}` : `#/g/${r.id}`;
 }
 results.addEventListener('click', e => { const li = e.target.closest('[data-i]'); if (li) choose(+li.dataset.i); });
@@ -664,7 +692,7 @@ q.addEventListener('keydown', e => {
     e.preventDefault(); sel = Math.max(0, Math.min(current.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
     results.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
     q.setAttribute('aria-activedescendant', `opt-${sel}`);
-  } else if (e.key === 'Enter') choose(sel >= 0 ? sel : 0);
+  } else if (e.key === 'Enter') { if (qTimer) { clearTimeout(qTimer); runSearch().then(() => choose(sel >= 0 ? sel : 0)); } else choose(sel >= 0 ? sel : 0); }
   else if (e.key === 'Escape') { results.hidden = true; q.setAttribute('aria-expanded', 'false'); }
 });
 document.addEventListener('click', e => { if (!e.target.closest('#search')) { results.hidden = true; q.setAttribute('aria-expanded', 'false'); } });
@@ -756,13 +784,13 @@ async function route() {
     if (h === '#/help') {
       endProfile(); leaveTerrain();
       setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]);
-      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
     if (h === '#/fav') {
       endProfile(); leaveTerrain();
       setSheet(Fav.favSheet(), 'Favourites'); crumbs([['Favourites', h]]);
-      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
     if (h === '#/f' || h === '#/x') {
@@ -770,7 +798,7 @@ async function route() {
       leaveTerrain();
       if (h === '#/f') { crumbs([['Filter', h]]); await renderFilter(); }
       else { setSheet(await X.compareSheet(X.compareList()), 'Compare'); crumbs([['Compare', h]]); }
-      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
     if (kind === 'c') await showCountry(decodeURIComponent(id));
@@ -780,7 +808,7 @@ async function route() {
       const g = decodeURIComponent(id);
       const gh = await grapeSheet(g);
       setSheet(gh, g, ['g', g, (gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&')]);
-      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs([['Grapes', '#/f'], [(gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&'), h]]);
     } else await showGlobe();
   } catch (e) {

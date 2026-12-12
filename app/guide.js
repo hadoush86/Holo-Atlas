@@ -13,7 +13,7 @@ function steps() {
     { ill: '🌍', title: 'Explore the globe',
       body: `<div class="gest">
         <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'Drag with one finger' : 'Drag'} to turn the globe.</span>
-        <b aria-hidden="true">${t ? '🤏' : '⚙️'}</b><span>${t ? 'Pinch' : 'Scroll'} to zoom. Turning slows down as you get closer, so you can aim.</span>
+        <b aria-hidden="true">${t ? '🤏' : '🔍'}</b><span>Pinch or scroll to zoom. Turning slows down as you get closer, so you can aim.</span>
         <b aria-hidden="true">👆</b><span>${t ? 'Tap' : 'Click'} a country or a dot to fly there.</span></div>
         <p>Dots: <b style="color:var(--accent)">gold</b> regions have 3D terrain; <b style="color:var(--wine)">pink</b> are protected appellations
         (EU PDO, New Zealand GI); <b style="color:var(--link)">blue</b> are other official regions. Sub-regions appear as you zoom in. Tap the ☆ on any page to keep it in your favourites.</p>` },

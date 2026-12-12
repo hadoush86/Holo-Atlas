@@ -3,6 +3,25 @@
 // climate, soil and altitude exist only where a terrain tile has been baked; nothing is estimated for the rest.
 import { getJSON, esc, norm, fmt } from './util.js';
 
+// WRB reference soil groups gathered into a few plain families for the filter (audit item 4); the WRB name stays
+// beside each group so nothing is hidden.
+export const SOIL_FAMILY = {
+  'Young brown soils': ['Cambisols', 'Regosols', 'Umbrisols'],
+  'Thin, stony soils': ['Leptosols'],
+  'Clay soils': ['Luvisols', 'Vertisols', 'Alisols', 'Acrisols', 'Lixisols', 'Nitisols', 'Planosols', 'Stagnosols', 'Retisols'],
+  'Lime and gypsum soils': ['Calcisols', 'Gypsisols', 'Durisols'],
+  'Dark, humus-rich soils': ['Chernozems', 'Kastanozems', 'Phaeozems'],
+  'Sandy soils': ['Arenosols', 'Podzols'],
+  'River and wet soils': ['Fluvisols', 'Gleysols', 'Histosols'],
+  'Volcanic soils': ['Andosols'],
+  'Salty soils': ['Solonchaks', 'Solonetz'],
+  'Tropical red soils': ['Ferralsols', 'Plinthosols'],
+  'Man-made soils': ['Anthrosols', 'Technosols'],
+};
+const FAMILY_OF = Object.fromEntries(Object.entries(SOIL_FAMILY).flatMap(([f, l]) => l.map(c => [c, f])));
+export const soilFamily = c => FAMILY_OF[c] || 'Other soils';
+const soilMatch = (want, have) => want.startsWith('fam:') ? soilFamily(have) === want.slice(4) : have === want;
+
 // Winkler regions in growing degree-days (base 10 °C, Apr–Oct / Oct–Apr), converted from the original °F bands.
 export const WINKLER = [['Ia', 850, 1111], ['Ib', 1111, 1389], ['II', 1389, 1667], ['III', 1667, 1944], ['IV', 1944, 2222], ['V', 2222, 2700]];
 // Winkler (1974) defined I–V; the Ia/Ib split for cool regions is from Jones et al. (2010), Am. J. Enol. Vitic. 61:313.
@@ -29,7 +48,7 @@ export function match(facets, f = filter) {
     if (f.lvl && x.lvl !== f.lvl) continue;
     if (f.world && x.w !== f.world) continue;
     if (needsTile && x.gdd == null && x.alt == null && x.soil == null) { nodata++; continue; }
-    if (f.soil && x.soil !== f.soil) continue;
+    if (f.soil && !(x.soil && soilMatch(f.soil, x.soil))) continue;
     if (f.gdd && (x.gdd == null || x.gdd < f.gdd[0] || x.gdd > f.gdd[1])) continue;
     if (f.alt && (x.alt == null || x.alt < f.alt[0] || x.alt > f.alt[1])) continue;
     ids.add(id);
@@ -40,6 +59,13 @@ export function match(facets, f = filter) {
 const opts = (vals, cur, all = 'Any') => `<option value="">${all}</option>` +
   vals.map(([v, t]) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`).join('');
 
+function soilOpts(vals, cur) {
+  const fam = new Map();
+  for (const [v, n] of vals) { const f = soilFamily(v); if (!fam.has(f)) fam.set(f, []); fam.get(f).push([v, n]); }
+  const o = (v, t) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`;
+  return '<option value="">Any</option>' + [...fam].sort((a, b) => b[1].reduce((s, x) => s + x[1], 0) - a[1].reduce((s, x) => s + x[1], 0))
+    .map(([f, l]) => `<optgroup label="${esc(f)}">${o('fam:' + f, `All ${f.toLowerCase()} (${l.reduce((s, x) => s + x[1], 0)})`)}${l.map(([v, n]) => o(v, `${v} (${n})`)).join('')}</optgroup>`).join('');
+}
 export async function filterSheet() {
   const { facets, regs, grapes } = await loadFacets();
   const vals = k => { const s = new Map(); for (const x of Object.values(facets)) for (const v of [].concat(x[k] ?? [])) s.set(v, (s.get(v) || 0) + 1); return [...s].sort((a, b) => b[1] - a[1]); };
@@ -60,7 +86,7 @@ export async function filterSheet() {
     <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
     <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
     <label>Old or New World <select id="f-world">${opts([['old', 'Old World'], ['new', 'New World']], filter.world)}</select></label>
-    <label>Dominant soil (WRB, SoilGrids) <select id="f-soil">${opts(vals('soil').map(([v, n]) => [v, `${v} (${n})`]), filter.soil)}</select></label>
+    <label>Dominant soil (SoilGrids) <select id="f-soil">${soilOpts(vals('soil'), filter.soil)}</select></label>
     <fieldset><legend>Growing degree-days (Winkler) <output id="o-gdd">${filter.gdd ? `${g[0]}–${g[1]}` : 'any'}</output></legend>
       <div class="bands" role="group" aria-label="Winkler region">${WINKLER.map(([n, lo, hi]) => `<button type="button" class="chip sm" data-band="${lo},${hi}"
         aria-pressed="${!!filter.gdd && filter.gdd[0] === lo && filter.gdd[1] === hi}">${n}</button>`).join('')}</div>

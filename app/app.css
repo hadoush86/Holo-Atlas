@@ -306,3 +306,9 @@ details.fold > summary { cursor: pointer; min-height: var(--tap); display: flex;
 @media (max-width: 560px) { #entry .seal { width: 62px; height: 62px; right: -6px; top: -26px; } #entry .seal b { font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { #entry { display: none; } }
 details.fold details.more > summary { cursor: pointer; min-height: var(--tap); display: flex; align-items: center; color: var(--link); }
+/* note that four wine countries are left out by choice (shown over the globe only) */
+#mapnote { position: absolute; left: calc(12px + var(--safe-l)); bottom: calc(10px + var(--safe-b)); max-width: min(360px, 60vw); margin: 0;
+  font-size: 12px; line-height: 1.35; color: #e6e9ee; text-shadow: 0 1px 2px #000; pointer-events: none; opacity: .9; }
+#app:not(.level-globe) #mapnote { display: none; }
+@media (max-width: 719px) { #mapnote { bottom: auto; top: calc(var(--top) + var(--safe-t) + 8px); max-width: 70vw; } }
+#app.no-gl #mapnote { display: none; }
