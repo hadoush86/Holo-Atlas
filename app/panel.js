@@ -424,7 +424,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v8-4';
+export const APP_VERSION = 'ta-v8-5';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
