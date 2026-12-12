@@ -65,6 +65,10 @@
       "required": ["sources"],
       "properties": {
         "principal": {"type": "array", "items": {"type": "string", "description": "grape id"}},
+        "roles": {"type": "array", "description": "Grape roles per wine as the French cahier des charges lists them (fr_cahier_rules.py)", "items": {"type": "object", "required": ["wine"], "properties": {"wine": {"type": "string", "description": "the cahier's own words"}, "wine_en": {"type": ["string", "null"]}, "principal": {"$ref": "#/$defs/grapeRefs"}, "complementary": {"$ref": "#/$defs/grapeRefs"}, "accessory": {"$ref": "#/$defs/grapeRefs"}, "other": {"$ref": "#/$defs/grapeRefs"}}}},
+        "roles_source": {"$ref": "common.schema.json#/$defs/source"}, "roles_version": {"type": ["string", "null"]},
+        "roles_not_in_version": {"type": "array", "items": {"type": "string"}, "description": "permitted ids not named in the roles read from the cahier"},
+        "proportion_rules": {"type": "object", "required": ["text", "lang"], "properties": {"text": {"type": "string"}, "lang": {"type": "string"}}},
         "secondary": {"type": "array", "items": {"type": "string"}},
         "plantings": {"type": "array", "items": {"type": "object", "required": ["grape"], "properties": {"grape": {"type": "string"}, "area_ha": {"type": "number"}, "share_pct": {"type": "number"}, "year": {"type": "integer"}}}},
         "blending_rules": {"type": "string"},
@@ -83,6 +87,8 @@
         "rules": {
           "type": "object",
           "properties": {
+            "yields": {"type": "array", "description": "Base yield (rendement) and ceiling (rendement butoir) per wine, from the cahier des charges", "items": {"type": "object", "required": ["wine", "base_hl_ha", "ceiling_hl_ha"], "properties": {"wine": {"type": "string"}, "wine_en": {"type": ["string", "null"]}, "base_hl_ha": {"type": "number"}, "ceiling_hl_ha": {"type": "number"}}}},
+            "yields_source": {"$ref": "common.schema.json#/$defs/source"}, "irrigation_rule": {"enum": ["prohibited", "may_be_authorised_D645-5"]}, "irrigation_source": {"$ref": "common.schema.json#/$defs/source"},
             "min_alcohol_pct": {"type": ["number", "null"]},
             "max_yield_hl_ha": {"type": ["number", "null"]},
             "ageing": {"type": "array", "items": {"type": "object", "required": ["term", "rule"], "properties": {"term": {"type": "string"}, "rule": {"type": "string"}}}},
@@ -158,6 +164,7 @@
     }
   },
   "$defs": {
+    "grapeRefs": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "id": {"type": "string"}}}},
     "officialText": {
       "type": "object", "required": ["text", "lang", "machine_translated", "sources"], "additionalProperties": false,
       "properties": {
