@@ -177,6 +177,7 @@ const STYLE_WORD = { 'Wine': 'Still wine', 'Sparkling wine': 'Sparkling wine', '
 export function levelLabel(cl, country) {
   if (country === 'FR' && cl.level === 'PDO' && cl.eu_type === 'PDO') return 'AOC/AOP';
   if (!cl.eu_type && /UK GI register/.test(cl.scheme || '') && (cl.level === 'PGI' || cl.level === 'PDO')) return 'Geographical indication (as protected in the UK register)';
+  if (country === 'FR' && /DGC/.test(cl.level || '') && cl.national_tier) return cl.national_tier;  // audit E2: premier/grand cru climats
   return cl.level;
 }
 /** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
@@ -299,6 +300,10 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_warning ? `<p class="flag">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${cl.climats?.length ? `<h2>Premier cru climats (${cl.climats.length})</h2><p>${cl.climats.map(x => x.region ? `<a class="link" href="#/r/${esc(x.region)}">${esc(x.name)}</a>` : esc(x.name)).join(', ')}</p>
+      <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary here yet.</p>${srcList(cl.climats_sources)}` : ''}
+    ${cl.tier_note ? `<p class="note expert-only">${esc(cl.tier_note)}</p>` : ''}
+    ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
     <div class="beginner-only">
       ${glanceBlock(r, c, gn)}
       ${grapeBlock(r, gn)}

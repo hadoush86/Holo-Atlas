@@ -8,6 +8,7 @@ $PY pipeline/src/build_countries.py
 $PY pipeline/src/build_regions.py          # EU eAmbrosia + NZ IPONZ + UK register (third countries)
 $PY pipeline/src/build_boundaries.py       # EU PDO municipal reconstruction + NZ official
 $PY pipeline/src/build_fr_boundaries.py    # France: official INAO parcel delimitation (+ DGC children)
+$PY pipeline/src/fr_tiers.py              # France: premier/grand cru climat tier, Chablis climat list (INAO register)
 $PY pipeline/src/extract_specs.py          # sourced facts from product specifications (creation decree, spec version)
 $PY pipeline/src/build_grapes.py
 $PY pipeline/src/link_eu_grapes.py --verify  # permitted grapes + rules (homonyms checked in VIVC, curated names applied)

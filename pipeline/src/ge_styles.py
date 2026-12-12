@@ -55,11 +55,12 @@ def main():
         f = REG / f'{rid}.json'
         if not f.exists():
             print('missing region', rid); continue
-        r = json.loads(f.read_text())
+        raw = f.read_text()
+        r = json.loads(raw)
         if not any(s.get('url', '').endswith(f"/Wine/{c['page']}") for s in r.get('identity_sources', [])):
             raise SystemExit(f'{rid}: page {c["page"]} is not among its identity sources')
         r['styles'] = styles(rid, c, r['name'].get('translit') or rid)
-        f.write_text(json.dumps(r, ensure_ascii=False, indent=1))
+        f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + ('\n' if raw.endswith('\n') else ''))
         n += 1
     print(f'ge_styles: {n} Georgian regions')
 
