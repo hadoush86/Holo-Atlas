@@ -98,7 +98,7 @@ Three cloud sessions worked on 12 Dec. The repository is now **hadoush86/Terroir
    `grape_images.py`; look at any new pick before shipping it.
 3. **Terrain:** 975 of 1,025 tiles built and deployed at 18:50 UTC on 12 Dec (main site 558, second site 417 =
    494 MB of its 950 MB), all at full quality with the same settings as
-   before); 8 workers were running in the cloud workspace. Whatever is built when that workspace stops is deployed.
+   before; 4 workers were still running in the cloud workspace. Whatever is built when that workspace stops is deployed.
    New tiles go to the second site (Terroir-Atlas-Tiles) automatically: run `tools/deploy_tiles.sh`, then
    `tools/deploy_pages.sh`. To continue: `bake_tiles.py --shard 0/1 --skip-vineyards --skip-tile cl-region-austral
    --worker N` with several workers (they wait on downloads, so 8 workers ran on 4 CPUs). `cl-region-austral` is
