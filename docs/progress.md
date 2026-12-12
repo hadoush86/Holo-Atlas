@@ -1,9 +1,36 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Live version: `ta-v8-5` (deployed 12 Dec, about 12:35 UTC), at
-https://hadoush86.github.io/Holo-Atlas/. The newest section is first; older sections below are the record of the earlier
+folder (summarised here by its own numbering). Live version: `ta-v8-6` (deployed 12 Dec, about 13:35 UTC), at
+https://hadoush86.github.io/Terroir-Atlas/ (the repository was renamed from Holo-Atlas on 12 Dec; the old address no
+longer works). Extra terrain tiles are served from the second site https://hadoush86.github.io/Terroir-Atlas-Tiles/
+(repository hadoush86/Terroir-Atlas-Tiles). The newest section is first; older sections below are the record of the earlier
 sessions and are kept as they were written, so where they disagree, the newer section wins.
+
+## Second cloud session, part 4 (12 Dec, from about 12:50 UTC; still running when this was written)
+
+- **Renamed:** Hadoush renamed the repositories on 12 Dec: `hadoush86/Holo-Atlas` is now `hadoush86/Terroir-Atlas`
+  (app at https://hadoush86.github.io/Terroir-Atlas/) and `Holo-Atlas-Tiles` is now `Terroir-Atlas-Tiles`. Set your
+  remote: `git remote set-url origin https://github.com/hadoush86/Terroir-Atlas`. Scripts and the tile base URL use
+  the new names (commit acbf71b).
+- **Second Pages site for terrain (full quality, no downgrade):** `tools/tile_sites.py` splits tiles: the 559 in
+  `pipeline/config/main_site_tiles.json` stay on the main site; every other baked tile goes to Terroir-Atlas-Tiles.
+  The app picks the base per tile (`tileBase()` in `app/util.js`, list in `data/web/tile_sites.json`). Same origin
+  (hadoush86.github.io), so no cross-origin issue and the service worker caches those tiles too. Deploy order:
+  `tools/deploy_tiles.sh` first, then `tools/deploy_pages.sh`. Checked live: a new Chile tile's data loads from the
+  second site in the app (ta-v8-6).
+- **Portugal national tier:** DOC on all 30 Portuguese PDOs, from the IVV glossary ("DOC ou Denominação de Origem
+  Controlada", DL 212/2004 art. 8 a)), www.ivv.gov.pt/glossario/, accessed 2026-12-12 (`pipeline/src/pt_tiers.py`,
+  pages in `pipeline/raw/ivv/`, commit be9a9cc). PGIs left as they were.
+- **Translations:** running with `ARGOS_CHUNK_TYPE=MINISBD` (Argos's default sentence splitter, stanza, downloads from
+  huggingface.co, which this workspace can't reach). Use the same variable on Monday.
+- **Grape photos:** Commons rate-limits this network to a few searches a minute, so a search per grape (1,386 without
+  a photo) would take about two days. `pipeline/src/grape_image_search.py` now reads Commons' grape-variety categories
+  in bulk instead (`--name-search` still runs the per-grape search).
+- **Hosts this session:** reachable: argos-net.com, commons.wikimedia.org, www.wikidata.org, query.wikidata.org,
+  ec.europa.eu, earth-search, Copernicus DEM and Sentinel S3, SoilGrids, TerraClimate, www.ivv.gov.pt,
+  www.masaf.gov.it, www.gazzettaufficiale.it. Refused: upload.wikimedia.org, huggingface.co, overpass-api.de,
+  assets.science.nasa.gov, playwright downloads (so the browser tests could not run here).
 
 ## Start here (for the Claude Code session, Monday 15 Dec)
 
