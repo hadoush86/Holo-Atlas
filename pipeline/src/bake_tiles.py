@@ -186,6 +186,9 @@ def bake_tile(t, max_px, img_px):
     umask = member_mask(union)
 
     dem, glo, used, missing, sea = B.bake_dem(grid)
+    if missing and umask.any() and (dem[umask] == 0.0).mean() > 0.01:
+        # no DEM tile over part of the appellation: it is land, so sea level there would be invented terrain
+        raise RuntimeError(f"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile")
     base_dm = int(np.floor(dem.min() * 10))
     step = HEIGHT_STEP_DM  # 1 m steps: far below the DEM's own vertical accuracy (~2-4 m), much smaller files
     enc = np.clip(np.round((dem * 10 - base_dm) / step), 0, 65535).astype(np.uint16)
@@ -224,7 +227,8 @@ def bake_tile(t, max_px, img_px):
         "z_range_m": [round(float(dem.min()), 1), round(float(dem.max()), 1)],
         "height_encoding": "lossless WebP RGB: elevation_dm = (R*256 + G) * height_step_dm + base_dm",
         "height_step_dm": step,
-        "dem": {"product": f"Copernicus GLO-{glo}", "tiles": used, "absent_tiles_ocean": missing},
+        "dem": {"product": f"Copernicus GLO-{glo}" + (" (GLO-90 where GLO-30 has no public tile)" if any("_COG_30_" in u for u in used) and glo == 30 else ""),
+                "tiles": used, "absent_tiles_ocean": missing},
         "imagery": {"product": "Sentinel-2 L2A", **{k: imeta[k] for k in ("date_range", "n_used", "mgrs_tiles", "holes_pct")},
                     "composite": "per-pixel median of SCL-masked TCI scenes, common percentile stretch"},
         "soil": {"legend": B.soil_legend(wrb)},
