@@ -128,7 +128,8 @@ export function guideHTML() {
   <p>Every grape page shows its origin, colour, parentage and synonyms from VIVC and the regions that permit it. The picture is, in order of preference:
   a reference photo from the JKI grapevine collection (the institute behind VIVC), a free photo from Wikimedia Commons, or a hand-coloured plate of
   the variety itself: Viala &amp; Vermorel's <i>Ampélographie</i> (1901–1910), the Kreuzers' ampelographic drawings or the USDA pomological watercolours. The caption names the author and licence. Every picture was checked by eye. Where no free picture
-  of the variety itself exists yet, the page says so and shows none.</p>
+  of the variety itself exists yet, a drawing of a standard bunch in the variety's berry colour (from VIVC) is shown and captioned
+  as an illustration, not a photo.</p>
 
   <h2>Appearance and offline use</h2>
   <p>Settings offers Light, Dark or System (follows your device). Install the app from your browser's share or menu (on iPhone: Share, then Add to Home Screen);

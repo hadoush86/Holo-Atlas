@@ -370,9 +370,17 @@ async function regionLinks(ids, home) {
 }
 const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
 
-function grapePic(p, name) {
-  // No stand-in drawing: a grape without a freely licensed picture of its own shows none (owner's decision, 12 Dec 2026).
-  if (!p) return `<p class="note grape-nopic">No freely licensed picture of ${esc(name)} has been found yet.</p>`;
+const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
+function grapePic(p, name, colour) {
+  if (!p) {
+    // Owner's decision (12 Dec 2026): where no photo or drawing of the variety itself exists, show a drawing in the
+    // variety's berry colour from VIVC, labelled as an illustration. VIVC gives no bunch shape, so the shape is standard.
+    const none = `No freely licensed picture of ${esc(name)} has been found yet.`;
+    if (!SKIN_WORD[colour]) return `<p class="note grape-nopic">${none}</p>`;
+    return `<figure class="grape-pic colour-drawing"><img src="app/img/cluster-${colour}.svg" width="480" height="520"
+        alt="Illustration of a grape bunch in ${SKIN_WORD[colour]} berry colour, not a photo of ${esc(name)}">
+      <figcaption>Illustration, not a photo: berry colour of ${esc(name)} from VIVC, ${SKIN_WORD[colour]}; standard bunch shape. ${none}</figcaption></figure>`;
+  }
   const what = p.kind === 'illustration' ? 'Illustration' : 'Photo';
   const lic = p.licence_url ? `<a href="${esc(p.licence_url)}" rel="license noopener" target="_blank">${esc(p.licence)}</a>` : esc(p.licence);
   return `<figure class="grape-pic"><img src="${esc(p.src)}" srcset="${esc(p.src)} 1x, ${esc(p.src2x)} 2x" width="${p.w}" height="${p.h}"
@@ -391,7 +399,7 @@ export async function grapeSheet(id) {
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
   const pics = await getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})); // one small file per first letter (audit 12)
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
-    ${grapePic(pics[id], g.display_name)}
+    ${grapePic(pics[id], g.display_name, g.berry_colour)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
@@ -420,7 +428,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v8-9';
+export const APP_VERSION = 'ta-v8-10';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -451,7 +459,8 @@ export function aboutHTML(themePref = 'system') {
   village locations from GeoNames (CC BY 4.0) and districts from Natural Earth; United Kingdom GI register for other origins.</li>
   <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain); a few are the Kreuzers' ampelographic drawings or USDA pomological watercolours (public domain).
-  Every picture was checked by eye; where no free picture of the variety itself exists, none is shown.</li></ul>
+  Every picture was checked by eye. Where no free picture of the variety itself exists, a drawing made for this app (CC0) shows
+  a standard bunch in the berry colour VIVC gives, captioned as an illustration.</li></ul>
   <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
   Climate values describe 1–4 km grid cells, not individual slopes.</p>
   <p class="src" id="app-version">Version ${APP_VERSION}</p>`;

@@ -146,6 +146,7 @@ figure.grape-pic { margin: 8px 0 12px; border-radius: var(--r-md); overflow: hid
 figure.grape-pic img { display: block; width: 100%; max-height: 300px; object-fit: contain; background: var(--fill-2); }
 figure.grape-pic figcaption { font-size: 12px; color: var(--muted); padding: 6px 10px 8px; }
 figure.grape-pic figcaption a { color: var(--link); }
+figure.grape-pic.colour-drawing img { max-height: 200px; }
 
 /* ---------------------------------------------------------------- dialogs (settings, guide) */
 dialog { max-width: min(720px, 94vw); max-height: 88dvh; border-radius: var(--r-lg); background: var(--glass-strong);
