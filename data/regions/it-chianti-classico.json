@@ -57,14 +57,14 @@
   "approx": false,
   "resolution": "municipality",
   "centroid": [
-   11.13907,
-   43.51411
+   11.28149,
+   43.50187
   ],
   "bbox": [
-   10.71112,
-   42.78574,
-   11.98229,
-   44.23988
+   11.08016,
+   43.29501,
+   11.60039,
+   43.70843
   ],
   "sources": [
    {
@@ -74,10 +74,18 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia PDO-IT-A1235, Chianti Classico: single document, section 5 (Zona delimitata)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Municipality list read from the single document (pipeline/raw/specs/PDO-IT-A1235_sd0.txt); the same list is in PDO-IT-A1514 (Vin Santo del Chianti Classico)."
    }
   ],
-  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area.",
-  "boundary_warning": "Boundary check: this outline spans about 102 × 161 km, far larger than the Chianti Classico area between Florence and Siena. The source dataset lists 76 municipalities for Chianti Classico, while its entry for Vin Santo del Chianti Classico lists 8. The elevation and climate figures on this page are computed over this outline and overstate the range until it is redone from the official delimitation."
+  "boundary_note": "Union of the 8 present-day municipalities whose territory makes up the zone. The Chianti Classico single document (section 5) names Greve in Chianti, Castellina in Chianti, Radda in Chianti and Gaiole in Chianti as wholly inside, and San Casciano Val di Pesa, Tavarnelle Val di Pesa, Barberino Val d'Elsa (merged in 2019 as Barberino Tavarnelle), Castelnuovo Berardenga and Poggibonsi as only partly inside. The legal zone is 71,800 ha (delimited by the interministerial decree of 31 July 1932), so this outline is larger than the zone where those municipalities are only partly inside it. Outline taken from the Vin Santo del Chianti Classico entry of the same dataset, whose single document names the same municipalities.",
+  "boundary_decision": "Hadoush, 12 Dec 2026: use the 8-commune outline instead of the 76-municipality one (about 102 x 161 km)."
  },
  "grapes": {
   "permitted": [
@@ -225,5 +233,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Chianti Classico Short description textual color: ruby red more or less intense; smell: intense, floral, characteristic; taste: dry, fresh, savoury, slightly tannic that is aged with time; volume alcoholic title minimal: 12,00 %vol; -extract not reducer minimum: 24.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Chianti Classico with the mention Reserve Short description of the textual color: intense ruby red, tending to garnet with ageing; odor: intense fruity and persistent; flavor: dry, balanced of good tannin; -tole alcoholometric volume minimal total: 12.50% vol; -extract not reducer minimum: 25,0 g/l. ...",
+   "original": "Chianti Classico Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: intenso, floreale, caratteristico; sapore: secco, fresco, sapido, leggermente tannico che si affina con il tempo; titolo alcolometrico volumico totale minimo: 12,00 %vol; -estratto non riduttore minimo: 24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Chianti Classico con la menzione Riserva Breve descrizione testuale colore: rosso rubino intenso, tendente al granato con l’invecchiamento; odore: intenso fruttato e persistente; sapore: secco, equilibrato di buona tannicità; -titolo alcolometrico volumico totale minimo: 12,50% vol; -estratto non riduttore minimo: 25,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1235",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1235_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Chianti Classico also Riserva e Gran Selezione The wine area of Chianti Classico coincides with the geographically defined territory as Chianti in 1716 by Bando del Granduca di Toscana Cosimo III. In 1932 it was recognized to the wine of the oldest area of origin the name Chianti Classico identified since 1924 with the brand Gallo Nero. Classic means the first, the original. The Sangiovese has its best performances in Tuscany It is the most prevalent grape ever in the composition of Chianti Classico. The techniques of the winemakers of this territory in the processing of this fundamental vine make possible the notoriety of this wine worldwide.",
+   "original": "Chianti Classico anche Riserva e Gran Selezione La zona vinicola del Chianti Classico coincide con il territorio geograficamente definito come Chianti nel 1716 dal Bando del Granduca di Toscana Cosimo III. Nel 1932 fu riconosciuta al vino della zona di origine più antica la denominazione Chianti Classico identificata fin dal 1924 con il marchio Gallo Nero. Classico significa quindi il primo, l’originale. Il Sangiovese ha le sue migliori performance in Toscana E’ il vitigno prevalente da sempre nella composizione del Chianti Classico. Le tecniche dei viticoltori di questo territorio nella lavorazione di questo fondamentale vitigno rendono possibile la notorietà di questo vino in tutto il mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1235",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1235_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

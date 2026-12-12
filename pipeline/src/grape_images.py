@@ -132,7 +132,7 @@ def jki(G):
     return {k: v[1] for k, v in out.items()}
 
 
-GRAPEY = re.compile(r"\b(grapes?|uvas?|raisins?|trauben?|grappes?|cluster|bunch|racimo|grappolo|berries|cépage|rebsorte|vitis|szőlő|weintraube)\b", re.I)
+GRAPEY = re.compile(r"\b(grapes?|veraison|véraison|grappolo|bunches|weintrauben|uvas?|raisins?|trauben?|grappes?|cluster|bunch|racimo|grappolo|berries|cépage|rebsorte|vitis|szőlő|weintraube)\b", re.I)
 NOT_GRAPE = re.compile(r"\b(wine|vino|vin|wein|bottle|label|glass|winery|bodega|cellar|cantina|map|logo|stamp|leaf|leaves|blatt|vineyards?|landscape|church|castle)\b", re.I)
 
 
@@ -150,6 +150,43 @@ def searched(G):
         for t in titles:
             tt = nm(t)
             if any(re.search(r"\b" + re.escape(x) + r"\b", tt) for x in keys if len(x) > 3) and GRAPEY.search(t) and not NOT_GRAPE.search(t):
+                out[k] = t
+                break
+    return out
+
+
+DRAWN = re.compile(r"viala|vermorel|ampelograph|ampélograph|drawing|plate|pomona|illustration|herbarium|catalogue|catalog|\bBHL|NYPL|\bpage\b|\bbook\b", re.I)
+BITMAP = re.compile(r"\.(jpe?g|png|tiff?|webp)$", re.I)
+
+
+def categorised(G):
+    """Files in the variety's own Commons category (grape_image_search.py: the Wikidata P373 category, and categories
+    found under Commons' grape-variety parent categories). Kept only when the title says it shows grapes (GRAPEY),
+    is not a wine, label, leaf or landscape (NOT_GRAPE), is not a drawing or book page, names the variety itself and
+    names no other variety in our list (a category can hold pictures of other grapes, festivals or vineyards)."""
+    files = {}
+    for fn in ("category_files.json", "variety_categories.json"):
+        f = RAW / fn
+        if not f.exists():
+            continue
+        for k, v in json.loads(f.read_text()).items():
+            for t in (v if isinstance(v, list) else [x for xs in v.values() for x in xs]):
+                files.setdefault(k, []).append(t)
+    names = {k: {x for x in (nm(g["display_name"]), nm(g["prime_name"])) if len(x) > 4} for k, g in G.items()}
+    allnames = {x for v in names.values() for x in v}
+    out = {}
+    for k, titles in files.items():
+        if k not in G:
+            continue
+        own = names[k] | {nm(G[k]["display_name"]), nm(G[k]["prime_name"])}
+        for t in dict.fromkeys(titles):
+            tt = nm(t)
+            if not BITMAP.search(t) or DRAWN.search(t) or not GRAPEY.search(t) or NOT_GRAPE.search(t):
+                continue
+            others = [x for x in allnames if x not in own and not any(x in o for o in own) and re.search(r"\b" + re.escape(x) + r"\b", tt)]
+            if others:
+                continue
+            if any(re.search(r"\b" + re.escape(x) + r"\b", tt) for x in own if len(x) > 3):
                 out[k] = t
                 break
     return out
@@ -202,8 +239,8 @@ def entry(ii, fname, kind_):
 def main():
     G = grapes()
     wd = {k: v for k, v in json.load(open(RAW / "grape_files.json")).items() if k in G and k not in EXCLUDE}
-    J, Pl, S, W = jki(G), plates(G), searched(G), wikipedia()
-    info = imageinfo(set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()))
+    J, Pl, S, W, K = jki(G), plates(G), searched(G), wikipedia(), categorised(G)
+    info = imageinfo(set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()) | set(K.values()))
     man, skipped, why = {}, {}, {}
 
     def usable(f):
@@ -222,6 +259,7 @@ def main():
         if k in J: cands.append((J[k], "photo", "JKI reference collection photo (VIVC)"))
         if k in wd and kind(wd[k], (info.get(wd[k]) or {}).get("extmetadata", {})) == "photo": cands.append((wd[k], "photo", "Wikidata image"))
         if k in S: cands.append((S[k], "photo", "Commons search, title names the variety"))
+        if k in K and kind(K[k], (info.get(K[k]) or {}).get("extmetadata", {})) == "photo": cands.append((K[k], "photo", "Commons category of the variety"))
         if k in W: cands.append((W[k], "illustration" if "Ampélographie" in W[k] else "photo", "Wikipedia article image"))
         if k in wd and kind(wd[k], (info.get(wd[k]) or {}).get("extmetadata", {})) == "illustration": cands.append((wd[k], "illustration", "Wikidata image"))
         if k in Pl: cands.append((Pl[k], "illustration", "Viala & Vermorel, Ampélographie"))

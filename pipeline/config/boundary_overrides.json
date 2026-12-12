@@ -1,0 +1,12 @@
+{
+ "note": "Boundaries replaced by decision, after build_boundaries.py. Each entry copies the outline of another record and says why.",
+ "it-chianti-classico": {
+  "use_outline_of": "it-vin-santo-del-chianti-classico",
+  "decided": "Hadoush, 12 Dec 2026: use the 8-commune outline instead of the 76-municipality one (about 102 x 161 km).",
+  "boundary_note": "Union of the 8 present-day municipalities whose territory makes up the zone. The Chianti Classico single document (section 5) names Greve in Chianti, Castellina in Chianti, Radda in Chianti and Gaiole in Chianti as wholly inside, and San Casciano Val di Pesa, Tavarnelle Val di Pesa, Barberino Val d'Elsa (merged in 2019 as Barberino Tavarnelle), Castelnuovo Berardenga and Poggibonsi as only partly inside. The legal zone is 71,800 ha (delimited by the interministerial decree of 31 July 1932), so this outline is larger than the zone where those municipalities are only partly inside it. Outline taken from the Vin Santo del Chianti Classico entry of the same dataset, whose single document names the same municipalities.",
+  "source": {"url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+             "title": "eAmbrosia PDO-IT-A1235, Chianti Classico: single document, section 5 (Zona delimitata)",
+             "publisher": "European Commission, DG AGRI (eAmbrosia)", "accessed": "2026-12-12", "tier": "official",
+             "note": "Municipality list read from the single document (pipeline/raw/specs/PDO-IT-A1235_sd0.txt); the same list is in PDO-IT-A1514 (Vin Santo del Chianti Classico)."}
+ }
+}
