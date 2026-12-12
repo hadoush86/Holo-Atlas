@@ -7,6 +7,42 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 (repository hadoush86/Terroir-Atlas-Tiles). The newest section is first; older sections below are the record of the earlier
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
+## Second cloud session, part 5 (12 Dec, from about 17:40 UTC): grape pictures checked by eye
+
+Hadoush asked (17:36 UTC): confirm every grape photo was gone through, delete any generic illustrations, and where no
+real photo exists, a hand illustration close to the real grape's colour and shape is fine.
+
+- **Every picture looked at.** All 534 picked pictures were looked at in Commons gallery previews (Special:ExpandTemplates
+  with a `<gallery>`, which loads the thumbnails from Wikimedia). Log: `pipeline/raw/commons/grape_review_12dec.txt`
+  (numbers index `grape_review_12dec_order.json`). Every picture shipped after the removals (replacements and new
+  drawings) was looked at too.
+- **Removed 52 pictures** (`pipeline/raw/commons/grape_images_rejected.json`, read by `grape_images.py`; a rejected file
+  is passed over and the next candidate is tried): 45 were not the grapes (wine bottles and glasses, leaves only, vineyard
+  signs and landscapes, a stamp, a map of Italy, a drying room); 2 used a name VIVC also gives another variety (the
+  "Albillo" photo stays on Albillo Real, the "Muscat noir" plate on Muscat à petits grains noirs); 1 search hit was a
+  different variety (Malvasia bianca di Candia on Malvasia bianca); 4 drawing matches were dropped (two too-common names,
+  "Labrusca" and "King"; a white plate on pink Chasselas rose). The name search's rules now also drop "Malvasia" and
+  titles about nebulae or the harvest.
+- **Generic drawings deleted.** The five colour-only cluster drawings (`app/img/cluster-*.svg`) are gone. A grape with no
+  picture of its own says "No freely licensed picture of X has been found yet." (guide and credits updated).
+- **Hand drawings of the variety itself** (`pipeline/src/grape_drawings.py`): lists Commons' ampelography collections
+  (Kreuzer, Felloni, Viala & Vermorel, USDA Pomological Watercolor collection, botanical illustrations; 861 files) and
+  keeps a drawing only when its title, or for the USDA watercolours its description ("Image of the X variety of
+  grapes"), names exactly one grape (name or a VIVC synonym no other grape has). 13 grapes gained one; each was checked
+  against VIVC's berry colour. Commons' collections mostly hold well-known varieties that already had a picture.
+- **No generated drawings.** Shape descriptors (OIV bunch and berry shape) are not available for these varieties here
+  (VIVC passports give berry colour only), so a generated picture would be colour-only, the same as the generic one.
+- **Counts (all 1,782 grapes, ta-v8-9):** 366 real photos; 142 illustrations of the named variety (hand-coloured plates,
+  drawings, 1 painting); 1,274 without a picture (the page says so). Kinds fixed: Agawam (painting), Aligoté and
+  Roussanne (Felloni drawings) count as illustrations.
+- **Terrain fix:** the bake stopped on Copernicus squares that are not published because they are all ocean (Attica,
+  Dodecanese, Zuid-Holland, Jylland, Dobrogea). `bake_tiles.py` now checks Copernicus' own tile lists (GLO-30 and
+  GLO-90 `tileList.txt`, fetched when missing): a square absent from both lists is sea; any other absent square still
+  stops the bake. Those tiles now build.
+- **Left over:** branch `grape-review` on GitHub (a temporary review page) could not be deleted from here; it can be
+  deleted. The per-variety name search (`grape_image_search.py --name-search`) was at 530 of 1,369 grapes; new hits go
+  through the same rules, and any new pick should be looked at before it ships.
+
 ## Second cloud session, part 4 (12 Dec, from about 12:50 UTC)
 
 - **Renamed:** Hadoush renamed the repositories on 12 Dec: `hadoush86/Holo-Atlas` is now `hadoush86/Terroir-Atlas`
@@ -55,11 +91,13 @@ Three cloud sessions worked on 12 Dec. The repository is now **hadoush86/Terroir
    `pipeline/raw/specs_en/`); 1,416 regions show official texts. Croatian has no Argos model, so the 16 Croatian
    regions show the original text. When re-running `official_texts.py translate`, set `ARGOS_CHUNK_TYPE=MINISBD`
    if huggingface.co is not reachable.
-2. **Grape photos:** 534 of 1,782 grapes have a picture, 411 of them photos (123 Viala & Vermorel drawings). Commons
-   has few correctly named photos for the rest. `pipeline/src/grape_image_search.py --name-search` searches Commons
-   per variety (very slow on a rate-limited network; it saves as it goes, then run `pipeline/src/grape_images.py`).
-   A photo is used only when its title names the variety, says it shows grapes and names no other variety.
-3. **Terrain:** 588 tiles built at 14:05 UTC, 438 still to build (all at full quality, same settings as
+2. **Grape pictures:** every picture was checked by eye on 12 Dec (part 5 above). 1,782 grapes: 366 real photos,
+   142 illustrations of the named variety, 1,274 with no picture (the page says so; no generic drawings any more).
+   Wrong pictures are listed in `pipeline/raw/commons/grape_images_rejected.json`. `grape_image_search.py
+   --name-search` (slow on a rate-limited network; it saves as it goes) and `grape_drawings.py` feed
+   `grape_images.py`; look at any new pick before shipping it.
+3. **Terrain:** 975 of 1,025 tiles built and deployed at 18:50 UTC on 12 Dec (main site 558, second site 417 =
+   494 MB of its 950 MB), all at full quality with the same settings as
    before); 8 workers were running in the cloud workspace. Whatever is built when that workspace stops is deployed.
    New tiles go to the second site (Terroir-Atlas-Tiles) automatically: run `tools/deploy_tiles.sh`, then
    `tools/deploy_pages.sh`. To continue: `bake_tiles.py --shard 0/1 --skip-vineyards --skip-tile cl-region-austral
