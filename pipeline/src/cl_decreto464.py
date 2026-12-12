@@ -137,7 +137,7 @@ def year_created(by):
     the 1994 original get 1994; for the rest the consolidated text does not show when the name first appeared."""
     if by == "D.464/1994":
         return {"value": 1994, "unit": "year", "sources": [SRC], "note": "Named in the original text of Decreto 464 of 1994."}
-    return {"value": None, "unit": "year", "sources": [SRC],
+    return {"value": None,  # schema: an unknown carries only value and note
             "note": f"The current text for this unit was set by {by.replace('D.', 'Decreto ').replace('/', ' of ')}. The consolidated "
                     "text does not show whether the name was already in the 1994 decree, so the year it was first named is not "
                     "sourced yet. The zoning system itself dates from Decreto 464 of 1994."}
