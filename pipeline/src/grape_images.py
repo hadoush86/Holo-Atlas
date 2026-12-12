@@ -41,6 +41,14 @@ EXCLUDE = {
 }  # Wikimedia's standard thumbnail steps (https://w.wiki/GHai)
 
 
+# Screened by eye on 12 Dec 2026: every picked picture was looked at in a Commons gallery. These files are not a
+# picture of this variety's grapes (bottles, leaves, signs, landscapes) or carry a name that VIVC also gives another
+# variety. A rejected file is passed over and the next candidate, if any, is tried.
+REJECTED = json.loads((Path(__file__).resolve().parents[1] / "raw/commons/grape_images_rejected.json").read_text())
+# Screened by eye: the picked file is a painting or drawing, not a photograph.
+KIND_FIX = {"agawam": "illustration", "aligote": "illustration", "roussanne": "illustration"}
+
+
 def plain(s):
     s = re.sub(r"<[^>]+>", "", s or "")
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
@@ -133,7 +141,7 @@ def jki(G):
 
 
 GRAPEY = re.compile(r"\b(grapes?|veraison|véraison|grappolo|bunches|weintrauben|uvas?|raisins?|trauben?|grappes?|cluster|bunch|racimo|grappolo|berries|cépage|rebsorte|vitis|szőlő|weintraube)\b", re.I)
-NOT_GRAPE = re.compile(r"\b(wine|vino|vin|wein|bottle|label|glass|winery|bodega|cellar|cantina|map|logo|stamp|leaf|leaves|blatt|vineyards?|landscape|church|castle)\b", re.I)
+NOT_GRAPE = re.compile(r"\b(wine|vino|vin|wein|bottle|label|glass|winery|bodega|cellar|cantina|map|logo|stamp|leaf|leaves|blatt|vineyards?|landscape|church|castle|nebula|galaxy|vendanges|harvest|cueillette)\b", re.I)
 
 
 def searched(G):
@@ -144,7 +152,7 @@ def searched(G):
     out = {}
     for k, titles in json.loads(f.read_text()).items():
         g = G.get(k)
-        if not g:
+        if not g or k in CAT_EXCLUDE:
             continue
         keys = {nm(g["display_name"]), nm(g["prime_name"])}
         for t in titles:
@@ -267,6 +275,10 @@ def main():
         if k in wd and kind(wd[k], (info.get(wd[k]) or {}).get("extmetadata", {})) == "illustration": cands.append((wd[k], "illustration", "Wikidata image"))
         if k in Pl: cands.append((Pl[k], "illustration", "Viala & Vermorel, Ampélographie"))
         for f, kd, how in cands:
+            if f.replace("_", " ") in REJECTED.get(k, {}):
+                skipped[k] = "rejected on review: " + REJECTED[k][f.replace("_", " ")]
+                continue
+            kd = KIND_FIX.get(k, kd)
             ii, err = usable(f)
             if ii:
                 man[k] = {**entry(ii, f, kd), "via": how}
