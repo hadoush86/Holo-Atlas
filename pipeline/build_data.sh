@@ -14,6 +14,7 @@ $PY pipeline/src/build_grapes.py
 $PY pipeline/src/link_eu_grapes.py --verify  # permitted grapes + rules (homonyms checked in VIVC, curated names applied)
 $PY pipeline/src/build_grapes.py           # again: adds region back-links and appellation-named grapes
 $PY pipeline/src/ge_styles.py             # Georgia: wine types, sugar, yields (NWA specs + UK GI register)
+$PY pipeline/src/rule_notes.py            # conditions on yields and density from single documents
 $PY pipeline/src/apply_content.py           # reviewed expert content (pipeline/content/*.json)
 $PY pipeline/src/plan_tiles.py
 $PY pipeline/src/build_web.py

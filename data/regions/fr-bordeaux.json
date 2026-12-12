@@ -133,7 +133,8 @@
   ],
   "rules": {
    "max_yield_hl_ha": 77.0,
-   "min_planting_density_vines_ha": 3300.0
+   "min_planting_density_vines_ha": 3300.0,
+   "note": "From the single document: the minimum planting density is 4,000 vines/ha for vines planted from 1 August 2008, and may be lowered to 3,300 vines/ha with rows up to 3 m apart. Yields: white 67 hl/ha (ceiling 77), rosé 62 (ceiling 72), red 60 (ceiling 68, or 64 for vines planted after 1 August 2008 below 4,000 vines/ha). The 77 hl/ha shown above is the white-wine ceiling. Amendments published in the Official Journal in 2021, 2022 and 2026 could not be read here, so a later change is possible."
   },
   "sources": [
    {
@@ -143,6 +144,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/19750",
+    "title": "Single document PDO-FR-A0821-AM01 'Bordeaux', Ares(2013)3756484",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Fiche technique sections 4a (planting density) and 4b (maximum yields). Text saved as pipeline/raw/sd_check/PDO-FR-A0821_Ares2013-3756484.txt."
    }
   ]
  },
