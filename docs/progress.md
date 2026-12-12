@@ -1,9 +1,136 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-2` (12 Dec, about 09:35 UTC).
+folder (summarised here by its own numbering). Live version: `ta-v8-3` (deployed 12 Dec, about 11:10 UTC), at
+https://hadoush86.github.io/Holo-Atlas/. The newest section is first; older sections below are the record of the earlier
+sessions and are kept as they were written, so where they disagree, the newer section wins.
 
-## Blocked in the cloud workspace (needs the Claude Code session on Hadoush's machine)
+## Start here (for the Claude Code session, Monday 15 Dec)
+
+Two cloud sessions worked on 12 Dec. Pull `feature/phase5-app`, then:
+
+1. **Translations of official texts (~837 left).** The untranslated single documents are already downloaded:
+   `/mnt/project-files/terroir-atlas/specs-sd/` holds 837 `*_sd0.txt` texts and 912 `*.json` GI records (from
+   eAmbrosia, 12 Dec). On a machine without that folder, run `pipeline/src/fetch_specs.py --sd-only --missing-translations`
+   (needs ec.europa.eu). Copy them into `pipeline/raw/specs/` (gitignored), then run
+   `.venv/bin/python pipeline/src/official_texts.py translate 3` and `.venv/bin/python pipeline/src/official_texts.py apply`.
+   Argos models come from argos-net.com (allowed for new cloud sessions from 12 Dec 09:35 UTC). Then
+   `pipeline/build_data.sh` (or at least `build_web.py --no-tiles`), validate, deploy.
+2. **Grape photos.** 1,251 of 1,782 grapes show the generic drawing. Source: Wikimedia Commons, where JKI (VIVC)
+   gave its field photos under CC BY-SA 4.0. Run `pipeline/src/grape_images.py` (needs commons.wikimedia.org,
+   www.wikidata.org, query.wikidata.org). Keep the credit line under each photo.
+3. **Terrain builds still waiting** (see "Terrain" below): `bake_tiles.py --shard 0/1 --max-site-mb 900
+   --skip-vineyards --worker N` with 4 workers. Stops itself at the size cap.
+4. **OSM vineyard layer** for tiles baked without it: `bake_tiles.py --refresh-vineyards` (needs overpass-api.de,
+   which the cloud workspace could not reach on 12 Dec). It refreshes every tile whose meta has a `vineyards.error`,
+   including the regions added to built tiles (they say so in `added_members`).
+5. **Browser tests** (`tests/phase5.mjs`, `tests/smoke.mjs`, `tests/nogl.mjs`) still need Chromium; run them before the
+   next deploy. Also `node tests/version.mjs` and `.venv/bin/python tests/tile_codec_test.py`.
+
+Open decisions for Hadoush (not made by any session):
+- **Chianti Classico outline:** replace with the 8-municipality union (same communes as Vin Santo del Chianti
+  Classico), or wait for the official delimitation.
+- **Room for the last ~200 terrain regions:** the GitHub Pages site has a 950 MB limit
+  (`tools/deploy_pages.sh`). A second GitHub Pages site for the remaining tiles was suggested; not approved.
+
+## Second cloud session, part 2 (12 Dec, about 09:40 to 11:15 (bakes continuing) UTC)
+
+Hadoush's rule kept throughout: no invented data. Every new value cites its source, licence and access date on the
+page (expert view); where a source could not be read, the data was left as it was and the gap is listed below.
+
+### Data from official, openly licensed sources (all live in `ta-v8-3`)
+
+| What | Regions | Source and licence | Files |
+|---|---|---|---|
+| Georgia: wine types, sugar, per-variety yields, wine per tonne, minimum alcohol, method | 33 | National Wine Agency specifications (English; Georgian for Obcha, Lechkhumi, Racha, Sazanos Otskhanuri); UK GI register copy (DEFRA, OGL v3.0) cited for the 18 wines it lists | `data/regions/ge-*.json`, `app/panel.js` (commit 3d569f8) |
+| France: Burgundy and Chablis premier cru climats read "Premier cru climat", the 7 Chablis Grand Cru climats "Grand cru climat" (legal level DGC kept); Chablis premier cru lists all 40 climats; "Les Petis Monts" checked (INAO's spelling, kept with a note) | 668 + 7 | INAO product register, www.inao.gouv.fr, Licence Ouverte / etalab-2.0 | `data/regions/fr-*.json`, `app/panel.js` (22f3347) |
+| Italy: national tier DOCG or DOC | all 411 DOPs (79 DOCG) | MASAF "Elenco alfabetico dei vini DOP italiani", www.masaf.gov.it, texts CC BY 3.0 IT / 4.0 per the site's legal notes | `pipeline/src/it_tiers.py`, `pipeline/raw/masaf/elenco_vini_dop.*` (06c6dee) |
+| Austria: DAC areas | 18 | RIS, the DAC regulations in force (www.ris.bka.gv.at); official texts are free of copyright under § 7 UrhG | `pipeline/src/at_dac.py`, `pipeline/raw/ris/dac_in_force_2026-12-12.json` (f4187fb) |
+| Chile: label terms Andes / Entre Cordilleras / Costa | 82 | Decreto 464 art. 5 bis, consolidated text (BCN, 14 Jul 2026) | `pipeline/src/cl_terms.py` (15641d1) |
+| Chile: creation years | 103 | Decreto 464: an amending decree's year no longer shows as the creation year; unsourced years use the schema's unknown form | `pipeline/src/cl_decreto464.py` (6bfec0e, 5600e8d) |
+| Bordeaux: vine density and yields with their conditions | 1 | EU single document PDO-FR-A0821-AM01 (eAmbrosia, Ares(2013)3756484): 4,000 vines/ha for vines planted from 1 Aug 2008 (3,300 allowed with rows up to 3 m); yields white 67 (ceiling 77), rosé 62 (72), red 60 (68, or 64 below 4,000 vines/ha) hl/ha | `pipeline/config/rule_notes.json`, `pipeline/src/rule_notes.py`, `pipeline/raw/sd_check/` (265fa61) |
+| Mosel must weights | 1 | Single document, section 5.1.2: Kabinett 73 °Oe for every variety except Elbling (70), Spätlese 80, Auslese 88 for Riesling. Data already matched; the label now says which varieties the 73 covers | (6bfec0e) |
+| Bannockburn (Köppen) | 83 regions get the note | Shows when a Köppen D type is C under Köppen's original −3 °C rule (Bannockburn: July mean −0.2 °C). Data unchanged | `app/panel.js` `koppenBorder` (0b59abf) |
+
+The panel shows the national tier first when it has a source (`national_tier_source`), e.g. "DOCG (EU PDO)", and
+Chile's label term under the classification (`classification.label_term`, added to `schema/region.schema.json`).
+`pipeline/build_data.sh` runs the new steps after `fr_tiers`: `it_tiers.py`, `at_dac.py`, `cl_terms.py`, and
+`rule_notes.py` before `apply_content`. All region files validate against the schema (0 errors).
+
+### CHECK items still unverified
+
+- **Italian irrigation wording:** the MASAF disciplinari come as 7z archives (downloaded to `/tmp`, not kept); the
+  workspace had no 7z tool and installing `py7zr` was not allowed. Data left as it was.
+- **Portugal national tiers (IVV):** www.ivv.gov.pt answered 404 on its home page; not checked. All 30 Portuguese PDOs
+  are most likely DOC, but that is not written into the data.
+- **EUR-Lex** (sweetness terms, yields, Official Journal single documents): every scripted request got a robot
+  check, so it was not used. The eAmbrosia API on ec.europa.eu was used instead where it had the document.
+- **INAO open data on data.gouv.fr** (French tiers, commune lists): the connection was reset every time. French
+  tiers came from www.inao.gouv.fr instead (above); commune-list checks of municipal outlines not done.
+- **Bordeaux amendments of 2021, 2022 and 2026** in the Official Journal could not be read (EUR-Lex); amendments AM05
+  and AM09 on eAmbrosia did not change the single document.
+- **Méditerranée IGP outline:** its boundary in the data is an approximation that covers Corsica only (tier
+  "approx"); the real IGP is much larger. It now shows on the Corsica tile because of that outline. Worth replacing.
+- Grape roles with percentages (E3), Burgundy VIFA and accessory grapes: need the cahiers des charges (Légifrance
+  answered 403).
+
+### Terrain
+
+**Smaller files, same data (Hadoush said yes, 12 Dec 10:17 UTC).** Every tile was re-encoded without changing a
+single value:
+- Heights: stored as the residual of the MED predictor (the one in JPEG-LS: left, up and up-left neighbours),
+  zigzag-mapped, in lossless WebP (R = low byte, G = high byte). `meta.json` has `"height_predictor": "med"`; tiles
+  without it keep the plain `R*256 + G` form, and the app reads both (`decodeHeights` in `app/util.js`). 5 to 11 %
+  smaller on large tiles (Mosel 4,155 → 3,699 kB).
+- Soil and vineyard layers: exact palette PNGs (35 to 40 % smaller).
+- Checked: Python and the browser decoder give identical heights on Mosel, Champagne and an Italian tile (0
+  mismatches in 7 million cells); `tests/tile_codec_test.py` covers it. Satellite images were not touched (AVIF gave
+  no gain at the same quality).
+- Code: `pipeline/src/tile_codec.py` (encoder, decoder, palette writer), `pipeline/src/repack_tiles.py` (re-encodes
+  baked tiles in place, idempotent), `bake_tiles.py` and `build_web.py` write the new form directly.
+- Total: 528 tiles re-encoded, heights + soil + vineyard files 300 → 271 MB; the deployed site is 743 MB with 528 tiles (it was about 719 MB with 483 tiles before).
+
+**Reuse of built tiles.** `pipeline/src/reuse_tiles.py` adds a waiting region to a built tile when its whole outline
+lies inside the tile, at least 1 km from the edge, and the tile's grid is at least as fine as its planned tile would
+get (no loss of resolution). Its terrain, soil and climate figures are computed on that tile from the same sources
+as a bake (TerraClimate, CHELSA in complex terrain, SoilGrids). The tile's OSM vineyard layer was drawn for its first
+members only, so added regions say "vineyard layer to be refreshed" (`added_members` in `meta.json`).
+Result: 21 regions on 16 built tiles (for example Steirerland on Steiermark, Terre Siciliane on Sicilia, Salento on Negroamaro di Terra d'Otranto, Benevento and Dugenta on an existing Campania tile, Maltese Islands, Península de Setúbal, English Regional, Welsh Regional); 18 planned tiles dropped (`pipeline/raw/reuse_assign.json`). The earlier estimate of ~150 regions counted regions without the resolution and edge rules; with them only
+21 qualify. `build_web.py` now also maps regions to tiles from each tile's own member list.
+
+**New tiles.** `plan_tiles.py --add-uncovered` made an incremental plan (keeps the 483 tiles, adds 561, appellations
+first: GE, CH, CL, AR, ZA, BR, MD, IT, then broad PGI-type areas). `bake_tiles.py` gained `--max-site-mb` (stops at the
+size cap) and `--skip-vineyards` (Overpass was unreachable, so tiles are baked without the OSM vineyard layer and
+marked for `--refresh-vineyards`). Copernicus GLO-30's public release has no tiles on the Armenian and Azerbaijani
+borders (N41 E044, N41 E045), which made three Georgian tiles read as sea level; `bake.py` now fills such gaps from
+GLO-90 and `bake_tiles.py` refuses to bake a flat tile where the DEM has no data. The flat tiles were never committed.
+
+Terrain status at 11:15 UTC: **528 tiles, 2,135 regions with 3D terrain** (live in ta-v8-3; 2,005 before today).
+New today: 46 tiles (all of Georgia's waiting tiles, Switzerland, the first Chilean areas) plus the 21 reused regions.
+Waiting: 494 planned tiles for 517 regions (GR 110, IT 96, AR 70, FR 67, CL 54, DE 26, NL 12, RO 9, PT 8, ZA 7, BR 7,
+MD 5, HU 5, CY 4, DK 4, SI 3, AT 2, BG 2, CZ 2, SK 1). Room left under the 950 MB limit: about 200 MB, so roughly 230
+more tiles at about 0.85 MB each; bakes stop at `--max-site-mb 900` to keep 50 MB for data growth (translations).
+The rest (about 260 tiles, about 280 regions, mostly the broad PGI-type areas at the end of the plan) need the open
+decision on a second GitHub Pages site. Bakes in this session continue in plan order; the "Terrain progress" line
+at the end of this note says where they stopped.
+
+Known duplicates: the Ticino DOC has three region records with the same outline (Bianco, Rosso, Rosato del Ticino)
+and each got its own tile before reuse could catch it (about 2 MB). A later clean-up can keep one tile and list the
+other two as members (`reuse_tiles.py` logic, same grid).
+
+### Hosts in this cloud workspace (12 Dec)
+
+Reachable: www.masaf.gov.it, www.ris.bka.gv.at, ec.europa.eu (eAmbrosia API), www.inao.gouv.fr,
+www.gesetze-im-internet.de, copernicus-dem-30m / -90m S3, earth-search.aws.element84.com, files.isric.org,
+thredds.northwestknowledge.net. Refused or not working: extranet.inao.gouv.fr, overpass-api.de (connection closes),
+overpass.kumi.systems, www.data.gouv.fr (connection reset), eur-lex.europa.eu (robot check), www.legifrance.gouv.fr
+(403), www.ivv.gov.pt (404), www.vivc.de. commons.wikimedia.org, www.wikidata.org, query.wikidata.org and argos-net.com
+were allowed at 09:35 UTC and work only in sessions started after that, which is why translations and grape photos
+are left for the next session (the earlier note that they are refused is out of date).
+
+## First cloud session (12 Dec, to about 09:10 UTC): blocked list as written then
+
+Much of this list was done later the same day; see the sections above.
 
 The cloud workspace that did this round cannot reach the official EU register, the satellite and terrain services or
 the national legal sites (the network refuses those hosts). So these were not done here:
@@ -123,7 +250,7 @@ If a host is still refused in the new session, note it here and leave that item 
 Hadoush's machine. Run the browser tests before the next deploy, bump `VERSION` in sw.js, deploy with
 `tools/deploy_pages.sh`. Decisions still open: Chianti Classico outline; how to fit more tiles under 950 MB.
 
-## Second cloud session (12 Dec, from about 09:10 UTC)
+## Second cloud session, part 1 (12 Dec, about 09:10 to 09:40 UTC)
 
 **Deployed `ta-v8-2`.** New releases now take over without a manual refresh: the page reloads itself once when a new
 service worker takes control (`controllerchange` in `app/main.js`), and checks for an update each time the tab comes
@@ -154,3 +281,5 @@ under CC BY-SA 4.0 with a confirmed permission ticket (credit "www.vivc.de" and 
 found 73 of them by VIVC number, and 381 grapes have a Commons category not yet searched for photos. The VIVC site
 itself is JKI copyright with no open licence. Needs commons.wikimedia.org (and www.wikidata.org / query.wikidata.org)
 allowed; images keep loading from upload.wikimedia.org in the reader's browser with the credit under each photo.
+
+Terrain progress: 528 tiles at 11:15 UTC (ta-v8-3). Bakes running.
