@@ -1,8 +1,8 @@
 """Split the terrain tiles between the two GitHub Pages sites and write data/web/tile_sites.json for the app.
 
-Main site (hadoush86/Holo-Atlas, gh-pages): the tiles listed in pipeline/config/main_site_tiles.json (the 559 tiles
+Main site (hadoush86/Terroir-Atlas, gh-pages): the tiles listed in pipeline/config/main_site_tiles.json (the 559 tiles
 built up to 12 Dec 2026, about 580 MB) plus the app and data.
-Second site (hadoush86/Holo-Atlas-Tiles, gh-pages): every other baked tile, at the same full quality. GitHub Pages
+Second site (hadoush86/Terroir-Atlas-Tiles, gh-pages): every other baked tile, at the same full quality. GitHub Pages
 limits each site to 1 GB, which is why the tiles are split (Hadoush's decision, 12 Dec 2026).
 
 Both sites are on hadoush86.github.io, so the app fetches the second site's tiles from the same origin: no CORS
@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TILES = ROOT / "data/web/tiles"
-REMOTE_BASE = "https://hadoush86.github.io/Holo-Atlas-Tiles/tiles/"
+REMOTE_BASE = "https://hadoush86.github.io/Terroir-Atlas-Tiles/tiles/"
 
 
 def split():

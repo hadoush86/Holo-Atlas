@@ -11,7 +11,8 @@ names no other variety, and (for the name search) names this variety; and only u
 Usage: .venv/bin/python pipeline/src/grape_image_search.py [--limit N]
 Cached: grapes already searched are skipped; delete the JSON files to search again.
 """
-import json, sys, time
+import json
+import re, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -75,6 +76,41 @@ def category_files(gs, cats):
     return out
 
 
+VCATS = RAW / "variety_categories.json"
+PARENTS = ["Category:Vitis vinifera by variety", "Category:Wine grape varieties", "Category:Table grape varieties",
+           "Category:Red wine grape varieties", "Category:White wine grape varieties", "Category:Grape varieties",
+           "Category:Vitis labrusca by variety"]
+QUAL = re.compile(r"\s*\((grape|grapes|grape variety|grape cultivar|cultivar|cépage|rebsorte|vitis vinifera|uva)\)\s*$", re.I)
+
+
+def variety_categories(gs):
+    """Commons keeps one category per variety under a handful of parent categories. Listing those parents takes a
+    few requests (the name search needs one per variety), so this finds variety categories in bulk, then reads the
+    files of each category whose name equals a target grape's name."""
+    subs = set()
+    for par in PARENTS:
+        cont = {}
+        while True:
+            d = C.commons({"list": "categorymembers", "cmtitle": par, "cmtype": "subcat", "cmlimit": 500, **cont}, pause=6.0)
+            subs |= {m["title"][9:] for m in d["query"]["categorymembers"]}
+            if "continue" not in d:
+                break
+            cont = {"cmcontinue": d["continue"]["cmcontinue"]}
+    by = {}
+    for c in subs:
+        by.setdefault(QUAL.sub("", c).lower(), []).append(c)
+    out = load(VCATS)
+    match = [(g, c) for g in gs for x in names_of(g) for c in by.get(x.lower(), []) if g["id"] not in out]
+    print("variety categories:", len(subs), "; matching target grapes:", len({g["id"] for g, _ in match}), flush=True)
+    for i, (g, c) in enumerate(match):
+        d = C.commons({"list": "categorymembers", "cmtitle": "Category:" + c, "cmtype": "file", "cmlimit": 200}, pause=6.0)
+        out.setdefault(g["id"], {})[c] = [m["title"][5:] for m in d["query"]["categorymembers"]]
+        VCATS.write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True))
+        if i % 10 == 0:
+            print("variety category files", i + 1, "/", len(match), flush=True)
+    return out
+
+
 def names_of(g):
     out = []
     for x in (g["display_name"], g["prime_name"].title()):
@@ -109,6 +145,8 @@ if __name__ == "__main__":
     print("grapes without a photo:", len(gs), flush=True)
     t = time.time()
     cats = p373(gs)
-    name_search(gs)
     category_files(gs, cats)
+    variety_categories(gs)
+    if "--name-search" in sys.argv:  # one request per name; Commons rate-limits this network to a few a minute
+        name_search(gs)
     print("done in", round(time.time() - t), "s", flush=True)

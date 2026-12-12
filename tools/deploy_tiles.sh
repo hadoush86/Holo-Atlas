@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploy the terrain tiles that live on the second GitHub Pages site (hadoush86/Holo-Atlas-Tiles), force-pushed to its
+# Deploy the terrain tiles that live on the second GitHub Pages site (hadoush86/Terroir-Atlas-Tiles), force-pushed to its
 # orphan gh-pages branch like tools/deploy_pages.sh does for the main site. Which tiles go there: tools/tile_sites.py.
 # Run tools/deploy_tiles.sh BEFORE tools/deploy_pages.sh, so the app never lists a tile that is not online yet.
 # One-time setup by the account owner: the repository must be public, with Settings -> Pages -> Source = gh-pages (root).
@@ -7,7 +7,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${TMPDIR:-/tmp}/terroir-atlas-tiles-site"
-REMOTE="${TILES_REMOTE:-https://github.com/hadoush86/Holo-Atlas-Tiles}"
+REMOTE="${TILES_REMOTE:-https://github.com/hadoush86/Terroir-Atlas-Tiles}"
 rm -rf "$OUT" && mkdir -p "$OUT/tiles"
 cd "$ROOT"
 python3 tools/tile_sites.py
@@ -15,7 +15,7 @@ python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || contin
 N=$(ls "$OUT/tiles" | wc -l)
 cat > "$OUT/index.html" <<EOF
 <!doctype html><meta charset="utf-8"><title>Terroir Atlas terrain tiles</title>
-<p>Terrain tiles for <a href="https://hadoush86.github.io/Holo-Atlas/">Terroir Atlas</a> ($N tiles). Copernicus DEM,
+<p>Terrain tiles for <a href="https://hadoush86.github.io/Terroir-Atlas/">Terroir Atlas</a> ($N tiles). Copernicus DEM,
 Sentinel-2 imagery, SoilGrids; sources and licences are listed in each tile's meta.json.</p>
 EOF
 touch "$OUT/.nojekyll"
