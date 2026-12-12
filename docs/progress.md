@@ -102,3 +102,23 @@ access date on every page that uses them, as now.
 
 Not proposed: VIVC (JKI copyright, no open licence; ask JKI for permission first). Italy's disciplinari are official
 acts and usable, but masaf.gov.it is blocked here; the Gazzetta Ufficiale texts are the fallback.
+
+## Next session (handover, 12 Dec 09:10 UTC)
+
+Hadoush allowed more sites in the workspace's Network access at about 09:06 UTC on 12 Dec; only sessions started after
+that change can reach them. Start a new session and pick up in this order:
+
+1. **Three new sources** (see "More trusted sources" above): eur-lex.europa.eu, www.data.gouv.fr,
+   static.data.gouv.fr, www.gov.uk, assets.publishing.service.gov.uk. Cite source, licence and access date on each page.
+2. **Translations** (~837 texts): ec.europa.eu. Run `pipeline/src/fetch_specs.py`, then
+   `.venv/bin/python pipeline/src/official_texts.py translate` and `apply` (Argos models are installed offline).
+3. **Terrain builds** (650 regions without a tile): earth-search.aws.element84.com, the Sentinel-2 asset host it
+   returns (expected e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com), copernicus-dem-30m / -90m
+   .s3.amazonaws.com, files.isric.org, overpass-api.de, thredds.northwestknowledge.net, os.zhdk.cloud.switch.ch.
+   Plan only regions not yet covered, and mind the 950 MB Pages limit: bake the most important regions first.
+4. **Wine-law CHECK items:** www.legifrance.gouv.fr, www.inao.gouv.fr, www.masaf.gov.it, www.gazzettaufficiale.it,
+   www.gesetze-im-internet.de, www.ris.bka.gv.at, www.ivv.gov.pt, www.ivdp.pt, www.bcn.cl, wine.gov.ge.
+
+If a host is still refused in the new session, note it here and leave that item for the Claude Code session on
+Hadoush's machine. Run the browser tests before the next deploy, bump `VERSION` in sw.js, deploy with
+`tools/deploy_pages.sh`. Decisions still open: Chianti Classico outline; how to fit more tiles under 950 MB.
