@@ -1,4 +1,5 @@
-"""Middle East wine-growing areas where no legal appellation system exists (Lebanon, Jordan, Palestine, Syria,
+"""Middle East wine areas. (1) Turkey's only nationally registered wine geographical indication (TÜRKPATENT).
+(2) Wine-growing areas where no legal appellation system exists (Lebanon, Jordan, Palestine, Syria,
 Egypt, Iraq). Israel is excluded by project rule.
 
 None of these countries has a register of wine appellations that could be reached. Lebanon's Union Vinicole du
@@ -128,5 +129,63 @@ def main():
         print(rid, name["local"], g["name"], g["code"])
 
 
+# Turkey: the TÜRKPATENT geographical-indication database (https://ci.turkpatent.gov.tr/cografi-isaretler), product
+# group 44 "Biralar ve diğer alkollü içkiler" and a search for "şarabı"/"şarap", holds one Turkish wine GI (the other
+# wine names there are foreign: Bordeaux, Douro, Champagne). The many "... Üzümü" GIs are table or drying grapes.
+TP_SRC = {"url": "https://ci.turkpatent.gov.tr/cografi-isaretler/7002", "title": "Avşa Adakarası Şarabı, mahreç işareti No 1735 (registered 07.05.2025)",
+          "publisher": "TÜRKPATENT (Turkish Patent and Trademark Office), geographical indications register", "accessed": ACC, "tier": "official",
+          "note": "Registration document saved as pipeline/raw/tr_turkpatent/avsa_1735.pdf "
+                  "(https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/be78d42c-1b53-4376-921a-dac1c9fadb18.pdf)."}
+TR_NOTE = ("English translation of the official Turkish text by the AI assistant that built this dataset (the offline machine "
+           "translation was unusable); the Turkish original is authoritative.")
+TR_TEXTS = {
+    "wine": ("Avşa Adakarası Şarabı is the wine obtained by processing the Avşa Adakarası grape. Its total tannin content is "
+             "3.47–5.99 g/l, a value that comes from the genetic make-up of the grape; the island's windiness and dry growing "
+             "season have influenced the tannin content.\n\nWines made from the Avşa Adakarası grape are generally dry. Total "
+             "acidity of 7.25–10.85 g/l and total tannin of 3.47–5.99 g/l are slightly higher than in an average red wine, "
+             "owing to the variety, climate, soil and length of maceration.",
+             "Avşa Adakarası Şarabı; Avşa Adakarası Üzümünün işlenmesi ile elde edilen şaraptır. Avşa Adakarası Şarabında bulunan "
+             "toplam tanen miktarı 3,47-5,99 g/l aralığındadır. Bu değer Avşa Adakarası Üzümünün genetik yapısından kaynaklanır. "
+             "Adanın rüzgârlı ve vejetasyon döneminin kuru olması tanen miktarını etkilemiştir.\n\nAvşa Adakarası Üzümünden üretilen "
+             "şaraplar genel olarak sek şarap değerleri içerisinde bulunmuştur. Avşa Adakarası Şarabının belirlenen toplam asit miktarı "
+             "7,25 - 10,85 g/l, toplam tanen miktarı 3,47 - 5,99 g/l aralığındadır. Tanen ve asit miktarları ortalama bir kırmızı "
+             "şaraptan biraz yüksektir ve bu durum çeşit özelliği, iklim, toprak ve maserasyon süresi uygulamalarından kaynaklanır."),
+    "link": ("The wine has an important place in the culinary culture and economy of Avşa island; for these reasons its "
+             "reputation is linked to the geographical area.",
+             "Avşa adasının mutfak kültüründe ve ekonomisinde önemli bir yere sahiptir. Bu sebeplerle coğrafi sınır ile ün bağı bulunur."),
+}
+
+
+def turkey():
+    g = geonames("TR", 738613)  # Avşa Adası, T.ISL
+    gsrc = src("https://download.geonames.org/export/dump/TR.zip", "GeoNames gazetteer (TR.zip)", "GeoNames (CC BY 4.0)")
+    ts = dict(TP_SRC, note=TP_SRC["note"] + " " + TR_NOTE)
+    rec = {
+        "id": "tr-avsa-adakarasi-sarabi", "name": {"local": "Avşa Adakarası Şarabı", "en": "Avşa Adakarası wine"}, "country": "TR",
+        "parent": None, "children": [],
+        "classification": {"scheme": "Turkey: geographical indications under Industrial Property Law No 6769 (TÜRKPATENT)",
+                           "level": "Mahreç işareti (geographical indication)", "eu_type": None, "register_id": "TÜRKPATENT 1735",
+                           "status": "registered", "year_created": {"value": 2025, "unit": "year", "sources": [TP_SRC], "note": "Registered 07.05.2025, protected from 20.06.2022 (application C2022/000191)."},
+                           "governing_body": "Erdek Ticaret Odası (Erdek Chamber of Commerce), registrant",
+                           "status_note": "Turkey's only nationally registered wine geographical indication as of December 2026. "
+                                          "Geographical area: Avşa island, Marmara district, Balıkesir province. Red dry wine from the Avşa Adakarası grape."},
+        "identity_sources": [TP_SRC],
+        "completeness": {"phase": "index", "expert_reviewed": False, "missing": ["boundary", "all content groups"]},
+        "grapes": {"unresolved": [{"name": "Avşa Adakarası"}],
+                   "note": "Single variety: Avşa Adakarası (as named in the registration); not yet matched to a VIVC record in this dataset.",
+                   "sources": [TP_SRC]},
+        "official_texts": {k: {"text": en, "original": orig, "lang": "tr", "machine_translated": True, "translated_by": "assistant",
+                               "sources": [ts]} for k, (en, orig) in TR_TEXTS.items()},
+        "location": {"boundary_file": None, "boundary_source_tier": "approx", "approx": True, "resolution": "approx",
+                     "centroid": [round(g["lon"], 5), round(g["lat"], 5)],
+                     "bbox": [round(g["lon"] - 0.05, 5), round(g["lat"] - 0.04, 5), round(g["lon"] + 0.05, 5), round(g["lat"] + 0.04, 5)],
+                     "sources": [TP_SRC, gsrc],
+                     "boundary_note": "The registered area is the whole of Avşa island; shown as the GeoNames island point (Avşa Adası, T.ISL), not an outline."},
+    }
+    (REG / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n")
+    print(rec["id"], g["name"])
+
+
 if __name__ == "__main__":
     main()
+    turkey()

@@ -215,6 +215,11 @@ def main():
                           "102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the "
                           "official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were "
                           "reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate."}
+        elif iso == "TR":
+            rr = {"status": "official_loaded", "registers": ["TÜRKPATENT geographical indications register - https://ci.turkpatent.gov.tr/cografi-isaretler"],
+                  "note": "One Turkish wine geographical indication is registered: Avşa Adakarası Şarabı (mahreç işareti No 1735, 2025). "
+                          "The register's other wine names are foreign (Bordeaux, Douro, Champagne); its many grape GIs are table or "
+                          "drying grapes. Turkey's wider wine-growing areas (Thrace, the Aegean, Anatolia) have no legal definition."}
         elif iso in CFG.get("no_appellation_law", {}):
             rr = {"status": "none_exists", "note": CFG["no_appellation_law"][iso]}
         elif status == "viticulture_only":

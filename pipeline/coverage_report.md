@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-12 05:36 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-12 05:42 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -124,7 +124,7 @@ Generated 2026-12-12 05:36 UTC by `pipeline/src/build_countries.py`.
 | TZ | Tanzania | Tanzania | `wine` | — | 2,829 (2025) | yes | `pending` | OIV records no wine production. Grape wine is made today by named producers: Dodoma Wine Company and others around Dodoma (Makutupora). Confirmed from news, tourism and producer pages (secondary sources); no official statistics. |
 | TH | Thailand | ประเทศไทย | `wine` | 5 (2024) | 5,293 (2025) | yes | `pending` |  |
 | TN | Tunisia | تونس | `wine` | 319 (2024) | 24,053 (2025) | yes | `pending` |  |
-| TR | Turkey | Türkiye | `wine` | 648 (2024) | 395,000 (2025) | yes | `pending` |  |
+| TR | Turkey | Türkiye | `wine` | 648 (2024) | 395,000 (2025) | yes | `official_loaded` |  |
 | TM | Turkmenistan | Türkmenistan | `wine` | 516 (2024) | 21,495 (2025) | yes | `pending` |  |
 | UA | Ukraine | Україна | `wine` | 734 (2024) | 29,778 (2025) | yes | `pending` |  |
 | AE | United Arab Emirates | الإمارات العربية المتحدة | `viticulture_only` | — | 15 (2025) | no (added from OIV) | `none_exists` | OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes). |

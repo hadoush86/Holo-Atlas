@@ -132,10 +132,10 @@ def apply():
         ot = {}
         if t["desc"]:
             ot["wine"] = {"text": t["desc_en"] or t["desc"], "original": t["desc"] if t["translated"] else None, "lang": t["lang"],
-                          "machine_translated": t["translated"], "sources": [src]}
+                          "machine_translated": t["translated"], "translated_by": "argos" if t["translated"] else None, "sources": [src]}
         if t["link"]:
             ot["link"] = {"text": t["link_en"] or t["link"], "original": t["link"] if t["translated"] else None, "lang": t["lang"],
-                          "machine_translated": t["translated"], "sources": [src]}
+                          "machine_translated": t["translated"], "translated_by": "argos" if t["translated"] else None, "sources": [src]}
         r["official_texts"] = ot
         p.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n")
         n += 1

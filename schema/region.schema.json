@@ -125,6 +125,11 @@
     "highlights": {"type": "object", "required": ["sources"], "properties": {"styles": {"type": "array", "items": {"type": "string"}}, "sites": {"type": "array", "items": {"type": "string"}}, "producers": {"type": "array", "items": {"type": "string"}, "description": "Only where central to regional identity"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
     "food": {"type": "object", "required": ["sources"], "properties": {"local": {"type": "array", "items": {"type": "string"}}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
     "sommelier": {"$ref": "sommelier.schema.json"},
+    "official_texts": {
+      "type": "object", "additionalProperties": false,
+      "description": "Passages from the official product specification: wine = description of the wine(s); link = link with the geographical area (history, land, people). Shown as published, translated to English when not in English.",
+      "properties": {"wine": {"$ref": "#/$defs/officialText"}, "link": {"$ref": "#/$defs/officialText"}}
+    },
     "completeness": {
       "type": "object",
       "required": ["phase", "expert_reviewed"],
@@ -137,6 +142,17 @@
     }
   },
   "$defs": {
+    "officialText": {
+      "type": "object", "required": ["text", "lang", "machine_translated", "sources"], "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "description": "English text (a translation unless lang is en)"},
+        "original": {"type": ["string", "null"], "description": "The official text in its original language"},
+        "lang": {"type": "string", "description": "ISO 639-1 code of the official text"},
+        "machine_translated": {"type": "boolean"},
+        "translated_by": {"enum": ["argos", "assistant", null], "description": "argos = Argos Translate offline model; assistant = translated by the AI assistant that built the dataset"},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
     "soilUnit": {
       "type": "object",
       "required": ["plain"],
