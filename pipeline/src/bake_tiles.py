@@ -165,6 +165,9 @@ def redo_imagery(tid, img_px):
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
 
 
+SKIP_VINEYARDS = False
+
+
 def bake_tile(t, max_px, img_px):
     t0 = time.time()
     tid = t["id"]
@@ -197,7 +200,10 @@ def bake_tile(t, max_px, img_px):
     wrb, props = B.soil_rasters(grid)
     Image.fromarray(B.soil_rgba(wrb)).save(tmp / "soil.png", optimize=True)
 
-    polys, vy_info = B.fetch_vineyards(tuple(union.bounds))
+    if SKIP_VINEYARDS:  # OSM layer left for a later --refresh-vineyards run (the error key marks it for that)
+        polys, vy_info = None, {"error": "not fetched in this batch (Overpass unreachable from the build machine); refresh with --refresh-vineyards"}
+    else:
+        polys, vy_info = B.fetch_vineyards(tuple(union.bounds))
     vmask = np.zeros_like(umask)
     if polys:
         shapes = [(mapping(shp_transform(fwd, p)), 1) for p in polys if not p.is_empty]
@@ -264,6 +270,7 @@ def main():
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--skip-country", nargs="*", default=[])
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
+    ap.add_argument("--skip-vineyards", action="store_true", help="bake without the OSM vineyard layer (marked for --refresh-vineyards)")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
     ap.add_argument("--redo-imagery", nargs="*", help="rebuild the imagery of these baked tiles (or all batch tiles if none given)")
     ap.add_argument("--worker", default="1", help="label of this worker in the pool (logs only)")
@@ -271,6 +278,8 @@ def main():
                     help="stop claiming new tiles once the deployed site (as tools/deploy_pages.sh assembles it) would reach this size")
     ap.add_argument("--shard", default="0/1", help="i/n: bake only every n-th tile starting at i (parallel workers)")
     a = ap.parse_args()
+    global SKIP_VINEYARDS
+    SKIP_VINEYARDS = a.skip_vineyards
     if a.redo_imagery is not None:
         ids = a.redo_imagery or sorted(p.name for p in WEB.iterdir() if p.name.startswith("t-") and not p.name.endswith(".partial")
                                        and (p / "meta.json").exists() and "rebuilt_at" not in json.loads((p / "meta.json").read_text())["imagery"])

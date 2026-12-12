@@ -186,11 +186,13 @@ export function levelLabel(cl, country) {
   if (country === 'FR' && cl.level === 'PDO' && cl.eu_type === 'PDO') return 'AOC/AOP';
   if (!cl.eu_type && /UK GI register/.test(cl.scheme || '') && (cl.level === 'PGI' || cl.level === 'PDO')) return 'Geographical indication (as protected in the UK register)';
   if (country === 'FR' && /DGC/.test(cl.level || '') && cl.national_tier) return cl.national_tier;  // audit E2: premier/grand cru climats
+  if (country === 'IT' && cl.national_tier && cl.national_tier_source) return cl.national_tier;  // DOCG / DOC from MASAF's list
   return cl.level;
 }
 /** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
 export function tierLabel(cl, country) {
   const lv = levelLabel(cl, country);
+  if (country === 'IT' && lv === cl.national_tier && cl.eu_type) return `${lv} (EU ${cl.eu_type})`;
   if (lv !== cl.level) return lv === 'AOC/AOP' ? 'AOC/AOP (EU protected designation of origin)' : lv;
   if (cl.national_tier) return cl.national_tier + (cl.eu_type && cl.eu_type !== cl.national_tier ? ` (EU ${cl.eu_type})` : '');
   return cl.level === 'PDO' || cl.level === 'PGI' ? `${cl.level === 'PDO' ? 'Protected designation of origin' : 'Protected geographical indication'} (${cl.level})` : cl.level;
@@ -310,7 +312,7 @@ export async function regionSheet(id, meta) {
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
     ${cl.climats?.length ? `<h2>Premier cru climats (${cl.climats.length})</h2><p>${cl.climats.map(x => x.region ? `<a class="link" href="#/r/${esc(x.region)}">${esc(x.name)}</a>` : esc(x.name)).join(', ')}</p>
       <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary here yet.</p>${srcList(cl.climats_sources)}` : ''}
-    ${cl.tier_note ? `<p class="note expert-only">${esc(cl.tier_note)}</p>` : ''}
+    ${cl.tier_note ? `<p class="note expert-only">${esc(cl.tier_note)}</p>${cl.national_tier_source ? `<div class="expert-only">${srcList([cl.national_tier_source])}</div>` : ''}` : ''}
     ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
     <div class="beginner-only">
       ${glanceBlock(r, c, gn)}
