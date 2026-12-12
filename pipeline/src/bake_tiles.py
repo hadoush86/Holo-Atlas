@@ -30,6 +30,7 @@ from shapely.ops import transform as shp_transform, unary_union
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import bake as B  # noqa: E402
 import climate as C  # noqa: E402
+import tile_codec as TC  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
@@ -120,8 +121,7 @@ def refresh_vineyards(tid):
     from pyproj import CRS
     grid = {"crs": CRS.from_string(meta["crs"]), "transform": from_origin(x0, y1, res, res), "width": W, "height": H, "res": res,
             "bounds_ll": tuple(meta["bounds"]), "bounds_utm": (x0, y0, x1, y1)}
-    a = np.array(Image.open(d / meta["files"]["height"]).convert("RGB")).astype(np.float64)
-    dem = ((a[..., 0] * 256 + a[..., 1]) * meta.get("height_step_dm", 1) + meta["base_dm"]) / 10.0
+    dem = TC.read_dem(d, meta)
     mem = member_geoms(list(meta["members"]))
     union = unary_union([g for _, g in mem.values()])
     fwd = Transformer.from_crs(4326, grid["crs"], always_xy=True).transform
@@ -132,7 +132,7 @@ def refresh_vineyards(tid):
         return False, (vy_info or {}).get("error", "no parcels")
     vmask = rasterize([(mapping(shp_transform(fwd, p)), 1) for p in polys if not p.is_empty], out_shape=(H, W),
                       transform=grid["transform"], fill=0, dtype=np.uint8, all_touched=True).astype(bool)
-    Image.fromarray((vmask & umask).astype(np.uint8) * 255).save(d / "vineyards.png", optimize=True)
+    TC.save_layer(d / "vineyards.png", (vmask & umask).astype(np.uint8) * 255)
     members, chf_used = compute_members(mem, grid, dem, umask, vmask, vy_info, union.representative_point().y,
                                         old=meta["members"])
     meta["members"], meta["vineyards"] = members, vy_info
@@ -192,16 +192,14 @@ def bake_tile(t, max_px, img_px):
     base_dm = int(np.floor(dem.min() * 10))
     step = HEIGHT_STEP_DM  # 1 m steps: far below the DEM's own vertical accuracy (~2-4 m), much smaller files
     enc = np.clip(np.round((dem * 10 - base_dm) / step), 0, 65535).astype(np.uint16)
-    rgb = np.zeros((*enc.shape, 3), np.uint8)
-    rgb[..., 0], rgb[..., 1] = enc >> 8, enc & 255
-    Image.fromarray(rgb, "RGB").save(tmp / "height.webp", lossless=True, method=6, quality=100)
+    henc = TC.write_height(tmp / "height.webp", enc)  # exact MED-predictor form (tile_codec.py)
 
     c = union.representative_point()
     img, imeta = B.bake_imagery(grid, c.y, img_px, per_tile_n=6)
     Image.fromarray(img).save(tmp / "image.webp", quality=74, method=6)
 
     wrb, props = B.soil_rasters(grid)
-    Image.fromarray(B.soil_rgba(wrb)).save(tmp / "soil.png", optimize=True)
+    TC.save_layer(tmp / "soil.png", B.soil_rgba(wrb))
 
     if SKIP_VINEYARDS:  # OSM layer left for a later --refresh-vineyards run (the error key marks it for that)
         polys, vy_info = None, {"error": "not fetched in this batch (Overpass unreachable from the build machine); refresh with --refresh-vineyards"}
@@ -213,7 +211,7 @@ def bake_tile(t, max_px, img_px):
         if shapes:
             vmask = rasterize(shapes, out_shape=umask.shape, transform=grid["transform"], fill=0, dtype=np.uint8,
                               all_touched=True).astype(bool)
-        Image.fromarray((vmask & umask).astype(np.uint8) * 255).save(tmp / "vineyards.png", optimize=True)
+        TC.save_layer(tmp / "vineyards.png", (vmask & umask).astype(np.uint8) * 255)
     elif polys is None:
         vy_info = {**(vy_info or {}), "error": (vy_info or {}).get("error", "Overpass unreachable")}
 
@@ -225,8 +223,7 @@ def bake_tile(t, max_px, img_px):
         "grid": {"width": grid["width"], "height": grid["height"], "res_m": grid["res"]},
         "exaggeration": B.choose_exaggeration(float(dem.max() - dem.min()), span), "base_dm": base_dm, "sea_level_dm": -base_dm,
         "z_range_m": [round(float(dem.min()), 1), round(float(dem.max()), 1)],
-        "height_encoding": "lossless WebP RGB: elevation_dm = (R*256 + G) * height_step_dm + base_dm",
-        "height_step_dm": step,
+        **henc, "height_step_dm": step,
         "dem": {"product": f"Copernicus GLO-{glo}" + (" (GLO-90 where GLO-30 has no public tile)" if any("_COG_30_" in u for u in used) and glo == 30 else ""),
                 "tiles": used, "absent_tiles_ocean": missing},
         "imagery": {"product": "Sentinel-2 L2A", **{k: imeta[k] for k in ("date_range", "n_used", "mgrs_tiles", "holes_pct")},

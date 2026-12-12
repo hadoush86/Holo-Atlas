@@ -46,3 +46,27 @@ export function srcList(sources) {
     .map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.publisher)}</a>` +
       ` (${esc(s.publisher)}${s.accessed ? ', accessed ' + esc(s.accessed) : ''}${s.tier ? ', ' + esc(s.tier) : ''})`).join('; ') + '</div>';
 }
+
+/** Heights in metres from a height tile's RGBA pixels (see pipeline/src/tile_codec.py). Two forms: plain
+ *  code = R*256 + G, or (meta.height_predictor === 'med') the zigzag residual G*256 + R of the MED predictor. */
+export function decodeHeights(px, W, H, meta) {
+  const step = meta.height_step_dm || 1, base = meta.base_dm, h = new Float32Array(W * H);
+  if (meta.height_predictor !== 'med') {
+    for (let i = 0, k = 0; i < W * H; i++, k += 4) h[i] = ((px[k] << 8 | px[k + 1]) * step + base) / 10;
+    return h;
+  }
+  const c = new Int32Array(W * H);
+  for (let y = 0, i = 0; y < H; y++) for (let x = 0; x < W; x++, i++) {
+    const k = i * 4, z = px[k + 1] << 8 | px[k], r = z & 1 ? -((z + 1) >> 1) : z >> 1;
+    let p;
+    if (y === 0) p = x ? c[i - 1] : 0;
+    else if (x === 0) p = c[i - W];
+    else {
+      const a = c[i - 1], b = c[i - W], d = c[i - W - 1], mx = a > b ? a : b, mn = a > b ? b : a;
+      p = d >= mx ? mn : d <= mn ? mx : a + b - d;
+    }
+    c[i] = p + r;
+    h[i] = (c[i] * step + base) / 10;
+  }
+  return h;
+}

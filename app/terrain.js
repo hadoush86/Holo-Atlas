@@ -1,6 +1,6 @@
 // Level 3: one region's real terrain (Copernicus DEM + Sentinel-2) with toggleable overlays.
 import * as THREE from 'three';
-import { getJSON, makeUTM } from './util.js';
+import { getJSON, makeUTM, decodeHeights } from './util.js';
 
 async function loadImage(url) { const i = new Image(); i.decoding = 'async'; i.src = url; await i.decode(); return i; }
 function pixels(img, w = img.naturalWidth, h = img.naturalHeight) {
@@ -26,9 +26,7 @@ export class TerrainTile {
     const t = new TerrainTile();
     Object.assign(t, { id, meta, img, soilImg: soil, vyImg: vy });
     const W = meta.grid.width, H = meta.grid.height, hp = pixels(hImg).data;
-    const h = new Float32Array(W * H);
-    const step = meta.height_step_dm || 1;
-    for (let i = 0, k = 0; i < W * H; i++, k += 4) h[i] = ((hp[k] << 8 | hp[k + 1]) * step + meta.base_dm) / 10;
+    const h = decodeHeights(hp, W, H, meta);
     t.h = h; t.W = W; t.H = H;
     return t;
   }

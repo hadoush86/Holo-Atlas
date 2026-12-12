@@ -5,12 +5,13 @@
                       (US, ES, AU, IL) are not drawn or listed at all.
 - regions.json        one record per region: id, names, country, level, centroid, bbox, tile flag.
 - search.json         countries, regions (local, translit, alt names) and grapes (display + searchable VIVC synonyms).
-- tiles/<id>/         web tiles: height.webp (lossless, RGB-packed uint16 dm, exact in browsers), image.webp, soil.png,
+- tiles/<id>/         web tiles: height.webp (lossless, exact; encoding in tile_codec.py), image.webp, soil.png,
                       mask.png, vineyards.png, meta.json (trimmed). Max 2048 px heights and imagery.
 """
 import json
 import pathlib
 import shutil
+import sys
 import unicodedata
 
 import numpy as np
@@ -19,6 +20,9 @@ import shapefile
 import yaml
 from PIL import Image
 from shapely.geometry import mapping, shape
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import tile_codec  # noqa: E402
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -95,6 +99,9 @@ def regions():
         if t["id"] in built:
             for m in t["members"]:
                 tile_of[m] = t["id"]
+    for tid in sorted(built):  # members listed in the tile itself (incl. regions added to a built tile by reuse_tiles.py)
+        for m in json.loads((WEB / "tiles" / tid / "meta.json").read_text()).get("members", {}):
+            tile_of.setdefault(m, tid)
     for tid in built:  # single-region trial tiles
         tile_of.setdefault(tid, tid)
     out = []
@@ -243,6 +250,7 @@ def tiles():
         wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png",
                        **({"vineyards": "vineyards.png"} if (o / "vineyards.png").exists() else {})}
         (o / "meta.json").write_text(json.dumps(wm, ensure_ascii=False, separators=(",", ":")))
+        tile_codec.repack_tile(o)  # exact MED-predictor heights and palette layers (same pixels, smaller files)
         size = sum(p.stat().st_size for p in o.iterdir()) / 1e6
         print(f"web tile {d.name}: {wm['grid']['width']}x{wm['grid']['height']} @ {wm['grid']['res_m']} m, {size:.1f} MB")
 
