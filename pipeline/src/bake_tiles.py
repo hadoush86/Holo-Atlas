@@ -35,6 +35,7 @@ import tile_codec as TC  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 WEB = DATA / "web" / "tiles"
+RAW = ROOT / "pipeline" / "raw"
 LOG = ROOT / "pipeline" / "bake_log.jsonl"
 TODAY = time.strftime("%Y-%m-%d")
 HEIGHT_STEP_DM = 10
@@ -187,8 +188,17 @@ def bake_tile(t, max_px, img_px):
 
     dem, glo, used, missing, sea = B.bake_dem(grid)
     if missing and umask.any() and (dem[umask] == 0.0).mean() > 0.01:
-        # no DEM tile over part of the appellation: it is land, so sea level there would be invented terrain
-        raise RuntimeError(f"no DEM data over the appellation (absent tiles {missing}); not baking a flat tile")
+        # A tile can be absent for two reasons. Copernicus publishes no tile that is all ocean: its own tile lists
+        # (tileList.txt of the GLO-30 and GLO-90 buckets, fetched 12 Dec 2026) leave those out, and sea level there is
+        # what the DEM itself gives the sea. Any other absent tile is land that failed to load, and sea level there
+        # would be invented terrain, so the bake stops.
+        listed = set()
+        for g_ in (30, 90):
+            lf = RAW / "bakecache" / f"copdem_{g_}_tileList.txt"
+            listed |= set(lf.read_text().split()) if lf.exists() else set()
+        land = [m for m in missing if not listed or m in listed or m.replace("_COG_10_", "_COG_30_") in listed]
+        if land:
+            raise RuntimeError(f"no DEM data over the appellation (absent tiles {land}); not baking a flat tile")
     base_dm = int(np.floor(dem.min() * 10))
     step = HEIGHT_STEP_DM  # 1 m steps: far below the DEM's own vertical accuracy (~2-4 m), much smaller files
     enc = np.clip(np.round((dem * 10 - base_dm) / step), 0, 65535).astype(np.uint16)

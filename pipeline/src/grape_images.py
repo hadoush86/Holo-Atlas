@@ -251,7 +251,9 @@ def main():
     G = grapes()
     wd = {k: v for k, v in json.load(open(RAW / "grape_files.json")).items() if k in G and k not in EXCLUDE}
     J, Pl, S, W, K = jki(G), plates(G), searched(G), wikipedia(), categorised(G)
-    info = imageinfo(set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()) | set(K.values()))
+    Dr = {k: v for k, v in json.loads((RAW / "drawings.json").read_text()).items() if k in G} if (RAW / "drawings.json").exists() else {}
+    info = imageinfo(set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()) | set(K.values())
+                     | {v["file"] for v in Dr.values()})
     man, skipped, why = {}, {}, {}
 
     def usable(f):
@@ -274,6 +276,7 @@ def main():
         if k in W: cands.append((W[k], "illustration" if "Ampélographie" in W[k] else "photo", "Wikipedia article image"))
         if k in wd and kind(wd[k], (info.get(wd[k]) or {}).get("extmetadata", {})) == "illustration": cands.append((wd[k], "illustration", "Wikidata image"))
         if k in Pl: cands.append((Pl[k], "illustration", "Viala & Vermorel, Ampélographie"))
+        if k in Dr: cands.append((Dr[k]["file"], "illustration", "Commons ampelography collection: " + Dr[k]["category"]))
         for f, kd, how in cands:
             if f.replace("_", " ") in REJECTED.get(k, {}):
                 skipped[k] = "rejected on review: " + REJECTED[k][f.replace("_", " ")]
