@@ -186,13 +186,13 @@ export function levelLabel(cl, country) {
   if (country === 'FR' && cl.level === 'PDO' && cl.eu_type === 'PDO') return 'AOC/AOP';
   if (!cl.eu_type && /UK GI register/.test(cl.scheme || '') && (cl.level === 'PGI' || cl.level === 'PDO')) return 'Geographical indication (as protected in the UK register)';
   if (country === 'FR' && /DGC/.test(cl.level || '') && cl.national_tier) return cl.national_tier;  // audit E2: premier/grand cru climats
-  if (country === 'IT' && cl.national_tier && cl.national_tier_source) return cl.national_tier;  // DOCG / DOC from MASAF's list
+  if (cl.national_tier && cl.national_tier_source) return cl.national_tier;  // official national tier: IT DOCG/DOC (MASAF), AT DAC (RIS)
   return cl.level;
 }
 /** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
 export function tierLabel(cl, country) {
   const lv = levelLabel(cl, country);
-  if (country === 'IT' && lv === cl.national_tier && cl.eu_type) return `${lv} (EU ${cl.eu_type})`;
+  if (cl.national_tier_source && lv === cl.national_tier && cl.eu_type) return `${lv} (EU ${cl.eu_type})`;
   if (lv !== cl.level) return lv === 'AOC/AOP' ? 'AOC/AOP (EU protected designation of origin)' : lv;
   if (cl.national_tier) return cl.national_tier + (cl.eu_type && cl.eu_type !== cl.national_tier ? ` (EU ${cl.eu_type})` : '');
   return cl.level === 'PDO' || cl.level === 'PGI' ? `${cl.level === 'PDO' ? 'Protected designation of origin' : 'Protected geographical indication'} (${cl.level})` : cl.level;
