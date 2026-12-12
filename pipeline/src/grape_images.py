@@ -156,6 +156,9 @@ def searched(G):
 
 
 DRAWN = re.compile(r"viala|vermorel|ampelograph|ampélograph|drawing|plate|pomona|illustration|herbarium|catalogue|catalog|\bBHL|NYPL|\bpage\b|\bbook\b", re.I)
+FRUIT = re.compile(r"\b(grapes?|veraison|véraison|grappolo|bunch(es)?|weintrauben?|trauben?|uvas?|raisins?|grappes?|cluster|racimo|berries)\b", re.I)
+# Category picks reviewed by hand: the title names a family of varieties, not this one.
+CAT_EXCLUDE = {"malvasia-22968": "'Malvasia' names a family of varieties", "terret-noir": "'Terret' could be Terret blanc, gris or noir"}
 BITMAP = re.compile(r"\.(jpe?g|png|tiff?|webp)$", re.I)
 
 
@@ -176,12 +179,12 @@ def categorised(G):
     allnames = {x for v in names.values() for x in v}
     out = {}
     for k, titles in files.items():
-        if k not in G:
+        if k not in G or k in CAT_EXCLUDE:
             continue
         own = names[k] | {nm(G[k]["display_name"]), nm(G[k]["prime_name"])}
         for t in dict.fromkeys(titles):
             tt = nm(t)
-            if not BITMAP.search(t) or DRAWN.search(t) or not GRAPEY.search(t) or NOT_GRAPE.search(t):
+            if not BITMAP.search(t) or DRAWN.search(t) or not FRUIT.search(t) or NOT_GRAPE.search(t):
                 continue
             others = [x for x in allnames if x not in own and not any(x in o for o in own) and re.search(r"\b" + re.escape(x) + r"\b", tt)]
             if others:
