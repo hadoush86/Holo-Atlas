@@ -140,7 +140,7 @@ detail" labels pushed the sheet sideways; grape pages kept the old tab title or 
 3D entry effect, region labels, ‹ Country button, globe keyboard controls.
 
 **Refused in this session:** argos-net.com (Argos language models, so no machine translation here), commons.wikimedia.org
-and www.vivc.de (grape pictures), objects.githubusercontent download host for Playwright's Chromium (browser tests).
+and www.vivc.de (grape pictures), the download of Playwright's Chromium (so the browser tests did not run).
 EUR-Lex answers every scripted request with a robot check, so it was not used; Légifrance returns 403.
 
 **Official texts:** `fetch_specs.py` gained `--sd-only`, `--missing-translations` and `--shard i/n`. The single documents
