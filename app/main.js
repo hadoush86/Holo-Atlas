@@ -247,9 +247,11 @@ async function showGlobe() {
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
   const cs = await getJSON('data/web/countries.json');
   const wine = cs; // countries without current wine production are left out at build time
+  // counted from the region list, so the number is right without the globe too (it read 0 on devices without WebGL)
+  const n3d = (await getJSON('data/web/regions.json')).filter(r => r.tile).length;
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a dot on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    Gold dots open in 3D: ${(globe?.regions || []).filter(r => r.tile).length} regions so far.</p>
+    ${globe ? `Gold dots open in 3D: ${n3d} regions so far.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
     <h2>Start with a classic</h2>
@@ -313,8 +315,13 @@ async function showRegion(id) {
     app.className = app.className.replace(/level-\w+/, 'level-country');
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
-    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local, ['r', id, r.tr || r.local]);
+    // without WebGL a baked region still has its terrain, climate and soil statistics: read them from the tile's meta.json
+    const meta = r.tile ? await getJSON(`data/web/tiles/${r.tile}/meta.json`).catch(() => null) : null;
+    if (state.region !== id) return;
+    setSheet(compareBtn(id) + await regionSheet(id, meta), r.tr || r.local, ['r', id, r.tr || r.local]);
     crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
+    // the screen-reader pins list follows the page (it kept the previous country's regions after a search)
+    setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
     if (r.xy) { await flyIn(ll2v(r.xy[0], r.xy[1], 1.12)); fx?.lift(); }
     else { // no mapped point yet: frame the country instead of leaving the globe where it was
       const bb = globe?.countryBBox(r.c);
@@ -808,9 +815,12 @@ async function route() {
       leaveTerrain();
       const g = decodeURIComponent(id);
       const gh = await grapeSheet(g);
-      setSheet(gh, g, ['g', g, (gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&')]);
+      if (seq !== routeSeq) return;
+      // the display name, not the slug, in the tab title, favourites and crumb (audit item 8)
+      const gname = (gh.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&');
+      setSheet(gh, gname, ['g', g, gname]);
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
-      crumbs([['Grapes', '#/f'], [(gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&'), h]]);
+      crumbs([['Grapes', '#/f'], [gname, h]]);
     } else await showGlobe();
   } catch (e) {
     console.error('Route failed', h, e);
@@ -841,5 +851,17 @@ window.addEventListener('hashchange', route);
   await route();
   maybeTour();
   window.__ta = { state, camera };
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
+    // when it takes control, so nobody keeps running the previous version's code until a second refresh
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloading) return;
+      reloading = true; location.reload();
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(() => {});
+  }
 })();
