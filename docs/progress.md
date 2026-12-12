@@ -45,6 +45,21 @@ real photo exists, a hand illustration close to the real grape's colour and shap
   "Illustration, not a photo: berry colour of X from VIVC …; standard bunch shape". VIVC gives no bunch or berry shape,
   so the shape is the same for all. The 50 grapes with no recorded colour keep the plain "no picture" line. Real photos
   (366) and drawings of the variety itself (142) still come first. Checked live on Abbuoto, Chardonnay Rose and Amos.
+- **The 50 grapes with no colour (Hadoush, 18:23 UTC: "For these 50 grapes get the illustrated version once you update
+  all the data and the specs"; ta-v8-11, about 19:30 UTC):** searched again for a berry colour before giving any a
+  drawing. VIVC passport-data search of all 50 variety numbers, read in a browser on 12 Dec: the berry-colour column is
+  empty for every one. Wikidata has no colour statement for any. Also checked: Hedrick, *The Grapes of New York* (1908;
+  Amos is there but with no colour), the INRAE and Italian (Vitis Grinzane) collections for Gamay Teinturier
+  Desbaillet-Garnier (only other Gamay teinturiers), Olmo's 1980 *California Agriculture* article for Olmo F 2-7 (not
+  described). USDA GRIN's descriptor pages were down (test server only). No colour was guessed from a name ("Nero",
+  "Teinturier") or from a species description (Riparia South Haven), so **none of the 50 gets a drawing**. Each of the
+  50 now carries `berry_colour_search` (schema updated) listing where we looked, and the app says so under the "no
+  picture" line. Data update from the same VIVC read: New York 10805 utilization is now "wine grape, table grape". VIVC
+  lists the parents of most of these 50, but none is confirmed by DNA, and the app's parents line means DNA-confirmed,
+  so they stay under "Pedigree as given". Script: `pipeline/src/colour_check_12dec.py`. The 50: Fresno x16,
+  Arkansas x7, Elmer Swenson x5, Florida x4, New York x3, California x2, Seibel x2, and Amos, Nero Cappuccio, Dunstan
+  210, Freiburg 147-66, Gamay Teinturier Desbaillet-Garnier, Ganzin 4, Geisenheim 6494 (the cross number behind Rondo),
+  Herbemont d'Aurelles 1, Minnesota 1234, Olmo F 2-7, Riparia South Haven. Checked live on New York 10805.
 - **Left over:** branch `grape-review` on GitHub (a temporary review page) could not be deleted from here; it can be
   deleted. The per-variety name search (`grape_image_search.py --name-search`) was at 530 of 1,369 grapes; new hits go
   through the same rules, and any new pick should be looked at before it ships.
@@ -99,17 +114,18 @@ Three cloud sessions worked on 12 Dec. The repository is now **hadoush86/Terroir
    if huggingface.co is not reachable.
 2. **Grape pictures:** every picture was checked by eye on 12 Dec (part 5 above). 1,782 grapes: 366 real photos,
    142 illustrations of the named variety, 1,224 with a drawing in the variety's berry colour (standard
-   bunch shape, captioned as an illustration; Hadoush's choice), 50 with no picture (no colour recorded).
+   bunch shape, captioned as an illustration; Hadoush's choice), 50 with no picture (no source gives their colour; where we looked is recorded per grape and shown in the app).
    Wrong pictures are listed in `pipeline/raw/commons/grape_images_rejected.json`. `grape_image_search.py
    --name-search` (slow on a rate-limited network; it saves as it goes) and `grape_drawings.py` feed
    `grape_images.py`; look at any new pick before shipping it.
-3. **Terrain:** 975 of 1,025 tiles built and deployed at 18:50 UTC on 12 Dec (main site 558, second site 417 =
-   494 MB of its 950 MB), all at full quality with the same settings as
+3. **Terrain:** 983 of 1,025 tiles built and deployed at about 19:25 UTC on 12 Dec (main site 558, second site 425 =
+   about 495 MB of its 950 MB), all at full quality with the same settings as
    before; 4 workers were still running in the cloud workspace. Whatever is built when that workspace stops is deployed.
    New tiles go to the second site (Terroir-Atlas-Tiles) automatically: run `tools/deploy_tiles.sh`, then
    `tools/deploy_pages.sh`. To continue: `bake_tiles.py --shard 0/1 --skip-vineyards --skip-tile cl-region-austral
    --worker N` with several workers (they wait on downloads, so 8 workers ran on 4 CPUs). `cl-region-austral` is
-   still too large to bake in one go.
+   still too large to bake in one go. The worker for tiles of 350 km and more was stopped by the workspace's memory limit on
+   `ar-rio-negro` (780 km, over 12 GB); run the biggest tiles one at a time, with no other bake running.
 4. **OSM vineyard layer** for tiles baked without it: `bake_tiles.py --refresh-vineyards` (needs overpass-api.de,
    which the cloud workspace could not reach on 12 Dec). It refreshes every tile whose meta has a `vineyards.error`,
    including the regions added to built tiles (they say so in `added_members`).
