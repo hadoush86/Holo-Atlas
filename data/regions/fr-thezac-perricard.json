@@ -1,0 +1,144 @@
+{
+ "id": "fr-thezac-perricard",
+ "name": {
+  "local": "Thézac-Perricard"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1204",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1204 — Thézac-Perricard",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8126"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "viognier",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "gamay-noir",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "colombard",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon",
+   "cabernet-franc",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1204",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1204_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-thezac-perricard.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.45396,
+   44.37069
+  ],
+  "bbox": [
+   -0.14069,
+   43.97435,
+   1.07821,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR614 Lot-et-Garonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1204",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1204_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication « Thézac-Perricard » is reserved for quiet, red, rosé and white wines and white wines of overripe grapes. Red, rosé and white wines with a total alcoholic strength by volume of less than 15% have the following characteristics: actual alcoholic strength by volume of 9.5% vol, volatile acidity of less than 15.30 milliequivalents per litre for red wines and less than 12.24 milliequivalents per litre for rosé and white wines. In the case of still wines, the total acidity content (minimum or maximum), total sulphur dioxide, total alcoholic strength by volume, shall be determined by Community regulations. For wines of overripened grapes, the levels (minimum or maximum) of volatile acidity, total sulphur dioxide, the natural alcoholic strength by volume, acquired and total, are laid down in Community regulations. Organoleptic characteristics The red wines are flexible and round, characterized by aromas of red fruits and spices. Some more carpented cuvées offer vanilla notes in the mouth when the breeding was carried out in oak barrels. The rosé wines are either dry with aromas of small red fruits and a beautiful freshness, or mellow with a sweet and fine fruity and expressive. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Thézac-Perricard » est réservée aux vins tranquilles, rouges, rosés et blancs et aux vins blancs de raisins surmûris. Les vins rouges, rosés et blancs ayant un titre alcoométrique volumique total inférieur à 15% présentent les caractéristiques suivantes : titre alcoométrique volumique acquis minimal de 9,5 % vol, acidité volatile inférieure à 15,30 milliéquivalents par litre pour les vins rouges et inférieure à 12,24 milliéquivalents par litre pour les vins rosés et blancs. Pour les vins tranquilles, les teneurs (minimum ou maximum) en acidité totale, anhydride sulfureux total, le titre alcoométrique volumique total, sont fixés par la règlementation communautaire. Pour les vins de raisins surmûris, les teneurs (minimum ou maximum) en acidité volatile, anhydride sulfureux total, les titres alcoométriques volumiques naturel, acquis et total, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins rouges sont souples et ronds, caractérisés par des arômes de fruits rouges et d’épices. Certaines cuvées plus charpentées offrent en bouche des notes vanillées lorsque l’élevage a été conduit en fûts de chêne. Les vins rosés sont soit secs avec des arômes de petits fruits rouges et une belle fraîcheur, soit moelleux avec un sucré et un fruité fins et expressifs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1204",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1204_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: At the north-east end of the Lot-et-Garonne department and on the left bank of the Lot, this small agricultural region constitutes a transitional zone between the Quercy causse and the argilo-calcar slopes of the middle Garonne valley, between the Midi-Pyrénées and Aquitaine regions located in south-west France. The geographical area forms a veritable corner of the causse of which it is the western boundary, inserted between the Pays au Bois and the Bouriane which are wooded areas to the north over the neighbouring departments of the Dordogne and Lot and the country of Serres to the south which extends to the valley of the Garonne and Agen. The central part of the geographical area is situated on the Jurassic formations of the Kimmeridgian: they consist of an alternation of grey marnes and limestones in well-arranged banks. To the north of the area, mainly in the commune of Montayral, appear the last Cretaceous limestone outcrops of the Turonian. To the south and east on the communes of Courbiac in total and on Masquières, Tournon d'Agenais and Bourlens appear the molass formations of the Tertiary with at the base of the hills, the molasses of the Agenas surmounted by the limestone of the Agenas which forms a remarkable witness mound at the village of Tournon d'Agenais. These geological formations will give two main types of soils: the rendzines on tertiary limestones and calcic browned soils on the molassic formations. At the climate level, the production zone benefits from a degraded ocean climate with a higher annual thermal amplitude and less rainfall than on the Aquitaine coast. In contrast to the coastline, spring (especially at the end) is more rainy than winter. The prevailing winds are west without being exclusive, the winds of autan often blow during the autumn period. Drained to the north by the Lot Valley, the territory is deeply cut by the valley of 2 small streams (the Dor and the Boudouyssou). Geomorphologically, the production area consists of 2 subsets: -in the north a region of croupes with convex slopes; -to the south an area of hillsides facing south-west towards the Garonne and presenting limestone plateaus in narrow and branched strips called \"greenhouses\". The landscape is very sliced with a steep slope between the valleys and the slopes or plateaus, underlined by a wooded crown and cutlets and wastelands there where the limestone benches outcrop. ...",
+   "original": "Informations détaillées sur la zone géographique: A l’extrémité nord-est du département du Lot-et-Garonne et sur la rive gauche du Lot, cette petite région agricole constitue une zone de transition entre le causse quercynois et les coteaux argilo-calcaires de la moyenne vallée de la Garonne, entre les régions Midi-Pyrénées et Aquitaine situées au Sud-Ouest de la France. La zone géographique forme un véritable coin du causse dont elle est la limite occidentale, insérée entre le Pays au Bois et la Bouriane qui sont des secteurs boisés au nord sur les départements voisins de la Dordogne et du Lot et le pays de Serres au sud qui s’étend jusqu’à la vallée de la Garonne et Agen. La partie centrale de la zone géographique se situe sur les formations jurassiques du Kimméridgien : elles sont constituées d’une alternance de marnes grises et de calcaires en bancs bien réglés. Au nord de la zone, essentiellement sur la commune de Montayral, apparaissent les derniers affleurements calcaires crétacés du Turonien. Au sud et à l’est sur les communes de Courbiac en totalité et sur Masquières, Tournon d’Agenais et Bourlens apparaissent les formations molassiques du Tertiaire avec à la base des coteaux, les molasses de l’Agenais surmontées par le calcaire de l’Agenais qui forme une butte témoin remarquable au village de Tournon d’Agenais. Ces formations géologiques vont donner deux grands types de sols : les rendzines sur les calcaires tertiaires et des sols brunifiés calciques sur les formations molassiques. Au niveau climatique, la zone de production bénéficie d’un climat océanique dégradé avec une amplitude thermique annuelle plus marquée et des précipitations moins abondantes que sur le littoral aquitain. De plus à la différence du littoral, le printemps (surtout à sa fin) y est plus pluvieux que l’hiver. Les vents dominants sont d’ouest sans être exclusifs, les vents d’autan soufflent souvent pendant la période automnale. Drainée au nord par la vallée du Lot, le territoire est profondément entaillé par la vallée de 2 petits ruisseaux (le Dor et le Boudouyssou). Géomorphologiquement, la zone de production est constituée de 2 sous-ensembles : -au nord une région de croupes à versants convexes ; -au sud une zone de coteaux orientés au sud-ouest vers la Garonne et présentant des plateaux calcaires en lanières étroites et ramifiées appelées « serres ». Le paysage est très tranché avec un talus très pentu entre les vallées et les coteaux ou les plateaux, soulignés par une couronne boisée et des taillis et des friches là ou les bancs calcaires affleurent. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1204",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1204_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

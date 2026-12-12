@@ -1,0 +1,243 @@
+{
+ "id": "hr-dalmatinska-zagora",
+ "name": {
+  "local": "Dalmatinska zagora"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1648",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1648 — Dalmatinska zagora",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14955"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-dalmatinska-zagora.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.47222,
+   43.72394
+  ],
+  "bbox": [
+   15.39898,
+   43.14631,
+   17.45085,
+   44.3
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "babic",
+   "blatina",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "cinsaut",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "kujundzusa-bela",
+   "lasina",
+   "malvasia-bianca-lunga",
+   "medna",
+   "merlot-noir",
+   "monastrell",
+   "moscato-giallo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "nincusa",
+   "okatac",
+   "palarusa",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "plavac-mali-crni",
+   "plavina-crna",
+   "posip-bijeli",
+   "primitivo",
+   "riesling-weiss",
+   "rkatsiteli",
+   "syrah",
+   "trebbiano-toscano",
+   "viognier",
+   "vranac",
+   "welschriesling",
+   "zilavka",
+   "zlatarica-blatska"
+  ],
+  "unresolved": [
+   {
+    "name": "Debit B",
+    "why": "ambiguous: [1533, 10171, 10423]"
+   },
+   {
+    "name": "Svrdlovina Crna N",
+    "why": "ambiguous: [5143, 15638]"
+   },
+   {
+    "name": "Trnjak N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Sauvignon",
+    "why": "ambiguous: [1929, 10790]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "babic": "Babić",
+   "blatina": "Blatina",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "chardonnay-blanc": "Chardonnay",
+   "cinsaut": "Cinsaut",
+   "primitivo": "Crljenak Kaštelanski",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "kujundzusa-bela": "Kujundžuša",
+   "lasina": "Lasina",
+   "malvasia-bianca-lunga": "Maraština",
+   "medna": "Medna",
+   "merlot-noir": "Merlot",
+   "monastrell": "Monastrell",
+   "moscato-giallo": "Moscato Giallo",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "nincusa": "Ninčuša",
+   "okatac": "Okatac Crni",
+   "palarusa": "Okatica Bijela",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "plavac-mali-crni": "Plavac Mali Crni",
+   "plavina-crna": "Plavina Crna",
+   "posip-bijeli": "Pošip Bijeli",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "rkatsiteli": "Rkaciteli",
+   "syrah": "Syrah",
+   "mostosa": "Trbljan Bijeli",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "viognier": "Viognier",
+   "vranac": "Vranac",
+   "zlatarica-blatska": "Zlatarica Bijela",
+   "zilavka": "Žilavka Bijela",
+   "pinot-gris": "Pinot Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1648",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1648_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "Na području Dalmatinske zagore vinogradarstvo i vinarstvo imaju dugu i bogatu tradiciju, a zahvaljujući utjecaju submediteranske klime, a u području Imotskog i Vrgorca i mediteranske klime, te plodnim tlima, preporučene sorte za ZOI „Dalmatinska zagora“ imaju redovitu i dobru rodnost. Stvoreno dana 02-08-2016 11:10:00 Postojeći nazivi vina – Tehnička dokumentacija 5 /9 Podregija Dalmatinska zagora smještena je u zaleđu planina Kozjak, Mosor i Biokovo te obuhvaća područje Benkovca, Drniša, Knina, Promine, Sinja, Vrlike, Imotskog i Vrgorca te Kaštelansku zagoru. Od mora je dijele planinski lanci pa je ovdje utjecaj mora bitno manji nego li u priobalnim podregijama. Prikladni vinogradarski položaji su na obroncima planina Svilaja i Promina kao i u Petrovom, Imotskom, Sinjskom i Vrličkom polju. U poljima su tla često aluvijalnog i koluvijalnog porijekla, a na ostalim područjima najčešće nalazimo crvenice i smeđa tla na vapnencu. Zahvaljujući utjecaju mediteranske klime ljeta su duga i topla s visokom sumom aktivnih temperatura (od 1650 do 2000 °C) i velikim brojem sunčanih sati, što omogućuje dozrijevanje kasnijih sorata grožđa, III i IV epohe dozrijevanja. Nejednak godišnji raspored oborina omogućava suhe i tople jeseni i kasne berbe grožđa. Od takvog prezrelog i prosušenog grožđa proizvode se desertna i likerska vina. Geološki sastav tla s udjelom skeleta i velike stjenovite površine oko krških polja utječu na više dnevne i niže noćne temperature nego u priobalju, što doprinosi dobrom nakupljanju šećera, ali i očuvanju kiselina u grožđu u kasnoj fazi zrenja, osobito u fazi prije berbe. Zbog toga su vina Dalmatinske zagore nešto svježija s većim sadržajem kiselina u odnosu na vina koja se proizvode u drugim područjima mediteranskog klimata. Vinogradi se većinom nalaze u krškim poljima na dubokim aluvijalnim tlima dobrog vodnog kapaciteta tako da je opskrbljenost vinove loze vodom zadovoljavajuća. Sastav tla je vrlo heterogen, a utječe na viši sadržaj pojedinih mikroelemenata u grožđu tako da su vina Dalmatinske zagore bogata mineralima i ekstraktom, a istovremeno zbog povoljne hidriranosti biljaka u doba zriobe grožđa, zadržavaju određenu svježinu i voćne arome. Vina su pitka i lagana dobrog sadržaja kiselina. Vino: Zahvaljujući utjecaju mediteranske klime ljeta su duga i topla s visokom sumom aktivnih temperatura (od 1650 do 2000 °C) i velikim brojem sunčanih sati što omogućava dozrijevanje sorata III i IV. epohe. Sortiment je posljedica dugogodišnjeg uzgoja vinove loze na ovim područjima, a mnoge sorte smatraju se autohtonim za ovo područje. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1648",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1648_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ }
+}

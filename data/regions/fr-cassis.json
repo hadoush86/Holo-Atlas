@@ -1,0 +1,299 @@
+{
+ "id": "fr-cassis",
+ "name": {
+  "local": "Cassis"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0396",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+     "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 mai 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1505 of 10 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+     "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0396 — Cassis",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 126"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cassis.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   5.55348,
+   43.21798
+  ],
+  "bbox": [
+   5.50669,
+   43.18837,
+   5.59433,
+   43.24863
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbaroux",
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "pascal-blanc",
+   "sauvignon-blanc",
+   "terret-blanc",
+   "terret-noir",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbaroux": "Barbaroux",
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "pascal-blanc": "Pascal",
+   "sauvignon-blanc": "Sauvignon",
+   "terret-blanc": "Terret Blanc",
+   "terret-noir": "Terret Noir",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc B (dénommé"
+     },
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "bourboulenc",
+   "pascal-blanc",
+   "sauvignon-blanc",
+   "terret-blanc",
+   "trebbiano-toscano"
+  ],
+  "roles_version": "10 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. COULEUR DES VINS REGLES DE PROPORTION - La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion du cépage marsanne B est Vins blancs comprise entre 30 % et 80 % de l'encépagement ; - La proportion du cépage terret blanc B est inférieure ou égale à 5 % de l'encépagement. - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 70 % de l'encépagement ; - La proportion de l'ensemble des cépages Vins rosés bourboulenc B, clairette B, marsanne B, pascal B, sauvignon B et ugni blanc B est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage terret noir N est inférieure ou égale à 5 % de l'encépagement. - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 70 % de Vins rouges l'encépagement ; - La proportion du cépage terret noir N est inférieure ou égale à 5 % de l'encépagement. 2",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+   "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 45.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+    "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 10 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3896",
+    "title": "Cahier des charges (PDO-FR-A0396, eAmbrosia attachment 3896)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Cassis\" are still wines which are available in red, rosé and white wines. White and rosé wines have a minimum natural alcoholic strength by volume of 11%. Red wines have a minimum natural alcoholic strength by volume of 11.5%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The wines have, after fermentation, a fermentable sugar content (glucose + fructose) equal to or less than : White and rosé wines : 4 g/l Red wines : 3 g/l The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics White wine production accounts for about 70% of total production. These wines are dry, round, with complex aromas with discreet olfactory floral, fruity and balsamic notes. The proximity of the sea gives them an iodized character, an almost salty vivacity. \"Taste wines\", they marry perfectly with bouillabaisse, seafood or fish soup, local specialties. These wines usually drink young but are easily preserved from 2 years to 3 years. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Cassis\" sont des vins tranquilles qui se déclinent en vins rouges, rosés et blancs. Les vins blancs et les vins rosés présentent un titre alcoométrique volumique naturel minimum de 11%. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 11.5 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à : Vins blancs et rosés : 4 g/l Vins rouges : 3 g/l Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques La production de vins blancs représente environ 70 % de la production totale. Ces vins sont secs, ronds, à arômes complexes avec des notes olfactives discrètes florales, fruitées et balsamiques. La proximité de la mer leur confère un caractère iodé, une vivacité presque salée. « Vins de bouche », ils se marient parfaitement avec la bouillabaisse, les fruits de mer ou la soupe de poissons, spécialités locales. Ces vins se boivent généralement jeunes mais se gardent facilement de 2 ans à 3 ans. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0396",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0396_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area is part of a vast amphitheatre which is widely open on the Mediterranean Sea by a magnificent bay, surrounded by reliefs marked by reef and dolomitic limestone formations: - in the southeast, by the high turonian cliffs of Cap Canaille whose altitude reaches 416 metres; -in the northeast, by the \"Kronor of Charlemagne\" and the hills of the Bois de la Marcouline; -in the north, by Mount Carpiagne; -to the southwest, by the massif of La Gardiole. It is situated about 20 kilometers from Marseille, in the only commune of Cassis in which the grape-harvest area has been carefully delimited. The heart of this amphitheatre consists of wooded hills and small elongated depressions facing south-west/north-east and modelled in the Cenomanian argilo-calcary formations. The climate situation is particularly privileged for viticulture with average temperatures of 23°C in summer, 17°C in autumn, 11°C in winter. The territory enjoys an average annual sunshine of 3000 hours and an average annual rainfall of 670 mm. However, precipitation is irregular throughout the year and year-over-year, as in the entire Mediterranean area. The frosts are exceptional, Cassis is also one of the few communes not to have suffered from the 1956 frost and the risk of hail is very low. Moreover, the topography in closed amphitheatre to the north protects the vineyard from the influences of the Mistral, a cold, dry and sometimes violent wind that marks the climate of neighbouring vineyards. Conversely, the geographical area is open to the beneficial influence of sea breezes that temper the excesses of the Provencal climate, especially during the summer. The agricultural area of the municipality is very small, accounting for less than 10% of the area. The vineyard is spread over 3 slope systems: - \"The Plan\", located to the west, of small area and with relatively flat topography despite some slopes present in its northern part; - \"Les Janots\", area bounded by a valley of south-west/north-east orientation that extends from \"bagnol\" to \"Janots\" with hillsides present on the south-east face of the \"Rompids\". ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique s’inscrit dans un vaste amphithéâtre largement ouvert sur la mer Méditerranée par une magnifique baie, ceinturé par des reliefs marqués constitués par les formations de calcaires récifaux et dolomitiques : -au sud-est, par les hautes falaises turoniennes du Cap Canaille dont l’altitude atteint 416 mètres ; -au nord-est, par la « couronne de Charlemagne » et les collines du Bois de la Marcouline ; -au nord, par le Mont Carpiagne ; -au sud-ouest, par le massif de La Gardiole. Elle se situe à une vingtaine de kilomètres de Marseille, sur la seule commune de Cassis au sein de laquelle l’aire parcellaire de récolte des raisins a été soigneusement délimitée. Le cœur de cet amphithéâtre est constitué de collines boisées et de petites dépressions allongées orientées sud-ouest/ nord-est et modelées dans les formations argilo-calcaires du Cénomanien. La situation climatique est particulièrement privilégiée pour la viticulture avec des températures moyennes de 23°C en été, 17°C en automne, 11°C en hiver. Ce territoire bénéficie d’un ensoleillement annuel moyen de 3000 heures et d’une pluviométrie annuelle moyenne de 670 millimètres. Les précipitations sont cependant irrégulières au cours de l’année et d'une année sur l'autre, comme dans toute la zone méditerranéenne. Les gelées y sont exceptionnelles, Cassis est d’ailleurs une des rares communes à ne pas avoir souffert du gel de 1956 et les risques de grêle y sont très faibles. De plus, la topographie en amphithéâtre fermé vers le nord protège le vignoble des influences du Mistral, vent froid, sec et parfois violent qui marque le climat des vignobles voisins. A l’inverse la zone géographique est ouverte à l'influence bénéfique des brises maritimes qui tempèrent les excès du climat provençal, particulièrement durant l’été. La surface agricole de la commune est très limitée, représentant moins de 10 % de la superficie de celle-ci. Le vignoble est réparti sur 3 systèmes de pente : -« Le Plan », situé à l’ouest, de faible superficie et à topographie relativement plane malgré quelques coteaux présents dans sa partie nord ; -« Les Janots », secteur délimité par un vallon d'orientation sud-ouest/nord-est qui s'étend du « Bagnol » aux « Janots » avec des coteaux présents sur la face sud-est des « Rompides ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0396",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0396_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "id": "fr-maury",
+ "name": {
+  "local": "Maury"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0719",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5209",
+     "title": "Cahier des charges (PDO-FR-A0719, eAmbrosia attachment 5209)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 6 août 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin doux naturel, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1623 of 23 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5209",
+     "title": "Cahier des charges (PDO-FR-A0719, eAmbrosia attachment 5209)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0719 — Maury",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 521"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-maury.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.63742,
+   42.80876
+  ],
+  "bbox": [
+   2.5206,
+   42.7863,
+   2.69311,
+   42.83915
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "garnacha-blanca",
+   "garnacha-peluda",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "syrah",
+   "tourbat",
+   "viura"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "garnacha-peluda": "Lledoner Pelut",
+   "viura": "Macabeu",
+   "monastrell": "Mourvèdre",
+   "muscat-of-alexandria": "Muscat D'Alexandrie",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "syrah": "Syrah",
+   "tourbat": "Tourbat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Tourbat",
+      "id": "tourbat"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Muscat à petits grains"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "roles_version": "23 novembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5209",
+   "title": "Cahier des charges (PDO-FR-A0719, eAmbrosia attachment 5209)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed/prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are natural sweet wines and still red wines. a) -Natural sweets Natural sweet wines intended for a transaction, and at the packaging stage, meet the following analytical standards: -Active alcoholic strength by volume: 15% or more; -Total alcoholic strength by volume: 21.5% or more; - Fermentable sugar content (glucose and fructose): 45 grams or more per litre. -Colour intensity (DO 420 + DO 520): •Inferior or equal to 2.50, for wines with the word \"amber\"; •Superior or equal to 2.80, for wines with a \"tailed\" designation; (b) -Red wines -The wines have a minimum natural alcoholic strength by volume of 12.5%. -The wines ready to be marketed in bulk or packaged have: • a malic acid content of less than or equal to 0.4 grams per litre; •a content of fermentable sugars (glucose and fructose): •less than or equal to 3 grams per litre for wines having a natural alcoholic strength by volume of less than or equal to 14 %; •less than or equal to 4 grams per litre for wines having a natural alcoholic strength by volume exceeding 14 %. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins doux naturels et des vins secs tranquilles rouges. a) -Vins doux naturels Les vins doux naturels destinés à une transaction, et au stade du conditionnement, répondent aux normes analytiques suivantes : -Titre alcoométrique volumique acquis : Supérieur ou égal à 15% ; -Titre alcoométrique volumique total : Supérieur ou égal à 21,5% ; -Teneur en sucres fermentescibles (glucose et fructose) : Supérieure ou égale à 45 grammes par litre. -Intensité colorante (DO 420 + DO 520) : •Inférieure ou égale à 2,50, pour les vins bénéficiant de la mention « ambré » ; •Supérieure ou égale à 2,80, pour les vins bénéficiant de la mention « tuilé » ; •Supérieure ou égale à 4, pour les vins bénéficiant de la mention « grenat » ; b) -Vins rouges -Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. -Les vins prêts à être commercialisés en vrac ou conditionnés, présentent : •une teneur en acide malique inférieure ou égale à 0,4 gramme par litre ; •une teneur en sucres fermentescibles (glucose et fructose) : •inférieure ou égale à 3 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 % ; •inférieure ou égale à 4 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel supérieur à 14 %. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0719",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0719_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) Description of the natural factors contributing to the link To the north-west of the city of Perpignan, in the department of the Pyrénées-Orientales, crossed by the valley of Maury Creek, the geographical area extends to the heart of a synclinal fold oriented west/east, 17 km long and 3 km wide. The two long, straightened Urgonian limestone bars, which peak at an altitude of 964 meters to the north and 566 meters to the south, contained a corrugated set of hills formed on black shale marnes of the Albien on which the vineyard is located. It is dominated, on the northern cliff, by the impressive Cathar fortress of Quéribus. The northern and southern boundaries of the geographical area are those of the synclinal. The small limestone link of the tower of Tautavel, with its 498 meters of altitude, closes the valley and constitutes the eastern limit. A tangle of hills determines the western boundary and acts as a climate barrier. This corridor morphology, with a series of hills organized into successive barriers, plays an important role in the climate gradation from east to west. Thus, the climate is a climate of transition, between warm and dry Mediterranean oriental influences (insothermal 15°C°) and cooler and humid western influences (isothermal 13°C). The average annual temperature is greater than 14.5°C and precipitation between 650 mm and 700 mm is distributed in spring and autumn. The \"Tramontane\", the dominant wind coming from the west, one day out of three, very channeled, accelerated by this topography in \" corridor\", is all the more violent there. The vines draw neat spaces that intertwine between garrigue strips, and green oak trees. The vineyard, which covers 4 communes in the Pyrénées-Orientales department, is mainly cultivated between 140 meters and 350 meters of attitude, on the slopes of the hills, interspersed with ravines, but also on the steeper slopes at the foot of the limestone cornices. b) - Description of Human Factors Contributing to the Link The name \"Maury\" comes from the Latin \"amauriola\" which means \"Roman villa\" and bears witness to the Roman presence in the region. There is no evidence, however, of a wine trade in the Maury Valley at that time. The Romans mainly cultivate cereals and are dedicated to breeding. ...",
+   "original": "Informations détaillées sur la zone géographique: a)-Description des facteurs naturels contribuant au lien Au nord-ouest de la ville de Perpignan, dans le département des Pyrénées-Orientales, traversée par la vallée du ruisseau Maury, la zone géographique s’étend au cœur d’un pli synclinal orienté ouest/est, long de 17 kilomètres et large de 3 kilomètres. Les deux longues barres de calcaire Urgonien, redressées, qui culminent à une altitude de 964 mètres, au nord, et de 566 mètres, au sud, enserrent un ensemble ondulé de collines formées sur des marnes schisteuses noires de l’Albien sur lequel est implanté le vignoble. Celui-ci est dominé, sur la falaise nord, par l’impressionnante forteresse Cathare de Quéribus. Les limites nord et méridionale de la zone géographique sont celles naturelles du synclinal. Le petit chaînon calcaire de la tour de Tautavel, avec ses 498 mètres d’altitude, ferme la vallée et constitue la limite orientale. Un enchevêtrement de collines détermine la limite occidentale et joue un rôle de barrière climatique. Cette morphologie en « couloir », avec une série de collines organisées en barrières successives, joue un rôle important dans la gradation climatique d’est en ouest. Ainsi, le climat est un climat de transition, entre les influences orientales méditerranéennes chaudes et sèches (isotherme 15°C°) et les influences occidentales plus fraîches et humides (isotherme 13°C). La température annuelle moyenne est supérieure à 14,5°C et les précipitations comprises entre 650 millimètres et 700 millimètres sont réparties au printemps et à l’automne. La « Tramontane », vent dominant venant de l’ouest, un jour sur trois, très canalisée, accélérée par cette topographie en « couloir », y est d’autant plus violente. Les vignes dessinent des espaces soignés qui s'imbriquent entre lanières de garrigue, et boisements de chênes verts. Le vignoble qui s’étend sur 4 communes du département des Pyrénées-Orientales, est principalement cultivé entre 140 mètres et 350 mètres d’attitude, sur les pentes des collines, entrecoupées de ravins, mais aussi sur les versants plus abrupts au pied des corniches calcaires. b) -Description des facteurs humains contribuant au lien Le nom de « Maury » vient du latin « amauriola » qui signifie « villa romaine » et témoigne de la présence romaine dans la région. Aucune preuve, cependant, n’existe quant à un commerce de vin dans la vallée de « Maury » à cette époque. Les romains cultivent essentiellement des céréales et se consacrent à l’élevage. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0719",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0719_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

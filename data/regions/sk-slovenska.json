@@ -1,0 +1,164 @@
+{
+ "id": "sk-slovenska",
+ "name": {
+  "local": "Slovenská",
+  "alt": [
+   "Slovenské",
+   "Slovenský"
+  ]
+ },
+ "country": "SK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-SK-A1361",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-SK-A1361 — Slovenská / Slovenské / Slovenský",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6706"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-alba",
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "pinot-blanc",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "blaufraenkisch",
+   "welschriesling",
+   "veltliner-gruen",
+   "odesskii-chernyi",
+   "neuburger",
+   "neronet",
+   "muscat-ottonel",
+   "mopr",
+   "portugieser-blau",
+   "milia",
+   "irsai-oliver",
+   "feteasca-regala",
+   "dunaj",
+   "devin",
+   "chardonnay-blanc",
+   "bouvier",
+   "aurelius",
+   "andre",
+   "pinot-noir",
+   "pinot-gris",
+   "palava",
+   "noria",
+   "silvaner-gruen",
+   "sauvignon-blanc",
+   "veltliner-fruehrot",
+   "zweigeltrebe-blau",
+   "breslava",
+   "hron",
+   "hetera",
+   "rimava",
+   "rudava",
+   "rosa",
+   "torysa",
+   "vah"
+  ],
+  "unresolved": [
+   {
+    "name": "Tramín červený",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "republiky",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/sk/sk-slovenska.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.64968,
+   48.68035
+  ],
+  "bbox": [
+   16.8385,
+   47.73191,
+   22.56684,
+   49.61377
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (SK0 Slovensko). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine with a protected geographical indication (PGI wine) Analytical characteristics: actual alcoholic strength by volume of not less than 7,5 per cent vol., a titratable acid content of not less than 3,5 g/l, a total sulphur dioxide content of not more than 150 mg/l for red and 200 mg/l for white and pink wines, a total volatile acid content of not more than 1,1 g/l for white and 1,2 g/l for red wines. Colour: white, pink and red corresponding to the designation and vintage, allowed in white wines a weaker brownish-yellow or pinkish shade and in red wines a brownish shade. Fragrances: typical, pronounced, according to the variety concerned, or, where appropriate, the brand, less pronounced smell is allowed. Taste: pure, typical for variety, full-bodied, harmonious, distinctive, allowed less harmonious. Regional wine Analytical characteristics: actual alcoholic strength of not less than 8,5% vol. ...",
+   "original": "Víno s chráneným zemepisným označením (víno CHZO) Analytické vlastnosti: skutočný obsah alkoholu najmenej 7,5 % obj. obsah titrovateľných kyselín najmenej 3,5 g/l celkový obsah oxidu siričitého najviac 150 mg/l pre červené a 200 mg/l pre biele a ružové vína ak je obsah zvyškového cukru vyšší ako 5 g/l najviac 200 mg/l pre červené a 250 mg/l pre biele a ružové vína celkový obsah prchavých kyselín najviac 1,1 g/l pre biele a 1,2 g/l pre červené vína Organoleptické vlastnosti: Čírosť: číre s iskrou, pripúšťajú sa ojedinelé vlákna filtračnej hmoty a ojedinelé čiastočky z korku, jemné kryštáliky vínneho kameňa a pri červených vínach slabo vyzrážané farbivo. Farba: biela, ružová a červená zodpovedajúca označeniu a ročníku, pripúšťa sa v bielych vínach slabší hnedožltý alebo ružovkastý odtieň a v červených vínach hnedastý odtieň. Vôňa: typická, výrazná, podľa príslušnej odrody, poprípade značky, pripúšťa sa menej výrazná vôňa. Chuť: čistá, typická pre odrodu, plná, harmonická, výrazná, pripúšťa sa menej harmonická. Regionálne víno Analytické vlastnosti: skutočný obsah alkoholu najmenej 8,5 % obj. …",
+   "lang": "sk",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-SK-A1361",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovak text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

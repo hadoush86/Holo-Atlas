@@ -1,0 +1,253 @@
+{
+ "id": "it-pinerolese",
+ "name": {
+  "local": "Pinerolese"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1232",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1232 — Pinerolese",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6527"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-pinerolese.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.25209,
+   44.84186
+  ],
+  "bbox": [
+   6.99909,
+   44.67593,
+   7.47527,
+   45.00823
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "ancellotta",
+   "avana",
+   "avarengo",
+   "barbera-nera",
+   "brachetto",
+   "bragat-rosa",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cellerina",
+   "chatus",
+   "ciliegiolo",
+   "cornarea",
+   "croatina",
+   "dolcetto",
+   "doux-d-henri",
+   "durasa",
+   "freisa",
+   "gamay-noir",
+   "gamba-rossa",
+   "grignolino",
+   "lambrusca-di-alessandria",
+   "malvasia-di-casorzo",
+   "malvasia-di-schierano",
+   "malvasia-nera-lunga",
+   "merlot-noir",
+   "montanera",
+   "moscato-nero-di-acqui",
+   "nebbiolo",
+   "ner-d-ala",
+   "neretta-cuneese",
+   "neretto-di-bairo",
+   "passau",
+   "pelaverga",
+   "pelaverga-piccolo",
+   "persan",
+   "pinot-noir",
+   "plassa",
+   "quagliano",
+   "ruche",
+   "sangiovese",
+   "syrah",
+   "teroldego",
+   "uva-rara",
+   "uvalino",
+   "verdot-petit",
+   "vespolina"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "avana": "Avanà",
+   "avarengo": "Avarengo",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "merlot-noir": "Merlot",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "sangiovese": "Sangiovese",
+   "cellerina": "Slarina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "bragat-rosa": "Bragat Rosa",
+   "montanera": "Montanera",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "PINEROLESE rosso,Barbera, Bonarda, Freisa, Dolcetto Short description of textual color: ruby red smell: vinous, intense; flavor: dry, fresh, characteristic alcoholic strength total volume minimum: 10,00 vol %; extract not reducer minimum 17.0 g/l General analytical characteristics Total alcohol content maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Pinerolese\" rosato,Doux d'Henry Short description of textual color: more or less intense; smell: fresh, fruity and pleasing; taste: soft, harmonious, sometimes sketched. ...",
+   "original": "PINEROLESE rosso,Barbera, Bonarda, Freisa, Dolcetto Breve descrizione testuale colore: rosso rubino carico odore: vinoso, intenso; sapore: secco, fresco, caratteristico titolo alcolometrico volumico totale minimo: 10,00 vol %; Estratto non riduttore minimo 17,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Pinerolese\" rosato,Doux d'Henry Breve descrizione testuale colore: rosato piu' o meno intenso; odore: fresco, fruttato e gradevole; sapore: morbido, armonioso, talvolta abboccato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1232_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Pinerolese\" The Pinerolese area, named Pinerolo in Piedmont at the foot of the Cozie Alps, is strongly influenced by the climatic conditions of this proximity. Already in 1200, according to testimonies of the time the area was rich in vineyards of Nebbiolo and of fine Doux d'Henry. Among the most popular vines is Plassa, Avarengo and Avana. The vineyards are often terraced because in areas with a steep slope and the most used breeding form is Guyot. This is a territory of ancient wine tradition; the variety of vines the environmental conditions characteristics of a mountain viticulture allow the production of wines of a strong character, cool and elegant.",
+   "original": "DOC \"Pinerolese\" La zona del Pinerolese dal nome di Pinerolo in Piemonte ai piedi delle Alpi Cozie, risente fortemente delle condizioni climatiche di questa vicinanza. Già nel 1200, secondo testimonianze dell'epoca la zona era ricca di vigneti di Nebbiolo e di pregiato Doux d'Henry. Tra i vitigni più diffusi anche il Plassa, l'Avarengo e l'Avanà. I vigneti sono spesso terrazzati poiché in zone a forte pendenza e la forma di allevamento più utilizzata è il Guyot. E’ questo un territorio di antica tradizione vitivinicola; la varità dei vitigni le condizioni ambientali caratteristiche di una viticoltura di montagna permettono l'ottenimento di vini di carattere spiccato,freschi ed eleganti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1232_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

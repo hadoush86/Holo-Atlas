@@ -1,0 +1,146 @@
+{
+ "id": "br-altos-montes",
+ "name": {
+  "local": "Altos Montes"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosMontes.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Altos Montes (BR402012000002-0)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosMontes.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/AltosMontesR.U.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Altos Montes",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402012000002-0",
+  "status": "registered",
+  "year_created": {
+   "value": 2012,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosMontes.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Altos Montes (BR402012000002-0)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosMontes.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (11/12/2012)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 11/12/2012. Product: Vinhos e espumantes."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-altos-montes.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.2595,
+   -29.00955
+  ],
+  "bbox": [
+   -51.3841,
+   -29.0933,
+   -51.14,
+   -28.9257
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosMontes.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Altos Montes (BR402012000002-0)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosMontes.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 174 km²; this outline covers about 341 km².",
+  "area_text": "A área geográfica delimitada da Indicação de Procedência Altos Montes possui 173,84km², estando localizada nos municípios de Flores da Cunha (66,6%) e Nova Pádua (33,4%), aproximadamente entre as latitudes 28º56' e 29º05' sul e longitudes 51º09' e 51º23' oeste de Greenwich."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pinot-noir",
+   "ancellotta",
+   "marselan",
+   "tannat",
+   "welschriesling",
+   "chardonnay-blanc",
+   "moscato-giallo",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "trebbiano-toscano",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Refosco",
+    "why": "ambiguous: several Refosco varieties"
+   },
+   {
+    "name": "Malvasia de Candia",
+    "why": "VIVC Malvasia di Candia aromatica is not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Branco",
+    "why": "Brazilian Moscato Branco is its own variety; not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Branco — clone R2",
+    "why": "clone of Moscato Branco (see above)"
+   },
+   {
+    "name": "Malvasias",
+    "why": "generic: any Malvasia"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/AltosMontesR.U.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-altos-montes.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

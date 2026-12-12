@@ -1,0 +1,405 @@
+{
+ "id": "fr-vacqueyras",
+ "name": {
+  "local": "Vacqueyras"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0151",
+  "status": "registered",
+  "year_created": {
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+     "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 9 août 1990 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1548 of 14 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+     "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0151 — Vacqueyras",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 202"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vacqueyras.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.97429,
+   44.12155
+  ],
+  "bbox": [
+   4.93046,
+   44.08751,
+   5.00072,
+   44.16336
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscardin",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "14 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : Chacun des cépages ne peut représenter plus de 80 % de l'encépagement. b) - Vins rouges : - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 90 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement ; - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 20 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement ; - La proportion de l'ensemble des cépages blancs est inférieure ou égale à 5 % de l'encépagement ; c) - Vins rosés - Chacun des cépages principaux ne peut représenter plus de 80 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+   "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 36.0,
+     "ceiling_hl_ha": 40.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 14 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The appellation of origin \"Vacqueyras\" is reserved for still white, red and rosé wines. The wines have a minimum natural alcoholic strength by volume of: -12,50% for red wines; -12% for rosé and white wines. -Red wines have a malic acid content of less than or equal to 0.4 grams per litre at the packaging stage. -Analytical standards: Fermentable content COLOUR INTENSITY OF THE VALIDATE AND COLORANT INDEX OF VINES, to which the amended POLYPHENOL mention applies the (DO 420 nm + S total supplementary value DO 520 nm + (DO 280 nm) (grams per (milliequivalentDO 620 nm) litre) (glucose + per litre) fructose) White, red or rosé wine Less than or (with a title equal to 3 (at alcoholic strength by volume t) of natural matter less than or equal to 14 %) White, red or rosé wine (with a lower or alcoholic strength equal to 4 (at the natural condensation volume t) greater than 14 %) Less than or equal to 14,28 White wine or (transaction into bulk rosés and conditions t) Less than or equal to Superior or Superior or 17,35 (transactioequal to 6 (at the rate equal to 45 (at Red wine n in bulk and conditionnemen t) t) t) -The wines do not exceed, after enrichment, an alcoholic strength by volume ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine « Vacqueyras » est réservée aux vins tranquilles blancs, rouges et rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de : -12,50 % pour les vins rouges ; -12 % pour les vins rosés et blancs. -Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. -Normes analytiques : TENEUR EN SUCRES TENEUR EN fermentescibles ACIDITÉ INTENSITÉ COULEUR DESet stade volatile et stade COLORANTE INDICE DE VINS, et auquel auquel modifiée POLYPHÉNOL mention s’applique la s’applique la (DO 420 nm + S totaux complémentairevaleur valeur DO 520 nm + (DO 280 nm) (grammes par (milliéquivalentsDO 620 nm) litre) (glucose + par litre) fructose) Vins blancs, rouges ou rosés Inférieure ou (avec titre égale à 3 (au alcoométrique conditionnemen volumique t) naturel inférieur ou égal à 14 %) Vins blancs, rouges ou rosés (avec titre Inférieure ou alcoométrique égale à 4 (au volumique conditionnemen naturel t) supérieur à 14 %) Inférieure ou égale à 14,28 Vins blancs ou (transaction en rosés vrac et conditionnemen t) Inférieure ou égale à Supérieure ou Supérieur ou 17,35(transactioégale à 6 (au égal à 45 (au Vins rouges n en vrac et conditionnemen conditionnemen conditionnemen t) t) t) -Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumiqu …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0151_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Within the southern vineyards of the Rhône Valley and recognized as \"cru des Côtes du Rhône\", the territory of the controlled designation of origin \"Vacqueyras\" is one of the territories that belt the remarkable limestone massif of the Dentelles de Montmirail. This admirable mountain, \"Mons mirabilis\", bears witness to the first alpine advance towards the Rhône Valley, which it partially cuts from east to west. An imposing relief, culminating at 630 meters above sea level at the Rock of Turc, spectacular relief by the game of erosion, it constitutes the most complex geological structure on the left bank of the Rhone with substrates from the triasic, Jurassic and Cretaceous formations, surrounded by a halo of oligocene and Miocene formations. Between the geographical area of the controlled appellation of origin \"Gigondas\" in the north and that of the controlled appellation of origin \"Beaumes de Venise\" in the southeast, located on the left bank of the Ouvèze, the geographical area is inscribed within the communes of Vacqueyras and Sarrians, in the department of Vaucluse. Between imposing limestone massif and terraces of the Ouvèze, the mother rocks forming the seat of this territory, are of fairly diverse origin, from the Secondary Age (calcareous and gravel), to Tertiary (sand and sandy soils) and to the Quaternary for sandstones and clays. Lacustrine and marine alluvialities have played a major role in stratification of these materials, which constitute soil suitable for the cultivation of the vine. The alluvial terrace of the Garrigues consists mainly of marine deposits and lake deposits carried by the Ouvèze with poor soils, mainly clay-calcareous, with red clay matrix and rolled pebbles. The ice terraces of the Riss, a quaternary formation, are more recent than the Garrigues. Old altered alluvial materials have been replaced by grey colouring materials that have been introduced by runoff in recent millennia. These materials (rich in clay) moved slowly and covered part of the Garrigues, giving this formation the shape of a cone. Vacqueyras, like the valleys between the village and the eastern edge of the Garrigues, is established on the safres of the Comtat Venaissin, safres of the Tertiary era. These are materials of limestone origin corresponding to fine sandstones and limestones alternating with marnes. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Au sein des vignobles méridionaux de la Vallée du Rhône et reconnu comme « cru des Côtes du Rhône », le territoire de l’appellation d’origine contrôlée « Vacqueyras » est un des territoires qui ceinturent le remarquable massif calcaire des Dentelles de Montmirail. Cette montagne admirable, « mons mirabilis », témoigne de la première avancée alpine vers la Vallée du Rhône, qu’elle vient partiellement couper d’est en ouest. Relief imposant, culminant à 630 mètres d’altitude au Rocher du Turc, relief spectaculaire par le jeu de l’érosion, il constitue la structure géologique la plus complexe en rive gauche du Rhône avec des substrats issus des formations triasiques, jurassiques et crétacés, entourés d’une auréole de formations oligocènes et miocènes. Entre la zone géographique de l’appellation d’origine contrôlée « Gigondas » au nord et celle de l’appellation d’origine contrôlée « Beaumes de Venise » au sud-est, située sur la rive gauche de l’Ouvèze, la zone géographique est inscrite au sein des communes de Vacqueyras et de Sarrians, dans le département du Vaucluse. Entre massif calcaire imposant et terrasses de l’Ouvèze, les roches-mères constituant l’assise de ce territoire, sont d’origines assez diverses, de l’ère Secondaire (calcaire et graviers), au Tertiaire (sables et sols sablonneux) et au Quaternaire pour les grès et les argiles. Les alluvionnements lacustres et marins ont joué un grand rôle dans la stratification de ces matériaux composant un sol propice à la culture de la vigne. La terrasse alluvionnaire des « Garrigues » est constituée essentiellement des dépôts marins et des dépôts lacustres charriés par l’Ouvèze avec des sols pauvres, essentiellement argilo-calcaires, à matrice argileuse rouge et à galets roulés. Les terrasses glaciaires du Riss, formation quaternaire, sont plus récentes que les « Garrigues ». Les alluvions anciennes altérées ont fait place à des matériaux de teinte grise mis en place par ruissellement au cours des derniers millénaires. Ces matériaux (riches en argile) se sont déplacés lentement et ont recouvert une partie des « Garrigues », donnant à cette formation la forme d’un cône. Vacqueyras, comme les vallons situés entre le village et le rebord oriental des « Garrigues » est établi sur les safres du Comtat Venaissin, safres de l’ère Tertiaire. Il s’agit de matériaux d’origine calcaire correspondant à des grès et des calcaires fins alternant avec des marnes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0151_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

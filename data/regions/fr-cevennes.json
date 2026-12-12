@@ -1,0 +1,223 @@
+{
+ "id": "fr-cevennes",
+ "name": {
+  "local": "Cévennes"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1151",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1151 — Cévennes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2982"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "brun-argente",
+   "caladoc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "verdelho-branco",
+   "aspiran-noir",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal"
+  ],
+  "unresolved": [
+   {
+    "name": "Lival",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Arvine",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1151",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1151_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cevennes.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.2972,
+   43.95904
+  ],
+  "bbox": [
+   3.26311,
+   43.46019,
+   4.84333,
+   44.4598
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR812 Gard). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1151",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1151_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Cévennes\" is reserved for still wines, quality sparkling wines, red, rosé and white wines of grapes. Still wines with the protected geographical indication \"Cevennes\" have a minimum actual alcoholic strength by volume of 9% vol. For still wines, the content (minimum or maximum) in total alcoholic strength by volume, total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. For quality sparkling wines, the contents (minimum or maximum) in actual alcoholic strength by volume, in total alcoholic strength by volume, total acidity, volatile acidity, total sulphur dioxide and carbon dioxide are those laid down by Community legislation. In the case of wines of overripened grapes, the contents (minimum or maximum) in actual alcoholic strength by volume, total alcoholic strength by volume, natural alcoholic strength by volume and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines are characterized by their elegance, aromatic power and tannic structures that vary according to the winemaking technologies used. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Cévennes » est réservée aux vins tranquilles, vins mousseux de qualité, vins de raisins surmûris rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Cévennes » présentent un titre alcoométrique volumique acquis minimum de 9% vol. Pour les vins tranquilles, les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, en titre alcoométrique volumique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique sont celles fixées par la réglementation communautaire. Pour les vins de raisins surmûris, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, titre alcoométrique volumique total, titre alcoométrique volumique naturel et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges se caractérisent par leur élégance, leur puissance aromatique et des structures tanniques variables en fonction des technologies de vinification utilisées. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1151_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The vineyard of the Cevennes is located in the Gard department in southern France in the Languedoc-Roussillon region. It derives its name from the Cevennes massif, the last mountainous foothill of southern Massif Central. By their harshness and diversity, the Cevennes have led man to adapt productions according to pedoclimatic conditions. Thus the vine usually appears when the chestnut tree disappears. Mostly cultivated on carbonated soils, the vineyard is part of a hilly landscape shaped by the rivers descending from the Cevennes where the vineyard borders orchards, olive trees and cereals. Cevenol piedmont is characterized by its attenuated Mediterranean climate, with very contrasting seasons and rainy episodes often violent to equinoxes (Cevenol episodes). With the effect of the mountain, the north wind is moderate and the thermal amplitudes favourable to the quality of the grapes are important during the ripening phase of the vine. Detailed product information: For many centuries the vine has been associated with other agricultural productions, with wine being consumed locally. Thus, the vineyard was able to replace mulberry and chestnut trees, during the crises encountered by these productions, and it was in the 19th century that the vineyard experienced its strongest development, without however pointing towards monoculture as in the low plain of Languedoc. Country wine from the Cevennes was initially recognized by the decree of 27 August 1992. Production in the communes of the geographical area is about 80,000 hl in red, rosé and white wines with a very strong development of rosé wines. The wines most often combine traditional Mediterranean grape varieties (carignan, grenache, cinsaut) and internationally renowned varieties such as merlot, cabernet-sauvignon and syrah in red and chardonnay, sauvignon and viognier in white. Red wines are characterized by their elegance and aromatic power; white and rosé wines with their finesse always accompanied by a characteristic freshness. The sparkling wines produced from a selection of the most suitable still wines have the same aromatic characteristics. Causal link: The evolution of encépagement initiated over the past 40 years has allowed wine growers to diversify, particularly with the introduction of earlier grape varieties particularly well adapted to the climate of cevenol piemont. ...",
+   "original": "Informations détaillées sur la zone géographique: Le vignoble des Cévennes est situé dans le département du Gard au sud de la France dans la région Languedoc-Roussillon. Il tire son nom du massif des Cévennes, dernier contrefort montagneux du sud du Massif Central. Par leur rudesse et leur diversité, les Cévennes ont conduit l’homme à adapter les productions en fonction des conditions pédoclimatiques. C’est ainsi qu’en général la vigne apparaît lorsque le châtaignier disparaît. Majoritairement cultivé sur des sols carbonatés, le vignoble s’inscrit dans un paysage vallonné façonné par les rivières descendant des Cévennes où la vigne côtoie vergers, oliviers et céréales. Le piémont cévenol est caractérisé par son climat méditerranéen atténué, avec des saisons très contrastées et des épisodes pluvieux souvent violents aux équinoxes (épisodes Cévenols). Bénéficiant de l’effet de la montagne, le vent du nord est modéré et les amplitudes thermiques favorables à la qualité des raisins sont importantes durant la phase de maturation de la vigne. Informations détaillées sur le produit: Durant de nombreux siècles la vigne a côtoyé les autres productions agricoles, le vin faisant l’objet d’une consommation locale. C’est ainsi que la vigne a pu remplacer mûriers et châtaigniers, lors des crises rencontrées par ces productions, et c’est au XIXème siècle que le vignoble a connu son plus fort développement, sans toutefois s’orienter vers la monoculture comme dans la basse plaine du Languedoc. Le vin de pays des Cévennes a été initialement reconnu par le décret du 27 août 1992. La production sur les communes de la zone géographique est d’environ 80.000 hl déclinée en vins rouges, rosés et blancs avec un très fort développement des vins rosés. Les vins associent le plus souvent des cépages traditionnels méditerranéens (carignan, grenache, cinsaut) et des cépages de renommée internationale tels que merlot, cabernet-sauvignon et syrah en rouge et chardonnay, sauvignon et viognier en blanc. Les vins rouges se caractérisent par leur élégance et leur puissance aromatique ; les vins blancs et rosés par leur finesse toujours accompagnée d’une fraicheur caractéristique. Les vins mousseux élaborés à partir d’une sélection de vins tranquilles les plus appropriés présentent les mêmes caractéristiques aromatiques. Lien causal: L’évolution de l’encépagement engagée depuis une quarantaine d’années a permis aux vignerons une diversification, notamment avec l’introduction de cépages plus précoces particulièrement bien adaptés au climat du piémont cévenol. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1151_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

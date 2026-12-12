@@ -1,0 +1,161 @@
+{
+ "id": "it-dolcetto-di-ovada-superiore",
+ "name": {
+  "local": "Dolcetto di Ovada Superiore",
+  "alt": [
+   "Ovada"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1319",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1319 — Dolcetto di Ovada Superiore / Ovada",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6602"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-dolcetto-di-ovada-superiore.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.66893,
+   44.62677
+  ],
+  "bbox": [
+   8.52314,
+   44.48805,
+   8.82906,
+   44.76574
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "dolcetto"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "dolcetto": "Dolcetto"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 49.0,
+   "max_yield_kg_ha": 7000.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dolcetto di Ovada superiore o Ovada also with mention of reserve, vineyard and vineyard reserve Short text description Color: ruby red tending to garnet; Odore: vinous, sometimes ethereal, characteristic, sometimes with hints of wood; Flavour: dry, with scented and/or hint of fruit; Minimum total volume alcoholic strength: 12,50 – 13,00 % vol.. Minimum non-reducer extract: 23,00 – 24,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 grams per litre expressed in tartaric acid Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Dolcetto di Ovada superiore o Ovada anche con menzione riserva, vigna e vigna riserva Breve descrizione testuale Colore: rosso rubino tendente al granato; Odore: vinoso, talvolta etereo, caratteristico, talvolta con sentore di legno; Sapore: asciutto, con sentore mandorlato e/o sentore di frutta; Titolo alcolometrico volumico totale minimo: 12,50 – 13,00 % vol.. Estratto non riduttore minimo: 23,00 – 24,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1319",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1319_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Dolcetto di Ovada superiore o Ovada The characteristics of the soils enhance the best characteristics of the sweet grapes of which the name is constituted allowing to obtain perfumed and quality wines. Vineyard cultivation has expanded particularly since the 1800s. The sweet vine was called Ovada's Grape. The ovadese from origin to wines that are an expression of peasant wisdom in respect of the wine tradition of the region. The territorial link has made this product become representative for the entire sociality and territoriality of the production area",
+   "original": "Dolcetto di Ovada superiore o Ovada Le caratteristiche dei terreni esaltano le caratteristiche migliori delle uve dolcetto di cui la denominazione è costituita permettendo di ottenere vini profumati e di qualità. La coltivazione del vitigno si è espansa in modo particolare a partire dall’800. Il vitigno dolcetto era chiamatoUva di Ovada. L’ovadese da origine a vini che sono espressione della saggezza contadina nel rispetto della tradizione vinicola della regione. Il legame territoriale ha fatto si che questo prodotto diventasse rappresentativo per tutta la socialità e la territorialità della zona di produzione",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1319",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1319_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

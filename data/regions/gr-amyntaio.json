@@ -1,0 +1,149 @@
+{
+ "id": "gr-amyntaio",
+ "name": {
+  "local": "Αμύνταιο",
+  "translit": "Amyntaio"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1395",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1395 — Αμύνταιο",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7106"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-amyntaio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   21.66232,
+   40.65847
+  ],
+  "bbox": [
+   21.49117,
+   40.52221,
+   21.80509,
+   40.79397
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "xynomavro"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "xynomavro": "Xinomavro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red and red wine Analytical characteristics: 1. Red Dry Wine - Minimum natural alcoholic strength: 10,5 % vol. Minimum 10,5 % vol. 10,5 % vol. - Content in total sugars: Maximum 4.0 g/l - Total acidity expression in tartaric acid(g/l) : Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,2-Maximum sulphur dioxide (total): 150 mg/l 2. 10,5 % vol. Minimum 10,5 % vol. 10,5 % vol. - Content in total sugars : Maximum 4.0 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 3,5 - Volatile acidity expression in acetic acid (g/l) : Maximum 1,08 - Maximum sulphur dioxide content (total): 200 mg/l 1. Red Dry Wine View: Color shiny, deep ruby with violet highlights Osmosis: depending on the aging, starting with small fruit of the forest (tomatoberry, currant), cherry and plum to evolve into dried fruits and complete with dehydrated tomato and fig. Taste: Rich mouth with delicate structure, without angles that stimulates with the combination of a bouquet of evolution, acidity and mature tannins the delicious shells. ...",
+   "original": "Οίνος ερυθρός και ερυθρωπός Αναλυτικά χαρακτηριστικά: 1. Οίνος Ερυθρός Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 10,5 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4.0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/l 2. Οίνος Ερυθρωπός Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 10,5 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4.0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Οίνος Ερυθρός Ξηρός Όψη: Χρώμα λαμπερό, βαθύ ρουμπινί με βιολετί ανταύγειες Οσμή: ανάλογα με την παλαίωσή, που αρχίζει από μικρόκαρπα φρούτα του δάσους (βατόμουρο, φραγκοστάφυλο), βύσσινο και δαμάσκηνο για να εξελιχθεί σε αποξηραμένα φρούτα και να ολοκληρωθεί σε αφυδατωμένη ντομάτα και σύκο. Γεύση: Πλούσιο στόμα με ντελικάτη δομή, χωρίς γωνίες που διεγείρει με τον συνδυασμό μπουκέτου εξέλιξης, οξύτητας και ώριμων τανινών τους γευστικούς κάλυκες. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1395",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1395_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social bond of the Wines of Category 1 and geographical environment Details of the geographical area: a. Quality The character of Xinomavro variety in Amyntao winery is presented in the produced wine with a rich complex aromatic character, delicate body, well-structured tannins and an acidity that supports its great dynamic aging. b. Historical link The plateau of Amyntaios is one of the most important winegrowing zones in Greece and the cultivation of the vine has its roots in antiquity. The findings of the area and the traditional cult of Dionysus and Agios Tryphons in Christian times confirm the relationship between the vine and Amyntaios. Travellers such as Jelebi and Pukeville admire the vineyards of the region while in the 3rd century AD Athens admires the Greek light wine. When Ali Pasha becomes the owner of the area he procures products from its vineyards, while during the Balkan wars Spyros Melas refers to Sorovic's excellent wine (= Amyntao). Still in the city's great heyday there are traders who move wine to the Monastery, Belgrade and Vienna. In the modern period, in 1945 the Association of Amydaeus Agricultural Cooperatives (E.A.S) was established which consists of 27 primary cooperatives, 2,250 natural members and is a Legal Person of Private Law (N.P.I.D.). In 1959 its winery was established, as one of the main activities of E.A.S. The following year, 1960, her first red wine was released. The cultivation of Xinomavros in the region has evolved to very high quality levels, today about 7,000 acres are cultivated. It is characteristic that no additives are used to correct the elements of the wine and that it usually only clarified by aging and rarely either by filtering or by eggs or gelatin. c. Cultural, social & economic ties Wine cultivation and wine production have been closely linked to the lives of people in the region since antiquity. In the modern life of the inhabitants, cultural events and customs that revive in the area often promote wine. d. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός των Οίνων της Κατηγορίας 1 και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Ο χαρακτήρας της ποικιλίας Ξινόμαυρο στην αμπελουργική Αμύνταιο παρουσιάζεται στον παραγόμενο οίνο με πλούσιο πολύπλοκο αρωματικό χαρακτήρα, ντελικάτη σώμα, καλοδομημένες τανίνες και μία οξύτητα που υποστηρίζει την μεγάλη δυναμική παλαίωσής του. β. Ιστορικός δεσμός Το οροπέδιο του Αμυνταίου αποτελεί μια από τις σπουδαιότερες αμπελουργικές ζώνες της Ελλάδας και η καλλιέργεια του αμπελιού έχει τις ρίζες του στην αρχαιότητα. Τα ευρήματα της περιοχής και η πατροπαράδοτη λατρεία του Διονύσου και του Αγίου Τρύφωνα στα χριστιανικά χρόνια επιβεβαιώνουν την σχέση αμπελιού και Αμυνταίου. Περιηγητές όπως ο Τζελεμπί και ο Πουκεβίλ εκθειάζουν τα αμπέλια της περιοχής ενώ τον 3ο Αιώνα μΧ ο Αθήναιος εκθειάζει τον Κελληνό ελαφρύ οίνο. Όταν ο Αλή πασάς γίνεται κύριος της περιοχής προμηθεύεται προϊόντα αμπελοκαλλιέργειας από τους αμπελώνες της, ενώ κατά τους Βαλκανικούς πολέμους ο Σπύρος Μελάς αναφέρεται στο εξαίρετο κρασί του Σόροβιτς (=Αμύνταιο). Ακόμα στη μεγάλη ακμή της πόλης υπάρχουν έμποροι που διακινούν το κρασί μέχρι το Μοναστήρι, το Βελιγράδι και την Βιέννη. Στην νεώτερη περίοδο, το 1945 ιδρύθηκε η Ένωση Αγροτικών Συνεταιρισμών Αμυνταίου (E.A.Σ) η οποία αποτελείται από 27 πρωτοβάθμιους Συνεταιρισμούς, 2.250 φυσικά μέλη και είναι Νομικό Πρόσωπο Ιδιωτικού Δικαίου (Ν.Π.Ι.Δ). Το 1959 ιδρύθηκε το οινοποιείο της, ως μία από τις κυριότερες δραστηριότητες της Ε.Α.Σ. Τον επόμενο χρόνο, το 1960, κυκλοφόρησε το πρώτο ερυθρό κρασί της. Η καλλιέργεια του Ξινόμαυρου στην περιοχή έχει εξελιχθεί σε πολύ υψηλά ποιοτικά επίπεδα, σήμερα καλλιεργούνται περί τα 7.000 στρέμματα. Είναι χαρακτηριστικό ότι δεν χρησιμοποιούνται πρόσθετες ουσίες προς διόρθωση των στοιχείων του κρασιού και ότι διαύγαζε συνήθως μόνο με την παλαίωση και σπανίως είτε με φιλτράρισμα είτε με αυγά ή ζελατίνη. γ. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Η αμπελοκαλλιέργεια και η παραγωγή του κρασιού είναι στενά συνδεδεμένα με τη ζωή των ανθρώπων της περιοχής από την αρχαιότητα. Στη σύγχρονη ζωή των κατοίκων, οι πολιτιστικές εκδηλώσεις και τα έθιμα που αναβιώνουν στην περιοχή προβάλουν πολύ συχνά το κρασί. δ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1395",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1395_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

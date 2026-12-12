@@ -1,0 +1,216 @@
+{
+ "id": "hu-villany",
+ "name": {
+  "local": "Villány",
+  "alt": [
+   "Villányi"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1381",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "other_register_ids": [
+   "PDO-HU-A1381-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1381 — Villány / Villányi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6801"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1381-AM03 — Villány / Villányi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22951"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-villany.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.26959,
+   45.88169
+  ],
+  "bbox": [
+   18.05397,
+   45.80926,
+   18.5027,
+   45.95442
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "feteasca-regala",
+   "harslevelue",
+   "irsai-oliver",
+   "kadarka-kek",
+   "medoc-noir",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zengoe",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni",
+   "sauvignon-blanc": "Sauvignon Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: Maximum total actual total content of sulphuric acid with total alcoholic strength of all types of wine [mg / l] content of essential acid [% vol] [% vol] [g / l] [g / l] [g / l] [g / l] [g / l] 9 min 9 4-10 1,08 * * * 2. rosé min 9 min 9 4-10 1,08 * * * 3. red min.9 min 9 4-10 1,2 * * * 4. classicus white. 9 min 9 4-10 1,08 * * 5. 9 min 9 4-10 1,08 * * 6. 9 min 9 4-10 1,2 * * * 7th premium white min 11,3 min 9 4-10 1,0 * * * 8. premium redhead. 10,9 min. 9 4-10 1,2 * * * in accordance with the legislation in force * * in accordance with Commission Regulation (EC) No 607 / 2009 Table B of Annex XIV to Regulation (EC) No 607 / 2009 Sensory characteristics: wine type organoleptic characteristics: white to yellow, green and yellowish. The odour can vary from a fresh, pleasant breath to a more complex spicy aroma (citrus fruits, flowers, honey odors, etc.). Savas are delicious, harmonious soft. In case of prolonged maturation, more full-scale aces may appear. 2. rosé colour may vary from pale onion peel to light red. Fresh, fruity, fresh wines. The characteristics of wooden barrel maturation do not taste in taste or smell 3. Red colour may vary from pale red to deep red, bodily and complex aromas where both fruity and spicy flavourings may be present. It's characterised by harmonic, soft acids....",
+   "original": "Analitikai jellemzők: Maximális Maximális Összes Tényleges Összes Maximális kénessav összes Bortípus alkoholtartalomalkoholtartalomsavtartalom illósav-tartalom [mg/l] cukortartalom [%vol] [%vol] [g/l] [g/l] [g/l] 1. fehér min. 9 min 9 4-10 1,08 * ** 2. rozé min. 9 min 9 4-10 1,08 * ** 3. vörös min.9 min 9 4-10 1,2 * ** 4. classicus fehérmin. 9 min 9 4-10 1,08 * ** 5. classicus rozé min. 9 min 9 4-10 1,08 * ** 6. classicus vörösmin. 9 min 9 4-10 1,2 * ** 7. prémium fehér min. 11,3 min 9 4-10 1,0 * ** 8. prémium vörösmin. 10,9 min. 9 4-10 1,2 * ** * a hatályos jogszabályoknak megfelelően ** a Bizottság 607/2009/EK rendelet XIV. melléklet B táblázata szerint Érzékszervi jellemzők: bortípus érzékszervi jellemzők 1. fehér színe fehértől az aranysárgáig változhat, zöldes és sárgás árnyalatokkal. Illata a friss, kellemes üdétől a komplexebb fűszeres aromákig változhat (citrusfélék, virág, mézillatok stb.). Savai finomak, harmonikusan lágyak. Hosszabb érlelés esetén megjelenhetnek a teltebb ászkolási illatok. 2. rozé színe halvány hagymahéjtól a világospirosig változhat. Friss, gyümölcsös zamatú, üde, könnyed borok. Fahordós érlelés jegyei sem ízében, sem illatában nem érződnek 3. vörös színe halvány pirostól mélyvörösig változhat, testesek, komplex ízvilágúak, ahol a gyümölcsös és fűszeres aromák egyaránt jelen lehetnek. Harmonikus, lágy savak jellemzik. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1381",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1381_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: 1. The description of the demarcated area is 1.1. natural factors The Villányi Borvides, as vineyards of the demarcated region, are located on the southern exposure lankas of the surrounding plains, about 25 km. Based on the geographical location of the site, it receives an outstanding amount and duration of solar radiation, which is confirmed by the temperature data. The mean temperature o is approx. 11 C, average temperature of the growing period 17,5 ° C In his colder seasons, fog is common in the area, but the middle temperature is below -1 C. The annual amount of precipitation shall be 700 mm based on the average of many years. From a climate point of view, there are two effects, the continental and Mediterranean climate blends, and the southern slopes covered by the vines are primarily the Mediterranean. Moderately wet countryside with mild winter, where precipitation distribution is relatively uniform. The overall climate is favourable for the production of grapes. Temperature fluctuations are low. The prevailing wind is north and northwest, but it is also common to move west to east. The foundation of the Villányi mountains consists of medium-triassic limestone and dolomite, limestone from jurassic sea sediment and limestone formed during the lower-chalk period. In the foundation, the vast majority of the Villányi wine region developed a brown forest soil. During the pleistocene period, the dross and elastic \"slopes\" formed in cold, dry climates form the mother stone of soils. Due to its richness in lime, it is easy to shrink and thrive, so it has a fertile soil cover. Accordingly, the soil cover is a molten clay shot rich in limestone on slopes, which has been replaced by redzina in several places on the plateau. The thickness of the subsoil on the base stone differs from one vineyard to the next. The production site is usually characterised by a relatively thick soil rich in nutrients covering the foundation rock. 1.2.Human factors Wine production in a village is looking back on the past. It is assumed that even at the time of the Celtic, the vineyards were growing in this area, but it has been proven in Roman times that the areas of the region, which, without exception, remain under almost continuous cultivation. In Roman times, the wine region was part of the Sopianae province, where, thanks to Emperor Probus, very much emphasis was placed on planting and cultivating grapes. The first written material to verify the above is found on an altar stone at the foot of Mount Szarsomlyó. The inscription is 400 arpensis (about...",
+   "original": "A földrajzi terület részletei: 1. A körülhatárolt terület bemutatása 1.1.természeti tényezők A Villányi Borvidék, mint lehatárolt termőhely szőlőültetvényei, a környező síkságból kiemelkedő Villányi hegység déli kitettségű lankáin kb. 25 km hosszan terülnek el. A termőhely földrajzi helyzete alapján kimagasló mennyiségű és időtartamú napsugárzásban részesül, melyet a hőmérsékleti adatok is igazolnak. A o középhőmérséklet kb. 11 C, a vegetációs időszak átlaghőmérséklete 17,5°C. A o hidegebb évszakokban a területen gyakori a köd, de a középhőmérséklet –1 C alá nem süllyed. A csapadék évi mennyisége a sokéves átlag alapján 700 mm. Éghajlati szempontból két hatás érvényesül, keveredik a kontinentális és a mediterrán éghajlat, a szőlőborította déli lejtőkön elsősorban a mediterrán hatás érvényesül. Mérsékelten nedves vidék enyhe téllel, ahol a csapadék eloszlása viszonylag egyenletes. Éghajlata összességében kedvező a szőlőtermesztés számára. A hőmérsékletingadozás kicsi. Az uralkodó szél északi és észak-nyugati, de gyakori a nyugat-kelet irányú levegőmozgás is. A Villányi hegység alapkőzetét tekintve középső-triász kori mészkőből és dolomitból, jurakori tengeri üledékből származó mészkőből valamint az alsó-kréta időszakban képződött mészkőből áll. Az alapkőzeten a Villányi borvidék túlnyomó részén csernozjom barna erdőtalaj alakult ki. A pleisztocén időszakban, a hideg, száraz éghajlatú stádiumokban kialakult lösz és löszszerű „lejtőüledék” képezi a talajok anyakőzetét. Mészben való gazdagságából adódóan könnyen aprózódik és mállik, ezért rajta termékeny talajtakaró jött létre. Ennek megfelelően a talajtakaró a lejtőkön változó vastagságú mészben gazdag agyagos lösz, melyeket a fennsík jellegű hegytetőn több helyen redzina vált. Az alapkövön található altalaj vastagsága dűlőnként eltérő. A termőhelyet általában jellemzi, hogy viszonylag vastag, tápanyagokban gazdag talaj takarja az alapkőzetet. 1.2.Emberi tényezők A villányi termőhelyen a bortermelés a régmúltra tekint vissza. Feltehetően már a kelták idejében is folyt szőlőtermesztés ezen a területen, de bizonyítottan a római időkben vonták termesztésbe a vidék kitűnő adottságú területeit, melyek kivétel nélkül a mai napig szinte folyamatos művelés alatt állnak, álltak. A római időkben a borvidék a Sopianae provincia része volt, ahol Probus császár jóvoltából igen komoly hangsúlyt fektettek a szőlők telepítésére, művelésére. Az első írásos anyag, mely a fentieket igazolja egy oltárkövön található, melyet a Szársomlyó hegy lábánál került elő. A felirat egy 400 arpensis (kb. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1381",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1381_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

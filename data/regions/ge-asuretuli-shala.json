@@ -1,0 +1,153 @@
+{
+ "id": "ge-asuretuli-shala",
+ "name": {
+  "local": "ასურეთული შალა",
+  "translit": "Asuretuli Shala"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 984",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1029",
+     "title": "National Wine Agency of Georgia: Asuretuli Shala",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1029"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 24/11/2022."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/1029",
+   "title": "National Wine Agency of Georgia: Asuretuli Shala",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1029"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "asuretuli-shavi",
+   "shavkapito",
+   "tavkveri"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Asuretuli Shala\" shall be produced only with grapes of vine Asuretuli Shavi cultivated in the micro-zone Asuretuli Shala. Usage of Takveri and Shavkapito in 15% together with Asuretuli Shavi is permitted, as well.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1029",
+    "title": "National Wine Agency of Georgia: product specification of Asuretuli Shala (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   44.6672,
+   41.5931
+  ],
+  "bbox": [
+   44.6472,
+   41.5731,
+   44.6872,
+   41.6131
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1029",
+    "title": "National Wine Agency of Georgia: product specification of Asuretuli Shala (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Asureti). The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 750,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1029",
+    "title": "National Wine Agency of Georgia: product specification of Asuretuli Shala (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "11%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1029",
+    "title": "Appellation of origin specification: Asuretuli Shala",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
+ }
+}

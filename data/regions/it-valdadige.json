@@ -1,0 +1,302 @@
+{
+ "id": "it-valdadige",
+ "name": {
+  "local": "Valdadige",
+  "alt": [
+   "Etschtaler"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0474",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0474 — Valdadige / Etschtaler",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5441"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valdadige.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.13979,
+   46.16235
+  ],
+  "bbox": [
+   8.20961,
+   44.97902,
+   11.61581,
+   46.79755
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "corbeau",
+   "diolinoir",
+   "erbamat",
+   "garganega",
+   "goldtraminer",
+   "gosen",
+   "groppello-di-mocasina",
+   "groppello-di-revo",
+   "groppello-gentile",
+   "helios",
+   "iasma-eco-1",
+   "iasma-eco-2",
+   "iasma-eco-3",
+   "iasma-eco-4",
+   "johanniter",
+   "kerner",
+   "lagarino-bianco",
+   "lagrein",
+   "lambrusco-a-foglia-frastagliata",
+   "lambrusco-del-casetta",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "maor",
+   "marzemino",
+   "merlot-noir",
+   "montagna",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "nosiola",
+   "pavana",
+   "perricone",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "portugieser-blau",
+   "rebo",
+   "regent",
+   "riesling-weiss",
+   "rossara",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "sennen",
+   "silvaner-gruen",
+   "solaris",
+   "souvignier-gris",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "terlaner",
+   "teroldego",
+   "trebbiano-toscano",
+   "veltliner-gruen",
+   "verdot-petit",
+   "viognier",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   },
+   {
+    "name": "Negrara N",
+    "why": "ambiguous: [8448, 8449, 22682]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "lambrusco-del-casetta": "Casetta",
+   "chardonnay-blanc": "Chardonnay",
+   "diolinoir": "Diolinoir",
+   "blaufraenkisch": "Franconia",
+   "garganega": "Garganega",
+   "goldtraminer": "Goldtraminer",
+   "gosen": "Gosen",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "kerner": "Kerner",
+   "lagarino-bianco": "Lagarino",
+   "lagrein": "Lagrein",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "manzoni-bianco": "Manzoni Bianco",
+   "maor": "Maor",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "pinot-meunier": "Meunier",
+   "moscato-giallo": "Moscato Giallo",
+   "nosiola": "Nosiola",
+   "montagna": "Paolina",
+   "pavana": "Pavana",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "portugieser-blau": "Portoghese",
+   "rebo": "Rebo",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rossara": "Rossara",
+   "saint-laurent": "Saint Laurent",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "sennen": "Sennen",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "corbeau": "Turca",
+   "veltliner-gruen": "Veltliner",
+   "erbamat": "Verdealbara",
+   "viognier": "Viognier",
+   "zweigeltrebe-blau": "Zweigelt",
+   "terlaner": "Biancaccia",
+   "carmenere": "Carmenere",
+   "groppello-di-revo": "Groppello Di Revo",
+   "helios": "Helios",
+   "iasma-eco-1": "Iasma Eco 1",
+   "iasma-eco-2": "Iasma Eco 2",
+   "iasma-eco-3": "Iasma Eco 3",
+   "iasma-eco-4": "Iasma Eco 4",
+   "johanniter": "Johanniter",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "solaris": "Solaris",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White Valdadige Short text description organoleptic characteristics: color: strawberry; perfume: vinous, pleasing and characteristic; flavor: harmonious, fresh, moderately acidic and sometimes amiable. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Red Valdadige Short text description organoleptic characteristics: color: ruby red more or less intense; perfume: vinous, pleasing; taste: harmonious, moderately acidic, sometimes loving. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Valdadige rosato Short text description organoleptic characteristics: color: pink more or less intense; perfume: vinous, pleasing, delicate; taste: soft, slightly acidic, sometimes loving. ...",
+   "original": "Valdadige bianco Breve descrizione testuale Caratteristiche organolettiche: colore: paglierino; profumo: vinoso,gradevole e caratteristico; sapore: armonico, fresco, moderatamente acido e talvolta amabile. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Valdadige rosso Breve descrizione testuale Caratteristiche organolettiche: colore: rosso rubino più o meno intenso; profumo: vinoso, gradevole; sapore: armonico, moderatamente acido, talvolta amabile. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Valdadige rosato Breve descrizione testuale Caratteristiche organolettiche: colore: rosa più o meno intenso; profumo: vinoso, gradevole, delicato; sapore: morbido, lievemente acido, talvolta amabile. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0474",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0474_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Valdadige The area stretches in the glacial morainic amphitheater of the river Adige, cultivated by porphydic sands and granite descended from the high mountain chains that flank Lake Garda affecting part of the territory of the provinces of BolzanoTrentoe Verona.The wines produced in the different types are characteristic the ampelography is particular, Pinot bianco, Pinot Grigio, Chardonnay The peculiarity of the soil and the climate of the area affect the wines produced by giving well-balanced notes of fruit and minerals for whites, notes of berries and spicy for red wines",
+   "original": "Valdadige La zona si distende nell’anfiteatro morenico glaciale del fiume Adige,colmato da sabbie porfidiche e granitiche scese dalle alte catene montuose che fiancheggiano il lago di Garda interessando parte del territorio delle provincie di BolzanoTrentoe Verona.I vini prodotti nelle diverse tipologie sono caratteristici l’ampelografia è particolare, Pinot bianco, Pinot grigio,Chardonnay,Schiava gentile,Schiava grossa,Schiava grigia,esprimono una caratterizzazione importante conferendo struttura al vino.La peculiarità del terreno e del clima della zona influiscono sui vini prodotti conferendo note di fruttato e minerali ben bilanciati per i bianchi,note di frutti di bosco e speziato per i vini rossi",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0474",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0474_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

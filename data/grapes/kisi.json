@@ -1,0 +1,90 @@
+{
+ "id": "kisi",
+ "prime_name": "KISI",
+ "display_name": "Kisi",
+ "vivc": 6283,
+ "wikidata": "Q12870330",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "DAMPALA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KISSI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MAGHRANULI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GEORGIA",
+  "parents": [
+   "ZAKATALIS TETRI"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6283",
+    "title": "VIVC passport 6283 — KISI",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6283",
+   "title": "VIVC passport 6283 — KISI",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q12870330",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "ge-akhmeta",
+  "ge-kakheti-kakhuri",
+  "ge-kisi-magraani"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

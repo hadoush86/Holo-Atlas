@@ -1,0 +1,213 @@
+{
+ "id": "hu-duna",
+ "name": {
+  "local": "Duna",
+  "alt": [
+   "Dunai"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1345",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1345 — Duna / Dunai",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6122"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-duna.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   19.67592,
+   46.76325
+  ],
+  "bbox": [
+   18.82208,
+   45.9433,
+   20.58278,
+   47.60766
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "csaba-gyoengye",
+   "cserszegi-fueszeres",
+   "ezerjo",
+   "feteasca-regala",
+   "irsai-oliver",
+   "izsaki-sarfeher",
+   "kadarka-kek",
+   "karat",
+   "koevidinka",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "nektar",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "veltliner-gruen",
+   "welschriesling",
+   "zefir",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "izsaki-sarfeher": "Arany Sárfehér",
+   "blauburger": "Blauburger",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "csaba-gyoengye": "Csabagyöngye",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerjo": "Ezerjó",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "karat": "Karát",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "koevidinka": "Kövidinka",
+   "merlot-noir": "Merlot",
+   "nektar": "Nektár",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Szürkebarát",
+   "savagnin-blanc": "Tramini",
+   "zefir": "Zefir",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines Short text description Fresh, fresh, fresh, medium-long taste, in the case of varietal tabor, fruit and flowers with fragrances, flavors, sugar content based on dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 16,67 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosenic wines Short description of Bessobol with fresh, sweet fruit odors, fruit flavours (raspberry, osipeach, cherry, currant, strawberries, etc.), possibly light wine with flowering flavourings, dry, semi-dry, f & eacute; des or sweet wine....",
+   "original": "Fehérborok Rövid szöveges leírás Friss, üde jellegu, közepesen hosszú ízu, fajtabor esetében a fajtára jellemzo gyümölcs és virág illatokkal, ízekkel, cukortartalma alapján száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 16,67 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Roséborok Rövid szöveges leírás Kékszolobol készült friss, üde gyümölcs illatokkal, gyümölcs ízekkel (málna, oszibarack, meggy, ribizli, szamóca stb.), esetleg virág aromákkal rendelkezo könnyed, élénk savakkal bíró friss bor, cukortartalma alapján száraz, félszáraz, f&eacute;lédes vagy édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1345",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The environmental characteristics of the production site are essentially determined by the subterrestrial nature. The area has a large number of calcareous sand soils. Climate relations are defined by the continental climate. Consequently, the wines produced are usually of a rapid maturation, soft character and moderate alcoholic strength. Because of the ecological specificities, wine production is one of the most economical farming sectors in this region. During the production of wine, they aim to preserve the value of the grapes. Due to the climatic conditions and the characteristics of the sand soils, the general characteristic of wines is that they are elegant, fresh, fresh, and have a delicate acidity and have a medium long aftertaste.",
+   "original": "Bor A termőhely környezeti jellemzőit alapvetően az alföldi jelleg határozza meg. A terület zömén mésztartalmú homoktalajok találhatók. A klimatikus viszonyokat a kontinentális éghajlat határozza meg. Ebből következően a termelt borok általában gyorsan érnek, lágy karakterűek és mérsékelt alkoholtartalmúak. Az ökológiai sajátosságok miatt a szőlőtermesztés az egyik leggazdaságosabb művelési ág ezen a vidéken. A borkészítés során a szőlő értékeinek megőrzésére törekednek. A klimatikus viszonyok, valamint a homoktalajok sajátosságaiból adódóan a borok általános jellemzője, hogy elegáns megjelenésűek, frissek, üde jellegűek, finom savösszetételűek, közepesen hosszú utóízűek.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1345",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

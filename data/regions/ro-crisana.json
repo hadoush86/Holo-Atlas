@@ -1,0 +1,184 @@
+{
+ "id": "ro-crisana",
+ "name": {
+  "local": "Crişana"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0105",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0105 — Crişana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10632"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-crisana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   22.84722,
+   47.17953
+  ],
+  "bbox": [
+   21.85215,
+   46.97568,
+   23.17401,
+   47.41002
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "mustoasa-de-maderat": "Mustoasă De Măderat",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ANALYTICAL AND ORGANOLEPTIC CHARACTERISTICS OF D.O.C. \"CRISANA\" WINE IN CONSUM THEIR PUT IN CONSUM A CONSOLIDATED textual Description Wines shall have the following characteristics: Acquired alcoholic strength min 11% vol total acidity (tartaric acid): min 5,5 g / l in white varieties and min 4,5 g / l in red varieties total sulphur dioxide, max: 150 mg / l for dry red wines; 200 mg / l for white wines and dry roses; Muscat Ottonel: floral shades, delicate, typical flavor of pink traminer bite: green-yellow, shiny with freshly mowed casket Sauvignon: yellow-green, sweet aroma of pinot gris: clear, white-green, with white leaf shell: Pleasant taste, shaped, similar to the summer apple Royal fescue: yellow-green aroma of apple and field flowers, balanced Riesling varietal: white-green, fruity, with pleasant acidity Chardonnay: yellow-golden aroma of acacia of acacia of acorns of ripe hay, with soft acidity Mustous of the Măderat: yellow-green of unripe lemon, with flower notes of the vine Cabernet Sauvignon: red-rubinium intense color, distinct flavor of the grass, of cherries Merlot: red-rubinium color, bright flavor of the green, sweet red, bluish, bluish, bluish, bluish, bluish, bluish, black and white, bluish, bluish, black, black and white, black and white, black, black, black and white.",
+   "original": "CARACTERISTICILE ANALITICE ŞI ORGANOLEPTICE ALE VINURILOR D.O.C. ”CRIŞANA” LA PUNEREA LOR ÎN CONSUM Descriere textuală concisă Vinurile trebuie să prezinte următoarele caracteristici: tărie alcoolică dobândită min 11 % vol aciditate totală (acid tartric): min 5,5 g/l la soiurile albe şi min 4,5 g/l la soiurile roşii dioxid de sulf total, max: 150 mg/l pentru vinuri roşii seci; 200 mg/l pentru vinuri albe şi roze seci; Muscat Ottonel: nuanţe florale, delicate, aroma tipică de muscat Traminer roz: verde-gălbui, strălucitor cu caşeu de fân proaspăt cosit Sauvignon: galben-verzui,aroma suavă de flori de soc Pinot gris: limpede, alb-verzui, cu nuanţă de coajă de pâine Fetească albă: Gust plăcut, conturat, asemănător mărului de vară Fetească regală: galben-verzui aromă de măr şi flori de câmp, echilibrat Riesling varietal: alb-verzui, fructuos, cu aciditate plăcută Chardonnay:galben-auriu aromă de flori de salcâm, cu nuanţe de fân cosit, cu aciditate moale Mustoasă de Măderat: galben-verzuie de lămâia necoaptă,cu note de floare de viţă de vie Cabernet Sauvignon:culoare roşu-rubiniu intens, aromă distinctă de iarbă, de ciorchine Merlot: culoare roşu-rubiniu, strălucitor, aromă plăcută de fructe de pădure, zmeură proaspătă, Pinot noir: culoare roşu-vişiniu închis, aromă de la cireşe, căpşuni Fetească neagră: culoare roşu-granat, aromă complexă, cu notă florală autentică Caracteristici  …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0105",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0105_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Optional Indications Legal framework: In national legislation Type of condition Additional labelling provisions: Description of the condition under the designation BIHARIA, DIOSIG, SILVANIA SIMPLE, as applicable. II. OTHER",
+   "original": "Indicatii facultative Cadru juridic: În legislaţia naţională Tip de condiţie Dispoziţii suplimentare privind etichetarea suplimentară: Descrierea condiţiei Subdenumirea de origine BIHARIA, DIOSIG, ŞIMLEUL SILVANIEI, după caz. II. ALTE INFORMAŢII",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0105",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0105_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

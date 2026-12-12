@@ -1,0 +1,249 @@
+{
+ "id": "hr-srednja-i-juzna-dalmacija",
+ "name": {
+  "local": "Srednja i Južna Dalmacija"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1661",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1661 — Srednja i Južna Dalmacija",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14964"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-srednja-i-juzna-dalmacija.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.65488,
+   43.32386
+  ],
+  "bbox": [
+   16.01429,
+   42.3922,
+   18.53374,
+   43.63517
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "babic",
+   "babica",
+   "bogdanusa",
+   "bratkovina-bijela",
+   "bratkovina-crna",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cetinjka",
+   "chardonnay-blanc",
+   "crljenak-crni",
+   "dobricic",
+   "drnekusa-vela",
+   "grk-bijeli",
+   "kadarun",
+   "kurtelaska",
+   "ljutac",
+   "malvasia-bianca-lunga",
+   "malvasia-dubrovacka",
+   "merlot-noir",
+   "mladenka",
+   "monastrell",
+   "moscato-giallo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "nincusa",
+   "okatac",
+   "plavac-mali-crni",
+   "plavac-mali-sivi",
+   "plavina-crna",
+   "posip-bijeli",
+   "posip-crni",
+   "prc-bijeli",
+   "primitivo",
+   "riesling-weiss",
+   "rkatsiteli",
+   "syrah",
+   "tamjanika-crna",
+   "tempranillo-tinto",
+   "trebbiano-toscano",
+   "viognier",
+   "vlaska",
+   "vranac",
+   "vugava",
+   "welschriesling",
+   "zilavka",
+   "zlatarica-blatska"
+  ],
+  "unresolved": [
+   {
+    "name": "Debit B",
+    "why": "ambiguous: [1533, 10171, 10423]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "babica": "Babica",
+   "babic": "Babica Plosnata Crna",
+   "bogdanusa": "Bogdanuša",
+   "bratkovina-bijela": "Bratkovina Bijela",
+   "bratkovina-crna": "Bratkovina Crvena",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cetinjka": "Cetinka",
+   "chardonnay-blanc": "Chardonnay",
+   "primitivo": "Crljenak Kaštelanski",
+   "dobricic": "Dobričić",
+   "drnekusa-vela": "Drnekuša",
+   "grk-bijeli": "Grk",
+   "kadarun": "Kadarun Crni",
+   "kurtelaska": "Kurtelaška Bijela",
+   "ljutac": "Ljutac",
+   "malvasia-dubrovacka": "Malvasija Dubrovačka Bijela",
+   "malvasia-bianca-lunga": "Maraština",
+   "merlot-noir": "Merlot",
+   "mladenka": "Mladenka",
+   "monastrell": "Monastrell",
+   "moscato-giallo": "Moscato Giallo",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "tamjanika-crna": "Muškat Ruža Crni",
+   "nincusa": "Ninčuša",
+   "okatac": "Okatac Crni",
+   "plavac-mali-crni": "Plavac Mali Crni",
+   "plavac-mali-sivi": "Plavac Mali Sivi",
+   "plavina-crna": "Plavina Crna",
+   "posip-bijeli": "Pošip Bijeli",
+   "posip-crni": "Pošip Crni",
+   "prc-bijeli": "Prč Bijeli",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "rkatsiteli": "Rkaciteli",
+   "syrah": "Syrah",
+   "mostosa": "Trbljan Bijeli",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "viognier": "Viognier",
+   "vlaska": "Vlaška",
+   "vranac": "Vranac",
+   "vugava": "Vugava",
+   "zlatarica-blatska": "Zlatarica Bijela",
+   "zilavka": "Žilavka Bijela",
+   "crljenak-crni": "Crljenak Viški",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1661",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1661_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vinogradarstvo i vinarstvo razvijeno je na cijelom području ZOI „Srednja i Južna Dalmacija“. Područje ZOI „Srednja i Južna Dalmacija“ pruža se uskim pojasom uzmorja od Trogira preko Makarske rivijere i dubrovačkog primorja do Konavala i Prevlake, uključujući sve Stvoreno dana 02-08-2016 10:50:00 Postojeći nazivi vina – Tehnička dokumentacija 5 /10 srednjodalmatinske otoke i Elafite. Na području Srednje i Južne Dalmacije vinogradarstvo i vinarstvo imaju dugu i bogatu tradiciju, a u ovim područjima predstavljaju najznačajniju granu poljoprivrede, koja je u prošlosti na ovim područjima značila život. Vinogradi su često smješteni na iznimnim pozicijama. ZOI „Srednja i Južna Dalmacija“ je, s obzirom na agroekološke uvjete, jedno od optimalnih vinogradarskih područja u srednjoj Europi. Na to ukazuje i činjenica o kontinuiranom uzgoju loze na ovim prostorima još od antičkih vremena. Zahvaljujući utjecaju blage mediteranske klime sa sumom aktivnih temperatura većom od 2000 °C koja omogućava dozrijevanje sorata IV. i V. epohe, obilju sunca i mora te plodnim flišnim tlima, specifičnim, osunčanim položajima vinograda koji tvore veličanstvene krajolike gdje se loza spaja sa morskim plavetnilom, stvorena je velika pogodnost za uzgoj vinove loze, a posebice sorte Plavac mali crni. Vina ovog područja su puna, alkoholna i ekstraktna blagih kiselina. Kiselinski profil vina preteže na stranu vinske kiseline, jabučne je vrlo malo, bitno je ispravno odrediti rok berbe kako bi se očuvale kiseline koje se u zriobi ubrzano razgrađuju zbog visokih temperatura, kako dnevnih, tako i noćnih. Sorte vinove loze koje se uzgajaju u ovom području osjetljivije su na vlagu, obzirom da u vegetaciji padne oko 300 mm oborina, a česta su i razdoblja suše. Nejednak godišnji raspored oborina omogućava suhe i tople jeseni i kasne berbe grožđa. Od takvog prezrelog i prosušenog grožđa proizvode se desertna i likerska vina. Velik je broj autohtonih sorata na ovom području (Plavac mali crni, Pošip, Grk, Malvasija dubrovačka, Tribidrag-Zinfandel). Plavac mali crni specifična je sorta koja izuzetne rezultate daje samo na iznimnim položajima južne i jugozapadne ekspozicije, dok na lošijim položajima „u polju“ daje sasvim prosječno vino. Vino: Mirna vina ovog područja su puna, alkoholna i ekstraktna blagih kiselina. Kiselinski profil vina preteže na stranu vinske kiseline, jabučne je vrlo malo, bitno je ispravno odrediti rok berbe kako bi se očuvale kiseline koje se u zriobi ubrzano razgrađuju zbog visokih temperatura, kako dnevnih, tako i noćnih. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1661",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1661_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ }
+}

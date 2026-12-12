@@ -1,0 +1,254 @@
+{
+ "id": "fr-montravel",
+ "name": {
+  "local": "Montravel"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0923",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2654",
+     "title": "Cahier des charges (PDO-FR-A0923, eAmbrosia attachment 2654)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1277 of 11 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2654",
+     "title": "Cahier des charges (PDO-FR-A0923, eAmbrosia attachment 2654)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0923 — Montravel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1006"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-montravel.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.1918,
+   44.87706
+  ],
+  "bbox": [
+   -0.00067,
+   44.83551,
+   0.27479,
+   44.92763
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "ondenc",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "ondenc": "Ondenc",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   }
+  ],
+  "roles_version": "11 octobre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) – Vins rouges : La proportion du cépage merlot N est supérieure ou égale à 50 % de l'encépagement. b) – Vins blancs : - La proportion du cépage sémillon B est supérieure ou égale à 25 % de l'encépagement. - La proportion des cépages sauvignon B et sauvignon gris G est supérieure ou égale à 25 % de l'encépagement. - La proportion du cépage ondenc B est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2654",
+   "title": "Cahier des charges (PDO-FR-A0923, eAmbrosia attachment 2654)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white and red dry wines. The minimum natural alcoholic strength by volume is 10.5% for white wines and 11% for red wines. Red wines have a maximum malic acid content of 0, 4 grams per litre at the packaging stage. White and red wines have a fermentable sugar content (glucose and fructose) of less than 3 grams per litre. After enrichment, the wines do not exceed a total alcoholic strength by volume of 13.5% for red wines and 13% for white wines. The levels of volatile acidity and total sulphur dioxide are those laid down in Community regulations. Organoleptic characteristics White wines come from the assembly of grapes or wines from at least two main grape varieties. The proportion of all the main grape varieties is more than or equal to 50% of the assembly. These white vines generally express, in the diversity of assemblages, exotic aromas, vivacity, minerality and a beautiful length in the mouth. Raised on fine lees, sometimes in oak barrels, these dry white wines are highly appreciated for their power, roundness and especially for the great mineral freshness they retain for many years. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs et rouges. Le titre alcoométrique volumique naturel minimum est de 10,5% pour les vins blancs et de 11% pour les vins rouges. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique fixée à 0, 4 gramme par litre. Les vins blancs et rouges présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure à 3 grammes par litre. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 13 % pour les vins blancs. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins blancs proviennent de l’assemblage de raisins ou de vins issus d’au moins deux cépages principaux. La proportion de l’ensemble des cépages principaux est supérieure ou égale à 50 % de l’assemblage. Ces cépages blancs s’expriment généralement, dans la diversité des assemblages, par des arômes exotiques, de la vivacité, de la minéralité et une belle longueur en bouche. Elevés sur lies fines, parfois en fûts de chêne, ces vins blancs secs sont très appréciés pour leur puissance, leur rondeur et surtout pour la grande fraîcheur minérale qu’ils conservent de nombreuses années. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0923",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0923_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area lies in the western part of the Dordogne department. Limited by the Dordogne valley in the south and the Landais forest in the north and east, this area rests on a plateau cut by the estrop and Lidoire valleys and is thus spread over the territory of 14 communes. The geological substrate corresponds to the maximum extension of the sea to the Oligocene with, the deposits of limestone with \"asteria\", to the west, and a more clayy facies to the east. The whole of this substrate is covered by the molasses of the river-lacustrine formation, \"L'agenais\". In the north, this assemblage disappears, to the benefit of a detritic system called \"Sables and gravels du Périgord\", resulting from the dismantling of the granitic arenas of the Massif Central, and consisting of lenticular deposits characterized by alternating coarse sands or gravels with silty clay intercalations. Finally, in the Dordogne valley, quaternary alluvions, consisting of severe sands and silts, are distributed in a diversified way. The parcels for harvesting grapes are precisely defined. Delimited area is based on three major soil types developed on the slopes as a function of substrate: -On the molasses generally clay-silicose soils develop, slightly beating with clear acidity and marked potassium deficiency, -On the limestone with \"asteria\" develop characteristic argilo-calcar soils, with a strong chlorosing power, -On the \"Sables and gravels of the Périgord\" develop swinging acidic-limonous-sable soils. The geographical area, which is about 100 kilometres from the Atlantic Ocean, has a full ocean climate. The mild temperatures in the spring and autumn allow an optimal run of the vegetative cycle of the vine with an early budding and a late fall of the leaves. Rains, abundant in May and lower in summer, are sufficient to ensure a regular water supply for the plant. The geographical area of \"Montravel\" constitutes a unique territory in Bergerac with a relief of hills whose boundary is clearly marked to the east by an important meander of the Dordogne which comes to strike against the rocky eperon of the town of Fleix. The vine is omnipresent in the landscape, installed on the hills that grow above the limestone with \"asteria\". ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe dans la partie occidentale du département de la Dordogne. Limitée par la vallée de la Dordogne au sud et la forêt du Landais au nord et à l’est, cette zone repose sur un plateau découpé par les vallées de l’Estrop et de la Lidoire et se répartit ainsi sur le territoire de 14 communes. Le substratum géologique correspond à l’extension maximale de la mer à l’Oligocène avec, le dépôt de calcaire à « astéries », à l’ouest, et d’un faciès plus argileux à l’est. L’ensemble de ce substratum est recouvert par les molasses de « l’agenais », formation fluvio-lacustre. Au nord, cette assise disparaît, au profit d’un système détritique dénommé « Sables et graviers du Périgord », issu du démantèlement des arènes granitiques du Massif Central, et constitué de dépôts lenticulaires caractérisés par une alternance de sables grossiers ou de graviers avec des intercalations d’argiles silteuses. Enfin, dans la vallée de la Dordogne, des alluvions quaternaires, constituées de graves, sables et limons se répartissent de façon diversifiée. Les parcelles destinées à la récolte des raisins sont précisément délimitées. L’aire parcellaire délimitée repose sur trois grands types de sols développés sur les coteaux en fonction du substratum : -Sur les molasses se développent des sols généralement argilo-siliceux, légèrement battants avec une acidité nette et une carence en potasse marquée, -Sur le calcaire à « astéries » se développent des sols argilo-calcaires caractéristiques, avec un fort pouvoir chlorosant, -Sur les « Sables et graviers du Périgord » se développent des sols acides argilo-limono-sableux battants. La zone géographique, qui se situe à environ une centaine de kilomètres de l’Océan Atlantique, bénéficie pleinement d’un climat océanique. La douceur des températures au printemps et en automne permet un déroulement optimal du cycle végétatif de la vigne avec un débourrement précoce et une chute tardive des feuilles. Les pluies, abondantes en mai et plus faibles en été, suffisent pour assurer une alimentation hydrique régulière de la plante. La zone géographique de « Montravel » constitue un territoire unique en Bergeracois avec un relief de coteaux dont la limite est nettement marquée à l’est par un important méandre de la Dordogne qui vient buter contre l’éperon rocheux de la commune du Fleix. La vigne est omniprésente dans le paysage, installée sur les coteaux qui se développent au-dessus du calcaire à « astéries ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0923",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0923_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

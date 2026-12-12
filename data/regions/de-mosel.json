@@ -1,0 +1,549 @@
+{
+ "id": "de-mosel",
+ "name": {
+  "local": "Mosel"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1270",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "other_register_ids": [
+   "PDO-DE-A1270-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1270 — Mosel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4648"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1270-AM03 — Mosel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22708"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": true,
+  "missing": [
+   "history with dated sources",
+   "vintage chart (no reachable published source yet)",
+   "blind-tasting markers",
+   "service and pairings",
+   "consolidated specification after AM04 (variety list in the app still from the pre-2023 dataset)"
+  ],
+  "reviewed_on": "2026-12-11"
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-mosel.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.03597,
+   49.93146
+  ],
+  "bbox": [
+   6.35695,
+   49.45261,
+   7.69596,
+   50.41032
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Devonian slate, quartzitic sandstone and quartzite (Rhenish Slate Mountains)",
+    "lithology": "Tonschiefer, quarzitische Sandsteine, Quarzite",
+    "geological_age": "Devonian; folded in the Carboniferous",
+    "origin": "Marine sediments (sands near the coast, silts and clays offshore) lithified and folded into the Rheinisches Schiefergebirge"
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "Triassic sandstone, shell limestone and Keuper (Upper Mosel / Trier basin)",
+    "lithology": "Buntsandstein, Muschelkalk, Keuper",
+    "geological_age": "Triassic (Mesozoic)",
+    "origin": "River and wind deposits (Buntsandstein) and later marine/lagoonal sediments"
+   }
+  ],
+  "drainage_note": "The specification describes Middle and Lower Mosel vineyards in a narrow, incised valley cut into Devonian rocks, versus the softer Mesozoic rocks of the Trier basin.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7289",
+    "title": "Produktspezifikation g.U. Mosel (gU Mosel_111219.pdf), eAmbrosia PDO-DE-A1270",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "2011 version; later amendments published in OJ C 252 (1.7.2022), OJ C/2024/1037 and OJ C/2026/1628 not yet reviewed"
+   }
+  ]
+ },
+ "topography": {
+  "alt_min_m": 65,
+  "alt_max_m": 375,
+  "alt_mean_m": 180,
+  "aspect_note": "Vineyards mainly exposed SE-S-SW (about 50 %); mean exposure 195° (SSW) over the whole region.",
+  "units": [
+   "Obermosel (Perl-Konz)",
+   "Trierer Talweitung (Konz-Schweich)",
+   "Mittelmosel (Schweich-Moselkern)",
+   "Unteres Moseltal (Moselkern-Koblenz)"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7289",
+    "title": "Produktspezifikation g.U. Mosel (gU Mosel_111219.pdf), eAmbrosia PDO-DE-A1270",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "2011 version; later amendments published in OJ C 252 (1.7.2022), OJ C/2024/1037 and OJ C/2026/1628 not yet reviewed"
+   }
+  ]
+ },
+ "sommelier": {
+  "tasting": {
+   "nose": {
+    "primary": [
+     "varietal fruit and ripeness aromas, from herbal to fruity, spicy or floral"
+    ],
+    "tertiary": [
+     "honeyed and exotic notes in nobly sweet wines"
+    ]
+   },
+   "palate": {},
+   "quality_readiness": "Official description: from delicate ('feingliedrig') to full-bodied ('gehaltvoll'), with a fine acid structure ('feine Säurestruktur')."
+  },
+  "label_terms": [
+   {
+    "term": "Qualitätswein",
+    "lang": "de",
+    "en": "quality wine (PDO)",
+    "meaning": "PDO wine meeting the must-weight minimum (55° Oechsle for Riesling)."
+   },
+   {
+    "term": "Prädikatswein",
+    "lang": "de",
+    "en": "quality wine with distinction",
+    "meaning": "PDO wine of a Prädikat level; no enrichment allowed."
+   },
+   {
+    "term": "Kabinett",
+    "lang": "de",
+    "en": "Kabinett",
+    "meaning": "Lowest Prädikat; ≥ 73° Oechsle (Elbling 70°)."
+   },
+   {
+    "term": "Spätlese",
+    "lang": "de",
+    "en": "late harvest",
+    "meaning": "≥ 80° Oechsle for Riesling, Elbling and Müller-Thurgau."
+   },
+   {
+    "term": "Auslese",
+    "lang": "de",
+    "en": "selected harvest",
+    "meaning": "≥ 88° Oechsle for Riesling, Elbling and Müller-Thurgau."
+   },
+   {
+    "term": "Beerenauslese",
+    "lang": "de",
+    "en": "selected berries",
+    "meaning": "≥ 110° Oechsle."
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "lang": "de",
+    "en": "selected dried (botrytised) berries",
+    "meaning": "≥ 150° Oechsle."
+   },
+   {
+    "term": "Eiswein",
+    "lang": "de",
+    "en": "ice wine",
+    "meaning": "≥ 110° Oechsle."
+   },
+   {
+    "term": "Sekt b.A. / Winzersekt",
+    "lang": "de",
+    "en": "quality sparkling wine of the region / grower's sparkling",
+    "meaning": "Traditional terms listed in the single document."
+   },
+   {
+    "term": "Weissherbst",
+    "lang": "de",
+    "en": "single-variety rosé",
+    "meaning": "Traditional term listed in the single document."
+   },
+   {
+    "term": "Classic",
+    "lang": "de",
+    "en": "Classic",
+    "meaning": "Traditional term listed in the single document."
+   }
+  ],
+  "note": {
+   "beginner": "The Mosel is a narrow river valley cut into slate, with very steep vineyards. Its wines show ripe-fruit and floral aromas with a fine acid structure, and range from dry to nobly sweet.",
+   "expert": "The specification ties quality to slope: the highest solar radiation falls on the Steil- and Steilstlagen (steep and steepest sites) above an incised Devonian slate valley, at a growing-season mean of only 14.1 °C. Prädikat thresholds for Riesling (Kabinett 73°, Spätlese 80°, Auslese 88° Oechsle) are lower than for 'other white varieties', which reflects Riesling's place here. The single document's word 'mineralität' is a tasting descriptor; a direct soil-to-glass transfer is not established."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7289",
+    "title": "Produktspezifikation g.U. Mosel (gU Mosel_111219.pdf), eAmbrosia PDO-DE-A1270",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "2011 version; later amendments published in OJ C 252 (1.7.2022), OJ C/2024/1037 and OJ C/2026/1628 not yet reviewed"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11673",
+    "title": "Einziges Dokument / Technische Unterlage g.U. Mosel (Ares(2011)1393672)",
+    "publisher": "European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "dataset": "Product specification (official reference values)",
+  "official_reference": {
+   "annual_mean_c": 9.7,
+   "growing_season_mean_c": 14.1,
+   "rain_annual_mm": 760,
+   "rain_share_growing_season_pct": 60,
+   "solar_radiation_gs_wh_m2": 652000,
+   "note": "Values stated in the product specification (section 8.2); highest radiation on the steep and steepest slopes."
+  },
+  "influences": [
+   "river valley",
+   "steep slopes (Steil- und Steilstlagen) with highest solar radiation"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7289",
+    "title": "Produktspezifikation g.U. Mosel (gU Mosel_111219.pdf), eAmbrosia PDO-DE-A1270",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "2011 version; later amendments published in OJ C 252 (1.7.2022), OJ C/2024/1037 and OJ C/2026/1628 not yet reviewed"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "max_yield_hl_ha": 125,
+   "must_weight": [
+    {
+     "term": "Qualitätswein (Riesling, Elbling); Dornfelder 68 °Oe as standard, 65 °Oe (8.3 % vol) in years of exceptional weather if the Schutzgemeinschaft Mosel board decides (AM01)",
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett (Riesling and every other variety except Elbling, which needs 70)",
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese (Riesling, Elbling, Müller-Thurgau)",
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese (Riesling, Elbling, Müller-Thurgau)",
+     "value": 88,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese (all varieties)",
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Eiswein (all varieties)",
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese (all varieties)",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "Qualitätswein may be enriched to at most 15 % vol total. Wine made without any enrichment may exceed 15 % vol (AM01). Prädikatswein may not be enriched (made explicit in AM02).",
+   "sweetening": "Only with grape must.",
+   "prohibited_for_praedikat": "Partial dealcoholisation, concentration and oak chips.",
+   "blending": "Red and white grape products may not be blended except for Rotling (§ 32(2) WeinV).",
+   "varieties_note": "Permitted varieties were revised twice. AM02 removed synonyms and added, among others, Chenin Blanc, Viognier, Savagnin Blanc, Sauvignon Gris, Arinto, Fernão Pires, Gamay Noir, Grenache Noir, Nebbiolo, Lagrein, Tempranillo, Touriga Nacional, Primitivo and Divico. AM04 added Alvarinho, Sémillon, Blütenmuskateller, Soreli, Voltis, Levitage and Schwarzblauer Riesling, and deleted 19 white and 16 red varieties (including Blauburger, Cabernet Carbon, Deckrot, Helfensteiner and Septimer). Wines made only from new numbered strains must be sold without a variety name (AM02). The app's permitted-grape list comes from the Candiago et al. 2022 dataset, which predates AM02 and AM04.",
+   "single_vineyard": "AM04 adds provisions on the production of individual-vineyard wines (Einzellagen). The full consolidated specification text has not been read yet."
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7289",
+    "title": "Produktspezifikation g.U. Mosel (gU Mosel_111219.pdf), eAmbrosia PDO-DE-A1270",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung / Land Rheinland-Pfalz, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "2011 version, read with the amendment notices listed below"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2022.252.01.0049.01.ENG",
+    "title": "Standard amendment PDO-DE-A1270-AM01 'Mosel' (OJ C 252, 1.7.2022)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2024/1037/oj",
+    "title": "Standard amendment PDO-DE-A1270-AM02 'Mosel' (C/2024/1037)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2026/1628/oj",
+    "title": "Standard amendment PDO-DE-A1270-AM04 'Mosel' (C/2026/1628)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "accent",
+   "acolon",
+   "arnsburger",
+   "auxerrois",
+   "bacchus-weiss",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-blanc",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dakapo",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "goldriesling",
+   "huxelrebe",
+   "johanniter",
+   "juwel",
+   "kerner",
+   "kernling",
+   "merlot-noir",
+   "merzling",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "optima",
+   "ortega",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "prinzipal",
+   "prior",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-weiss",
+   "rondo",
+   "rubinet",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schoenburger",
+   "solaris",
+   "syrah",
+   "veltliner-gruen"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Roter Muskateller Rg",
+    "why": "ambiguous: [8186, 8248, 12931]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "bolero": "Bolero",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldriesling": "Goldriesling",
+   "veltliner-gruen": "Grüner Veltliner",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "ortega": "Ortega",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "elbling-rot": "Roter Elbling",
+   "rubinet": "Rubinet",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "solaris": "Solaris",
+   "syrah": "Syrah",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "riesling-weiss": "Weißer Riesling",
+   "optima": "Optima"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values which have to be achieved for the wine varieties indicated in order to be able to use the designation: • Existing alcohol content of at least 5.5% vol. 7.0%vol for quality wine • Total alcoholic strength after enrichment max. 15% vol • Total sugar content according to Part A + B of Annex XIV to Regulation (EC) No 607/2009 Without prejudice to the conditions of use mentioned above in Part A of Annex XIV, the sugar content may not differ by more than 3 g/l and from Part B by more than 1 g/l from the indication on the label of the product. ...",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0%vol bei Qualitätswein •· Gesamtalkoholgehalt nach Anreicherung max. 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil A darf der Zuckergehalt um nicht mehr als 3g/l und von Teil B um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology The Mosel wine-growing region, whose vineyards are predominantly located along the Mosel River and its tributaries Saar and Ruwer stretches over several natural units. From southwest to northeast are to be distinguished: the Obermosel (Perl to Konz), the Trier valley expansion (Konz to Schweich), the Mittelmosel (Schweich to Moselkern) and the Lower Mosel valley (Moselkern to Koblenz). Morphologically, the Moselle can be roughly divided into two sections. In the natural units Obermosel and Trierer valley expansion, the Moselle winds in the rather soft Mesozoic rocks (Buntsandstein, Muschelkalk and Keuper) of the Trier Bay. On the other hand, the river meanders in the natural spatial units of Central and Lower Mosel in a narrow Kerbtal valley cut into Devonian rocks of the Rhine shale mountains. On Mosel, Saar and Ruwer you will find vineyards at altitudes of about 65 to 375 m above NN. On average, the vineyards are located at a height of 180 m above NN. The vineyards are mainly (50%) exposed to SE-S-SW, the vineyards show an average exposure of 195° (SSW) relative to the entire growing area. 8.1.2. Geology In the Mosel wine region, Devonian rocks dominate by far. At the time of Devon, sediments were deposited in a sea basin. Near the coast these were sands, in the coastal distance Silte and Tone. In the Carboniferous Mountains, these now solidified deposits were unfolded into a mountain range (\"Rhine Shale Mountains\"). Today, in the areas where Devonian rocks stand, we find mainly quartzite sandstones, quartzites and (clay) slate. In the Buntsandstein deposited in the area of today's Trier Bay river and wind deposits, which today appear as sandstones. In the following periods – mussel lime and Keuper – calcareous marine deposits formed in the area of Trier Bay. Only in the area of the Obermosel are rocks of Keuper and mussel limestone found 8.2. Natural influences The weather data is an annual average with daily average temperatures of 9.7° C, in the growing season itself the average temperature is 14.1° C. Annual precipitation averages 760 mm, with 60 % of precipitation falling during the growing season. On average, the vines receive a direct solar radiation of 652,000 Wh/m during the 2 growing season. ...",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Weinbaugebiet Mosel, dessen Weinberge überwiegend entlang des Flusses Mosel liegen und seine Nebenflüsse Saar und Ruwer erstreckt sich über mehrere naturräumliche Einheiten. Von Südwest nach Nordost sind zu unterscheiden: die Obermosel (Perl bis Konz), die Trierer Talweitung (Konz bis Schweich), die Mittelmosel (Schweich bis Moselkern) und das Untere Moseltal (Moselkern bis Koblenz). Morphologisch kann man die Mosel grob in zwei Abschnitte untergliedern. In den naturräumlichen Einheiten Obermosel und Trierer Talweitung windet sich die Mosel in den recht weichen mesozoischen Gesteinen (Buntsandstein, Muschelkalk und Keuper) der Trierer Bucht. Dagegen mäandriert der Fluss in den naturräumlichen Einheiten Mittel-und Untermosel in einem in devonische Gesteine des Rheinischen Schiefergebirges eingeschnittenen engen Kerbtal. An Mosel, Saar und Ruwer findet man weinbaulich genutzte Flächen in Höhen von etwa 65 bis 375 m über NN. Im Durchschnitt befinden sich die Rebflächen in einer Höhe von 180 m über NN. Die Weinberge sind hauptsächlich (zu 50%) SE-S-SW exponiert, bezogen auf das gesamte Anbaugebiet zeigen die Rebflächen eine durchschnittliche Exposition von 195° (SSW). 8.1.2. Geologie Im Weinbaugebiet Mosel dominieren bei Weitem devonische Gesteine. Zur Zeit des Devons lagerten sich in einem Meeresbecken Sedimente ab. In Küstennähe waren dies Sande, in Küstenferne Silte und Tone. Im Karbon wurden diese mittlerweile verfestigten Ablagerungen zu einem Gebirge („Rheinisches Schiefergebirge“) aufgefaltet. Heute finden wir in den Bereichen in denen devonische Gesteine anstehen hauptsächlich quarzitische Sandsteine, Quarzite und (Ton-) Schiefer. Im Buntsandstein lagerten sich im Bereich der heutigen Trierer Bucht Fluss-und Windablagerungen ab, die heute als Sandsteine in Erscheinung treten. In den folgenden Zeitabschnitten – Muschelkalk und Keuper – bildeten sich im Bereich der Trierer Bucht kalkhaltige Meeresablagerungen. Nur im Bereich der Obermosel sind Gesteine aus Keuper und Muschelkalk zu finden 8.2. Natürliche Einflüsse Die Wetterdaten stellen sich im Jahresmittel mit Tagesdurchschnittstemperaturen von 9,7° C, in der Vegetationsperiode selbst beträgt die Durchschnittstemperatur 14,1 ° C. Die Jahresniederschlagsmenge liegt durchschnittlich bei 760 mm, wobei 60 % der Niederschläge in der Vegetationsperiode fallen. Im Schnitt erhalten die Reben während der 2 Vegetationsperiode eine direkte solare Einstrahlung von 652.000 Wh/m . …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

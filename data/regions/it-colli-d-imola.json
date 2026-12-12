@@ -1,0 +1,343 @@
+{
+ "id": "it-colli-d-imola",
+ "name": {
+  "local": "Colli d'Imola"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0290",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0290 — Colli d'Imola",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3642"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-d-imola.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.5955,
+   44.39368
+  ],
+  "bbox": [
+   11.40222,
+   44.22065,
+   11.80998,
+   44.56853
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "alicante-42205",
+   "alionza",
+   "ancellotta",
+   "barbera-nera",
+   "bombino-bianco",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canina-nera",
+   "carmenere",
+   "centesimino",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "croatina",
+   "dolcetto",
+   "durella",
+   "ervi",
+   "famoso",
+   "fiano",
+   "fogarina",
+   "fortana-nera",
+   "friulano",
+   "gamay-noir",
+   "garganega",
+   "granadera",
+   "groppello-gentile",
+   "lambrusco-a-foglia-frastagliata",
+   "lambrusco-barghi",
+   "lambrusco-benetti",
+   "lambrusco-di-sorbara",
+   "lambrusco-grasparossa",
+   "lambrusco-maestri",
+   "lambrusco-marani",
+   "lambrusco-montericco",
+   "lambrusco-oliva",
+   "lambrusco-salamino",
+   "lambrusco-viadanese",
+   "malbo-gentile",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "marsanne",
+   "marzemino",
+   "melara",
+   "merlese",
+   "merlot-noir",
+   "montepulciano",
+   "montu",
+   "mostosa",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "negretto",
+   "ortrugo",
+   "perla-dei-vivi",
+   "pignoletto",
+   "pinot-blanc",
+   "pinot-noir",
+   "raboso-veronese",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "ruggine",
+   "sangiovese",
+   "santa-maria",
+   "sauvignon-blanc",
+   "semillon",
+   "sgavetta",
+   "syrah",
+   "termarina",
+   "terrano",
+   "trebbianina",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "uva-longanesi",
+   "uva-tosca",
+   "verdea",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vernaccia-di-san-gimignano",
+   "vernaccina",
+   "veruccese",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   },
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   },
+   {
+    "name": "Spergola B",
+    "why": "ambiguous: [8075, 10790, 12997]"
+   },
+   {
+    "name": "Uva Del Tunde' N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alicante-42205": "Alicante",
+   "alionza": "Alionza",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "vernaccia-di-san-gimignano": "Bervedino",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canina-nera": "Canina Nera",
+   "centesimino": "Centesimino",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "durella": "Durella",
+   "ervi": "Ervi",
+   "fiano": "Fiano",
+   "fogarina": "Fogarina",
+   "fortana-nera": "Fortana",
+   "gamay-noir": "Gamay",
+   "garganega": "Garganega",
+   "groppello-gentile": "Groppello Gentile",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "lambrusco-barghi": "Lambrusco Barghi",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-montericco": "Lambrusco Montericco",
+   "lambrusco-oliva": "Lambrusco Oliva",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "marzemino": "Marzemino",
+   "melara": "Melara",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "negretto": "Negretto",
+   "ortrugo": "Ortrugo",
+   "perla-dei-vivi": "Perla Dei Vivi",
+   "verdot-petit": "Petit Verdot",
+   "pignoletto": "Pignoletto",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "ruggine": "Ruggine",
+   "sangiovese": "Sangiovese",
+   "santa-maria": "Santa Maria",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "sgavetta": "Sgavetta",
+   "syrah": "Syrah",
+   "termarina": "Termarina",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbianina": "Trebbianina",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "granadera": "Uva Del Fantini",
+   "uva-longanesi": "Uva Longanesi",
+   "uva-tosca": "Uva Tosca",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vernaccina": "Vernaccina",
+   "veruccese": "Veruccese",
+   "carmenere": "Carmenere",
+   "famoso": "Famoso",
+   "lambrusco-benetti": "Lambrusco Benetti",
+   "montu": "Montu'",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Colli d’Imola\" white wine also with specification of vine Short text description Thanks to the placement of vines in the most congenial environments in the area of Colli d’Imola it is possible to obtain a wide range of products and quality consistent with the various needs of consumers. The whites are characterized by a straw yellow color, an odor that combines pleasant winefulness with a slight fruity that contributes to making it more pleasant; the taste varies from dry to sweet, with a particularly noticeable harmonicness. In the soils rich in clay and limestone you can have white wines with more accentuated structure, to the point to lend itself to a possible aging in wood, obtaining complex and attractive bouquets. ...",
+   "original": "\"Colli d’Imola\" vino bianco anche con specificazione di vitigno Breve descrizione testuale Grazie alla collocazione dei vitigni negli ambienti più congeniali nell’areale della Colli d’Imola è possibile ottenere una ampia gamma di prodotti e di qualità rispondente alle varie esigenze dei consumatori. I bianchi si contraddistinguono per un colore giallo paglierino, un odore che unisce alla piacevole vinosità un leggero fruttato che contribuisce a renderlo oltremodo gradevole; il sapore varia dal secco al dolce, con una armonicità particolarmente avvertibile. Nei terreni più ricchi di argilla e calcare si possono avere vini bianchi con struttura più accentuata, al punto da prestarsi ad un eventuale affinamento in legno, ottenendo bouquet complessi ed accattivanti. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0290",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0290_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Colli d'Imola\" In the area viticulture has been attested since the Middle Ages, already in 1300 we talk about Albana and Trebbiano. In the eighteenth century the wines of Imola create a good reputation, with positive reflections on export. In the 19th century, the local nobles introduced vines, mostly French, which join the local ones. A document of 1824 reports that the wines “are done properly and very appreciated”. In 1855 an experimental cellar was created to advise producers. Since the second half of the 1990s, viticulture has been greatly restructured, new techniques and wine technologies are being developed, such as frizzantatura, which allow further development of marketing.",
+   "original": "\"Colli d'Imola\" In zona la viticoltura è attestata sin dall’epoca medioevale, già nel 1300 si parla di Albana e Trebbiano. Nel Settecento i vini di Imola si creano una buona reputazione, con riflessi positivi sull’esportazione. Nell’Ottocento i nobili locali introducono vitigni, per lo più francesi, che si affiancano a quelli locali. Un documento del 1824 riferisce che i vini “sono fatti a dovere e molto apprezzati”. Nel 1855 nasce una cantina sperimentale per consigliare i produttori. Dalla seconda metà degli anni ’90 la viticoltura viene notevolmente ristrutturata, si fanno strada nuove tecniche e tecnologie enologiche, quale la frizzantatura, che consentono un ulteriore sviluppo del marketing.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0290",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0290_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

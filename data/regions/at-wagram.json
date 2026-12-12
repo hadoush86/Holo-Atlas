@@ -1,0 +1,224 @@
+{
+ "id": "at-wagram",
+ "name": {
+  "local": "Wagram"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0233",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Wagram“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011803",
+   "title": "DAC-Verordnung „Wagram“, consolidated text (Gesetzesnummer 20011803)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0233 — Wagram",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5621"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-wagram.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.95966,
+   48.34807
+  ],
+  "bbox": [
+   15.71201,
+   48.19639,
+   16.5259,
+   48.49964
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: \"Wagram\" is produced primarily as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Wagram\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: In the Wagram winegrowing region, approximately 75% of white wine is produced. The main variety of white wines is the Grüne Veltliner among the red wines of the Zweigelt. Also worth mentioning is the early red Veltliner, a variety typical of this area. The organoleptics of wines can describe as rich and spicy.",
+   "original": "Analysemerkmale: \"Wagram\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Wagram\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Im Weinbaugebiet Wagram wird zu circa 75 % Weißwein produziert. Die Hauptsorte bei den Weißweinen ist der Grüne Veltliner bei den Rotweinen der Zweigelt. Zu erwähnen ist auch der Frührote Veltliner, eine Sorte die typisch für dieses Gebiet ist. Die Organoleptik der Weine kann als gehaltvoll und würzig beschreiben.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0233",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0233_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area Information The Wagram wine region is divided into 2 different zones. On the one hand, north of the Danube, east of the Kamptal following the actual Wagram, a large terrain step about 30 km to the east. In this part, the vines grow on mighty loess soils into full, spicy wines. On the other hand, in the area of Klosterneuburg, northwest of Vienna, the soil is more calcareous and produces fruity, racy wines. The climate is determined by the influence of the Danube and the proximity to the Pannonian region. The nights are rather cool, which is favorable for aroma formation. Information on the product: In the Wagram winegrowing region, approximately 75% of white wine is produced. The main variety of white wines is the Grüne Veltliner among the red wines of the Zweigelt. Also worth mentioning is the early red Veltliner, a variety typical of this area. The organoleptics of wines can describe as rich and spicy. Causal context: The powerful loess layer on the Wagram is perfect for producing strong spicy Green Veltliners. The more calcareous soils around Klosterneuburg produce fruity, racy wines. The predominantly family-run winegrowing structure also passes on the traditional style of winemaking across generations, which also contributes to the distinctive character of Wagram wines.",
+   "original": "Angaben zum geografischen Gebiet Das Weinbaugebiet Wagram teilt sich in 2 unterschiedliche Zonen. Zum einen erstreckt sich nördlich der Donau, östlich an das Kamptal anschließend der eigentliche Wagram, eine große Geländestufe etwa 30 km nach Osten. In diesem Teil wachsen die Reben auf mächtigen Lößböden zu fülligen, würzigen Weinen heran. Auf der anderen Seite, im Gebiet von Klosterneuburg, nordwestlich von Wien, ist der Boden mehr kalkhaltig und bringt fruchtige, rassige Weine hervor. Das Klima wird durch den Einfluss der Donau und die Nähe zum pannonischen Raum bestimmt. Die Nächte sind eher kühl, was für die Aromabildung günstig ist. Angaben zum Erzeugnis: Im Weinbaugebiet Wagram wird zu circa 75 % Weißwein produziert. Die Hauptsorte bei den Weißweinen ist der Grüne Veltliner bei den Rotweinen der Zweigelt. Zu erwähnen ist auch der Frührote Veltliner, eine Sorte die typisch für dieses Gebiet ist. Die Organoleptik der Weine kann als gehaltvoll und würzig beschreiben. Kausaler Zusammenhang: Die mächtige Lössschicht am Wagram eignet sich perfekt um kräftige würzige Grüner Veltliner zu produzieren. Die mehr kalkhaltigen Böden rund im Gebiet um Klosterneuburg bringen fruchtige, rassige Weine hervor. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Wagram Weine beiträgt.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0233",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0233_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

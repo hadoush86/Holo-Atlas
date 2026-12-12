@@ -1,0 +1,317 @@
+{
+ "id": "fr-coteaux-d-aix-en-provence",
+ "name": {
+  "local": "Coteaux d'Aix-en-Provence"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0159",
+  "status": "registered",
+  "year_created": {
+   "value": 1985,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+     "title": "Cahier des charges (PDO-FR-A0159, eAmbrosia attachment 2337)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 24 décembre 1985 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1275 of 11 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+     "title": "Cahier des charges (PDO-FR-A0159, eAmbrosia attachment 2337)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0159 — Coteaux d'Aix-en-Provence",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 141"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-d-aix-en-provence.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.19528,
+   43.64888
+  ],
+  "bbox": [
+   4.70467,
+   43.3536,
+   5.82905,
+   43.78598
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "monastrell",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [
+   {
+    "name": "Caldoc Noir N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "garnacha-blanca"
+  ],
+  "roles_version": "11 octobre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins rouges et rosés : - Deux au moins des cépages principaux sont obligatoirement présents dans l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 20 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 30 % de l'encépagement ; - Pour les vins rosés, l'encépagement pourra, en outre, comporter les cépages listés au 1° b) ci-dessus pour la production des vins blancs, dans une proportion inférieure ou égale à 20 % de l'encépagement. b) - Vins blancs : - La proportion du cépage vermentino B est supérieure ou égale à 50 % de l'encépagement ; - La proportion de l'ensemble des cépages complémentaires est supérieure ou égale à 30 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+   "title": "Cahier des charges (PDO-FR-A0159, eAmbrosia attachment 2337)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+    "title": "Cahier des charges (PDO-FR-A0159, eAmbrosia attachment 2337)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 11 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+    "title": "Cahier des charges (PDO-FR-A0159, eAmbrosia attachment 2337)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics TITLE ALCOOMETERIC Volumetric COLOURS OF the minimum natural VINS White and rosé wines 11% Red wines 11%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. After fermentation, the wines have a fermentable sugar content (glucose + fructose) of 4 g/l or less: The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines account for 25% of production. They are balanced and fruity wines that can reach their fullness after 2 to 3 years of bottled breeding. In the nose, they have floral notes, such as violet, or vegetable, reminiscent of hay, laurel or tobacco, which then leave room for more advanced shades, such as cinnamon or fur. The wines come mainly from the grape varieties Grenache N, Mourvèdre N and Syrah N, often associated with the grape varieties Cabernet-Sauvignon N and Carignan N. Rosé wines are becoming increasingly important and account for 70% of production in 2009. These are light, soft, fruity and floral wines, mostly consumed in their youth. They are mainly made from the grape varieties grenache N, cinsaut N and counoise N. ...",
+   "original": "Caractéristiques analytiques TITRE ALCOOMÉTRIQUE volumique COULEURS DES VINS naturel minimum Vins blancs et rosés 11 % Vins rouges 11 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à 4 g/l: Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges représentent 25 % de la production. Ce sont des vins équilibrés et fruités qui peuvent atteindre leur plénitude après 2 à 3 années d’élevage en bouteille. Ils présentent, au nez, des notes florales, comme la violette, ou végétales, rappelant le foin, le laurier ou le tabac, qui laissent ensuite la place à des nuances plus évoluées, comme la cannelle ou la fourrure. Les vins sont issus principalement des cépages grenache N, mourvèdre N et syrah N, associés souvent aux cépages cabernet-sauvignon N et au carignan N. Les vins rosés occupent une place de plus en plus importante et représentent , en 2009, 70 % de la production. Ce sont des vins légers, souples, fruités et floraux, majoritairement consommés dans leur jeunesse. Ils sont essentiellement élaborés à partir des cépages grenache N, cinsaut N et counoise N. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0159",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0159_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area corresponds mainly to the western part of the lower limestone Provence and extends from the Durance, to the north, to the Mediterranean Sea, to the south, and from the Rhône Valley, to the west, to the Sainte-Victoire Mountain, to the east. It is precisely defined in 47 communes in the Bouches-du-Rhône department and 2 communes in the Var department. Three mountain ranges, eroded, extend east to west: the Nerthe (or Estaque) range, south of the Berre pond, the Fare chain, in the centre, the Costes chain and its extension, the Vernegues horst, in the north. Between these chains extend sedimentary basins: the Vitrolles basin, the La Touloubre basin and finally that of the Lower Durance, to the north, from Pelissanne to Rognes. Finally the marneous limestone links of the Trevress and that of Eguilles result from the surrection of an ancient north-south depression, from the city of Aix-en-Provence to the Durance. The geographical area benefits from an annual sunshine of 2900 hours within a Mediterranean climate. It is also subject to the effects of Mistral, a cold and dry wind, particularly common in April. The annual rainfall, which ranges from 550 mm to 680 mm, is irregularly distributed over the year, mainly concentrated in spring and autumn. The wine-growing activity is located either on marno-calcar formations giving stony soils with argilo-limonous matrix, or on formations of molasses and rites with very sandy or sandy-limonous soils. Despite its staggering coastline to the north of the Sainte-Victoire mountain, the landscape has an overall unity, linked to its characteristic morphology of a succession of small massifs and depression zones where lithological formations and comparable soils are distributed. The compact limestone massifs have large rocky outcrops mixed with very stony and shallow soils, field of tillage, garrigues and softwoods. Description of Human Factors Contributing to Linkage As with the Provençal complex, the cultivation of the vine in the geographical area is more than 2000 years old. It seems that the Aixese vineyard is already very extensive since the I century B.C. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique correspond essentiellement à la partie occidentale de la basse Provence calcaire et s’étend de la Durance, au nord, à la mer Méditerranée, au sud, et de la vallée du Rhône, à l’ouest, à la montagne Sainte-Victoire, à l’est. Elle est précisément délimitée au sein de 47 communes du département des Bouches-du-Rhône et de 2 communes du département du Var. Trois chaînes montagneuses, érodées, s’allongent d’est en ouest : la chaîne de la Nerthe (ou de l’Estaque), au sud de l’étang de Berre, la chaîne de la Fare, au centre, le chaînon des Costes et son prolongement, le horst de Vernegues, au nord. Entre ces chaînes s’étendent des bassins sédimentaires : le bassin de Vitrolles, le bassin de La Touloubre et enfin celui de la basse Durance, au nord, de Pelissanne à Rognes. Enfin les chaînons calcaires marneux de la Trevaresse et celui d’Eguilles résultent de la surrection d’une ancienne dépression nord-sud, de la ville d’Aix-en-Provence jusqu’à la Durance. La zone géographique bénéficie d’un bel ensoleillement annuel de 2900 heures au sein d’un climat de type méditerranéen. Elle est également soumise aux effets du Mistral, vent froid et sec, particulièrement fréquent au mois d’avril. La pluviométrie annuelle, qui oscille entre 550 millimètres et 680 millimètres, est répartie de façon irrégulière sur l’année, essentiellement concentrée sur le printemps et l’automne. L’activité viticole se localise, soit sur des formations marno-calcaires donnant des sols caillouteux à matrice argilo-limoneuse, soit sur des formations de molasse et de grés avec des sols très sableux ou sablo-limoneux caillouteux. Malgré son étagement du littoral au nord de la montagne Sainte-Victoire, le paysage possède une unité d’ensemble, liée à sa morphologie caractéristique faite d’une succession de petits massifs et de zones dépressionnaires où se distribuent des formations lithologiques et des sols comparables. Les massifs de calcaire compact présentent de larges affleurements rocheux mêlés de sols très caillouteux et peu profonds, domaine des taillis, des garrigues et de boisements de résineux. Description des facteurs humains contribuant au lien Comme pour l’ensemble provençal, la culture de la vigne dans la zone géographique est vieille de plus de 2000 ans. Il semble que le vignoble aixois soit er déjà très étendu dès le I siècle avant J.C. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0159",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0159_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

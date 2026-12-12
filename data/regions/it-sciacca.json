@@ -1,0 +1,277 @@
+{
+ "id": "it-sciacca",
+ "name": {
+  "local": "Sciacca"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0800",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0800 — Sciacca",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6121"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sciacca.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.13107,
+   37.55781
+  ],
+  "bbox": [
+   12.99089,
+   37.4643,
+   13.26873,
+   37.65169
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "albanello",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "carricante",
+   "catanese-nero",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "ciliegiolo",
+   "cot",
+   "fiano",
+   "frappato-di-vittoria",
+   "gaglioppo",
+   "garganega",
+   "glera",
+   "grillo",
+   "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-dubrovacka",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "merlot-noir",
+   "mondeuse-noire",
+   "montepulciano",
+   "montonico-bianco",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "nocera",
+   "perricone",
+   "pinot-blanc",
+   "pinot-noir",
+   "planta-fina",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "trebbiano-toscano",
+   "verdot-petit",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Corinto Nero N",
+    "why": "ambiguous homonym in VIVC: KORINTHIAKI MAVRO (6410); SANGIOVESE SEEDLESS (24403); SANGIOVESE (10680)"
+   },
+   {
+    "name": "Minnella Bianca B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "albanello": "Albanello",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "ciliegiolo": "Ciliegiolo",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Sciacca” white, Inzolia, Grecanico, Chardonnay, reserve Rayana. Short text description Color: straw yellow more or less intense with green or golden reflections, golden yellow load; smell: delicate, fine, fragrant, fruity, intense, characteristic, typical, persistent; taste: dry, lively, harmonious, characteristic, pleasing, fresh, full. Minimum total alcoholic strength 10,00%vol minimum reduction extract 15,0 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): “Sciacca” red, Nero d’Avola, Cabernet Sauvignon, Merlot, Sangiovese, red reserve Short text description Color: ruby red more or less intense tending to garnet; smell: vinous, dry, delicate, characteristic; taste: slightly tannic, full, harmonious, dry, round, sometimes soft, full, characteristic. ...",
+   "original": "“Sciacca” bianco, Inzolia, Grecanico, Chardonnay, riserva Rayana. Breve descrizione testuale Colore: giallo paglierino più o meno intenso con riflessi verdognoli o dorati, giallo dorato carico; odore: delicato, fine, fragrante, fruttato, intenso, caratteristico, tipico, persistente; sapore: secco, vivace, armonico, caratteristico, gradevole, fresco, pieno. Titolo alcolometrico totale minimo 10,00%vol estratto ridutttore minimo 15,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Sciacca” rosso, Nero d’Avola, Cabernet Sauvignon, Merlot, Sangiovese, rosso riserva Breve descrizione testuale Colore: rosso rubino più o meno intenso tendente al granato; odore: vinoso, asciutto, delicato, caratteristico; sapore: leggermente tannico, pieno, armonico, asciutto, rotondo, talvolta morbido, pieno, caratteristico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0800",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0800_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Sciacca\" The link with the geographical area delimited by the DOC \"Sciacca\" is proven by the interaction between the environmental peculiarities (zone of plain and hill, weaving and structure of the soils, mild climate, proximity to the sea, ventilated environment), the historical tradition and human factors (vines, breeding forms, plant sets and traditional pruning systems), the practices related to the processing of the wines (aging for the",
+   "original": "DOC \"Sciacca\" Il legame con la zona geografica delimitata della DOC “Sciacca” è comprovato dall'interazione tra le peculiarità ambientali (zona di pianura e collinare, tessitura e struttura dei terreni, clima mite, vicinanza al mare, ambiente ventilato), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini (invecchiamento per la tipologia riserva e riserva Rayana) consolidate in zona, e le tecniche produttive che permettono di ottenere le specifiche qualità delle tipologie dei vini DOC in questione",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0800",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0800_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

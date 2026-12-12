@@ -1,0 +1,96 @@
+{
+ "id": "clarin",
+ "prime_name": "CLARIN",
+ "display_name": "Clarin",
+ "vivc": 2702,
+ "wikidata": "Q1095582",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "E.M. 573-11",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "FRANCE",
+  "parents": [
+   "CARIGNAN",
+   "CINSAUT"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "UGNI BLANC X CLAIRETTE BLANCHE",
+  "breeder": "Truel, Paul",
+  "year_crossed": 1953,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2702",
+    "title": "VIVC passport 2702 — CLARIN",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2702",
+   "title": "VIVC passport 2702 — CLARIN",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1095582",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "fr-alpes-maritimes",
+  "fr-ardeche",
+  "fr-atlantique",
+  "fr-comtes-rhodaniens",
+  "fr-coteaux-d-enserune",
+  "fr-cotes-de-thau",
+  "fr-cotes-de-thongue",
+  "fr-cotes-du-lot",
+  "fr-gers",
+  "fr-haute-vienne",
+  "fr-hautes-alpes",
+  "fr-maures",
+  "fr-mediterranee",
+  "fr-mont-caume",
+  "fr-pays-d-herault",
+  "fr-pays-des-bouches-du-rhone",
+  "fr-perigord",
+  "fr-var",
+  "fr-vaucluse",
+  "fr-vicomte-d-aumelas"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

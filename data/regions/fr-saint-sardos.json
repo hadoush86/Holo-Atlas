@@ -1,0 +1,222 @@
+{
+ "id": "fr-saint-sardos",
+ "name": {
+  "local": "Saint-Sardos"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0408",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1455 of 4 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4059",
+     "title": "Cahier des charges (PDO-FR-A0408, eAmbrosia attachment 4059)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0408 — Saint-Sardos",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2012"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-sardos.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   1.08572,
+   43.88175
+  ],
+  "bbox": [
+   0.92631,
+   43.76128,
+   1.27983,
+   44.00156
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "merlot-noir",
+   "syrah",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "merlot-noir": "Merlot",
+   "syrah": "Syrah",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ]
+   }
+  ],
+  "roles_version": "4 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion du cépage syrah N est supérieure ou égale à 40% ; - La proportion du cépage tannat N est supérieure ou égale à 20% ; - La proportion du cépage merlot N est inférieure ou égale à 15%. b) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. c) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation présente un encépagement comportant au moins 2 cépages dont 1 cépage principal.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4059",
+   "title": "Cahier des charges (PDO-FR-A0408, eAmbrosia attachment 4059)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4059",
+    "title": "Cahier des charges (PDO-FR-A0408, eAmbrosia attachment 4059)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 4 novembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red and rosé wines The wines have a minimum natural alcoholic strength by volume of 11%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. For red wines, the maximum level of malic acid is set at 0.4 grams per litre on lots ready to be marketed in bulk or packaged. At the packaging stage, the wines have: - a fermentable sugar content (glucose + fructose) not exceeding 3 grams per litre for red wines and not exceeding 4 grams per litre for rosé wines; -a volatile acidity content of less than or equal to 14.3 milliequivalents per litre (0.70 expressed in grams per litre of H SO ) for red wines and less than 2 4 or equal to 11.2 milliequivalents per litre (0.55 expressed in grams per litre of H SO ) for rosé wines. 2 4 Total acidity and total sulphur dioxide levels are those laid down in Community regulations Organoleptic characteristics Only in France come from an original blend combining the syrah N and tannat N grape varieties in main grape varieties, red wines offer a unique accent. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges et rosés Les vins présentent un titre alcoométrique volumique naturel minimum de 11%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. Pour les vins rouges, la teneur maximale en acide malique est fixée 0,4 gramme par litre, sur les lots prêts à être commercialisés en vrac ou conditionnés. Au stade du conditionnement, les vins présentent : -une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre pour les vins rouges et inférieure ou égale à 4 grammes par litre pour les vins rosés ; -une teneur en acidité volatile inférieure ou égale à 14,3 milliéquivalents par litre (0,70 exprimée en grammes par litre de H SO ) pour les vins rouges et inférieure 2 4 ou égale à 11,2 milliéquivalents par litre (0.55 exprimée en grammes par litre de H SO ) pour les vins rosés. 2 4 Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la règlementation communautaire Caractéristiques organoleptiques Seuls en France à être issus d’un assemblage original alliant les cépages syrah N et tannat N en cépages principaux, les vins rouges offrent un accent unique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0408",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0408_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) – Description of the natural factors contributing to the link. The geographical area is located on the left bank of the Garonne, in Gascogne garonnaise, and more particularly in the natural region of Lomagne. The vineyard is located on the old terraces of the Garonne, deposited on the tertiary molastic substrate during the various glaciations of the quaternary. These terraces peak at almost 300 metres above sea level and descend in successive stages to the low plain of the river, which is 100 metres above sea level. More or less wide, they are interspersed by many secondary valleys. The landscape, thus composed of plateaus dissected in strips, presents slopes, often steeply sloped, with a wide range of exposures. In the south-west, the Gimone Valley is the largest secondary valley in the geographic area and updates the molass substrate. The ancient alluvials are characterized by their richness in siliceous, severe and sandy elements, and by the absence of limestone. The medium terrace is in the form of large plateaus with leached soils, of a heterogeneous nature, where are mixed silts, sands more or less coarse and clays, irregularly distributed. On the high terrace, the secondary hydrographic system cut the plateaus down. The soil is rich in gravel and pebble, as the erosion has led to the finest elements. In a flat situation, the soils show a greater deterioration and leaching than on the average terrace. On the upper levels, the oldest pebbles deposited by the river sometimes form only a thin edge at the top of the ridges between two parallel valleys. Molase slopes have argilo-calcar brown soils. The landscape is agricultural, mainly characterized by large crops, mainly cereals and oilseeds, fruit trees and market gardening (garlic, melons), few meadows and some forest massifs. The vineyard is scattered in the landscape in islets of variable size. On plateaus, large wine units are located on plots with the least fertile and best drained soils. The rest of the vineyard is located on the top of the slopes of the most exposed hillsides. Thus the geographical area extends over the territory of 23 communes, divided between the south-west of the Tarn-et-Garonne department and a northwest fringe of the Haute-Garonne department. ...",
+   "original": "Informations détaillées sur la zone géographique: a) – Description des facteurs naturels contribuant au lien. La zone géographique se situe sur la rive gauche de la Garonne, en Gascogne garonnaise, et plus particulièrement dans la région naturelle de la Lomagne. Le vignoble est implanté sur les terrasses d’alluvions anciennes de la Garonne, déposées sur le substrat molassique tertiaire au cours des différentes glaciations du quaternaire. Ces terrasses culminent à presque 300 mètres d’altitude et descendent par paliers successifs jusqu'à la basse plaine du fleuve, qui se situe à 100 mètres d’altitude. Plus ou moins larges, elles sont entrecoupées par de nombreuses vallées secondaires. Le paysage, ainsi composé de plateaux disséqués en lanières, présente des versants, souvent en forte pente, aux expositions très variées. Au sud-ouest, la vallée de la Gimone constitue la vallée secondaire la plus large de la zone géographique et met à jour le substrat molassique. Les alluvions anciennes sont caractérisées par leur richesse en éléments siliceux, graves et sables, et par l’absence de calcaire. La moyenne terrasse se présente sous la forme de larges plateaux aux sols lessivés, de nature hétérogène, où se mêlent limons, sables plus ou moins grossiers et argiles, irrégulièrement répartis. Sur la haute terrasse, le réseau hydrographique secondaire a découpé les plateaux en coteaux. L’érosion ayant entraîné les éléments les plus fins, les sols y sont riches en graviers et galets. En situation plane, les sols présentent une altération et un lessivage plus important que sur la moyenne terrasse. Sur les niveaux supérieurs, les plus anciens cailloutis déposés par le fleuve ne forment parfois plus qu'un mince liseré au sommet des crêtes entre deux vallées parallèles. Les coteaux molassiques présentent des sols bruns argilo-calcaires. Le paysage est agricole, caractérisé majoritairement par les grandes cultures, essentiellement les céréales et oléagineux, l’arboriculture fruitière et le maraîchage (ail, melons), peu de prairies et quelques massifs forestiers. Le vignoble est dispersé dans le paysage en îlots de taille variable. Sur les plateaux, des unités viticoles importantes sont implantées sur les parcelles présentant les sols les moins fertiles et les mieux drainés. Le reste du vignoble est installé sur le haut des versants des coteaux les mieux exposés. Ainsi la zone géographique s’étend sur le territoire de 23 communes, partagées entre le sud-ouest du département du Tarn-et-Garonne et une frange nord-ouest du département de la Haute-Garonne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0408",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0408_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

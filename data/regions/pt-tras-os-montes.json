@@ -1,0 +1,221 @@
+{
+ "id": "pt-tras-os-montes",
+ "name": {
+  "local": "Trás-os-Montes"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1466",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1466 — Trás-os-Montes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6341"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-tras-os-montes.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -6.58784,
+   41.39785
+  ],
+  "bbox": [
+   -7.67566,
+   41.10171,
+   -6.18935,
+   41.87143
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarinho",
+   "arinto",
+   "baga",
+   "bical",
+   "boal-branco",
+   "carrega-branco",
+   "castelao",
+   "codega-do-larinho",
+   "cornifesto",
+   "fernao-pires",
+   "gouveio",
+   "malvasia-fina",
+   "malvasia-preta",
+   "marufo",
+   "mouraton",
+   "muscat-a-petits-grains-rouges",
+   "rabigato",
+   "rufete",
+   "samarrinho",
+   "siria",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "tinta-carvalha",
+   "tinto-cao",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "vinhao",
+   "viosinho"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alvarinho": "Alvarinho",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "baga": "Baga",
+   "bical": "Bical",
+   "boal-branco": "Boal Branco",
+   "carrega-branco": "Carrega Branco",
+   "castelao": "Castelão",
+   "cornifesto": "Cornifesto",
+   "codega-do-larinho": "Côdega Do Larinho",
+   "fernao-pires": "Fernão Pires",
+   "gouveio": "Gouveio",
+   "malvasia-fina": "Malvasia Fina",
+   "malvasia-preta": "Malvasia Preta",
+   "marufo": "Marufo",
+   "muscat-a-petits-grains-rouges": "Moscatel Galego Roxo",
+   "rabigato": "Rabigato",
+   "rufete": "Rufete",
+   "samarrinho": "Samarrinho",
+   "siria": "Síria",
+   "tinta-barroca": "Tinta Barocca",
+   "tinta-carvalha": "Tinta Carvalha",
+   "tinto-cao": "Tinto Cao",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "vinhao": "Vinhão",
+   "viosinho": "Viosinho",
+   "mouraton": "Gorda"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 55.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine, sparkling wine and liqueur wine with DO Trás-os-Montes Analytical characteristics: Wines entitled to DO Trás-os-Montes must have an actual alcoholic strength of at least: Red wine – 11.5% vol.; White wine and pink wine or rosé – 11% vol.; Wine Sparkling – 10% vol., Wine Licoroso – 16.5% vol.. Organoleptic characteristics: Red wines are usually concentrated of color, with intense and complex fruity aromas, very structured and full-bodied, with tannins present but smooth, long and persistent end of mouth and with medium-high alcoholic levels. White wines normally have a citrus colour, with fresh and fruity aromas, on the palate they show correct fixed acidity and have medium-high alcoholic levels.",
+   "original": "Vinho, vinho espumante e vinho licoroso com DO Trás-os-Montes Características analíticas: Os vinhos com direito a DO Trás-os-Montes devem ter um título alcoométrico volúmico adquirido mínimo de: Vinho tinto – 11,5%vol.; Vinho branco e vinho rosado ou rosé – 11%vol.; Vinho Espumante – 10%vol., Vinho Licoroso – 16,5%vol.. Características organolépticas: Os vinhos tintos são geralmente concentrados de cor, com aromas frutados intensos e complexos, muito estruturados e encorpados, com taninos presentes mas suaves, final de boca longo e persistente e com teores alcoólicos medianamente elevados. Os vinhos brancos apresentam normalmente uma cor citrina, com aromas frescos e frutados, no paladar revelam acidez fixa correcta e apresentam teores alcoólicos medianamente elevados.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1466",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1466_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wines, sparkling wines and liqueurs Tras-os-Montes Details of the geographical area: Vineyards intended for the production of Trás-os-Montes wines and wine products shall be, or shall be installed, on soils with the following characteristics and with suitable exposure for the production of quality wine and wine products: Keys: Non-humic granite litholic soils; brown or red argilaceous Mediterranean soils and gneisses or the like; Mirandian Plateau: Non-humic granite litholic soils; brown or red Mediterranean soils of schist and gneisses; Brown or red Mediterranean soils of Valpaços: Non-humic granite litholic soils; shale. Product data: The red wines of Trás-os-Montes are usually full-bodied and have a clear appearance, ruby color to grenade with brownish reflections. Intense aroma, with notes of red fruits and muffled. Balanced flavor, good smooth and harmonious tannin structure, round and fruity, easy to drink. White wines have a clear appearance, colour citrine to golden straw, denoting the presence of a young and fresh aroma to tropical fruits, with varietal character. With a large mouth and good structure, they have a good balance of tannins, with a persistent and long mouth end. The sparkling wines, usually have a clear appearance, good effervescence continues to persist, fine and abundant bubbles. Fine and elegant aroma, with fruity notes and good aromatic expression. With a fresh and harmonious taste, good acidity balance. In the mouth they are fresh, light and appetizing. Reds have a pink and persistent foam, aroma and fruity taste with light vegetable to stand out. A fruity, fresh and correct sparkling wine. Whites feature in general fine and elegant bubble, lush aroma, exotic floral and fruity to remember lychees. Cause: The excellent and proven quality of the Trás-os-Montes region wines comes from the perfect symbiosis among several factors, such as climate (salting the various existing microclimates), the vines planted on the ground and the types of soil, which define what is the “terroir” of this region and thus allow to obtain products of unique characteristics. The climate of Trás-os-Montes is defined between very hot summers, with high temperatures and low rainfall, giving rise to complete maturations, thus allowing the production of concentrated wines of color and high alcoholic levels. ...",
+   "original": "Vinhos, vinhos espumantes e licorosos Trás-os-Montes Elementos relativos à área geográfica: As vinhas destinadas à produção dos vinhos e produtos vitivinícolas DO Trás-os-Montes devem estar, ou ser instaladas, em solos com as características a seguir indicadas e com exposição aconselhável para a produção de vinhos e produtos vitivinícolas de qualidade: Chaves: Solos litólicos não húmicos de granitos; Solos mediterrânicos pardos ou vermelhos argiláceos e gneisses ou afins; Planalto Mirandês: Solos litólicos não húmicos de granitos; Solos mediterrânicos pardos ou vermelhos de xistos e gneisses; Solos mediterrânicos pardos ou vermelhos de Valpaços: Solos litólicos não húmicos de granitos; xistos. Dados sobre o produto: Os vinhos tintos de Trás-os-Montes são geralmente encorpados e apresentam um aspecto límpido, cor rubi a granada com reflexos acastanhados. Aroma vinoso intenso, com notas de frutos vermelhos e abaunilhados. Sabor equilibrado, boa estrutura taninos macios e harmoniosos, redondo e frutado, fáceis de beber. Os vinhos brancos apresentam um aspecto límpido, cor citrina a palha dourada, denotando a presença de aroma jovem e fresco a frutos tropicais, com carácter varietal. De boca ampla e boa estrutura, apresentam um bom equilíbrio de taninos, com um final de boca persistente e longo. Os vinhos espumantes, n o geral apresentam aspecto límpido, boa efervescência continua a persistente, bolhas finas e abundantes. De aroma fino e elegante, com notas frutadas e boa expressão aromática. De sabor fresco envolvente e harmonioso, bom equilíbrio de acidez. Na boca são frescos, leves e apetecíveis.Os tintos apresentam uma espuma rosada e persistente, aroma e paladar frutado com ligeiro vegetal a sobressair. Um espumante frutado, fresco e correcto. Os brancos apresentam no geral bolha fina e elegante, aroma exuberante, floral e frutado exótico a lembrar lichias. Nexo causal: A excelente e comprovada qualidade dos vinhos da Região de Trás-os-Montes advém da simbiose perfeita entre vários factores, tais como, o clima (salientando os vários microclimas existentes), as castas implantadas no terreno e os tipos de solo, os quais definem o que é o “terroir” desta região e permitem assim obter produtos de características únicas. O clima de Trás-os-Montes define-se entre Verões muito quentes, com temperaturas altas e baixa pluviosidade, originando assim maturações completas, permitindo desta forma a produção de vinhos concentrados de cor e com teores alcoólicos elevados. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1466",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1466_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

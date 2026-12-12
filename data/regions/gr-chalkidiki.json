@@ -1,0 +1,150 @@
+{
+ "id": "gr-chalkidiki",
+ "name": {
+  "local": "Χαλκιδική",
+  "translit": "Chalkidiki"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1403",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1403 — Χαλκιδική",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7183"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moschato Alexandrias",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1403",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-chalkidiki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.39539,
+   40.29699
+  ],
+  "bbox": [
+   23.00526,
+   39.91598,
+   24.02107,
+   40.64261
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR127 Chalkidiki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1403",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine dry, semi-dry, semi-sweet Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11 % vol. - Total alcoholic strength: Minimum 11% Vol. - Minimum natural alcoholic strength: 10,5% Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 - Maximum 7,5 -Phtetic acidity expressed in acetic acid (g/l): Maximum 1,08 - Maximum content of sulphur dioxide wines (total): 200 mg/L 2. White wine semi-dry minimum alcohol strength: 11,0% Vol. - Minimum natural alcoholic strength: 10,5 % Vol. - Content in total sugars (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 - Maximum content of sulphur dioxide wines (total): 250 mg/L** 3. White semi-glucose wine - Minimum alcohol content: 11.0% Vol. 10,5 % Vol. ...",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0% Vol. --Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1403",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. For the archaic and classical period we have a lot of information on the cultivation of the vine and winery in Macedonia, mainly from texts of the period, from representations to coins mainly in the 6th century BC and to a lesser extent from representations in vases of the classical period. According to the information, there were vineyards in Halkidiki (in Mende, Skiathos, Akantos and the peninsula of Mount Athos), Thassos, Pella and Stagira, where Aristotle himself kept a vineyard. In the vineyard in Halkidiki, the most famous wine was the white wine Mendes. For many centuries it was among the famous and particularly commercial Greek wines, while other areas of Halkidiki followed with their wines (Toroni wine and Akanthos wine). In Byzantine times, the vine growing here was found in great bloom. Equally important, if not more important area for wine production in Byzantium was Halkidiki. Due to the many monasteries on Mount Athos – many more than today – and the position of wine as a basic food element of the monks, almost all of Halkidiki, both in the south and in the northwest, to the present Kalamaria, was full of vines that served for wine production. The systematic cultivation of vineyards resulted in the 10th century in an abundance of wine on Mount Athos, starting its marketing first in Thessaloniki and later its transportation by ships to other regions of Macedonia, Constantinople and other countries. The wine was stored in special warehouses in the monasteries, the valenaria, and in similar warehouses in the metochies of the monasteries throughout Halkidiki. From the old times, in ancient Akanthos, in the area of today's Ierissos Halkidiki, there was tradition of wine production, from high quality grapes. In fact, the wine of the region was known, not only in Greece, but also beyond its borders. An important role in this direction was played by the port of Ierissos, which was often a point of reference of many merchant ships. The production of wine in the area is also confirmed by Thucydides, but also by the production of vine leaves in a series of tetradrachma, which to some extent bears witness to the great export of wine, due to its very good quality. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Για την αρχαϊκή και την κλασική περίοδο έχουμε πολλές πληροφορίες για την καλλιέργεια της αμπέλου και την οινοποιία στη Μακεδονία κυρίως από κείμενα της περιόδου, από παραστάσεις σε νομίσματα κυρίως του 6ου αι π.Χ. και σε μικρότερο βαθμό από παραστάσεις σε αγγεία της κλασικής περιόδου. Σύμφωνα με τις πληροφορίες, υπήρχαν αμπελώνες στη Χαλκιδική (στη Μένδη, Σκιώνη, Άκανθο και στη χερσόνησο του Αγίου Όρους), στη Θάσο, στην Πέλλα και στα Στάγειρα, όπου και ο ίδιος ο Αριστοτέλης διατηρούσε αμπελώνα. Στον αμπελώνα στη Χαλκιδική, ο πιο ονομαστός οίνος ήταν ο λευκός οίνος Μένδης. Για πολλούς αιώνες συγκαταλεγόταν μέσα στους διάσημους και ιδιαίτερα εμπορικούς ελληνικούς οίνους, ενώ και άλλες περιοχές της Χαλκιδικής ακολουθούσαν με τα κρασιά τους (οίνος Τορώνης και οίνος Ακάνθου). Στη Βυζαντινή εποχή, η αμπελοκαλλιέργεια εδώ βρέθηκε σε μεγάλη άνθηση. Εξίσου σημαντική, αν όχι σημαντικότερη περιοχή για την οινοπαραγωγή στην περίοδο του Βυζαντίου ήταν η Χαλκιδική. Λόγω των πολλών μονών στο Άγιο Όρος -πολλών περισσότερων από ότι σήμερα-και της θέσης του κρασιού ως βασικού στοιχείου διατροφής των μοναχών, όλη σχεδόν η Χαλκιδική, τόσο στο νότο, όσο και στα βορειοδυτικά, μέχρι τη σημερινή Καλαμαριά, ήταν γεμάτη από αμπέλια που χρησίμευαν για οινοπαραγωγή. Η συστηματική καλλιέργεια των αμπελιών είχε ως ο αποτέλεσμα τον 10 αι. να υπάρχει αφθονία κρασιού στο Άγιο Όρος, να αρχίσει η εμπορία του πρώτα στη Θεσσαλονίκη και αργότερα η μεταφορά του με πλοία σε άλλες περιοχές της Μακεδονίας, στην Κωνσταντινούπολη και σε άλλες χώρες. Το κρασί αποθηκευόταν σε ειδικές αποθήκες μέσα στις μονές, τα βαγεναριά, και σε αντίστοιχες αποθήκες στα μετόχια των μονών σε όλη τη Χαλκιδική. Από τα παλιά χρόνια, στην αρχαία Ακανθο, στην περιοχή της σημερινής Ιερισσού Χαλκιδικής, υπήρχε η παράδοση της παραγωγής κρασιού, από σταφύλια εκλεκτής ποιότητας. Μάλιστα, το κρασί της περιοχής ήταν γνωστό, όχι μόνο στην Ελλάδα, αλλά και πέρα από τα σύνορα αυτής. Σημαντικό ρόλο προς αυτή την κατεύθυνση διαδραμάτισε το λιμάνι της Ιερισσού, που πολλές φορές αποτελούσε σημείο αναφοράς πολλών εμπορικών πλοίων. Η παραγωγή οίνου στην περιοχή βεβαιώνεται και από το Θουκυδίδη, αλλά και από την παράσταση φύλλων αμπελιού σε σειρά από τετράδραχμά της, που ως ένα βαθμό μαρτυρά τη μεγάλη εξαγωγή του κρασιού, λόγω της πολύ καλής ποιότητάς του. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1403",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

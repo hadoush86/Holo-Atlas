@@ -1,0 +1,764 @@
+{
+ "id": "gr-aigaio-pelagos",
+ "name": {
+  "local": "Αιγαίο Πέλαγος",
+  "translit": "Aigaio Pelagos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1602",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1602 — Αιγαίο Πέλαγος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7522"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "mavrothiriko",
+   "mavrotragano",
+   "gaidouria",
+   "aidani-mavro",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "aidani-aspro",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "tempranillo-tinto",
+   "kotsifali",
+   "athiri-lefko-kotinis",
+   "katsano",
+   "cinsaut",
+   "platania",
+   "trebbiano-toscano",
+   "mandilaria",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "8. Ημιαφρώδης οίνος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. ΠΕΡΙΓΡΑΦΉ ΤΟΥ ΟΊΝΟΥ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ημίγλυκος και γλυκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αναλυτικά χαρακτηριστικά",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος λευκός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "% Vol",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 9",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος λευκός ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3. Οίνος λευκός ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "4. Οίνος λευκός γλυκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οργανοληπτικά χαρακτηριστικά",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Στόμα με φρουτώδη φρεσκάδα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ευχάριστη δροσιά και γλυκιά επίγευση",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Στόμα γλυκό με φρουτώδη φρεσκάδα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ευχάριστη δροσιά και μακρά επίγευση",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος Ερυθρός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος Ερυθρός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "5% Vol",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα  : Μέγιστη 9",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος Ερυθρός ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα : Ελάχιστη 4",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "5**",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3.Οίνος Ερυθρός ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "4.Οίνος Ερυθρός γλυκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "στόμα με ζωντάνια και φρούτο",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "στόμα με ζωντάνια",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "φρούτο και ευχάριστη γλυκύτητα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3. Οίνος Ερυθρός ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος Ερυθρωπός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ημίξηρος ημίγλυκος και γλυκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος Ερυθρωπός ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "0% Vol",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος Ερυθρωπός ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3.Οίνος Ερυθρωπός ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "4.Οίνος Ερυθρωπός γλυκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος Λικέρ Λευκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ερυθρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "από λιαστά σταφύλια",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος Λικέρ Λευκός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος Λικέρ Ερυθρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3. Οίνος Λικέρ από Λιαστά σταφύλια",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός Λιαστός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "γλυκιά",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός ημιαφρώδης ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ημίξηρος και ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος λευκός ημιαφρώδης ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ελάχιστος αποκτημένος αλκοολικός τίτλος : 7",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Υπέρπιεση στη φιάλη: 1 έως 2",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "bar",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος λευκός ημιαφρώδης ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3.Οίνος λευκός ημιαφρώδης ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ροδάκινου",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός ημιαφρώδης ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "1. Οίνος ερυθρωπός ημιαφρώδης ξηρός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "2. Οίνος ερυθρωπός ημιαφρώδης ημίξηρος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3. Οίνος ερυθρωπός ημιαφρώδης ημίγλυκος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος αφρώδης",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ελάχιστος αποκτημένος αλκοολικός τίτλος : 9",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα : 0-3.0 ****",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ελάχιστη υπερπίεση στη φιάλη: 3 bar",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Brut nature",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Extra – Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Extra Dry",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Demi sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος λευκός αφρώδης Doux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ελάχιστος αποκτημένος αλκοολικός τίτλος: 9",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Brut nature",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα : 0-3.0",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Extra – Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιεκτικότητα σε ολικά σάκχαρα : 0-6.0",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Extra Dry",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Demi sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οίνος ερυθρωπός αφρώδης Doux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "θυμίζει βερίκοκο σε ραφινάτη κομπόστα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης οίνος ποιότητας αρωματικού τύπου",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Doux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "φρουτώδη αίσθηση στον ουρανίσκο",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης οίνος ποιότητας",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ελάχιστη υπερπίεση στη φιάλη: 3",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Brut nature",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Extra Dry",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Demi sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης λευκός οίνος ποιότητας Doux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης ερυθρωπός οίνος ποιότητας Brut",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης ερυθρωπός οίνος ποιότητας Extra Dry",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης ερυθρωπός οίνος ποιότητας Sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης ερυθρωπός οίνος ποιότητας Demi sec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αφρώδης ερυθρωπός οίνος ποιότητας Doux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ισορροπημένο στόμα με σωστές δόσεις φρούτου",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "οξύτητας και αλκοόλ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "3. ΠΑΡΑΔΟΣΙΑΚΈΣ ΕΝΔΕΊΞΕΙΣ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "τοπικός οίνος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Πύργος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Μοναστήρι",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Μετόχι",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Λιαστός",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Κτήμα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Κάστρο",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Κάβα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αρχοντικό",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αμπελώνας",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αμπέλι",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αγρέπαυλη",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "4. ΟΙΝΟΠΟΙΗΤΙΚΈΣ ΠΡΑΚΤΙΚΈΣ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση λευκών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "πρακτικής",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Περιγραφή πρακτικής",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Λευκός οίνος ΠΓΕ Αιγαίο Πέλαγος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση ερυθρών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ερυθρών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση ερυθρωπών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση οίνων λικέρ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση ημιαφρωδών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση αφρωδών οίνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "αμπελουργικές περιοχές του Αιγαίου Πελάγους",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "οίνος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση αφρωδών οίνων ποιότητας",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "εκάστοτε οίνος",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "διαρκεί τουλάχιστον ένα  μήνα",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Οινοποίηση οίνων από λιαστά σταφύλια",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Τύπος οινολογικής Ειδική οινολογική πρακτική",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Συστήματα μόρφωσης των πρέμνων",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Τύπος οινολογικής Καλλιεργητική πρακτική",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "καλλιεργητικές τεχνικές",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Μέγιστη απόδοση  ανά εκτάριο",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Μέγιστη απόδοση",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "5. ΟΡΙΟΘΕΤΗΜΈΝΗ ΠΕΡΙΟΧΉ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Αριθμός συνημμένων 1",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "χαρτών",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "6. ΟΙΝΟΠΟΙΉΣΙΜΕΣ ΠΟΙΚΙΛΊΕΣ ΑΜΠΈΛΟΥ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Voidomatis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Begleri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Monemvasia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Fokiano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Agianiotiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mandilaria Aspri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Asprouda Santorinis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kritiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vaftra",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Potamisi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chidiriotiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chiotiko Krassero",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1602",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-aigaio-pelagos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.81873,
+   37.71939
+  ],
+  "bbox": [
+   24.10216,
+   35.34181,
+   29.6502,
+   40.03423
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR42 Notio Aigaio, GR41 Voreio Aigaio). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1602",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine, semi-dry, semi-sweet and sweet analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum of 11,0 % vol. - Minimum natural alcoholic strength: 10.0 % Vol. - Content in total sugars (g/l): Maximum 9.0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 - Maximum 7.5 - Vol. expressed in acetic acid (g/l): Max 1.08 - Content of wines in sulphur dioxide (total): 200 mg/L 2. White semi-dry wine - Minimum alcohol strength: 11.0 % Vol. - Minimum natural alcoholic strength: 10.0% vol. - Minimum natural alcoholic strength: 10.0 % Vol. - Content in total sugars (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 -Content of wines in sulphur dioxide (total): 250 mg/L *** 3. White semi-sweet wine - Minimum alcohol strength obtained: 11.0 % Vol - Minimum natural alcoholic strength: 10.0% Vol. - Content in total sugars (g/l): Minimum 12,5 -Max. 45 -Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -maximum 7.5 -Vulnerable acidity expressed in acetic acid (g/l): Maximum 1,08 -Content of wines in sulphur dioxide (total): 250 mg/L 4. ...",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1602",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. Starting in the north, the vineyard in Limnos is the starting point for the historical vineyards of the Aegean islands. With Homer's references to the trade in wine, Lemnos has been cultivated since ancient times the lemon vine, as today, under the name lemnio, on both this island and the vineyard in Northern Greece. Since Turkish rule, the island has been identified with the cultivation of the Muscat of Alexandria and the production of dessert wines. In Lesvos (Mytilene), the homonymous black sweet wine, competed in quality and fame that of Chios. This wine excelled commercially for many centuries. Today, the island's wine production is minimal, unlike the production of its famous ouzo. In Chios, Ariosiosios wine was produced, the most famous and – for most tasters of the time – the best Greek wine of antiquity, but also for the next centuries. In Chios, the vine-growing \"out\" with the burning of the island by the Turks and the subsequent migration of its inhabitants. However, very recently an effort began with new plantings of vineyards. In the vineyard in Samos was produced since ancient times famous wine. However, the great wine blossom was presented in the Byzantine era and has since been permanent. Samos’ amazing sweet wine, made from white muscat, was one of the most famous Greek wines, with intense presence abroad, even in the difficult moments of the Greek vineyard. Samos vineyard is a living example of the ancient vineyards of the Aegean Sea, which the plants were cultivated in pedestrians, using unique wine-growing practices. In neighbouring Ikaria was produced the famous Pramnio wine, red dry, mentioned by Homer as the favorite of the Greeks. They had taken him with them to Troy and moved him across the northern Aegean. For many centuries, Pramnio wine has been most popular. Over time he began to be considered a type of wine and to be produced in other areas, even though his name was a place name of Ikaria. Reaching the Cyclades, the historical vineyards of the Aegean islands are almost everywhere. The vineyard in Paros, as well as Naxos, Amorgos, Kea (Jia) and Syros, had a reputation since antiquity. In some historical periods, as in Venetian rule, they flourished. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ξεκινώντας από το βορρά, αφετηρία για τους ιστορικούς αμπελώνες νησιών Αιγαίου αποτελεί ο αμπελώνας στη Λήμνο. Με ομηρικές αναφορές για το εμπόριο του κρασιού, στη Λήμνο καλλιεργείτο από την αρχαιότητα η λημνία άμπελος, όπως και σήμερα, με το όνομα λημνιό, τόσο σε αυτό το νησί, όσο και στον αμπελώνα στη Βόρεια Ελλάδα. Από την Τουρκοκρατία, το νησί ταυτίστηκε με την καλλιέργεια του μοσχάτου Αλεξανδρείας και την παραγωγή επιδόρπιων κρασιών. Στη Λέσβο (Μυτιλήνη), ο ομώνυμος ευωδιαστός μαύρος γλυκός οίνος, συναγωνιζόταν σε ποιότητα και φήμη αυτόν της Χίου. Το κρασί αυτό διέπρεψε εμπορικά για πολλούς αιώνες. Σήμερα, η οινοπαραγωγή του νησιού είναι ελάχιστη, σε αντίθεση με την παραγωγή του φημισμένου ούζου του. Στη Χίο παραγόταν ο Αριούσιος οίνος, ο πιο ονομαστός και –για τους περισσότερους γευσιγνώστες της εποχής– ο καλύτερος ελληνικός οίνος της αρχαιότητας, αλλά και των επόμενων αιώνων. Στη Χίο η αμπελοκαλλιέργεια «έσβησε» με το κάψιμο του νησιού από τους Τούρκους και την κατοπινή μετανάστευση των κατοίκων της. Ωστόσο, πολύ πρόσφατα άρχισε μια προσπάθεια με νέες φυτεύσεις αμπελώνων. Στον αμπελώνα στη Σάμο παραγόταν από την αρχαιότητα ονομαστός οίνος. Η μεγάλη όμως οινική άνθηση παρουσιάστηκε στη Βυζαντινή εποχή και από τότε είναι διαρκής. Το καταπληκτικό γλυκό κρασί της Σάμου, από μοσχάτο άσπρο, αποτελούσε ένα από τα πιο διάσημα ελληνικά κρασιά, με έντονη παρουσία στο εξωτερικό, ακόμη και στις δύσκολες στιγμές του ελληνικού αμπελώνα. Ο αμπελώνας της Σάμου είναι ένα ζωντανό παράδειγμα των αρχαίων αμπελότοπων του Αιγαίου πελάγους, που τα φυτά καλλιεργούνταν σε πεζούλες, χρησιμοποιώντας μοναδικές αμπελουργικές πρακτικές. Στη γειτονική Ικαρία παραγόταν ο περίφημος Πράμνιος οίνος, ερυθρός ξηρός, που αναφέρει ο Όμηρος σαν τον αγαπημένο των Ελλήνων. Τον είχαν άλλωστε πάρει μαζί τους στην Τροία και τον διακινούσαν σε όλο το βόρειο Αιγαίο. Για πολλούς αιώνες, ο Πράμνιος οίνος ήταν δημοφιλέστατος. Με την πάροδο του χρόνου άρχισε να θεωρείται τύπος κρασιού και να παράγεται και σε άλλες περιοχές, παρόλο που το όνομά του ήταν τοπωνύμιο της Ικαρίας. Φτάνοντας στις Κυκλάδες, παντού σχεδόν συναντώνται οι ιστορικοί αμπελώνες νησιών Αιγαίου. Ο αμπελώνας στην Πάρο, αλλά και στη Νάξο, την Αμοργό, την Κέα (Τζια) και τη Σύρο, είχαν φήμη από την αρχαιότητα. Σε ορισμένες δε ιστορικές περιόδους, όπως στη Βενετοκρατία, παρουσίασαν ιδιαίτερη άνθηση. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1602",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "id": "it-asolo-montello",
+ "name": {
+  "local": "Asolo Montello",
+  "alt": [
+   "Montello Asolo"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0460",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0460 — Asolo Montello / Montello Asolo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4733"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-asolo-montello.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.00077,
+   45.81563
+  ],
+  "bbox": [
+   11.7427,
+   45.72341,
+   12.27971,
+   45.9081
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "bela-dinka",
+   "bianchetta-trevigiana",
+   "blaufraenkisch",
+   "boschera",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "chardonnay-blanc",
+   "corbina",
+   "cot",
+   "fertilia",
+   "flavis",
+   "fleurtai",
+   "friulano",
+   "garnacha-tinta",
+   "glera",
+   "grapariol",
+   "helios",
+   "italica",
+   "johanniter",
+   "julius",
+   "lambrusco-di-sorbara",
+   "malvasia-istriana",
+   "manzoni-2-15",
+   "manzoni-2-3",
+   "manzoni-bianco",
+   "manzoni-moscato",
+   "marselan",
+   "marzemina-bianca",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "nigra",
+   "palava",
+   "perera-gialla",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "prior",
+   "prodest",
+   "raboso-piave",
+   "raboso-veronese",
+   "rebo",
+   "recantina",
+   "refosco-dal-peduncolo-rosso",
+   "regent",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "semillon",
+   "solaris",
+   "soreli",
+   "souvignier-gris",
+   "syrah",
+   "turchetta",
+   "verdiso",
+   "verdot-petit",
+   "verduzzo-friulano",
+   "verduzzo-trevigiano",
+   "viognier",
+   "welschriesling",
+   "wildbacher-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Incrocio Manzoni 2-14 N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "boschera": "Boschera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "corbina": "Corbina",
+   "fertilia": "Fertilia",
+   "flavis": "Flavis",
+   "blaufraenkisch": "Franconia",
+   "glera": "Glera",
+   "grapariol": "Grapariol",
+   "manzoni-2-3": "Incrocio Manzoni 2-3",
+   "manzoni-2-15": "Incrocio Manzoni 2. 15",
+   "italica": "Italica",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "cot": "Malbech",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-bianca": "Marzemina Bianca",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nigra": "Nigra",
+   "perera-gialla": "Perera",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "prodest": "Prodest",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "recantina": "Recantina",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "friulano": "Tocai Friulano",
+   "garnacha-tinta": "Tocai Rosso",
+   "turchetta": "Turchetta",
+   "verdiso": "Verdiso",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verduzzo-trevigiano": "Verduzzo Trevigiano",
+   "viognier": "Viognier",
+   "wildbacher-blau": "Wildbacher",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "fleurtai": "Fleurtai",
+   "bela-dinka": "Glera Lunga",
+   "helios": "Helios",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "palava": "Palava",
+   "prior": "Prior",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bianco, Bianchetta, Chardonnay, Chardonnay sparkling wine, Pinot Grigio, Pinot bianco, Pinot bianco spumante, Manzoni bianco. Short text description The white wines of the DOC, depending on the variety and the types, have a yellow color that goes from strawberries with green reflections to golden yellow more or less intense; the smell goes from slightly fruity, fine and delicate, fruity from apple to exotic fruit and hazelnut with ripening, sometimes slightly spicy; the flavor goes from full harmonious, fresh, savory and fine with a sweet hint. Total alcoholic strength 11,00 %; non-reducing extract 15,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (in % vol): 5,0 in grams per litre expressed in acid Minimum total acidity: tartaric Maximum volatile acid (in millivalents per liter): Maximum sulphur dioxide (in milligrams per liter): \"Montello -Colli Asolani\": Red, Merlot, Cabernet, Cabernet Sauvignon, Cabernet Franc, Carménère, Recantina, Venegazzù Short text description The red wines are characterized by a ruby red color, sometimes with purple reflections, tending to garnet with ageing; intense smell, tending to the ether if aged, sometimes with aromatic shades from slightly ...",
+   "original": "Bianco, Bianchetta, Chardonnay, Chardonnay spumante, Pinot grigio, Pinot bianco, Pinot bianco spumante, Manzoni bianco. Breve descrizione testuale I vini bianchi della DOC, a seconda del vitigno e delle tipologie, hanno un colore giallo che va da paglierino con riflessi verdognoli a giallo dorato più o meno intenso;l’odore va da lievemente fruttato, fine e delicato, a fruttato da mela a frutta esotica e nocciola con la maturazione, a volte leggermente speziato; il sapore va da armonico, fresco, sapido e fine con la maturazione, talvolta con lieve nota tannica, a pieno, caldo, ricco, avvolgente. Titolo alcolometrico volumico totale 11,00 %; estratto non riduttore 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): 5,0 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Montello -Colli Asolani\": Rosso, Merlot, Cabernet, Cabernet Sauvignon, Cabernet Franc, Carménère, Recantina, Venegazzù Breve descrizione testuale I vini rossi sono caratterizzati da un colore rosso rubino, talvolta con riflessi violacei, tendente al granato con l'invecchiamento; odore intenso, tendente all'etereo se invecchiato, a volte con sfumature aromatiche da leggermente  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0460",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0460_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Montello -Colli Asolani The sun exposure, the protection from winds and autumn myths generate soft and aristocratic wines. The soils help the rich phenolic composition, aromatic with herbaceous and ripe fruit aromas and a balanced sugar/acid ratio. Not too hot summers avoid early white ripening, while thermal excursions generate citrus and floral compounds enhanced by the right acidity. The hills and loose soils of the plains drain the excess rains giving the vines a balanced vigory that maintains acidity and aromas. The native varieties Bianchetta and Recantina give originality to the range of wines.",
+   "original": "Montello -Colli Asolani L’esposizione al sole, la protezione dai venti e autunni miti generano vini morbidi e aristocratici. I terreni aiutano la ricca composizione fenolica, aromatica con profumi erbacei e di frutta matura e un equilibrato rapporto zuccheri/acidi. Estati non troppo calde evitano nei bianchi maturazioni anticipate, mentre le escursioni termiche generano composti agrumati e floreali esaltati dalla giusta acidità. Le colline e i terreni sciolti delle pianure drenano le piogge in eccesso dando ai vitigni una vigoria equilibrata che mantiene acidità e aromi. Le varietà autoctone Bianchetta e Recantina danno originalità alla gamma dei vini.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0460",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0460_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

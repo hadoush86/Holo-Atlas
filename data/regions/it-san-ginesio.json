@@ -1,0 +1,211 @@
+{
+ "id": "it-san-ginesio",
+ "name": {
+  "local": "San Ginesio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0426",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0426 — San Ginesio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8020"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-san-ginesio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.29904,
+   43.12374
+  ],
+  "bbox": [
+   13.15504,
+   43.04073,
+   13.46213,
+   43.20685
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "carignan-noir",
+   "ciliegiolo",
+   "foglia-tonda",
+   "gaglioppo",
+   "lacrima",
+   "maiolica",
+   "malbo-gentile",
+   "merlot-noir",
+   "montepulciano",
+   "pinot-noir",
+   "prugnolino-medio",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "sagrantino",
+   "sangiovese",
+   "syrah",
+   "teroldego",
+   "terrano",
+   "verdot-petit",
+   "vernaccia-nera"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "foglia-tonda": "Foglia Tonda",
+   "gaglioppo": "Gaglioppo",
+   "lacrima": "Lacrima",
+   "maiolica": "Maiolica",
+   "malbo-gentile": "Malbo Gentile",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "terrano": "Terrano",
+   "prugnolino-medio": "Vernaccia Nera Grossa",
+   "vernaccia-nera": "Vernaccia Nera"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "San Ginesio Rosso Short text description DOP wines San Ginesio Rosso are characterized by ruby red color, characteristic smell, delicate, harmonious taste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): San Ginesio dry sparkling wine Short text description The DOP San Ginesio dry sparkling wines are characterized by ruby red color with reflections from violets to garnets, characteristic smell, fruity, characteristic flavor with pleasantly bitter aftertaste, persistent foam with fine grain. ...",
+   "original": "San Ginesio rosso Breve descrizione testuale I vini DOP San Ginesio rosso sono caratterizzati da colore rosso rubino, odore caratteristico, delicato, sapore armonico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): San Ginesio spumante secco Breve descrizione testuale I vini DOP San Ginesio spumante secco sono caratterizzati da colore rosso rubino con riflessi da violacei a granati, odore caratteristico, fruttato, sapore caratteristico con retrogusto gradevolmente amarognolo, spuma persistente a grana fine. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0426",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0426_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "San Ginesio The cultivation of the vine in the production area of DOP San Ginesio wines has a millenary history, dating back to the time of the Roman Empire. The presence of man has conditioned the ampelographic choices, of cultivation of the vine and of vinification that have evolved over time, as the techniques of spumantization of the autochthonous vine Vernaccia black. The interaction between these human factors and the particulate natural factors of the area that make it particularly suited to viticulture, makes San Ginesio DOP wines have peculiar and unique organoleptic characteristics.",
+   "original": "San Ginesio La coltivazione della vite nell'area di produzione dei vini DOP San Ginesio ha una storia millenaria, risale al tempo dell'impero romano. La presenza dell'uomo ha condizionato le scelte ampelografiche, di coltivazione della vite e di vinificazione che si sono evolute nel tempo, come le tecniche di spumantizzazione del vitigno autoctono Vernaccia nera. L'interazione tra i suddetti fattori umani e i particolati fattori naturali dell'area che la rendono particolarmente vocata alla viticoltura, fanno si che vini San Ginesio DOP abbiano caratteristiche organolettiche ed analitiche peculiari ed uniche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0426",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0426_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

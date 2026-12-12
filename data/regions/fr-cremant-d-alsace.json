@@ -1,0 +1,190 @@
+{
+ "id": "fr-cremant-d-alsace",
+ "name": {
+  "local": "Crémant d'Alsace"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0917",
+  "status": "registered",
+  "year_created": {
+   "value": 1976,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6040",
+     "title": "Cahier des charges (PDO-FR-A0917, eAmbrosia attachment 6040)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 24 août 1976 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "status_note": "INAO categories: Vin mousseux \"Crémant\"",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1373 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6040",
+     "title": "Cahier des charges (PDO-FR-A0917, eAmbrosia attachment 6040)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0917 — Crémant d'Alsace",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1981"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cremant-d-alsace.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.29588,
+   48.07682
+  ],
+  "bbox": [
+   7.09082,
+   47.79138,
+   7.95264,
+   49.05447
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 96.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6040",
+    "title": "Cahier des charges (PDO-FR-A0917, eAmbrosia attachment 6040)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are sparkling wines of white or rosé quality. a) -The wines after taking foam, and before degorging, do not, after enrichment, exceed the total alcoholic strength by volume of 13%. b) -The wines have after degorgement an overpressure of carbon dioxide at least equal to 4 atmospheres measured at the temperature of 20°C. (c) -The levels of total acidity, volatile acidity, total sulphur dioxide and sugar are those laid down by Community legislation. Organoleptic characteristics The white and rosé wines (the latter being from the only Pinot Noir N grape varieties) are forged on a complex and naturally acid-dominated structure that brings the wine its freshness and finesse. This acidity is accompanied by fruity notes. During breeding on lees, riper aromatic notes appear, often accompanied by buttery notes or toast. The foam is thin and light. The vast majority of wines are placed on the market to the consumer under the \"raw\" category.",
+   "original": "Caractéristiques analytiques Les vins sont des vins mousseux de qualité blancs ou rosés. a) -Les vins après prise de mousse, et avant dégorgement, ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. b) -Les vins présentent après dégorgement une surpression de gaz carbonique au moins égale à 4 atmosphères mesurée à la température de 20°C. c) -Les teneurs en acidité totale, en acidité volatile, en anhydride sulfureux total et en sucre sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins blancs et rosés (ces derniers étant issus des seuls cépages pinot noir N) sont forgés sur une structure à la fois complexe et naturellement à dominante acide qui apporte au vin toute sa fraîcheur et sa finesse. Cette acidité est accompagnée de notes fruitées. Au cours de l’élevage sur lies, des notes aromatiques plus mûres apparaissent, accompagnées souvent de notes beurrées ou de pain grillé. La mousse est fine et légère. La grande majorité des vins sont mis en marché à destination du consommateur sous la catégorie « brut ».",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0917",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0917_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is located in the northern area and is mainly located on the east side of the Vosges Piedmont. Extending 120 km long, often less than 1 km wide, the vineyard stretches from a small enclave around Cleebourg, in the north, then from Marlenheim to Strasbourg, to Thann at Mulhouse in the south. The Alsace vineyard is located on a succession of sub-vosgesian hills, interspersed with deep, diverse valleys, with a relief often accused. The altitude of the plantations is mostly between 200 meters and 400 meters. The climate is clearly semicontinental: temperature differences are significant. Winters are cold (the average January temperature is 1.9°C), and hot and dry summers (the average July temperature is above 20°C). The sum of the effective temperatures (greater than 10°C) during the vegetative period of the vine (1 April-30 September) reaches 1253°C. The ripening period of the grapes is characterized by alternating hot days and cool nights. The Vosges massif plays a protective screen against oceanic influences, amplified by foehn effect especially in autumn. This screen promotes: -a high sunshine (1800 hours per year in Colmar); -a low rainfall: the peaks of the Vosges have annual precipitation of the order of 2000 millimetres, while on the whole of the vineyard precipitation is between 500 millimetres and 650 millimetres; - excellent fall conditions. The collapse of the north-south Rhine ditch created a large network of geological faults forming a mosaic of small-surface compartments with a wide variety of geopedological situations. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est située en zone septentrionale et est principalement établie sur la face orientée à l’est du piémont des Vosges. S’étendant sur 120 km de long pour souvent moins de 1 km de large, le vignoble s’étire d’une petite enclave aux environs de Cleebourg, au Nord, puis de Marlenheim à la hauteur de Strasbourg, jusqu'à Thann à la hauteur de Mulhouse au sud. Le vignoble d’Alsace est installé sur une succession de collines sous-vosgiennes, entrecoupées de vallées profondes, diverses, avec un relief souvent accusé. L’altitude des plantations se situe majoritairement entre 200 mètres et 400 mètres. Le climat est clairement semi-continental : les écarts de température sont importants. Les hivers sont froids (la température moyenne du mois de janvier est de 1,9°C), et les étés chauds et secs (la température moyenne du mois de juillet est supérieure à 20°C). La somme des températures efficaces (supérieure à 10°C) pendant la période végétative de la vigne (1er avril-30 septembre) atteint 1253°C. La période de maturité du raisin est caractérisée par une alternance de journées chaudes et de nuits fraîches. Le massif des Vosges joue un rôle d’écran protecteur contre les influences océaniques, rôle amplifié par effet de foehn surtout en automne. Cet écran favorise : -un ensoleillement élevé (1800 heures par an à Colmar); -une pluviométrie faible : les sommets des Vosges connaissent des précipitations annuelles de l’ordre de 2000 millimètres, tandis que sur l’ensemble du vignoble, les précipitations sont comprises entre 500 millimètres et 650 millimètres; -d’excellentes conditions automnales. L’effondrement du fossé rhénan nord-sud a créé un important réseau de failles géologiques formant une mosaïque de compartiments de petite surface présentant des situations géo-pédologiques très variées. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0917",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0917_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

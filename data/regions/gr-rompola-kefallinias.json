@@ -1,0 +1,148 @@
+{
+ "id": "gr-rompola-kefallinias",
+ "name": {
+  "local": "Ρομπόλα Κεφαλληνίας",
+  "translit": "Rompola Kefallinias"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1240",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1240 — Ρομπόλα Κεφαλληνίας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7021"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-rompola-kefallinias.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   20.57785,
+   38.17939
+  ],
+  "bbox": [
+   20.47764,
+   38.09377,
+   20.69503,
+   38.26535
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "robola"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "robola": "Robola"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 8000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Natural alcoholic strength: 11,0 -12,6 % vol. -Maximum total alcoholic strength : 12,5 % vol. -Maximum alcoholic strength: 12,5 % vol. - Total sugar content: Maximum 4,0 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 4,0 -Flat acidity expression in acetic acid (g/l) : Maximum 1,08 -Content of wines in sulphur dioxide (total): 200 mg/l 1. View: White-green color with golden yellow highlights, depending on the method of vinification and the time of bottling. 2. Smells: aromas of citrus blossoms and peach, citrus fruit and citrus fruit and apple medium flavor intensity. It is characterized by a mineral presence (metality) which is a typical expression of the variety in the terroir of the island 3. Flavor: full of mouth with refreshing acidity characteristics (presence of carbon dioxide bubbles) with a long aftertaste.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Φυσικός αλκοολικός τίτλος: 11,0 -12,6 % vol. -Μέγιστος ολικός αλκοολικός τίτλος :12,5 % vol. -Μέγιστος αποκτημένος αλκοολικός τίτλος: 12,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4,0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,0 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Όψη: Λευκοπράσινο χρώμα με χρυσοκίτρινες ανταύγειες, ανάλογα με την μέθοδο οινοποίησης και τον χρόνο εμφιάλωσης. 2. Οσμή: αρώματα από άνθη εσπεριδοειδών και φρούτα ροδάκινου, κίτρου και μήλουμε μέση ένταση αρώματος. Χαρακτηρίζεται από μια ορυκτώδη παρουσία (μεταλλικότητα) η οποία είναι τυπική έκφραση της ποικιλίας στο terroir του νησιού 3. Γεύση: γεμάτο στόμα με χαρακτηριστικά δροσιστική οξύτητα (παρουσία φυσαλίδων λόγω διοξειδίου του άνθρακα) με διάρκεια επίγευσης.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1240",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1240_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link Vine growing in Kefalonia has deep roots lost in myth. Kefalos came to settle in the colony of his homeland in the Athenian land. Once he set foot on the island, he nailed the vine he had with him to remind him of his place. The Athenian land was made by the time Thinea earth, Thinia and the island was named after it. In modern times the first written testimony about the cultivation of the robotics is found in a 1520 document and relates to a census of church property. Shortly thereafter it is again mentioned in a letter from a William Defarana to the Latin Bishop of the island on 25 January 1544. In 1557 the Italian traveler Pellegrino Brocardi again mentions the robola, referring to the grape and wine produced by it, which he admires. Although some are likely to be related to white Italian varieties, it is more certain to assume that this is a native variety, since recent archaeological research has proved that vine farming has been known in Greece since the Neolithic Age and that early Greek colonization in all parts of the Mediterranean has laid the foundations for the later development of vine farming. The cultivation of Robola follows the evolution and adventures of the island continuously to this day. In 1836 Andreas Lascaratos, an iconic figure of letters for the 19th century Kefalonia, says in his poem \"The Lixouri in 1836\" in Rhapsody II, turn 54: Order and say that I said everything and sympathy because I am from Robola. It is typical that the cultivation of this variety is a structural element of local agricultural culture, from far to the present. B. Cultural, social & economic ties PDO Robola Kefalonia is the only Greek PDO wine to be named not only from the region, but also from the variety. In Kefalonia, Robola is the most widespread variety, which thrives on generally poor soils (agons), sometimes so poor that the Italians called the wine \"Vino di Sasso\", i.e. \"wine of stone\". On the mountain slopes of Enos there are still many self-contained vineyards of especially old age. The wine \"Robola Kefalonia\" is deeply interwoven with culture, local cuisine, everyday life of residents and tourism on the island. C. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: A. Ιστορικός δεσμός Η αμπελοκαλλιέργεια στην Κεφαλονιά έχει βαθιές ρίζες που χάνονται στον μύθο. Ο Κέφαλος ήρθε να εγκατασταθεί στην αποικία της πατρίδας του στην Αθηναίαν γην. Μόλις πάτησε το πόδι στο νησί κάρφωσε το κλήμα που είχε μαζί του για να του θυμίζει τον τόπο του. Η Αθηναία γη έγινε με τον χρόνο Θηναία γη, Θηνιά και το νησί πήρε το όνομά του. Στους νεώτερους χρόνους η πρώτη γραπτή μαρτυρία για την καλλιέργεια της ρομπόλας βρίσκεται σε έγγραφο του 1520 και αφορά απογραφή εκκλησιαστικής περιουσίας. Λίγο αργότερα αναφέρεται και πάλι σε επιστολή ενός Γουλιέλμου Δεφαράνα προς τον Λατίνο Επίσκοπο του νησιού στις 25 Ιανουαρίου 1544. Το 1557 ο ιταλός περιηγητής Pellegrino Brocardi μνημονεύει και πάλι την ρομπόλα, αναφερόμενος στο σταφύλι αλλά και στο κρασί που παράγεται από αυτό, το οποίο και εκθειάζει. Παρότι ορισμένοι πιθανολογούν συγγένειες με λευκές ιταλικές ποικιλίες, είναι πιο σίγουρο να υποθέσουμε ότι πρόκειται για γηγενή ποικιλία, αφού μάλιστα και οι πρόσφατες αρχαιολογικέ έρευνες έχουν αποδείξει ότι η αμπελοκαλλιέργεια ήταν γνωστή στην Ελλάδα από την Νεολιθική Εποχή και ότι η πρώιμη ελληνική αποίκηση σε όλα τα μέρη της Μεσογείου, έθεσε τα θεμέλια για την μετέπειτα ανάπτυξη της αμπελοκαλλιέργειας. Η καλλιέργεια της ρομπόλας ακολουθεί την εξέλιξη και τις περιπέτειες του νησιού συνεχώς μέχρι σήμερα. Το 1836 ο Ανδρέας Λασκαράτος, εμβληματική φιγούρα των γραμμάτων για την Κεφαλονιά του 19ου αιώνα, αναφέρει στο έμμετρο έργο του «Το Ληξούρι εις το 1836» στην Ραψωδία Β΄ στροφή 54 το εξής: Τάξτε και πέτε πως εγώ τα’ πα όλα και συμπάθειο γιατί ειμ’ από Ρομπόλα. Είναι χαρακτηριστικό ότι η καλλιέργεια της ποικιλίας αυτής αποτελεί δομικό στοιχείο του τοπικού αγροτικού πολιτισμού, από πολύ μακριά μέχρι σήμερα. B. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Ο ΠΟΠ Ρομπόλα Κεφαλληνίας είναι ο μόνος ελληνικός οίνος ΠΟΠ που παίρνει το όνομά του όχι μόνο από την περιοχή, αλλά και από την ποικιλία. Στην Κεφαλονιά, η ρομπόλα είναι η πλέον διαδεδομένη ποικιλία, η οποία ευδοκιμεί σε γενικώς φτωχά εδάφη (άγονα), ενίοτε τόσο φτωχά που οι Ιταλοί ονόμαζαν το κρασί της «Vino di Sasso», δηλαδή «κρασί της πέτρας». Στις ορεινές πλαγιές του Αίνου υπάρχουν ακόμα πολλά αυτόριζα αμπέλια ιδιαίτερα μεγάλης ηλικίας. Ο οίνος «Ρομπόλα Κεφαλληνίας» είναι βαθιά συνυφασμένος με τον πολιτισμό , την τοπική κουζίνα, την καθημερινή ζωή των κατοίκων και τον τουρισμό στο νησί. Γ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1240",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1240_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

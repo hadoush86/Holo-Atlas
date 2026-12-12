@@ -1,0 +1,215 @@
+{
+ "id": "at-niederosterreich",
+ "name": {
+  "local": "Niederösterreich"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0221",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0221 — Niederösterreich",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5512"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-niederosterreich.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.57654,
+   48.2211
+  ],
+  "bbox": [
+   14.45139,
+   47.42134,
+   17.06884,
+   49.02053
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: \"Lower Austria\" is primarily produced as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Lower Austria\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: A wide range of wines can be produced on the different soil types. From, for the region typical, peppery, fresh Grüner Veltliner, over strong, rich white wines that are developed in wooden barrel, to fruity red wines.",
+   "original": "Analysemerkmale: \"Niederösterreich\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Niederösterreich\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Auf den unterschiedlichen Bodentypen kann ein breites Spektrum an Weinen produziert werden. Vom, für die Region typischen, pfeffrigen, frischen Grünen Veltliner, über kräftige, gehaltvolle Weißweine die im Holzfass ausgebaut werden, bis hin zu fruchtigen Rotweinen.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0221",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0221_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area information The steep primordial layers of the Wachau merge in the eastern part of the neighboring Kremstal into Lössterassen, which can also be found in the Traisental, Kamptal and on the Wagram. In the Kamptal, volcanic soils also occur. The weather is influenced by the hot Pannonian climate in the east and by cool currents from the Waldviertel. The production structure in the Lower Austrian winegrowing region is characterised by family-run winegrowers, most of whom process grapes from their own production and often sell them ex farm in direct marketing. There is a strong link between tourism and the wine industry. A few large farms (vineyards and winegrowing cooperatives) complement the family-run structure. Information on the product: In the wine-growing region of Lower Austria, almost 80 percent of white wine is produced. Mainly in the part of Lower Austria characterized by the Pannonian climate, in the south and east of Vienna, red wine is also planted. The red wines predominate fruity two-yards and spicy Blaufränkisch. The range of white wines ranges from fresh fruity wines, such as the typical peppery Grüne Veltliner, to strong, rich wines that are expanded in the classic wooden or barrique barrel. Causal connection: On the primordial rock weathering soils and the volcanic soils grow mineral, spicy wines, while the loess deposits on the terraces rather characterize a round, fillier type of wine. The hot Pannonian climate and the cool air from the forest quarters, which ensures cool nights, provide a temperature difference between day and night, which gives the wines a pronounced acid structure.",
+   "original": "Angaben zum geografischen Gebiet Die steilen Urgesteinslagen der Wachau gehen im östlichen Teil des benachbarten Kremstal in Lössterassen über, die auch im Traisental, Kamptal und am Wagram zu finden sind. Im Kamptal, kommen auch vulkanische Böden vor. Das Wetter wird vom heißen, pannonischen Klima im Osten und von kühlen Strömungen aus dem Waldviertel beeinflusst. Die Produktionsstruktur im Weinbaugebiet Niederösterreich ist geprägt von familienbetrieblich organisierten Winzern, die zum überwiegenden Teil Trauben aus eigener Produktion verarbeiten und vielfach auch in der Direktvermarktung ab Hof verkaufen. Es besteht ein starker Zusammenhang zwischen dem ausgeprägten Tourismus und der Weinwirtschaft. Einige wenige große Betriebe (Kellereien und Winzergenossenschaften) ergänzen die familienbetriebliche Struktur. Angaben zum Erzeugnis: Im Weinbaugebiet Niederösterreich wird zu fast 80 Prozent Weißwein produziert. Hauptsächlich im vom pannonischen Klima geprägten Teil Niederösterreichs, im Süden und Osten von Wien, wird auch Rotwein angepflanzt. Bei den Rotweinen herrschen fruchtige Zweigelt und würzige Blaufränkisch vor. Die Palette der Weißweine reicht von frischen fruchtigen Weinen, wie dem typisch pfeffrigen Grünen Veltliner, über kräftige, gehaltvolle Weine die im klassischen Holz-bzw. Barriquefass ausgebaut werden. Kausaler Zusammenhang: Auf den Urgesteinsverwitterungsböden und den vulkanischen Böden wachsen mineralische, würzige Weine, während die Lössablagerungen auf den Terrassen eher einen runden, fülligeren Weintyp prägen. Das heiße pannonische Klima, und die kühle Luft aus den Waldviertel welche für kühle Nächte sorgt, sorgen für eine Temperaturdifferenz zwischen Tag und Nacht, was den Weinen eine ausgeprägte Säurestruktur verleiht.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0221",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0221_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "it-friuli-isonzo",
+ "name": {
+  "local": "Friuli Isonzo",
+  "alt": [
+   "Isonzo del Friuli"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0959",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0959 — Friuli Isonzo / Isonzo del Friuli",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6448"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-friuli-isonzo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.46038,
+   45.85774
+  ],
+  "bbox": [
+   13.38666,
+   45.72674,
+   13.64295,
+   45.98913
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "friulano",
+   "gewuerztraminer",
+   "malvasia-istriana",
+   "merlot-noir",
+   "moscato-giallo",
+   "pignolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schioppettino",
+   "verduzzo-friulano",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Moscato Rosa Rs",
+    "why": "ambiguous: [8057, 8186]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "blaufraenkisch": "Franconia",
+   "malvasia-istriana": "Malvasia Istriana",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "pignolo": "Pignolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schioppettino": "Schioppettino",
+   "friulano": "Tocai Friulano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verduzzo-friulano": "Verduzzo Friulano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Brief description short textual title alcoholic volume total min.: 10,50% vol; minimum total acidity: 4.5 g/l for still wines; 5.0 g/l for frying; extract not reduced minimum: 18,0 g/l. color: bright red, ruby; smell: slightly herbaceous; taste: dry or loving of body, full, harmonious, quiet; For the only sparkling type: Spuma: fine and evanescent . General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): White and White Sparkling Short description textual title alcoholic total volume min.: 10,50% vol; total acidity minimum: 4,0 g/l for still wines and 5,0 g/l for sparkling wine; extract not reduced minimum: 15.0 g/l. color: strawberries more or less load; smell: fruity; taste: dry or loving, lively, of body, harmonic, rightly tannic and acid, quiet; For the only sparkling type: Spuma: fine and evanescent . ...",
+   "original": "Rosso e Rosso frizzante Breve descrizione testuale titolo alcolometrico volumico totale min.: 10,50% vol; acidità totale minima: 4,5 g/l per i vini tranquilli; 5,0 g/l per i frizzanti; estratto non riduttore minimo: 18,0 g/l. colore: rosso vivace, rubino; odore: leggermente erbaceo; sapore: asciutto o amabile di corpo, pieno, armonico, tranquillo; Per la sola tipologia frizzante: Spuma: fine ed evanescente . Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianco e Bianco frizzante Breve descrizione testuale titolo alcolometrico volumico totale min.: 10,50% vol; acidità totale minima: 4,0 g/l per vini tranquilli e 5,0 g/l per i frizzanti; estratto non riduttore minimo: 15,0 g/l. colore: paglierino più o meno carico; odore: fruttato; sapore: asciutto o amabile, vivace, di corpo, armonico, giustamente tannico e acido, tranquillo; Per la sola tipologia frizzante: Spuma: fine ed evanescente . …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0959",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Friuli Isonzo\" or \"Isonzo del Friuli\" The DOC area Friuli Isonzo is a highland of the Collio and the Karst towards the Adriatic. The Isonzo has determined the soil with floods, washing of organic substances and gravel deposits. The territory has two pedological microzones: to the north the Rive Alte, rich of noble clays and red guineas, to the south the Rive di Giare, with limestone soils with white guineas and marine and river sands. In the Isontino are mainly cultivated vineyards with guyot, spurned cord or double flip. The plants are structured for non-expanded breeding forms, with high strain density (average 3500 -4000 per hectare with 7000) tips and average productivity between 60 and 90 quintals per hectare.",
+   "original": "\"Friuli Isonzo\" o \"Isonzo del Friuli\" La zona DOC Friuli Isonzo è un altopiano digradante dal Collio e dal Carso verso l’Adriatico. L’Isonzo ha determinato il terreno con alluvioni, dilavamenti di sostanze organiche e depositi di ghiaia. Il territorio ha due microzone pedologiche: a nord le Rive Alte, ricche di argille nobili e ghiaie rosse, a sud le Rive di Giare, con terreni calcarei a ghiaie bianche e sabbie marine e fluviali.Nell’Isontino si coltivano prevalentemente vigneti a guyot, cordone speronato o doppio capovolto.Gli impianti sono strutturati per forme di allevamento non espanso, con alta densità di ceppi (in media 3500 -4000 per ettaro con punte di 7000) e una produttività media tra i 60 e i 90 quintali per ettaro.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0959",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

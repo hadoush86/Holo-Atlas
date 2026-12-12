@@ -1,0 +1,252 @@
+{
+ "id": "pt-vinho-verde",
+ "name": {
+  "local": "Vinho Verde"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1545",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1545 — Vinho Verde",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8211"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-vinho-verde.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.26169,
+   41.45918
+  ],
+  "bbox": [
+   -8.88095,
+   40.76317,
+   -7.70407,
+   42.15442
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarelhao",
+   "alvarinho",
+   "amaral",
+   "arinto",
+   "avesso",
+   "azal-branco",
+   "baga",
+   "batoca",
+   "borracal",
+   "branco-escola",
+   "caino-blanco",
+   "cascal",
+   "docal-tinto",
+   "doce",
+   "esganinho",
+   "esganoso",
+   "espadeiro-tinto",
+   "fernao-pires",
+   "folgasao",
+   "gouveio",
+   "grand-noir",
+   "labrusco",
+   "lameiro",
+   "loureiro-blanco",
+   "malvasia-fina",
+   "manseng-noir",
+   "padeiro",
+   "pedral",
+   "piquepoul-noir",
+   "rabo-de-anho",
+   "sao-mamede",
+   "semillon",
+   "sercial",
+   "touriga-nacional",
+   "trajadura",
+   "trincadeira",
+   "verdelho-tinto",
+   "verdial-tinto",
+   "vinhao"
+  ],
+  "unresolved": [
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   },
+   {
+    "name": "Mourisco N",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   },
+   {
+    "name": "Tália B",
+    "why": "ambiguous: [8864, 12628, 15684]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alvarelhao": "Alvarelhão",
+   "alvarinho": "Alvarinho",
+   "amaral": "Amaral",
+   "arinto": "Arinto",
+   "avesso": "Avesso",
+   "azal-branco": "Azal",
+   "baga": "Baga",
+   "batoca": "Batoca",
+   "borracal": "Borraçal",
+   "caino-blanco": "Cainho",
+   "cascal": "Cascal",
+   "doce": "Doce",
+   "docal-tinto": "Doçal",
+   "esganinho": "Esganinho",
+   "esganoso": "Esganoso",
+   "manseng-noir": "Espadeiro Mole",
+   "espadeiro-tinto": "Espadeiro",
+   "fernao-pires": "Fernão Pires",
+   "folgasao": "Folgasão",
+   "grand-noir": "Grand Noir",
+   "labrusco": "Labrusco",
+   "lameiro": "Lameiro",
+   "loureiro-blanco": "Loureiro",
+   "malvasia-fina": "Malvasia Fina",
+   "padeiro": "Padeiro",
+   "pedral": "Pedral",
+   "piquepoul-noir": "Pical",
+   "branco-escola": "Pintosa",
+   "rabo-de-anho": "Rabo De Anho",
+   "semillon": "Semillon",
+   "sercial": "Sercial",
+   "sao-mamede": "São Mamede",
+   "touriga-nacional": "Touriga Nacional",
+   "trajadura": "Trajadura",
+   "trincadeira": "Trincadeira",
+   "verdelho-tinto": "Verdelho Tinto",
+   "verdial-tinto": "Verdial Tinto",
+   "vinhao": "Vinhão",
+   "gouveio": "Godelho"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 13500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines and sparkling wines with DO Vinho Verde Analytical characteristics: Wines entitled to DO Vinho Verde must have: Total alcoholic strength by volume of 8,5 % vol or more. a maximum of 14 % vol or less. for white, red and pink wines; not more than 11,5 % vol. and may exceed the following wines: with indication of a caste; With indication of sub-region; That use the quality designations “Choose” or “Great Choice”, “Superior”, “Selected Harvest” and “Reserve”; (d) fixed acidity, expressed as tartaric acid, equal to or greater than 4.5 g/l; ...",
+   "original": "Vinhos e vinhos espumantes com DO Vinho Verde Características analíticas: Os vinhos com direito à DO Vinho Verde devem ter: a) Título alcoométrico volúmico total, igual ou superior a 8,5 % vol. e máximo igual ou inferior a 14 % vol. para os vinhos brancos, tintos e rosados; b) Título alcoométrico volúmico adquirido mínimo de 8 % vol. e máximo de 11,5 % vol., podendo exceder este limite máximo os seguintes vinhos: i) Com indicação de uma casta; ii) Com indicação de sub -região; iii) Que usufruam dos designativos de qualidade “Escolha” ou “Grande escolha”, “Superior”, “Colheita seleccionada” e “Reserva”; c) Título alcoométrico volúmico adquirido mínimo para os vinhos com indicação de sub-região de 9 % vol. e nos vinhos com direito à utilização da casta Alvarinho de 11,5% vol.; d) Acidez fixa, expressa em ácido tartárico, igual ou superior a 4,5 g/l; e) Sobrepressão em dióxido de carbono máxima de 1 bar ou concentração inferior ou igual a 3 g/l. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1545",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1545_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Green wine and sparkling wines Details of the geographical area: The Demarcated Region of the Vinho Verdes, one of the oldest in Portugal, was originally demarcated by virtue of the Charter of Law of 18 September 1908 and corresponds to the geographical area of the designation of origin Vinho Verde, for wine and quality sparkling wine. The current geographical area of production extends throughout northwestern Portugal, at an altitude below 700 metres. Its geographical boundaries are naturally defined: -North the river Minho; -South the river Douro and the mountains of Freita, Arada and Montemuro; -East the mountains of Peneda, Gerês, Cabreira and Marão; -West the Atlantic Ocean. The mountainous areas east and south constitute the natural separation with the innermost areas of the country with the most Mediterranean characteristics. The climate of the region is strongly conditioned by the orographic characteristics and the organization of the river network. The most striking aspect is the annual rainfall regime, which is characterized by fairly high annual totals (on average 1200 mm) and irregular distribution throughout the year, concentrated in winter and spring. For its part, temperature evolves in symmetry with precipitation, that is, the highest temperatures coincide with the lowest precipitations and the lowest temperatures with the highest precipitations. In relation to the average annual temperature and averages of the maximum and averages of the minimums, it can be said that these are not excessive, which means a mild climate. White, red and pink wines as well as sparkling wines are heavily conditioned by the orographic characteristics and the organization of the river network, a phenomenon reinforced by the orientation of the valleys of the main rivers, which run from spring to west, facilitate the penetration of sea winds. From the geological point of view, the soils are mostly of granitic origin, with two narrow bands of shale origin that cross it in the southeast-northwest direction, originating south of the Douro River, one of the siluric period, where carboniferous and chalk formations appear, and another of shale from the archaic period. The soil is characterized, as a general rule, by low depth and heterogeneity, which requires the choice of soils that have higher viticulture fitness, such as the medium-deep soils, with good internal drainage and moderate acidity. ...",
+   "original": "Vinhos e vinhos espumantes DO Vinho Verde Elementos relativos à área geográfica: A Região Demarcada dos Vinhos Verdes, uma das mais antigas de Portugal, foi originariamente demarcada por força da Carta de Lei de 18 de Setembro de 1908 e corresponde à área geográfica da denominação de origem Vinho Verde, para vinho e vinho espumante de qualidade. A actual área geográfica de produção estende-se por todo o noroeste de Portugal, numa altitude inferior aos 700 metros. Os seus limites geográficos estão naturalmente definidos: -A Norte o rio Minho; -A Sul o rio Douro e as serras da Freita, Arada e Montemuro; -A Este as serras da Peneda, Gerês, Cabreira e Marão; -A Oeste o Oceano Atlântico. As zonas montanhosas a Este e a Sul constituem a separação natural com as zonas do país mais interiores de características mais mediterrânicas. O clima da região é fortemente condicionado pelas características orográficas e pela organização da rede fluvial. O aspecto mais marcante é o regime anual de chuvas, que se caracteriza por totais anuais bastante elevados (em média 1200 mm) e por uma distribuição irregular ao longo do ano, concentrada no Inverno e na Primavera. Por seu lado, a temperatura evolui em simetria com a precipitação, isto é, as temperaturas mais altas coincidem com as precipitações mais baixas e as temperaturas mais baixas com as precipitações mais altas. Relativamente à temperatura média anual e às médias das máximas e médias das mínimas, pode dizer-se não serem estas excessivas, o que se traduz num clima ameno. Os vinhos brancos, tintos e rosados bem como os vinhos espumantes são fortemente condicionados pelas características orográficas e pela organização da rede fluvial, fenómeno reforçado pela orientação dos vales dos principais rios, que correndo de nascente para poente, facilitam a penetração dos ventos marítimos. Sob o ponto de vista geológico, os solos são na sua maioria de origem granítica, existindo duas estreitas faixas de origem xistosa que a atravessam no sentido Sudeste-Noroeste, com origem a sul do rio Douro, uma do período silúrico, onde aparecem formações carboníferas e de lousa, e outra de xistos do período arcaico. O solo caracteriza-se, regra geral, por baixa profundidade e heterogeneidade, o que obriga à escolha dos solos que possuem maior aptidão vitícola, como sejam os solos medianamente profundos, com boa drenagem interna e acidez moderada. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1545",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1545_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

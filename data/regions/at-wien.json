@@ -1,0 +1,215 @@
+{
+ "id": "at-wien",
+ "name": {
+  "local": "Wien"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0235",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0235 — Wien",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5624"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-wien.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.37197,
+   48.22086
+  ],
+  "bbox": [
+   16.18395,
+   48.11869,
+   16.57804,
+   48.32215
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: \"Vienna\" is primarily produced as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Vienna\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: The black soils in the south of Vienna are suitable for the production of strong white wines and opulent red wines.",
+   "original": "Analysemerkmale: \"Wien\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Wien\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Die Schwarzerdeböden im Süden von Wien sind für die Produktion von kräftigen Weißweinen und opulenten Rotweinen geeignet.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0235",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0235_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "In the west of Vienna in the districts of Ottakring, Hernals and Pötzleinsdorf predominate mainly calcareous soil types. In the south towards the Wall, Rodaun and Oberlaa, the underground consists mainly of black soil. The climate is significantly influenced by continental and Pannonian influences. The production structure in the Viennese winegrowing region is characterised by family-run winegrowers, most of whom process grapes from their own production and often sell them ex farm in direct marketing. Information on the product: In the wine-growing region of Vienna, mainly white wine is produced. A special feature in this area is the “mixed sentence”. For this purpose, different grape varieties are planted together in the vineyard and also processed together. Causal connection: On the calcareous soils in western Vienna, varieties such as Riesling, Chardonnay and Weissburgunder grow into fruity wines. In the south, the black soils are suitable for powerful white wines and opulent red wines. In the temperate climate, which is characterized by Pannoic and continental influences, the grapes can fully ripen. Due to the predominantly family-run winegrowing structure, the traditional style of winemaking is passed on across generations, which also contributes to the distinctive character of Vienna wines.",
+   "original": "Angaben zum geografischen Gebiet Im Westen von Wien in den Bezirken Ottakring, Hernals und Pötzleinsdorf herrschen vor allem kalkreiche Bodentypen vor. Im Süden Richtung Mauer, Rodaun und Oberlaa besteht der Untergrund vorwiegend aus Schwarzerdeböden. Das Klima wird von kontinentalen und pannonischen Einflüssen wesentlich mitgeprägt. Die Produktionsstruktur im Weinbaugebiet Wien ist geprägt von familienbetrieblich organisierten Winzern, die zum überwiegenden Teil Trauben aus eigener Produktion verarbeiten und vielfach auch in der Direktvermarktung ab Hof verkaufen. Angaben zum Erzeugnis: Im Weinbaugebiet Wien wird hauptsächlich Weißwein produziert. Eine Besonderheit in diesem Gebiet ist der „Gemischte Satz“. Hierfür werden im Weingarten verschiedene Rebsorten gemeinsam ausgepflanzt und auch gemeinsam verarbeitet. Kausaler Zusammenhang: Auf den kalkhaltigen Böden im Westen Wiens wachsen Sorten wie Riesling, Chardonnay und Weißburgunder zu fruchtigen Weinen heran. Im Süden eignen sich die Schwarzerdeböden für kraftvolle Weißweine und opulente Rotweine. Im gemäßigten Klima, das von pannoischen und kontinentalen Einflüssen geprägt ist, können die Trauben voll ausreifen. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Wien Weine beiträgt.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0235",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0235_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

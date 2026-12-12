@@ -1,0 +1,131 @@
+{
+ "id": "gr-pallini",
+ "name": {
+  "local": "Παλλήνη",
+  "translit": "Pallini"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0265",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0265 — Παλλήνη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5581"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "malagouzia"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-pallini.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.8048,
+   38.00519
+  ],
+  "bbox": [
+   22.89032,
+   35.82693,
+   24.08448,
+   38.3403
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR300 Attiki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11,0 % Vol - Minimum natural alcoholic strength: 10,5 % Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5-Maximum 7.5-Phtetic acidity expressed in acetic acid (g/l): Maximum 1,08 - Maximum content of wines in total sulphur dioxide (mg/l):200 *when sugar content exceeds 4g/l the conditions laid down in Annex XIV to Regulation (EC) 607/2009 Color of crystal clarity white yellow. Flower and fruit aromas with the dominant ones of melon, peach, orange, grapefruit and pineapple. Taste rich and balanced, mouth oily and generous with long aromatic aftertaste.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα κρυστάλλινης διαύγειας λευκοκίτρινο. Αρώματα λουλουδιών και φρούτων με κυρίαρχα αυτά του πεπονιού, ροδάκινου, πορτοκαλιού, γκρέιπφρούτ και ανανά. Γεύση πλούσια και ισορροπημένη, στόμα λιπαρό και γενναιόδωρο με μακρά αρωματική επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. Pallini Municipality has been found since ancient Greek times with the same name and the vine is cultivated in the area until today. The cultivation of the vine developed in the late 19th century with the development mainly of the historic KAMPA estate in the Kantza area. The Caba Estate along with the Matsa Estate which since 1875 came under the ownership of Andreas, Alciviades and Alexander Cabas (proppo of Roxani Matsa), were active exclusively in the production, processing and marketing of the products of the vine. They are the only agricultural complexes that are published in FEKs under the Ministerial Decision of the Ministry of Finance. 1195/29-12-1995 and 288/24-04-1986, have been described as historical, preserved monuments for Eastern Attica. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The climate is mild Mediterranean and ideal for viticulture as it has plenty of sunshine 2,400 hours on average and a long duration of a favorable season of 275 days. It is characterized by mild winter and long dry and warm stem period. Glaciers are very rare and out of stem season of the vine. The daily temperature variation is smooth. Summer months are dry resulting in the absence of fungal diseases and early maturation of grapes. The average rainfall height over the last 7 years is 573 mm. Average temperature during the month of maturation 27°C. Rainfall during the month of maturation 2.5 mm. Summer mainly prevails North Eastern winds (meltemias) that reduce the impact of summer temperatures. The soils of the area are of moderate fertility, average mechanical composition of clay, sand clay clays up to clay. The soils are slightly gravel, with a good ability to exchange cations. They are slightly alkaline, rich in calcium, margarine, without salty problems and are adequately equipped with potassium digestible. They are also characterized by high levels of Manganese. The depth of the underground aquifer creates no problems for the cultivation of the vine. ...",
+   "original": "Ιστορικός, πολιτιστικός ,κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ο Δήμος Παλλήνης συναντάται από τους αρχαίους Ελληνικούς χρόνους με το ίδιο όνομα και στην περιοχή καλλιεργείται η άμπελος μέχρι σήμερα. ου Η καλλιέργεια της αμπέλου αναπτύχθηκε στα τέλη του 19 αιώνα με την ανάπτυξη κυρίως του ιστορικού κτήματος ΚΑΜΠΑ στην περιοχή της Κάντζας. Το Κτήμα Καμπά μαζί με το Κτήμα Μάτσα που από το 1875 περιήλθε στην ιδιοκτησία των Ανδρέα, Αλκιβιάδη και Αλέξανδρου Καμπά (προπάππου της Ρωξάνης Μάτσα), δραστηριοποιήθηκαν αποκλειστικά με την παραγωγή, μεταποίηση και την εμπορία των προϊόντων της αμπέλου. Αποτελούν δε τα μόνα αγροτικά συγκροτήματα που βάσει της Υπουργικής Απόφασης του ΥΠΕΧΩΔΕ δημοσιευμένης στα ΦΕΚ 1195/29-12-1995 και 288/24-04-1986, έχουν χαρακτηριστεί ως ιστορικά, διατηρητέα μνημεία για την Ανατολική Αττική. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το κλίμα είναι ήπιο μεσογειακό και ιδανικό για την αμπελοκαλλιέργεια καθώς έχει άφθονη ηλιοφάνεια 2.400 ώρες κατά μέσο όρο και μεγάλη διάρκεια ευνοϊκής περιόδου βλαστήσεως 275 ημέρες. Χαρακτηρίζεται από ήπιο χειμώνα και μακρά ξηρή και θερμή βλαστική περίοδο. Οι παγετοί είναι πολύ σπάνιοι και εκτός βλαστικής περιόδου της αμπέλου. Η ημερήσια διακύμανση των θερμοκρασιών είναι ομαλή. Οι καλοκαιρινοί μήνες είναι ξηροί με αποτέλεσμα την απουσία μυκητολογικών ασθενειών και την πρώιμη ωρίμανση των σταφυλιών. Το μέσο ύψος βροχόπτωσης των τελευταίων 7 ετών είναι 573 mm. Μέση θερμοκρασία κατά τον μήνα ωρίμανσης 27°C. Βροχόπτωση κατά τον μήνα ωρίμανσης 2,5 mm. Το καλοκαίρι επικρατούν κυρίως Βορειοανατολικοί άνεμοι ( μελτέμια ) που μειώνουν την επίδραση των θερμοκρασιών της θερινής περιόδου. Τα εδάφη της περιοχής είναι μέτριας γονιμότητας, μέσης μηχανικής σύστασης αργιλοπηλώδη, αμμοαργιλοπηλώδη έως και αργιλλώδη. Τα εδάφη είναι ελαφρά χαλικώδη, με καλή ικανότητα ανταλλαγής κατιόντων. Είναι ελαφρώς αλκαλικά, πλούσια σε ασβέστιο, μαργώδη, χωρίς προβλήματα αλατότητας και είναι επαρκώς εφοδιασμένα σε αφομοιώσιμο κάλιο. Χαρακτηρίζονται επίσης από υψηλά επίπεδα Μαγγανίου. Το βάθος του υπόγειου υδροφόρου ορίζοντα δεν δημιουργεί προβλήματα για την καλλιέργεια του αμπελιού. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

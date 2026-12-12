@@ -1,0 +1,211 @@
+{
+ "id": "ro-panciu",
+ "name": {
+  "local": "Panciu"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1093",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10",
+  "other_register_ids": [
+   "PDO-RO-A1193",
+   "PDO-RO-A1584"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1093 — Panciu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6880"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1193 — Panciu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7110"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1584 — Panciu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7501"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-panciu.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.10456,
+   45.95885
+  ],
+  "bbox": [
+   26.84463,
+   45.7932,
+   27.30814,
+   46.12254
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "arcas",
+   "chardonnay-blanc",
+   "codana",
+   "crimposie",
+   "crimposie-selectionata",
+   "francuse",
+   "furmint",
+   "galbena-de-odobesti",
+   "kadarka-kek",
+   "mustoasa-de-maderat",
+   "negru-aromat",
+   "pinot-gris",
+   "pinot-noir",
+   "plavaie",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sarba"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Băbeasacă Gri G",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   },
+   {
+    "name": "Traminer Aromat Alb B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "galbena-de-odobesti": "Galbenă De Odobeşti",
+   "pinot-noir": "Pinot Noir",
+   "sarba": "Şarba"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 162.0,
+   "max_yield_kg_ha": 21000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: Wine raw material for sparkling wines D.O.C. \"TĂRNAVE\" must have the following composition characteristics: total alcoholic strength of the wine production intended for the production of sparkling wines: minimum 9,5% by volume - total acidity (tartaric acid): minimum 6,0 g / l - volatile acidity (acetic acid): maximum 0,5 g / l - non-reducing dry extract: minimum 15 g / l - sugars, expressed as glucose and fructose: maximum 4 g / l - total sulphur dioxide, maximum: 100 mg / l - free sulphur dioxide: maximum 15 mg / l - iron: maximum 6 mg / l Quality sparkling wines with D.O.C. \"PANCIU\" shall have the following compositional characteristics at consumption: -actual alcoholic strength, including that resulting from the intake of the dispatch liqueur: minimum 10.5% by volume - total acidity (tartaric acid): minimum 6,0 g / l -volatile acidity (acetic acid): minimum 0,65 g / l -sugars, expressed as glucose and fructose, depending on the type of wine, as follows: -total sulphur dioxide, maximum: 185 mg / l -excess pressure at 20 ° C: minimum 3,5 bar Organoleptic characteristics: The raw material wines for the sparkling wines D.O.C. \"PANCIU\" obtained in the vineyard PANCIU are characterized by freshness, vigour and fruity....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile materie primă pentru vinurile spumante D.O.C. “TÂRNAVE” trebuie să prezinte următoarele caracteristici de compoziţie: -tărie alcoolică totală a productiei de vin destinata obtinerii de vinuri spumante : minim 9,5 % în volume -aciditate totală (acid tartric ): minim 6,0 g/l -aciditate volatilă (acid acetic ): maxim 0,5 g/l -extract sec nereducător: minim 15 g/l -zaharuri, exprimate ca glucoza si fructoza: maxim 4 g/l -dioxid de sulf total, maxim: 100 mg/l -dioxid de sulf liber: maxim 15 mg/l -fier: maxim 6 mg/l Vinurile spumante de calitate cu D.O.C. “PANCIU” trebuie să prezinte următoarele caracteristici de compoziţie la punerea in consum: -tărie alcoolică dobândită, inclusiv cea rezultată prin aportul licorii de expediţie: minim 10,5 % în volume -aciditate totală (acid tartric ): minim 6,0 g/l -aciditate volatilă (acid acetic ): minim 0,65 g/l -zaharuri, exprimate ca glucoza si fructoza, în funcţie de tipul de vin, dupa cum urmeaza: -dioxid de sulf total, maxim: 185 mg/l -suprapresiune la temperatura de 20˚C: minimum 3,5 bari Caracteristici organoleptice: Vinurile materie primă pentru vinurile spumante D.O.C. “PANCIU” obţinute în podgoria PANCIU sunt caracterizate prin prospeţime, vinozitate şi fructuozitate. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1093",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1093_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with the defined area Details of the geographical area: The territory of the Panciu vineyard is located in the Piedmont area outside the curvature of the Vorcans Carpathians and Subcarpathians, which makes the transition between the Carpathians-subcarpathic horror in the west and the Lower Siret Plain in the east. Mathematically, it is framed by parallel 45 ° 50 'and 46 ° 06', northern latitude and meridians 27 ° 03 'and 27 ° 15', eastern longitude. Panciu vineyard is located in Vrancea county. The natural frame Litology is piemontan, resulting from successive engagements of quaternary discharge cones. These deposits represent accumulation of pundles and sands, covered by a cloak of loessoid clay. The quaternary piemontane-loessoid stacks overlap the marine sediment (marne, clays, sands) of the pliocene. Soils are formed on the loessoid mantle for the most part of the vineyard, with generally glossy texture or sandy clay covering, with a thickness of 1-10 m, the stack of sand and stone pebbles. Typologically, the largest development is the pestilence, which occupies almost 90% of the Panciu vineyard area and is represented by legotic cernosioma (cambics and clay) and gray forest soils. Relief It is available in two functional-pedestrian subunits: The high piedmontane plain and the low piedmontane plain up to the current Siret meadow, both of which constitute the area of maximum development of viticulture. The high Piedmont field has absolute altitudes between 350 m to the west and 150 m to the east. It has an average inclination of 3 ° towards SEE. The low piemontane plain is about 125 m to 65 m absolute altitude and has an unnoticeable inclination to the east. Hydrography The first order hydrographic network that drains the territory of the vineyard (Putna, Shushita, Zăbraut, Carecna, Trotus) is alohtone, direct tributary to the Siret. Its supply is predominantly pluvial, with the participation of groundwater almost non-existent. The indigenous streams, tributaries of the five main arteries, are short and with a high degree of torrentivity, which only carry water during wet periods. The groundwater is at appreciable depths, below 30 m in the high plain and below 10-15 m in the low plain. Small, slow and temporary-flow aquifers form as intermittent and low-flow springs. The climate of Podgoria is located in the silvesteppe area of the continental temperate climate of the plain and low hills. The region is experiencing the influence of the central European moderating climate....",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Teritoriul podgoriei Panciu este situat în zona piemontană din exteriorul curburii Carpaţilor şi Subcarpaţilor vrânceni, piemont ce face tranziţia între orogenul carpato-subcarpatic din vest şi Câmpia Siretului Inferior de la est. Matematic, ea este încadrată de paralele 45°50' şi 46°06', latitudine nordica şi meridianele 27°03' şi 27°15', longitidine estică. Podgoria Panciu este situată în judeţul Vrancea. Cadrul natural Litologia este de tip piemontan, rezultat prin îngemănări succesive ale conurilor de dejecţie cuaternare. Aceste depozite reprezintă acumulări de prundişuri şi nisipuri, acoperite de o mantie de luturi loessoide. Stiva piemontan-loessoidă cuaternară se suprapune sedimentelor marine (marne, argile, nisipuri) pliocene. Tipurile de sol Solurile sunt formate, în cea mai mare parte a podgoriei, pe mantia loessoidă, cu textură în general lutoasă sau luto-nisipoasă, ce acoperă, cu o grosime de 1-10 m, stiva de nisipuri şi pietrişuri piemontane. Tipologic, cea mai largă dezvoltare o au molisolurile, care ocupă aproape 90% din spaţiul podgoriei Panciu şi sunt reprezentate de cernoziomuri levigate (cambice şi argiloiluviale) şi soluri cenuşii de pădure. Relieful Se dispune în două subunităţi funcţional-piemontane: Câmpia piemontană înaltă şi Câmpia piemontană joasă pînă la lunca actuală a Siretului, ambele câmpii constituind domeniul de maximă dezvoltare a viticulturii. Câmpia piemontană înaltă are altitudini absolute cuprinse între 350 m la vest şi 150 m la est. Ea prezintă o înclinare medie de 3° spre ESE. Câmpia piemontană joasă se desfăşoară între circa 125 m şi 65 m altitudine absolută şi are o înclinare nesesizabilă spre est. Hidrografia Reţeaua hidrografică de ordinul I ce drenează teritoriul podgoriei (Putna, Şuşita, Zăbrăuţ, Carecna, Trotuş) este alohtonă, tributară direct Siretului. Alimentarea sa este predominant pluvionivală, participarea apei subterane fiind aproape inexistentă. Pârâiele autohtone, afluente celor cinci artere principale, sunt scurte şi cu un grad mare de torenţialitate, ele fiind purtătoare de apă numai în timpul perioadelor umede. Apele freatice se găsesc la adâncimi apreciabile, sub 30 m în câmpia înaltă şi sub 10-15 m în câmpia joasă. Strate acvifere mici, lenticulare şi cu debit temporar se formează apărând sub forma unor izvoare intermitente şi cu debit redus. Climatul Podgoria se află în zona de silvostepă a climatului temperat continental de câmpie şi dealuri joase. În regiune se resimt influenţele climatului moderator central-european. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1093",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1093_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

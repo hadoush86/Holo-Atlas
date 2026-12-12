@@ -1,0 +1,209 @@
+{
+ "id": "it-puglia",
+ "name": {
+  "local": "Puglia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0601",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0601 — Puglia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4924"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "biancolella",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "ragusano",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "zlatarica-vrgorska",
+   "fiano",
+   "impigno",
+   "grillo",
+   "greco-nero",
+   "greco",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "calabrese"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CODA DI VOLPE",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0601",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-puglia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.82413,
+   40.87045
+  ],
+  "bbox": [
+   14.93455,
+   39.79316,
+   18.51658,
+   42.12579
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF45 Lecce, ITF44 Brindisi, ITF43 Taranto, ITF42 Bari, ITF41 Foggia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0601",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) IGT “Puglia”, White also with the specification of the vine Short text description Color: straw yellow more or less intense; Odor: pleasant, delicate; Flavour: fresh, dry to sweet; Total volume alcohol content minimum:10% vol. Extract not reducer minimum 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Sparkling wine (4) IGT “Puglia”, White sparkling also with the specification of the vine Short text description Spuma: fine and persistent; Color: straw yellow more or less intense with any golden reflections; Odore: fragrant, complex, characteristic of refermentation; Flavour: fresh, savory, fine, harmonious, until sweet; Total volume alcohol content minimum:9.5% vol. Extract not reducer minimum 14.0 g/l. ...",
+   "original": "Vino (1) IGT “Puglia”, Bianco anche con la specificazione del vitigno Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco a dolce; Titolo alcolometrico volumico totale minimo:10% vol. Estratto non riduttore minimo:15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino spumante (4) IGT “Puglia”, Bianco spumante anche con la specificazione del vitigno Breve descrizione testuale Spuma: fine e persistente; Colore: giallo paglierino più o meno intenso con eventuali riflessi dorati; Odore: fragrante, complesso, caratteristico della rifermentazione; Sapore: fresco, sapido, fine, armonico, fino al dolce; Titolo alcolometrico volumico totale minimo:9,5% vol. Estratto non riduttore minimo:14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0601",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT wine “Puglia”: sparkling wine; raisins; novello; Passed. The area has different characteristics from a historical and naturalistic point of view. The wine, with the vine, has very ancient origins, a link that has always characterized together with the oil and olive the culture and tradition of this region, documents, historical findings, the discovery of vinary amphoras unconfutable proof of the connection and interaction between human/environmental and the quality and peculiar characteristics of the wine \"Puglia\", whether white, red or pink. testifies to the intervention of man in the territory in question has, over the centuries, handed down first, developed then, the traditional techniques of cultivation of the vine and wine.",
+   "original": "Vino IGT “Puglia”: spumante; frizzante; uve stramature; novello; passito. L’areale presenta caratteristiche differenti da un punto di vista storico e naturalistico.Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all'olio e all'olivo la cultura e la tradizione di questa regione, documenti, reperti storici, il ritrovamento di anfore vinarie prova inconfutabile della connessione ed interazione esistente tra umani/ambientali e la qualità e le peculiari caratteristiche del vino “Puglia”, sia esso bianco, rosso o rosato. testimonia l’intervento dell’uomo nel territorio in questione abbia, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0601",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

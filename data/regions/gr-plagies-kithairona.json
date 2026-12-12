@@ -1,0 +1,146 @@
+{
+ "id": "gr-plagies-kithairona",
+ "name": {
+  "local": "Πλαγιές Κιθαιρώνα",
+  "translit": "Plagies Kithairona"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1603",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1603 — Πλαγιές Κιθαιρώνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7327"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "agiorgitiko",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "assyrtiko",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "savvatiano",
+   "cabernet-sauvignon",
+   "malagouzia",
+   "roditis"
+  ],
+  "unresolved": [
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-kithairona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.53193,
+   38.70883
+  ],
+  "bbox": [
+   21.37463,
+   37.9562,
+   24.68185,
+   39.27231
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR24 Sterea Ellada). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine White dry, semi-dry, semi-sweet Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11.0% Vol. - Minimum natural alcoholic strength: 10,5 % Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed as tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 -Content of wines in sulphur dioxide (total): 200 mg/L 1.2. White semi-dry wine - Minimum alcohol strength obtained: 11.0 % Vol. - Minimum natural alcoholic strength: 10,5% Vol. - Total sugar content (g/l): Minimum 4.5 -maximum 17,5** - Total acidity expressed as tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 - Content of sulphur dioxide wines (total): 250 mg/L** 3. White semi-sweet wine - Minimum alcohol strength obtained: 11.0 % Vol - Minimum natural alcoholic strength: 10,5 % Vol. ...",
+   "original": "Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 1. 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g /l): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1603",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. Vine growing has been developed in the region of the Reds since ancient times where, as historical texts say, wine produced since at least 2500 BC. In the area is the Seal of Andros and the Oracle of Kithaironas Andros of the Bridesmen of Dionysus and the Hysias which were at the foot of Kitheronas where is The Hole of Loukisthi the Reds today. In the penitentiary of the nymphs .A room measuring 3x12 meters was built of steeped stones without acoustics and held there until they obtained the gift of the nymphol from the Nymphs that the Great Pan was after (Dionysos-Vacchus). B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The wine-growing area of PGI Kithaironas is located on the west side of Attica and includes Platae and Red areas. The altitude which extends the vineyards reaches 340 meters. Most vineyards in the area are located on the slopes of Mount Kithairona. The climate of the area is temperate, with warm and wet summers and cold winters. The soils of the vineyards are low in organic matter, with moderate alkaline pH, and are as on most clay and clay-poor.The best crops are achieved on the outskirts of Kithaironas where the vines are dry and have a low area yield. ATZELI Areas north to Agia Anna ,KATSULA, URI, IRA. Product details: The combination of these climatic conditions, with the variety of soils of the region, the cultivated vine varieties, the applied crop care of the vine and winemaking techniques, contribute to the quality characteristics of P.G.E. wines. Cithairon tiles. Caused interaction: The uniqueness of PGI Plagies Kithairona wines is due to the special characteristics of the region (ground, climate, effect of the winds during summer) combined with the cultivated varieties and the applied cultivation techniques.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια ήταν ανεπτυγμένη στην περιοχή των Ερυθρών από τους αρχαιοτάτους χρόνους όπου, όπως αναφέρουν τα ιστορικά κείμενα, παράγονταν οίνος τουλάχιστον από το 2500 π.Χ. Στην περιοχή βρίσκεται το Σφραγιδιο Άνδρο και το Μαντείο του Κιθαιρώνα άνδρο των Νυμφών του Διονύσου και οι Υσιες οι οποίες βρίσκονταν στους πρόποδες του Κιθαιρώνα εκει που είναι Η Τρύπα του Λουκισθι οι σημερινές Ερυθρές. Στο κρατητήριο των νυμφοληπτών .Ένα δωμάτιο διαστάσεων 3χ12 μέτρα χτισμένο από κατακρημνισμένες πέτρες χωρίς ακουστική και κρατούντο εκεί έως ότου αποκτήσουν το χάρισμα του νυμφόληπτου από τις Νύμφες που κυνηγούσε ο Μέγας Παν ( Διόνυσος-Βάκχος). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική περιοχή της ΠΓΕ Κιθαιρώνας βρίσκεται στη δυτική πλευρά της Αττικής και περιλαμβάνει τις περιοχές Πλαταιές και Ερυθρές. Το υψόμετρο το οποίο εκτείνονται οι αμπελώνες φτάνει μέχρι τα 340 μέτρα. Οι περισσότεροι αμπελώνες της περιοχής βρίσκονται στις πλαγιές του όρους Κιθαιρώνα. Το κλίμα της περιοχής είναι εύκρατο, με ζεστά και υγρά καλοκαίρια και κρύους χειμώνες. Τα εδάφη των αμπελώνων είναι χαμηλής περιεκτικότητας σε οργανική ουσία, με μέτρια αλκαλικά pH, και είναι ως επί το πλείστων αργιλώδη & αργιλοπορώδη .Οι καλύτερες καλλιέργειες επιτυγχάνονται στις παρυφές του Κιθαιρώνα όπου τα αμπέλια είναι ξερικά και έχουν χαμηλή στρεμματική απόδοση. Περιοχές ΑΤΖΕΛΙ βόρεια προς Αγία Άννα ,ΚΑΤΣΟΥΛΑ, ΟΥΡΙ, ΗΡΑ. Λεπτομέρειες του προϊόντος: Ο συνδυασμός αυτών των κλιματικών συνθηκών, με την ποικιλία των εδαφών της περιοχής, τις καλλιεργούμενες ποικιλίες αμπέλου, τις εφαρμοζόμενες καλλιεργητικές φροντίδες της αμπέλου και τις οινοποιητικές τεχνικές, συμβάλουν στα ποιοτικά χαρακτηριστικά των οίνων Π.Γ.Ε. Πλαγιές Κιθαιρώνα. Αιτιώδης αλληλεπίδραση: Η μοναδικότητα των οίνων ΠΓΕ Πλαγιές Κιθαιρώνα οφείλεται στα ιδιαίτερα χαρακτηριστικά της περιοχής (έδαφος , κλίμα, επίδραση των ανέμων κατά τη διάρκεια του καλοκαιριού) σε συνδυασμό με τις καλλιεργούμενες ποικιλίες και τις εφαρμοζόμενες καλλιεργητικές τεχνικές.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1603",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

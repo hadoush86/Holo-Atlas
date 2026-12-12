@@ -1,0 +1,146 @@
+{
+ "id": "fr-rose-des-riceys",
+ "name": {
+  "local": "Rosé des Riceys"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1363",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1363 — Rosé des Riceys",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2928"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-rose-des-riceys.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   4.37296,
+   47.99021
+  ],
+  "bbox": [
+   4.31127,
+   47.95587,
+   4.44703,
+   48.0255
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still rosé wines. The wines have a minimum natural alcoholic strength by volume of 10%. After enrichment, the wines do not exceed the total alcoholic strength by volume of 13%. The wines have a fermentable sugar content (glucose and fructose) of 3 grams or less per litre. The levels of total acidity, volatile acidity, sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Visually, its bright and intense dress ranges from light salmon to garance red. Fine and delicate wine, it has a good persistence in the mouth. Young, wine can have aromas of red fruit. After several years of care, it develops a complex bouquet, frequently characterized by aromas of dried fruits and spices, sometimes of candied fruits according to vintages. In general, wine is characterized by its finesse, taste balance and harmony.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de 10 %. Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 %. Les vins présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Les teneurs en acitdité totale, acidité volatile, anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Visuellement, sa robe, lumineuse et intense, va du saumon clair au rouge garance. Vin fin et délicat, il possède une bonne persistance en bouche. Jeune, le vin peut présenter des arômes de fruits rouges. Après plusieurs années de garde, il développe un bouquet complexe, fréquemment caractérisé par des arômes de fruits secs et d’épices, quelquefois de fruits confits selon les millésimes. D’une façon générale, le vin se caractérise par sa finesse, son équilibre gustatif et son harmonie.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1363",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1363_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) Description of the natural factors contributing to the link: The geographical area covers eight communes south of the Aube department. However, the harvest of grapes is limited to the town of Riceys and reserved for precisely defined parcels. The Riceys landscape is part of the geological sequence of the Côte des Bar. The kimeridgian floor (upper Jurassic or Malm) forms the main part of the geological substrate, deeply cut into its centre by the valley of the Laignes and many peripheral valleys. The hilltops, most often wooded, are extended by a plateau made up of hard limestone from the Portlandian. The Kimmeridgian, which is characterized by alternations of marnes and limestone banks, is the origin of the best soils in the vineyard, consisting of grey-coloured argilo-calcar colluions that have covered the slopes, pinot-black N pike harvested on the steepest, tallest and sunniest slopes, exposed to the east and south. The northern location and the proximity of the Langres plateau create a rather cold climate, but the circular configuration of the vineyard, embedded in the valleys, helps to provide it with a very favorable mesoclimate. (b) Description of the human factors contributing to the link. Although certainly present from ancient times, the proven origin of the Riceys vineyards dates back to the eighth century, documents indicating the existence of vines in the territory of the commune; Its establishment would be the work of the lords of Tonnerre, vassals of the Duke of Burgundy. In the 12th century, the Cistercians of the Abbey of Molesme, the feals of the Count of Champagne, created in the Riceys the domain of Saint-Louis. From the beginning of the 18th century, the Riceys wines gave rise to an important trade with the Netherlands, Belgium, the Paris region and the north of France, as evidenced by the statistics of the shipments made by the treaty offices of the province of Champagne. In 1875, the vineyard was prosperous. Many houses and vaulted cellars were built at that time. Nearly 35 traders sell Riceys wines. This prosperity is weakened by the phylloxeric crisis and the rise of the textile industry in the Dawn, which absorbs rural labour. ...",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien : La zone géographique s’étend sur huit communes au sud du département de l’Aube. Toutefois, la récolte des raisins est limitée à la commune des Riceys et réservée aux parcelles précisément délimitées. Le paysage des Riceys s’inscrit dans la séquence géologique de la Côte des Bar. L’étage kimméridgien (Jurassique supérieur ou Malm) constitue l’essentiel du substrat géologique, entaillé profondément en son centre par la vallée de la Laignes et de nombreux vallons périphériques. Les sommets des coteaux, le plus souvent boisés, se prolongent par un plateau constitué de calcaires durs du Portlandien. Le Kimméridgien, qui se caractérise par des alternances de marnes et de bancs calcaires, est à l’origine des meilleurs sols du vignoble, constitués de colluvions argilo-calcaires de couleur grise ayant recouvert les pentes,cépage pinot noir N récolté sur les coteaux les plus pentus, les plus élevés et les plus ensoleillés, exposés à l’est et au sud. La localisation septentrionale et la proximité du plateau de Langres engendrent un climat assez froid, mais la configuration circulaire du vignoble, enchâssé dans les vallons, contribue à lui procurer un véritable mésoclimat très favorable. Il n’est en effet pas rare d’enregistrer l’été dans ces cuvettes des températures étouffantes, dépassant les 40°C. b) Description des facteurs humains contribuant au lien. Bien que certainement présent dès l’Antiquité, l’origine attestée du vignoble des Riceys remonte au VIIIe siècle, des documents faisant état de l’existence de vignes sur le territoire de la commune ; son implantation serait l’oeuvre des seigneurs de Tonnerre, vassaux du duc de Bourgogne. Au XIIe siècle, les cisterciens de l’abbaye de Molesme, féaux du comte de Champagne, créent aux Riceys le domaine Saint-Louis. Dès le début du XVIIIe siècle, les vins des Riceys donnent lieu à un commerce important avec les Pays-Bas, la Belgique, la région parisienne et le nord de la France, comme en témoignent les statistiques des expéditions établies par les bureaux des traités de la province de Champagne. En 1875, le vignoble est prospère. De nombreuses demeures et des caves voûtées sont construites à cette époque. Près de 35 négociants commercialisent les vins des Riceys. Cette prospérité est fragilisée par la crise phylloxérique et l’essor de l’industrie textile dans l’Aube qui absorbe la main d’oeuvre rurale. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1363",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1363_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

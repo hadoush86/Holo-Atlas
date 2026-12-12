@@ -1,0 +1,343 @@
+{
+ "id": "it-pomino",
+ "name": {
+  "local": "Pomino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1453",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1453 — Pomino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6550"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-pomino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.52622,
+   43.82275
+  ],
+  "bbox": [
+   11.46088,
+   43.78002,
+   11.60499,
+   43.86578
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "albana-bianca",
+   "albarola",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "barsaglina",
+   "biancone",
+   "bonamico",
+   "bracciola-nera",
+   "bruni-54",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "caloria",
+   "canaiolo-nero",
+   "canina-nera",
+   "carignan-noir",
+   "carmenere",
+   "cesanese-d-affile",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "clairette-blanche",
+   "colombana-nera",
+   "cot",
+   "durella",
+   "fiano",
+   "foglia-tonda",
+   "gamay-noir",
+   "gralima",
+   "grand-noir",
+   "grechetto-bianco",
+   "greco",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "lambrusco-maestri",
+   "maiolica",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "malvasia-nera-di-brindisi",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mazzese",
+   "merlese",
+   "merlot-noir",
+   "monastrell",
+   "mondeuse-noire",
+   "montepulciano",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "nocchianello-nero",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pollera-nera",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "roussin",
+   "sagrantino",
+   "sangiovese",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "sciaccarello",
+   "semillon",
+   "syrah",
+   "tempranillo-tinto",
+   "teroldego",
+   "terzi-1",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vermentino-nero",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "biancone": "Biancone",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "clairette-blanche": "Clairette",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "bruni-54": "Incrocio Bruni 54",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "rollo": "Livornese Bianca",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vermentino-nero": "Vermentino Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White (also with the mention Reserve) Short text description Color: straw yellow with green reflections. Odour: delicate, fruity, pleasing. Flavour: harmonious, dry with slightly bitter aftertaste. Minimum total volume alcoholic strength (% vol):11,00 for white; 12,00 for the Reserve Minimum total acidity (g/l):4,50 Maximum volatile acid (meq/l):18,00 Minimum non-reducing extract (g/l):16,00 General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per litre expressed in tartaric acid Maximum volatile acidity 18,00 Maximum volatile acidity (in thousandiequivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red (also with the Riserva mention) Short text description Color: bright ruby red, with more or less intense garnet shades. Odore: vinous, intense and characteristic; of ripe and harmonious fruit in the Reserve. Taste: dry, harmonious, robust, slightly tannic in young products; velvety and with hints of jam in the Reserve. Total minimum volume alcoholic strength (% vol)12,00 Red; 12,50 for the Reserve. Minimum total acidity (g/l):4.50; Maximum volatile acidity (meq/l):20,00; Minimum non-reducer extract (g/l):22,00 Red; 23,00 for the Reserve. ...",
+   "original": "Bianco (anche con la menzione Riserva) Breve descrizione testuale Colore: bianco paglierino con riflessi verdolini. Odore: delicato, fruttato, gradevole. Sapore: armonico, asciutto con retrogusto lievemente amarognolo. Titolo alcolometrico volumico totale minimo (% vol):11,00 per il Bianco; 12,00 per il Riserva Acidità totale minima (g/l):4,50 Acidità volatile massima (meq/l):18,00 Estratto non riduttore minimo (g/l):16,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rosso (anche con la menzione Riserva) Breve descrizione testuale Colore: rosso rubino vivace, con sfumature granate più o meno intense. Odore: vinoso, intenso e caratteristico; di frutta matura e armonico nel Riserva. Sapore: asciutto, armonico, robusto, leggermente tannico nei prodotti giovani; vellutato e con sentori di confettura nel Riserva. Titolo alcolometrico volumico totale minimo (% vol)12,00 Rosso; 12,50 per il Riserva. Acidità totale minima (g/l):4,50; Acidità volatile massima (meq/l):20,00; Estratto non riduttore minimo (g/l):22,00 Rosso; 23,00 per il Riserva. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1453",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1453_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Pomino\" The territory falls in the north-eastern part of the Province of Florence in pedemontana area. The climate, temperate and cold, is affected in the summer of the Mediterranean. The vineyards, located between 300 and 800 meters on sandy and marnose soils, represent a unique reality in Tuscany, located between woods and olive groves. The centuries-old wine history of Pomino and its wine, already known in the Middle Ages as evidenced by numerous historical documents and decantated in the 17th century by the poet Redi in his Bacchus in Tuscany, sees a new rebirth in the \"40s of the nineteenth century\" with Vittorio degli Albizi who introduces you from Burgundy vines such as Pinot Noir, Pinot Gris and Chardonnay.",
+   "original": "DOC \"Pomino\" Il territorio ricade nella parte nord orientale della Provincia di Firenze in zona pedemontana. Il clima, temperato e freddo, risente in estate di quello mediterraneo. I vigneti, posti tra 300 e 800 metri su terreni arenacei e marnosi, rappresentano una realtà unica in Toscana, trovandosi tra boschi ed oliveti. La centenaria storia vitivinicola di Pomino e del suo vino, già conosciuto nel medioevo come attestano numerosi documenti storici e decantato nel 17° secolo dal poeta Redi nel suo Bacco in Toscana, vede una nuova rinascita negli “anni 40 dell'Ottocento” con Vittorio degli Albizi che vi introduce dalla Borgogna vitigni quali Pinot Noir, Pinot Gris e Chardonnay.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1453",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1453_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

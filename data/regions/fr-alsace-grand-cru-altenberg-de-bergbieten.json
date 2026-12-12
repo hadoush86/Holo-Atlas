@@ -1,0 +1,172 @@
+{
+ "id": "fr-alsace-grand-cru-altenberg-de-bergbieten",
+ "name": {
+  "local": "Alsace grand cru Altenberg de Bergbieten"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0349",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "status_note": "INAO categories: Vin de sélection de grains nobles, Vin de vendanges tardives, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1373 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3456",
+     "title": "Cahier des charges (PDO-FR-A0349, eAmbrosia attachment 3456)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0349 — Alsace grand cru Altenberg de Bergbieten",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2052"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alsace-grand-cru-altenberg-de-bergbieten.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.46194,
+   48.58495
+  ],
+  "bbox": [
+   7.45772,
+   48.58177,
+   7.46852,
+   48.5883
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "gewuerztraminer",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "pinot-gris",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gewuerztraminer": "Gewürztraminer",
+   "muscat-ottonel": "Muscat Ottonel",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "muscat-a-petits-grains-roses": "Muscat À Petits Grains Roses",
+   "pinot-gris": "Pinot Gris",
+   "riesling-weiss": "Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines. The natural alcoholic strength by volume of the wines fulfil the following characteristics: APPELLATION, Natural alcoholic strength by volume CEPAGES minimum gewurztraminer Rs and jack pinot G 12.5 % Other grape varieties 11 % The wines do not exceed, after enrichment, the following total alcoholic strength by volume: APPELLATION, DENOMINATIONS IN Total alcoholic strength by volume USAGE Muscat Ottonel or Muscat 14% Riesling 14% Gewurztraminer 15% Pinot gris 15% The levels of volatile acidity, total acidity, sulphur dioxide, total sugars are those laid down by Community legislation. Organoleptic characteristics White wines of watch par excellence, they are characterized by an affirmed freshness based on a dominant tartaric acidity in connection with a good ripeness of grapes. The name of the appellation may be supplemented by names in use, provided that the wines come exclusively from the grape varieties which can be designated under the name concerned. They have a great matter, a great complexity and a strong aromatic power. Long in the mouth, they become more complex over time. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs. Les titres alcoométriques volumiques naturels des vins répondent aux caractéristiques suivantes : APPELLATION, Titre alcoométrique volumique naturel CEPAGES minimum gewurztraminer Rs et pinot gris G 12,5 % Autres cépages 11 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION, DENOMINATIONS EN Titre alcoométrique volumique total USAGE Muscat Ottonel ou Muscat 14 % Riesling 14 % Gewurztraminer 15 % Pinot gris 15 % Les teneurs en acidité volatile, acidité totale, anhydride sulfureux, sucres totaux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Vins blancs de garde par excellence, ils se caractérisent par une fraîcheur affirmée reposant sur une acidité tartrique dominante en lien avec une bonne maturité des raisins. Le nom de l’appellation peut être complété par des dénominations en usage, sous réserve que les vins proviennent exclusivement des cépages pouvant être désignés sous la dénomination concernée. Ils présentent une grande matière, beaucoup de complexité et une forte puissance aromatique. D’une grande longueur en bouche, ils se complexifient avec le temps. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0349",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0349_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The controlled label of origin \"Alsace Grand Cru Altenberg de Bergbieten\" is an integral part of the vineyard of Alsace, its geographical area being inserted in the heart of it. It is delimited within the area of the controlled label of origin \"Alsace\". The Vosges massif offers protection against the humid and cool winds of the northwest, the vineyard finds its ideal conditions of settlement on the well exposed slopes (from east to southwest) and on a steep slope of the sub-vosges hills. The delimitation therefore refers to this typical landscape. The controlled label of origin \"Alsace Grand Cru Altenberg de Bergbieten\" is characterized by soils belonging to the same geo-pedological unit associated with a most favorable mesoclimate. Vineyard located in a very open landscape in the heart of a large circus and relatively far from the crystal clear Vosges, benefits from a warm and dry mesoclimate that guarantees early ripening of grapes. The presence of dolomitic pebbles favours drainage and warming of the argilo-mallow gypsiferous soil. b) – Description of the human factors contributing to the link The Alsatian winegrowers, noting at an early stage the specificities of certain wine-growing and wine-making places, have valued these differences by communicating for centuries on the origin of the wines, more recently on the bottle the geographical origin of the products. Thus this use is included in Article 2 of the Ordinance of 2 November 1945 in its initial wording: \"the designations of sub-regional, communal and local origin of Alsace shall be the subject, within the production area, of delimitations on the proposal of the local wine unions.\" Translation of this use, the controlled label of origin \"Alsace Grand Cru Altenberg de Bergbieten\" was recognized in 1983. The wines come from parcels that have been carefully and precisely demarcated, inspired by historical production nuclei. This recognition was built around white grape varieties. At the base, the only varieties selected are: riesling B, gewurtztraminer Rs, pinot grey G, muscat small grains B, muscat small grains Rs, muscatottonel B. They may be vinified and marketed under their respective names. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien L’appellation d’origine contrôlée « Alsace grand cru Altenberg de Bergbieten » fait partie intégrante du vignoble d’Alsace, sa zone géographique étant insérée au cœur de ce dernier. Elle est délimitée au sein de la zone de l’appellation d’origine contrôlée « Alsace ». Le massif des Vosges offrant une protection contre les vents humides et frais du nord-ouest, le vignoble trouve ses conditions idéales d’implantation sur les versants bien exposés (de l’est au sud-ouest) et à forte pente des collines sous-vosgiennes. La délimitation fait donc référence à ce paysage typique. L’appellation d’origine contrôlée « Alsace grand cru Altenberg de Bergbieten» est caractérisée par des sols appartenant à une même unité géo-pédologique associés à un mésoclimat des plus favorables. Vignoble situé dans un paysage très ouvert au cœur d’un large cirque et relativement éloigné des Vosges cristallines, bénéficie d’un mésoclimat chaud et sec qui garantit une maturation précoce des raisins. La présence de cailloux dolomitiques favorise le drainage et le réchauffement du sol argilo-marneux gypsifère. b) – Description des facteurs humains contribuant au lien Remarquant très tôt les spécificités que certains lieux-dits conféraient à leur viticulture et à leurs vins, les vignerons alsaciens ont valorisé ces différences en communiquant pendant des siècles sur l’origine des vins, en précisant plus récemment sur la bouteille l’origine géographique des produits. Ainsi cet usage est inscrit à l'article 2 de l'ordonnance du 2 novembre 1945 dans sa rédaction initiale : « les appellations d’origine sous-régionales, communales et locales d’Alsace feront l’objet, à l’intérieur de l’aire de production, de délimitations sur proposition des syndicats viticoles locaux. ». Traduction de cet usage, l’appellation d’origine contrôlée « Alsace grand cru Altenberg de Bergbieten» a été reconnue en 1983. Les vins sont issus de parcelles ayant fait l’objet d’une délimitation rigoureuse et précise inspirée des noyaux historiques de production. Cette reconnaissance s’est construite autour des cépages blancs. A la base, les seuls cépages retenus sont les suivants: riesling B, gewurtztraminer Rs, pinot gris G, muscat à petits grains B, muscat à petits grains Rs, muscat ottonel B. Ils peuvent être vinifiés et commercialisés sous leur dénomination respective. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0349",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0349_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "id": "it-alto-livenza",
+ "name": {
+  "local": "Alto Livenza"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0864",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0864 — Alto Livenza",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5443"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "wildbacher-blau",
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bianchetta-trevigiana",
+   "grapariol",
+   "bela-dinka",
+   "glera",
+   "blaufraenkisch",
+   "flavis",
+   "fertilia",
+   "italica",
+   "chardonnay-blanc",
+   "carmenere",
+   "nigra",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-nera-bastarda",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lambrusco-di-sorbara",
+   "syrah",
+   "sciaglin",
+   "sauvignon-blanc",
+   "ucelut",
+   "turchetta",
+   "cavrara",
+   "corbina",
+   "gewuerztraminer",
+   "garnacha-tinta",
+   "friulano",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "ribolla-gialla",
+   "refosco-nostrano",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "prodest",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo",
+   "picolit",
+   "verdot-petit",
+   "barbera-nera",
+   "ancellotta"
+  ],
+  "unresolved": [
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Manzoni Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0864",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0864_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-alto-livenza.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.49099,
+   45.97156
+  ],
+  "bbox": [
+   11.74267,
+   45.53126,
+   12.99058,
+   46.41186
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD41 Pordenone, ITD34 Treviso). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0864",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0864_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "High Livency: White, Sparkling White, also with specification of the vitign Short text description White wines are characterized by a straw yellow color with green reflections in the first months of life, to intense; perfume that can vary from delicate to intense; to the taste they result from amable to dry and harmonic, with good structure and taste and a fresh and lively finish. Extract does not reduce minimum 13.0 g/l; organic volume alcoholic strength min 9,00 % vol. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red, sparkling red, Novello, also with specification of the vine Short text description Red wines have a colour from light red to ruby, to garnet red, with intense aromas, which, depending on the vine, can vary aromas of red fruit, very mature, under spirit and jam. The taste is dry and intense and an excellent sapidity. Extract does not reduce minimum 17.0 g/l; organic volume alcoholic strength min 9.50 % vol. ...",
+   "original": "Alto Livenza: Bianco, Bianco frizzante, anche con specificazione del vitign Breve descrizione testuale I vini bianchi sono caratterizzati da un colore da giallo paglierino con riflessi verdognoli nei primi mesi di vita, ad intenso; profumo che può variare dal delicato all’intenso; al sapore risultano da amabili ad asciutti e armonici, con buona struttura e sapidità e un finale fresco e vivace. Estratto non riduttore minimo 13,0 g/l; titolo alcolometrico volumico naturale min 9,00 % vol. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rosso, Rosso frizzante, Novello, anche con specificazione del vitigno Breve descrizione testuale I vini rossi presentano un colore dal rosso chiaro al rubino, al rosso granato, con profumi intensi, che, a seconda del vitigno, possono variare profumi di frutta rossa, molto matura, sotto spirito e di confettura. Al sapore sono da asciutti e intensi e una eccellente sapidità. Estratto non riduttore minimo 17,0 g/l; titolo alcolometrico volumico naturale min 9,50 % vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0864",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0864_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "High Livenza The production area is located in the highest (most north) part of the river Livenza between the regions Veneto and Friuli V.G. The alluvial gravel soils and mild climate, protected north from the Alpine chain, allow to obtain white wines with great complexity of aromas, good structure, excellent taste and fresh and lively finish. Red wines are characterized by a high sugar/acidity ratio, while maintaining a good acidity that allows a good structure. The link is also given by the name of the wine production area, which, by that name, were transported and known in Germany and Europe through Livenza. This name has been registered as IGT since 1977.",
+   "original": "Alto Livenza L’area di produzione si trova nella parte più alta (più a nord) del fiume Livenza fra le regioni Veneto e Friuli V.G. I suoli ghiaiosi alluvionali e il clima mite, protetto a nord dalla catena alpina, permettono di ottenere vini bianchi con grande complessità dei profumi, buona struttura, eccellente sapidità e finale fresco e vivace. I vini rossi si caratterizzano per un elevato rapporto zuccheri/acidità, pur mantenendo una buona acidità che consente una buona struttura. Il legame è dato anche dalla rinomanza del nome della zona di produzione dei vini che, con tale nome, venivano trasportati e conosciuti in Germania e in Europa attraverso il Livenza. Tale nome é registrato come IGT dal 1977.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0864",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0864_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

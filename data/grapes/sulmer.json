@@ -1,0 +1,88 @@
+{
+ "id": "sulmer",
+ "prime_name": "SULMER",
+ "display_name": "Sulmer",
+ "vivc": 12049,
+ "wikidata": "Q136088815",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "WE S  351",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WEINSBERG S 351",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GERMANY",
+  "parents": [
+   "BLAUFRAENKISCH",
+   "PINOT SALOMON"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "BLAUFRAENKISCH X SCHWARZELBLING",
+  "breeder": "Herold, August",
+  "year_crossed": 1955,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12049",
+    "title": "VIVC passport 12049 — SULMER",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12049",
+   "title": "VIVC passport 12049 — SULMER",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q136088815",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "de-hessische-bergstrasse",
+  "de-landwein-rhein",
+  "de-rheingau",
+  "de-rheingauer-landwein",
+  "de-starkenburger-landwein"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

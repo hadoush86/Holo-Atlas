@@ -1,0 +1,135 @@
+{
+ "id": "fr-aveyron",
+ "name": {
+  "local": "Aveyron"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1149",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1149 — Aveyron",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7994"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "fer",
+   "duras",
+   "chenin-blanc",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1149",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1149_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-aveyron.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.51068,
+   44.31492
+  ],
+  "bbox": [
+   1.84113,
+   43.69046,
+   3.44835,
+   44.94037
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR622 Aveyron). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1149",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1149_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description The wines benefiting from the protected geographical indication \"Aveyron\" are still red, rosé and white wines The wines have an actual alcoholic strength by volume of at least 9%. The total alcoholic strength by volume of wines shall be fixed by Community regulations. The maximum or minimum levels of total acidity, volatile acidity, total sulphur dioxide are laid down in the Community regulations. The red, round, sweet, light and supple wines are characterized by fruity aromas in the nose and mouth. Some cuvées are raised in oak barrels, giving them a more tannic structure. Rosé wines have a more or less strong colour and a fresh and light character combined with aromas with fermentary notes. The white wines are round, fruity and well balanced. General analytical characteristics Maximum total alcoholic strength (% volume) Minimum actual alcoholic strength (% of minimum acquis (% of volume) Minimum total acidity Maximum volatile acidity (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre)",
+   "original": "Description textuelle concise Les vins bénéficiant de l'indication géographique protégée \"Aveyron\" sont des vins tranquilles rouges, rosés et blancs Les vins présentent un titre alcoométrique volumique acquis minimum de 9 %. Le titre alcoométrique volumique total des vins est fixé par la règlementation communautaire. Les teneurs (maximum ou minimum) en acidité totale, acidité volatile, anhydride sulfureux total sont fixées par la règlementation communautaire. Les vins rouges, ronds, friands, légers et souples, sont caractérisés par des arômes fruités au nez et en bouche. Certaines cuvées sont élevées en fût de chêne, ce qui leur confère une structure plus tannique. Les vins rosés présentent une couleur plus ou moins soutenue et un caractère frais et léger associé à des arômes aux notes fermentaires. Les vins blancs sont ronds, fruités et bien équilibrés. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre)",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1149",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1149_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "1 – Specificity of the geographical area The geographical area of the protected geographical indication \"Aveyron\" extends over the entire department of Aveyron, in the South-West of France, on the southwest edge of the central massif. This territory presents a landscape of plateaus and hills where ancient lands on shales and granites border the Permian red sandstones (Marcillac rougiers, Camares rougiers). The secondary calcareous terrains outcrop at the north-west end (Quercy causses) and on an eastern fringe (Comtal causse, Larzac causses...). The northeastern borders of the department are supported by the volcanic plateau of the Aubrac where the altitude is close to 1500 metres. The Aveyron department is at the crossroads of three climatic influences. In the west, ocean influence dominates, while the south is under more Mediterranean influence, the north and east under more continental influence. In spring and autumn, the overall climate is oceanic, with mild temperatures and significant rainfall. In winter, the severity of the continental climate is felt. Summers are dry and warm. Variations in topography, altitude and orientation are responsible for a wide variety of local climates, some of which favour vine cultivation. Also the vine was established in Rouergue only in the valleys and valleys protected from winter colds and under conditions of altitude and sunshine favourable to optimum ripeness of the grapes. The vineyard is thus scattered over the territory, on the well-exposed sides of the Lot, Tarn, Aveyron and their tributaries. 2 – Product specificity The vineyard was established in Aveyron in the Middle Ages by the monks, who undertook extensive clearing and development of the slopes of the valleys on terraces to make them cultivable. Thus religious communities spread over the territory such as the Abbey of Conques (built in 732), the Domerie d'Aubrac and the Bonneval Abbey in the Lot Valley, Compeyre on the banks of the Tarn, promote and encourage the cultivation of wheat and vines. The sale of wine from the northernmost vineyards is carried out with the \"Mountain\" (Aubrac and Cantal), the others are transported via the Lot and Tarn, then navigable to Bordeaux, to be shipped to England and Northern Europe. The wines produced near Rodez are consumed by the Ruthenian bourgeois. ...",
+   "original": "1 – Spécificité de la zone géographique La zone géographique de l’indication géographique protégée « Aveyron » s’étend sur l’ensemble du département de l’Aveyron, dans le Sud-Ouest de la France, sur la bordure sud-ouest du massif central. Ce territoire présente un paysage de plateaux et de collines où les terrains anciens sur schistes et granites côtoient les grès rouges permiens (rougiers de Marcillac, rougiers de Camarès). Les terrains calcaires secondaires affleurent à l’extrémité nord-ouest (causses du Quercy) ainsi que sur une frange est (causse comtal, causses du Larzac…). Les confins nord-est du département s’appuient sur le plateau volcanique de l’Aubrac où l’altitude frôle les 1500 mètres. Le département de l’Aveyron se retrouve au carrefour de trois influences climatiques. A l’ouest, l’influence océanique domine, alors que le sud est sous influence plus méditerranéenne, le nord et l’est sous influence plus continentale. Au printemps et en automne, le climat est globalement de type océanique, avec des températures douces et une pluviométrie importante. L’hiver, les rigueurs du climat continental se font sentir. Les étés sont secs et chauds. Les variations de topographie, d’altitude et d’orientation sont à l’origine d’une grande variété de climats locaux, dont certains sont favorables à la culture de la vigne. Aussi la vigne s’est implantée en Rouergue uniquement dans les vallées et vallons protégés des froids hivernaux et dans des conditions d’altitude et d’ensoleillement favorables à une maturité optimale des raisins. Le vignoble se retrouve ainsi dispersé sur le territoire, sur les flancs bien exposés des vallées du Lot, du Tarn, de l’Aveyron et de leurs affluents. 2 – Spécificité du produit La vigne fut implantée en Aveyron au moyen-âge par les moines qui entreprirent de lourds travaux de défrichage et d’aménagement des flancs des vallées en terrasses pour les rendre cultivables. Ainsi les communautés religieuses réparties sur le territoire comme l’abbaye de Conques (bâtie en 732), la Domerie d’Aubrac et l’Abbaye de Bonneval en vallée du Lot, Compeyre au bord du Tarn, favorisent et encouragent la culture du blé et de la vigne. La vente du vin issu des vignobles les plus septentrionaux est réalisée avec « la Montagne » (l’Aubrac et le Cantal), les autres sont acheminés via le Lot et le Tarn, alors navigables jusqu’à Bordeaux, pour être expédiés vers l’Angleterre et l’Europe du Nord. Les vins produits près de Rodez sont consommés par les bourgeois ruthénois. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1149",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1149_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

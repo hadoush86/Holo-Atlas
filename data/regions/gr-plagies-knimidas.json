@@ -1,0 +1,161 @@
+{
+ "id": "gr-plagies-knimidas",
+ "name": {
+  "local": "Πλαγιές Κνημίδας",
+  "translit": "Plagies Knimidas"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1553",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1553 — Πλαγιές Κνημίδας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7283"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "robola",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia",
+   "roditis"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mavroudi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kontokladi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Refosco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1553",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1553_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-knimidas.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.22895,
+   38.88812
+  ],
+  "bbox": [
+   21.84085,
+   38.50536,
+   23.37779,
+   39.27231
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR244 Fthiotida). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1553",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1553_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine dry, semi-dry, semi-sweet and sweet Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum natural alcoholic strength: 10.5 % Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 -maximum 7.5 -Phtetic acidity expressed in acetic acid (g/l): Maximum 1,08 - Content of wines in sulphur dioxide (total): 200 mg/L 2. White semi-dry wine - Minimum alcohol strength obtained: 11.0 % Vol. - Minimum natural alcoholic strength: 10.5 % Vol. - Content in total sugars (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3,5-maximum 7.5-Phtetic acidity expressed in acetic acid (g/l): Maximum 1,08-Content of wines in sulphur dioxide (total): 250 mg/L** 3. White semi-sweet wine - Minimum alcohol strength obtained: 11.0 % Vol -Minimum natural alcoholic strength: 10.5 % Vol. -Content of total sugars (g/l): Minimum 12,5 -Max. 45-total acidity expressed in tartaric acid (g/l): Minimum 3,5-maximum 7.5-Phtetic acidity expressed as acetic acid (g/l): Maximum 1,08-Content of wines in sulphur dioxide (total): 250 mg/L 4. ...",
+   "original": "Oίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1553",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1553_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. Vine growing in the area has been developed since ancient times as demonstrated by Homer in the epic of Iliad. This is also certified by the many coins depicting grapes on one side and found in the wider area. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. But what impresses is that in many farms not only vines but also olives are grown. The reason for their coexistence dates back to the tradition of the Lock farmers. It is believed that the area's area of vineyards reached 5,000 acres. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, as well as the cultural tradition of the place, \"the streets of wine\" in Plagias Knimidas. G. Geographical environment and geographical origin. The wine-growing zone within which PGI Plagiaion Knemidou can be produced covers a large area with diversity of soils and topography. The soils vary from sandy, clay, clay, sand clay, to clay. Traditionally most vineyards were planted on the slopes of Mount Kallidromon. The soils of the vineyards are medium mechanical composition (SL, SCL) mainly with neutral pH. The region's climate is characterized as Mediterranean. The average annual temperature during the year is 16.4 °C o with summer months being 26.5 C while in winter months it is 10.9 C . The average maximum temperature is recorded in July and is 31.6 C and the minimum in January and is 7.0 C. The average rainfall height is around 370.1 mm and their distribution is typical of Mediterranean climates i.e. with increased rainfall in October to April. The theoretical evaporation is located at the same levels as rainfall in the winter months, while it excels during the stem period. The winds that prevail in the region especially in winter are strong northeastern, while in spring and summer they are of moderate intensity. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στην περιοχή ήταν αναπτυγμένη από την αρχαιότητα όπως αποδεικνύεται και από τον Όμηρο στο έπος της Ιλιάδας. Εξάλλου αυτό πιστοποιείται και από τα πάμπολλα νομίσματα που απεικονίζουν σταφύλι στη μία τους πλευρά και βρέθηκαν στην ευρύτερη περιοχή. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Αυτό που εντυπωσιάζει όμως είναι πως σε πολλά κτήματα δεν καλλιεργούνται μόνο αμπέλια αλλά και ελιές. Ο λόγος της συνύπαρξης τους ανάγεται στην παράδοση των Λοκρών αγροτών. Πιστεύεται ότι η έκταση των αμπελώνων της περιοχής έφθανε τα 5000 στρέμματα. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου, «οι δρόμοι του κρασιού» στην Πλαγιές Κνημίδας. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ Πλαγιών Κνημίδος, καλύπτει μεγάλη έκταση με ποικιλομορφία εδαφών και τοπογραφίας. Τα εδάφη ποικίλουν από αμμώδη, πηλοαμμώδη, πηλώδη, αμμοαργιλώδη, έως και αργιλώδη. Παραδοσιακά τα περισσότερα αμπέλια ήταν φυτεμένα στις πλαγιές του όρους Καλλίδρομον . Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης (SL, SCL) κυρίως με ουδέτερο pH. Το κλίμα της περιοχής χαρακτηρίζεται ως Μεσογειακό. Η μέση ετήσια θερμοκρασία κατά την διάρκεια του έτους είναι 18,4 °C ο o με τους καλοκαιρινούς μήνες να είναι 26.5 C ενώ τους χειμερινούς μήνες να είναι 10.9 C . Η μέση μέγιστη θερμοκρασία ο ο σημειώνεται το μήνα Ιούλιο και είναι 31,6 C και η ελάχιστη το μήνα Ιανουάριο και είναι 7.0 C. Το μέσο ύψος βροχόπτωσης είναι γύρω στα 370,1 mm και η κατανομή τους είναι η χαρακτηριστική των μεσογειακών κλιμάτων δηλ. με αυξημένες βροχοπτώσεις τους μήνες Οκτώβρη μέχρι Απρίλη. Η θεωρητική εξατμισοδιαπνοή βρίσκεται στα ίδια επίπεδα με την βροχόπτωση τους χειμερινούς μήνες, ενώ υπερέχει κατά τη βλαστική περίοδο. Οι άνεμοι που επικρατούν στην περιοχή ιδιαίτερα το χειμώνα είναι ισχυροί βορειανατολικοί, ενώ την άνοιξη και το καλοκαίρι είναι μέτριας εντάσεως. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1553",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1553_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

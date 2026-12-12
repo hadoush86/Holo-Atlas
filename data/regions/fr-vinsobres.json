@@ -1,0 +1,336 @@
+{
+ "id": "fr-vinsobres",
+ "name": {
+  "local": "Vinsobres"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0690",
+  "status": "registered",
+  "year_created": {
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5232",
+     "title": "Cahier des charges (PDO-FR-A0690, eAmbrosia attachment 5232)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 février 2006 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-14",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1793 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5232",
+     "title": "Cahier des charges (PDO-FR-A0690, eAmbrosia attachment 5232)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0690 — Vinsobres",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 203"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vinsobres.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.06551,
+   44.32468
+  ],
+  "bbox": [
+   5.0089,
+   44.30615,
+   5.09086,
+   44.37581
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "trebbiano-toscano": "Ugni Blanc",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "viognier"
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 80 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement ; - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 25 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement ; - La proportion des cépages blancs est inférieure ou égale à 5 % de l'encépagement ; c) - Toutefois, pour les exploitations de moins de 1,50 hectare, les règles suivantes s'appliquent : - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 80 % de l'encépagement ; - Le cépage principal et un des deux cépages complémentaires sont obligatoirement présents dans l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5232",
+   "title": "Cahier des charges (PDO-FR-A0690, eAmbrosia attachment 5232)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 42.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 38.0,
+     "ceiling_hl_ha": 42.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5232",
+    "title": "Cahier des charges (PDO-FR-A0690, eAmbrosia attachment 5232)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 5 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5232",
+    "title": "Cahier des charges (PDO-FR-A0690, eAmbrosia attachment 5232)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The appellation of origin \"Vinsobres\" is reserved for still red wines; Wines have a minimum natural alcoholic strength by volume of 12.5%. The malic acid content less than or equal to 0.4 grams per litre at the packaging stage. Analytical standards Wines ready to be marketed in bulk have: -a modified colour intensity (DO 420 nm + DO 520 nm + DO 620 nm) greater than or equal to 8; -a total polyphenol index (DO 280 nm) greater than or equal to 52. At the packaging stage, wines shall have: - a fermentable sugar content (glucose + fructose) of not more than 3 grams per litre for wines having a natural alcoholic strength by volume of not more than 14 % and 4 grams per litre for wines having a natural alcoholic strength by volume of more than 14 %; -a volatile acid content not exceeding 14.28 milliequivalents per litre. -The wines do not exceed, after enrichment, the total alcoholic strength by volume of 14.5%. The total acidity and sulphur dioxide levels shall be those laid down by Community legislation. Organoleptic characteristics The wines are made mainly from grape varieties grenache N, murvèdre N and syrah N. They are concentrated with good olfactory intensity. ...",
+   "original": "Caractéristiques analytiques L'appellation d'origine « Vinsobres » est réservée aux vins rouges tranquilles; Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. La teneur en acide malique inférieure ou égale à 0,4 gramme par litre au stade du conditionnement. Normes analytiques Les vins prêts à être commercialisés en vrac présentent : -une intensité colorante modifiée (DO 420 nm + DO 520 nm + DO 620 nm) supérieure ou égale à 8; -un indice de polyphénols totaux (DO 280 nm) supérieur ou égal à 52. Au stade du conditionnement, les vins présentent : -une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 % et à 4 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel supérieur à 14 % ; -une teneur en acidité volatile inférieure ou égale à 14,28 milliéquivalents par litre. -Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5 %. Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont élaborés essentiellement à partir des cépages grenache N, mourvèdre N et syrah N. Ils sont concentrés avec une bonne intensité olfactive. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0690",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0690_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: c Description of the natural factors contributing to the link The geographical area of the controlled appellation of origin \"Vinsobres\" is located in the department of Drôme in the heart of the sedimentary basin of the Miocene of Valréas and the colluvio-alluvial basin of the Aygues, a mountain torrent with Mediterranean régime which has brought for several million years coarse detritic materials torn from the alpine reliefs. The result is a hilly relief culminating at more than 500 meters of altitude, oriented northeast/southwest at the foot of which rise flats or slopes with moderate slopes in south exposure. The Miocene substrate consists of marine and then continental marnes or sandy marnes, crowned by terminal Miocene marnes and conglomerates, particularly rich in coarse elements. Thus, at the top of the hills, there are very rocky high plateaus. These materials were detailed and then filled with Pliocene with more or less conglomeratic marnes. Soils generally have high pierrosity and red to brown colour. The municipality is characterized by a homogeneous altitude class distribution, with a minimum of 180 metres and a maximum of 510 metres. The local, Mediterranean climate is distinguished by two rainy seasons, the first in autumn (September to December) and the second in March to May, and by two dry periods, from January to February and especially in July. The average annual temperature is 12.7°C. The Mistral (northern wind) has a prominent place in the environment of this region. Although this wind is dry, it naturally limits the development of cryptogamic diseases. Thus characterized, the geographical area includes only the territory of the commune of Vinsobres and each parcel of vines has been selected with a precise division. Description of Human Factors Contributing to Linkage According to JUSTIN, the Latin historian, the cultivation of the vine in the region of \"Vinsobres\" is introduced by the Greeks. The Romans perpetuate this culture and the Roman legions, in garrison at Vaison-la-Romane, come to take their rest at \"Vinsobrium\". ...",
+   "original": "Informations détaillées sur la zone géographique: c Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Vinsobres » se situe dans le département de la Drôme au cœur du bassin sédimentaire du Miocène de Valréas et du bassin colluvio-alluvial de l’Aygues, torrent montagnard à régime méditerranéen qui a apporté depuis plusieurs millions d’années des matériaux détritiques grossiers arrachés aux reliefs alpin. Il en résulte un relief collinaire culminant à plus de 500 mètres d’altitude, orienté nord-est/sud-ouest au pied duquel s’étagent des replats ou coteaux à pentes modérées en exposition sud. Le substrat du Miocène est constitué de marnes ou marnes sableuses marines puis continentales, couronnées par des marnes et conglomérats du Miocène terminal, particulièrement riches en éléments grossiers. Ainsi existent, au sommet des collines, de hauts plateaux très caillouteux. Ces matériaux ont été entaillés, puis comblés au Pliocène par des marnes plus ou moins conglomératiques. Les sols présentent généralement une pierrosité élevée et une couleur rouge à brune. La commune se caractérise par une répartition de classes d’altitude homogène, le minimum s’établissant à 180 mètres et le maximum à 510 mètres. Le climat local, méditerranéen, se distingue par deux saisons pluvieuses, la première à l’automne (septembre à décembre) et la deuxième de mars à mai, et par deux périodes sèches, de janvier à février et surtout au mois de juillet. La moyenne annuelle des températures est de 12,7°C. Le Mistral (vent du nord) tient une place prépondérante dans l’environnement de cette région. Ce vent est, certes, desséchant, mais il limite naturellement le développement des maladies cryptogamiques. Ainsi caractérisée, la zone géographique comprend uniquement le territoire de la commune de Vinsobres et chaque parcelle de vigne a été sélectionnée lors d’une délimitation parcellaire précise. Description des facteurs humains contribuant au lien D’après JUSTIN, l’historien latin, la culture de la vigne dans la région de « Vinsobres » est introduite par les Grecs. Les Romains perpétuent cette culture et les légions romaines, en garnison à Vaison-la-Romaine, viennent prendre leur repos à « Vinsobrium ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0690",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0690_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "id": "de-baden",
+ "name": {
+  "local": "Baden"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1264",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1264 — Baden",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4643"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-baden.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.16752,
+   48.66158
+  ],
+  "bbox": [
+   7.51159,
+   47.53235,
+   10.1617,
+   49.79148
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "auxerrois",
+   "bacchus-weiss",
+   "baron",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "dornfelder",
+   "dunkelfelder",
+   "freisamer",
+   "helios",
+   "johanniter",
+   "kerner",
+   "merlot-noir",
+   "merzling",
+   "monarch",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "nobling",
+   "palas",
+   "perle",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "portugieser-blau",
+   "prior",
+   "regent",
+   "riesling-weiss",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "silvaner-gruen",
+   "solaris",
+   "syrah",
+   "tauberschwarz",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Roter Gutedel Rs",
+    "why": "ambiguous: [2493, 17272]"
+   },
+   {
+    "name": "Roter Muskateller Rg",
+    "why": "ambiguous: [8186, 8248, 12931]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "schiava-grossa": "Blauer Trollinger",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "bouvier": "Findling",
+   "freisamer": "Freisamer",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "silvaner-gruen": "Grüner Silvaner",
+   "helios": "Helios",
+   "johanniter": "Johanniter",
+   "kerner": "Kerner",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "nobling": "Nobling",
+   "palas": "Palas",
+   "perle": "Perle",
+   "prior": "Prior",
+   "regent": "Regent",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "solaris": "Solaris",
+   "syrah": "Syrah",
+   "tauberschwarz": "Tauberschwarz",
+   "pinot-blanc": "Weißer Burgunder",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "baron": "Baron",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Partially Fermented Grape Must",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: 2.1 Analytical properties The analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values, which must or may be achieved for the specified wine varieties in order to use the designation: • Existing alcohol content a Quality wine and the Prädikatswein Kabinett, Spätlese or Auslese must have at least 7 %vol of alcohol present, the Prädikatsweins Beerenauslese, Trockenbeerenauslese and Eiswein must have at least 5,5 %vol of alcohol present. b sparkling wine psr: not less than 10 % vol • total alcoholic strength by volume of quality wine and Prädikatswein after increasing the natural alcoholic strength by volume: not more than 15 % vol • sugar content in the case of products with a flavour indication for quality wine and Prädikatswein sugar content (by derogation not more than 1 g/l) dry If its sugar content does not exceed the following values: -4 g/l or -9 g/l, provided that the total acidity expressed in g/l tartaric acid is not more than 2 g/l lower than the sugar content. Semi-arid If its sugar content exceeds the abovementioned maximum but does not exceed: -12 g/l or -18 g/l, provided that the total acidity expressed in g/l of tartaric acid is not more than 10 g/l lower than the sugar content. ...",
+   "original": "Analysemerkmale: 2.1 Analytische Eigenschaften Nachfolgend aufgeführte Analysenwerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt a) Qualitätswein und die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 %vol vorhandenen Alkohol, die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 %vol vorhandenen Alkohol aufweisen. b) Sekt b.A.: mindestens 10 %vol •· Gesamtalkoholgehalt von Qualitätswein und Prädikatswein nach Erhöhung des natürlichen Alkoholgehalts: höchstens 15 %vol •· Zuckergehalt bei Erzeugnissen mit Geschmacksangaben Geschmacksangabe bei Qualitätswein und Prädikatswein Zuckergehalt (Abweichung höchstens 1 g/l) trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1264",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details .1 Geographical conditions 7.1.1 Landscape and morphology The Baden growing area extends over the area between Bodensee, Hochrhein, Oberrheingraben, Bergstraße and Tauberfranken. The vineyards are located in an altitude range of about 115 m above NN to 520 m above NN. In the river valleys and at the higher locations of the Black Forest fore mountain zone, vineyards with a slope of up to about 60 % are cultivated mainly by direct train. On the Upper Rhine, Tuniberg and in the Kaiserstuhl, the vineyards are mainly on terraces of different sizes. 7.1.2 Geology Wine is cultivated in Baden mainly at locations where soils have arisen from the weathering of granite, gneiss, mollusc lime or volcanic rocks, most of which have been covered with loess deposits of different sizes. 7.2 Natural influences With an annual average temperature of 10.8 °C, a rainfall of 955 l/m2 and a sunshine duration of 1740 hours per year for the Freiburg im Breisgau site, the southernmost German cultivation area of Baden is characterized by the change in dry and hot weather periods with humid warm conditions. This results in the particularly intensive use of the grape varieties of the Burgundy family. 7.4 Human influences Viticulture has significantly influenced the culture and landscape of the Baden region, as mentioned in documents since the year 720 AD, for many centuries. The historically anchored real division has widely led to small and small-scale viticulture structures in slopes and steep slopes. Meanwhile, larger surface structures alternate with small and small-scale surface structures. Due to the limited mechanization possibilities, the vineyard maintenance of the vineyards is partly very labor-intensive. Product details: 7.5 Product categories The following descriptions refer to category 1. -wine, 3. -liqueur wine, 5. -quality sparkling wine, 8. -Perlwein and 11 - Partially fermented grape must of Annex XIb of Regulation (EC) No 1234/2007. 7.5.1 Wine (“Qualitätswein” and “Prädikatswein”) Quality wines must meet the minimum requirements specified under 3., some of which are specific to grape varieties, and often require only a small increase in the natural alcoholic strength due to the special climatic advantages. Prädikatsweine must also meet the criteria listed under 3., but usually significantly exceed these. ...",
+   "original": "Angaben zum geografischen Gebiet .1 Geografische Verhältnisse 7.1.1 Landschaft und Morphologie Das Anbaugebiet Baden erstreckt sich über das Gebiet zwischen Bodensee, Hochrhein, Oberrheingraben, Bergstraße und Tauberfranken. Die Rebflächen liegen in einem Höhenbereich von rund 115 m über NN bis 520 m über NN. In den Flusstälern und an den höher gelegenen Standorten der Vorbergzone des Schwarzwaldes werden Rebflächen mit einer Hangneigung bis rund 60 % überwiegend im Direktzug bewirtschaftet. Am Oberrhein, Tuniberg und im Kaiserstuhl liegen die Rebflächen überwiegend auf Terrassen unterschiedlicher Größe. 7.1.2 Geologie Wein wird in Baden überwiegend an Standorten angebaut, an denen Böden aus der Verwitterung von Granit, Gneis, Muschelkalk oder Vulkangestein entstanden sind, die großteils mit unterschiedlich mächtigen Lössauflagen überdeckt worden sind. 7.2 Natürliche Einflüsse Mit einer Jahresdurchschnittstemperatur von 10,8 °C, einer Niederschlagsmenge von 955 l/m² und einer Sonnenscheindauer von 1740 Stunden pro Jahr für den Standort Freiburg im Breisgau ist das südlichste deutsche Anbaugebiet Baden geprägt vom Wechsel trockener und heißer Witterungsperioden mit feucht-warmen Bedingungen. Hieraus resultiert die besonders intensive Nutzung der Rebsorten der Burgunderfamilie. 7.4 Menschliche Einflüsse Der Weinbau hat die Kultur und die Landschaft des Anbaugebiets Baden, wie urkundlich seit dem Jahr 720 nach Christus erwähnt, über viele Jahrhunderte wesentlich geprägt. Die historisch verankerte Realteilung hat verbreitet zu klein-und kleinsträumigen Weinbaustrukturen in Hang-und Steillagen geführt. Mittlerweile wechseln auch größere Flächenstrukturen mit klein-und kleinsträumigen Flächenstrukturen ab. Aufgrund der begrenzten Mechanisierungsmöglichkeiten ist die weinbauliche Pflege der Rebanlagen teils sehr arbeitsintensiv. Angaben zum Erzeugnis: 7.5 Kategorien von Erzeugnissen Die nachfolgenden Ausführungen beziehen sich auf Kategorie 1. -Wein, 3. -Likörwein, 5. -Qualitätsschaumwein, 8. -Perlwein und 11 – Teilweise gegorenen Traubenmost des Anhangs XIb der VO (EG) Nr. 1234/2007. 7.5.1 Wein („Qualitätswein“ und „Prädikatswein“) Qualitätsweine müssen die unter 3. benannten, teils rebsortenspezifischen Mindestanforderungen erfüllen und bedürfen aufgrund der besonderen klimatischen Vorzüge oftmals nur einer geringen Erhöhung des natürlichen Alkoholgehalts. Prädikatsweine müssen ebenfalls die unter 3. aufgeführten Kriterien erfüllen, übertreffen diese aber in aller Regel deutlich. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1264",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

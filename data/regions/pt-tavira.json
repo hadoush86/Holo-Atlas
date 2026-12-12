@@ -1,0 +1,185 @@
+{
+ "id": "pt-tavira",
+ "name": {
+  "local": "Tavira"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1449",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1449 — Tavira",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5011"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-tavira.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.74985,
+   37.14634
+  ],
+  "bbox": [
+   -8.00649,
+   36.96323,
+   -7.41265,
+   37.28783
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "arinto",
+   "cabernet-sauvignon",
+   "castelao",
+   "manteudo",
+   "muscat-of-alexandria",
+   "siria",
+   "syrah",
+   "tamarez",
+   "tempranillo-tinto",
+   "touriga-nacional"
+  ],
+  "unresolved": [
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Negra Mole N",
+    "why": "ambiguous homonym in VIVC: NEGRU MOALE (8464); MOLLAR CANO (7901); MOLAR (15678)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "castelao": "Castelão",
+   "manteudo": "Manteúdo",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "syrah": "Syrah",
+   "siria": "Síria",
+   "tamarez": "Tamarez",
+   "touriga-nacional": "Touriga Nacional"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines with DO Tavira Analytical characteristics: The wines with DO Tavira have a minimum acquired alcoholic strength of: Red wine -12%vol White wine – 11.5%vol Organoleptic characteristics: From an organoleptic point of view, wines with DO Tavira must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the Technical Procedures. As for Cleanness, white and red wine should be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. As for color, white wine usually has a color between citrus yellow and straw. Red wine has a defined ruby color that with aging evolves to a topaz tone. White wines are usually delicate, soft and aromatic, little full-bodied and have a characteristic lock on the hot zone, with some complexity. The red wines are easy to drink, velvety, medium-bodied, fruity, tanninous and light acidic",
+   "original": "Vinhos com DO Tavira Características analíticas: Os vinhos com DO Tavira apresentam um Título Alcoométrico Adquirido Mínimo de: Vinho tinto -12%vol Vinho branco – 11,5%vol Características organolépticas: Do ponto de vista organoléptico, os vinhos com DO Tavira devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Quanto à Limpidez, o vinho branco e tinto deve apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado. Quanto à Cor, o vinho branco apresenta geralmente uma cor entre o amarelo citrino e o palha. O vinho tinto apresenta uma cor rubi definida que com o envelhecimento evolui para um tom topázio. Os vinhos brancos são normalmente delicados, suaves e aromáticos, pouco encorpados e apresentam um travo característico a zona quente, com alguma complexidade. Os vinhos tintos são fáceis de beber, aveludados, medianamente encorpados, frutados, pouco taninosos e com ligeiro acídulo",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1449",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1449_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wines with DO Tavira Details of the geographical area: The soils of this region are litholic, non-humic, sandstones, Silves grates or similar, normal psamitic and parahydromorphic regosols, red or yellow Mediterranean soils of sandstones and breed, or related deposits and podzollized soils of coarse sands and sandstones. The vineyards suitable for the production of DO Tavira are located in a region with more sandy soils, relatively low and with no sharp relief and guarded winds. Being a less rainfall and low windy region has a lower thermal amplitude (very uniform), and a higher number of hours of heat so the harvest starts earlier than in the other regions. Grape varieties also contribute to the specificity of wine products entitled to DO Tavira in conjunction with other natural and human factors. In addition to the many indigenous varieties that print a strong regional character, there are varieties perfectly adapted to the geography and constraints of the landscape in the Algarve, there are other varieties of relatively recent introduction, well-known varieties that reinforce the importance of the Algarve wine. The grape varieties specifically recommended for the production of wines entitled to DO Tavira are defined in the region's own regulation as regards both their combination and permitted percentages. Product data: The white wine with DO Tavira, usually has a color between citrus yellow and straw while the red wine has a defined ruby color that with aging evolves to a topaz tone. White wines with DO Tavira are normally delicate, soft and aromatic, little full-bodied and have a characteristic lock on the hot zone, with some complexity. Red wines are easy to drink, velvety, medium-bodied, fruity, tanninous and light acid. They must be rated 60 points or more according to the test report table. Wine with a quality designation shall, in addition to the requirements referred to above, present outstanding organoleptic characteristics, in particular in the aromatic and gustatory structure and balance, with a rating of more than or equal to 70 according to the test report table. Cause: There are numerous references to the tradition and importance of the vineyard in the Algarve, as well as the prominent role that the wine produced there played in trade during the Middle and Modern Ages. ...",
+   "original": "Vinhos com DO Tavira Elementos relativos à área geográfica: Os solos desta região são litólicos, não húmicos, de arenitos, grés de Silves ou afins, regossolos psamíticos normais e para-hidromórficos, solos mediterrânicos vermelhos ou amarelos de arenitos e de raña, ou depósitos afins e solos podzolizados de areias e arenitos grosseiros. As vinhas aptas à produção da DO Tavira estão instaladas numa região com solos mais arenosos, a cotas relativamente baixas e sem relevo acentuado e resguardada dos ventos. Sendo uma região menos pluviosa e pouco ventosa apresenta uma menor amplitude térmica (bastante uniforme), e um maior número de horas de calor pelo que a vindima se inicia mais cedo que nas restantes regiões. As castas contribuem igualmente para a especificidade dos produtos vínicos com direito à DO Tavira em conjugação com outros factores naturais e humanos. Para além das muitas castas autóctones que imprimem um forte carácter regional, existem no Algarve variedades perfeitamente adaptadas à geografia e às condicionantes da paisagem, existem outras variedades de introdução relativamente recente, castas de valor reconhecido que reforçam a importância vitivinícola do Algarve. As castas especificamente recomendadas para a produção de vinhos com direito à DO Tavira encontram-se definidas em regulamento próprio da região tanto no que diz respeito à sua combinação como às percentagens permitidas. Dados sobre o produto: O vinho branco com DO Tavira, apresenta geralmente uma cor entre o amarelo citrino e o palha enquanto que o vinho tinto apresenta uma cor rubi definida que com o envelhecimento evolui para um tom topázio. Os vinhos brancos com DO Tavira, são normalmentedelicados, suaves e aromáticos, pouco encorpados e apresentam um travo característico a zona quente, com alguma complexidade. Os vinhos tintos são fáceis de beber, aveludados, medianamente encorpados, frutados, pouco taninosos e com ligeiro acídulo. Devem ter uma notação igual ou superior a 60 pontos, de acordo com a tabela do boletim de prova. O vinho com designativo de qualidade deve apresentar, para além dos requisitos anteriormente referidos, características organolépticas destacadas, nomeadamente na estrutura e no equilíbrio aromático e gustativo, com notação superior ou igual a 70 de acordo com a tabela do boletim de prova. Nexo causal: Há numerosas referências comprovativas da tradição e importância da vinha no Algarve, bem como do papel de relevo que o vinho ali produzido desempenhou nas trocas comerciais durante as Idades Média e Moderna. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1449",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1449_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

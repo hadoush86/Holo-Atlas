@@ -1,0 +1,152 @@
+{
+ "id": "fr-chateaumeillant",
+ "name": {
+  "local": "Châteaumeillant"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0154",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0154 — Châteaumeillant",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8006"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chateaumeillant.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.16453,
+   46.56541
+  ],
+  "bbox": [
+   2.08848,
+   46.52788,
+   2.47882,
+   46.57267
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "gamay-noir",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gamay-noir": "Gamay",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 6000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description The wines are still red and grey wines (Rosé wines) The wines have a minimum natural alcoholic strength by volume of 10%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 12.5%. For lots ready to be marketed in bulk or at the packaging stage the analytical characteristics are as follows: - malic acid less than or equal to 0.3 grams per litre for red wine, - fermentable sugars (glucose + fructose) less than 2 g/l, total acidity less than or equal to 91.8 milliequivalents per litre for red wine, - fermentable sugars (glucose + fructose) less than 3 g/l, total acidity less than or equal to 122.5 milliequivalents per litre for grey wine. The levels of volatile acidity, total sulphur dioxide, are those laid down by Community legislation. The grey wines offer a clear dress and an aromatic palette, usually combining citrus fruits, white fruits and some freshness. Red wines usually have dresses ranging from ruby to deep garnet. Their structure is based on fine tannins and often fruity aromas of small red fruits with minerality. ...",
+   "original": "Description textuelle concise Les vins sont des vins tranquilles rouges et gris (vins rosés) Les vins présentent un titre alcoométrique volumique naturel minimum de 10 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. Pour les lots prêts à être commercialisés en vrac ou au stade du conditionnement les caractéristiques analytiques sont les suivantes : -acide malique inférieur ou égal à 0,3 gramme par litre pour les vin rouges, -sucres fermentescibles (glucose + fructose) inférieurs à 2 g/l, acidité totale inférieure ou égale à 91,8 milliéquivalents par litre pour les vins rouges, -sucres fermentescibles (glucose + fructose) inférieurs à 3 g/l, acidité totale inférieure ou égale à 122,5 milliéquivalents par litre pour les vins gris. Les teneurs en acidité volatile, anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins gris offrent une robe claire et une palette aromatique mêlant généralement agrumes, fruits blancs et présentent une certaine fraîcheur. Les vins rouges présentent généralement des robes allant du rubis au grenat profond. Leur structure s’appuie sur des tanins fins et souvent des arômes fruités de petits fruits rouges empreints de minéralité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0154",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0154_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "1°-Information on geographical area a) -Description of natural factors contributing to the link The geographical area in the historic province of Berry is limited to an east-west oriented band of about twenty kilometres long and five kilometres wide, crossed by a water system of seven streams and rivers that delimit croupes with little pronounced slopes. It spans 7 communes, riding on the departments of Indre and Cher in the heart of a triangle linking the cities of Montluçon, Bourges and Châteauroux. Located at the foot of the northernmost edge of the Massif Central, this vineyard draws its originality from a landscape marked by the fact that it occupies a restricted area of Triasic origin in contact with the Lias in the north and the Hercynian massif in the south. This metamorphic massif appears to be considerably eroded and more clayy in nature than the predominantly sandy Trias. The precisely defined parcels for the grape harvest are located on sedimentary formations of the sandy clay trias and metamorphic formations where the gneiss are dominant. The geographical area benefits from both a reduced ocean climate and a reduced continental climate. Open on the Atlantic facade, it is subject to oceanic influences, which result in a fairly high level of precipitation (809 mm on an annual average), and continental influences of the mountain massif that bring cold air. The average winter and early spring temperatures remain low (less than 10°C), while those of the months of grape maturity are all above 17°C. b) - Description of the human factors contributing to the Châteaumeillant link, Gallo-Roman city known as \"Mediolanum\" (Middle Town) and commercial crossroads of Mediterranean wines, is located at the junction of eight Roman routes from which it was the centre and which linked the cities of Clermont-Ferrand, Issoudun, Tours, Lyon and Limoges. The presence of vines in Châteaumeillant is reported from the 6th century (582) by Grégoire de Tours. The vineyard really grows in the Middle Ages, as evidenced by the 13th century written sources regulating the trade and the dates of harvest of grapes (ban of grape harvest). The vineyard experienced its maximum extension around 1860 with the establishment of the \"Lyonian plant\" (gamay N), which settled there in a sustainable manner. ...",
+   "original": "1°-Informations sur la zone géographique a) -Description des facteurs naturels contribuant au lien La zone géographique située dans la province historique du Berry, se limite à une bande orientée est-ouest d’une vingtaine de kilomètres de long sur cinq kilomètres de large, traversée par un réseau hydrique de sept ruisseaux et rivières qui délimitent des croupes aux pentes peu prononcées. Elle s’étend sur 7 communes, à cheval sur les départements de l'Indre et du Cher au cœur d’un triangle reliant les villes de Montluçon, Bourges et Châteauroux. Implanté au pied de la bordure la plus septentrionale du Massif Central, ce vignoble tire son originalité d'un paysage marqué par le fait qu’il occupe un espace restreint d'origine Triasique au contact du Lias au nord et du massif Hercynien au sud. Ce massif d’origine métamorphique apparaît considérablement érodé et de nature plus argileuse que le Trias à dominante sableuse. Les parcelles précisément délimitées pour la récolte des raisins sont implantées sur des formations sédimentaires du Trias sablo-argileuses et des formations métamorphiques où les gneiss sont dominants. La zone géographique bénéficie tout à la fois, d’un climat océanique atténué et d’un climat continental atténué. Ouverte sur la façade atlantique, elle est soumise aux influences océaniques, qui se traduisent par un niveau de précipitations assez élevé (809 mm en moyenne annuelle), et aux influences continentales du massif montagneux qui apportent l'air froid. Les températures moyennes en période hivernale et d&eacute;but de printemps restent basses (inférieures à 10°C), tandis que celles des mois de période de maturité des raisins sont toutes supérieures à 17°C. b) -Description des facteurs humains contribuant au lien Châteaumeillant, ville gallo-romaine connue sous le nom de « Mediolanum » (ville du Milieu) et carrefour commercial des vins méditerranéens, est située à la jonction de huit voies romaines dont elle était le centre et qui reliaient notamment les villes de Clermont-Ferrand, Issoudun, Tours, Lyon et Limoges. La présence de vignes à Châteaumeillant est signalée dès le VIème siècle (582) par Grégoire de Tours. Le vignoble se développe réellement au Moyen-Âge, comme en témoignent des sources écrites du XIIIème siècle réglementant le commerce et les dates de récolte des raisins (ban des vendanges). Le vignoble connaît son extension maximale vers 1860 avec l’implantation du « plant lyonnais » (gamay N) qui s’y installe de façon durable. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0154",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0154_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

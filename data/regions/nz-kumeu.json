@@ -1,0 +1,74 @@
+{
+ "id": "nz-kumeu",
+ "name": {
+  "local": "Kumeu",
+  "en": "Kumeu"
+ },
+ "country": "NZ",
+ "parent": "nz-auckland",
+ "children": [],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1013",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)",
+  "status_note": "Parent derived by spatial containment of the official IPONZ boundaries (>= 90 % of area within nz-auckland)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-kumeu.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   174.54635,
+   -36.79445
+  ],
+  "bbox": [
+   174.49386,
+   -36.83388,
+   174.60631,
+   -36.7544
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1854/Kumeu-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Kumeu (IP 1013)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ }
+}

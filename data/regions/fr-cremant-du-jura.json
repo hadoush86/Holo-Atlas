@@ -1,0 +1,181 @@
+{
+ "id": "fr-cremant-du-jura",
+ "name": {
+  "local": "Crémant du Jura"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0740",
+  "status": "registered",
+  "year_created": {
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5398",
+     "title": "Cahier des charges (PDO-FR-A0740, eAmbrosia attachment 5398)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 9 octobre 1995 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin mousseux \"Crémant\"",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1161 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5398",
+     "title": "Cahier des charges (PDO-FR-A0740, eAmbrosia attachment 5398)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0740 — Crémant du Jura",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1501"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cremant-du-jura.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.85207,
+   46.94837
+  ],
+  "bbox": [
+   5.34365,
+   46.39762,
+   5.90068,
+   47.03905
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "poulsard-noir",
+   "savagnin-blanc",
+   "trousseau-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "poulsard-noir": "Poulsard",
+   "savagnin-blanc": "Savagnin Blanc",
+   "trousseau-noir": "Trousseau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are sparkling wines of white or rosé quality. (b) -The total acidity, volatile acidity, total sulphur dioxide, sugar and the overpressure of carbon dioxide measured at 20°C are those laid down by Community legislation. Organoleptic characteristics White sparkling wine, mainly made from chardonnay B, is delicate and fine. It has a complex but discreet aromatic palette, frequently distinguished from notes of apple, brioche and hazelnut. Rosé sparkling wine is usually produced from Pinot Noir N. It often offers notes of small red fruits.",
+   "original": "Caractéristiques analytiques Les vins sont des vins mousseux de qualité blancs ou rosés. a) -En cas d’enrichissement des moûts, les vins ne dépassent pas, après prise de mousse, et avant dégorgement, le titre alcoométrique volumique total de 13 %. b) -Les teneurs en acidité totale, en acidité volatile, en anhydride sulfureux total, en sucre et la surpression de gaz carbonique mesurée à la température de 20°C, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin mousseux blanc, élaboré majoritairement à partir du cépage chardonnay B, est délicat et fin. Il présente une palette aromatique complexe mais discrète au sein de laquelle se distinguent fréquemment des notes de pomme, de brioche et de noisette. Le vin mousseux rosé est produit généralement à partir du cépage pinot noir N. Il offre très souvent des notes de petits fruits rouges.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0740",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0740_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the appellation \"Crémant du Jura\" is part of the natural region of the Revermont limited: -in the east, by the first limestone plateau of the Jura massif, from an average altitude of 550 meters, -to the west, by the plain, eastern border of the Bressan ditch. The vineyard is present, on a continuous basis, on a band of 80 kilometers long and 2 kilometers to 5 kilometers wide, mainly exposed to the west, between 300 meters and 450 meters altitude. It occupies a complex rosary of elongated hills from north to south below the main relief, dominating 50 metres to 100 metres from depressions of the same orientation. This provision is directly related to the overlap of the Jura on the Bresse during the Alpine uprising: -the main relief, straight, corresponds to the edge of the first Jurassian plateau, geologically consisting of a base of hard limestone of the average Jurassic dominating a thick series of marnes and clays of the Trias and Lias; -the hills are fragments torn from the plateau (scales), and carried at the front of overlapping faults. They are generally longer in the north/south direction (2 km to 3 km) than in the east/west direction (0.5 km to 1 km). The strong erosion resistance of these limestone scales allowed them to remain in relief in the landscape of the geographical area. On the contrary, depressions have a marry basement. They represent the mass of the thick marry series of more than 200 meters thick originally, carried and transported on the Bresse in packages, during overlap. Erosion has been very active on these friable marnes, resulting in vigorous reliefs. Most of the parcels delimited for the harvest of grapes occupy either the slope and its base under the wooded cornice of the plateau, or the most exposed slopes of hills dotting the piedmont. Limestone is everywhere. This rock, permeable and soluble, is very favorable to the vine and especially to Jurassian grape varieties. On the limestone-backed hillsides, the soils are quite complex, mixing marnes, clays and limestone. The geographical area enjoys a cool and heavily watered ocean climate, marked by continental influences: high amplitude of annual temperatures, around an average of 10.5°C, warm and humid summer. Annual precipitation exceeds 1000 mm and is well distributed over the year. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation « Crémant du Jura » fait partie de la région naturelle du Revermont limitée : -à l’est, par le premier plateau calcaire du massif jurassien, d’une altitude moyenne de 550 mètres, -à l’ouest, par la plaine, bordure orientale du fossé bressan. Le vignoble est présent, de manière discontinue, sur une bande de 80 kilomètres de long et 2 kilomètres à 5 kilomètres de large, principalement exposé à l’ouest, entre 300 mètres et 450 mètres d’altitude. Il occupe un chapelet complexe de collines allongées du nord au sud en contrebas du relief principal, dominant de 50 mètres à 100 mètres des dépressions de même orientation. Cette disposition est directement liée au chevauchement du Jura sur la Bresse lors du soulèvement alpin : -le relief principal, rectiligne, correspond au rebord du premier plateau jurassien, géologiquement constitué d'une assise de calcaire dur du Jurassique moyen dominant une épaisse série de marnes et argiles du Trias et du Lias ; -les collines sont des fragments arrachés au plateau (écailles), et charriés au front de failles chevauchantes. Elles sont généralement plus allongées dans le sens nord/sud (2 kilomètres à 3 kilomètres) que dans le sens est/ouest (0,5 kilomètre à 1 kilomètre). La forte résistance à l’érosion de ces écailles calcaires leur a permis de rester en relief dans le paysage de la zone géographique. Les dépressions ont au contraire un sous-sol marneux. Elles représentent la masse de l’épaisse série marneuse de plus de 200 mètres d’épaisseur à l’origine, charriée et transportée sur la Bresse par paquets, lors du chevauchement. L’érosion a été très active sur ces marnes friables, dégageant ainsi des reliefs vigoureux. L’essentiel des parcelles délimitées pour la récolte des raisins occupe soit le versant et sa base sous la corniche boisée du plateau, soit les versants les mieux exposés de collines parsemant le piémont. Le calcaire est partout présent. Cette roche, perméable et soluble, est très favorable à la vigne et en particulier aux cépages jurassiens. Sur les coteaux adossés au plateau calcaire, les sols sont assez complexes, mêlant marnes, argiles et éboulis calcaires. La zone géographique bénéficie d’un climat océanique frais et fortement arrosé, marqué par des influences continentales : forte amplitude des températures annuelles, autour d'une moyenne de 10,5°C , été chaud et humide. Les précipitations annuelles dépassent 1000 millimètres, et sont bien réparties sur l'année. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0740",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0740_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

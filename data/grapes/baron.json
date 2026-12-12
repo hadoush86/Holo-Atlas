@@ -1,0 +1,92 @@
+{
+ "id": "baron",
+ "prime_name": "BARON",
+ "display_name": "Baron",
+ "vivc": 20010,
+ "wikidata": "Q808582",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "FR 455-83 R",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FREIBURG 455-83 R",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GERMANY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": false,
+  "pedigree_as_given": "CABERNET SAUVIGNON X BRONNER",
+  "breeder": "Becker, Norbert",
+  "year_crossed": 1983,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=20010",
+    "title": "VIVC passport 20010 — BARON",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=20010",
+   "title": "VIVC passport 20010 — BARON",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q808582",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "de-baden",
+  "de-badischer-landwein",
+  "de-landwein-neckar",
+  "de-landwein-oberrhein",
+  "de-landwein-rhein-neckar",
+  "de-schwabischer-landwein",
+  "de-taubertaler-landwein",
+  "de-wurttemberg",
+  "dk-fyn",
+  "dk-jylland",
+  "dk-sjaelland",
+  "nl-vijlen"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

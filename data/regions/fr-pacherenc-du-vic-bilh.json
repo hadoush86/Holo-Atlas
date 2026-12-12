@@ -1,0 +1,158 @@
+{
+ "id": "fr-pacherenc-du-vic-bilh",
+ "name": {
+  "local": "Pacherenc du Vic-Bilh"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0593",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de triees successives, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0593 — Pacherenc du Vic-Bilh",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1901"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pacherenc-du-vic-bilh.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.04889,
+   43.55938
+  ],
+  "bbox": [
+   -0.24158,
+   43.43683,
+   -0.01723,
+   43.62491
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "arrufiac",
+   "courbu-blanc",
+   "courbu-petit",
+   "manseng-gros-blanc",
+   "manseng-petit-blanc",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arrufiac": "Arrufiac",
+   "courbu-blanc": "Courbu",
+   "manseng-gros-blanc": "Gros Manseng",
+   "courbu-petit": "Petit Courbu",
+   "manseng-petit-blanc": "Petit Manseng",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dry white wines Concise text description these dry wines are aromatic with usually aromas of white fruits and exotic fruits, or floral. The balance is marked by acidity, well coated by fat. Fermentable sugar content less than or equal to 4g/l TAVNM 11.5%;TAVT does not exceed 14% after enrichment. General analytical characteristics Maximum total alcoholic strength (% volume) Minimum actual alcoholic strength (% volume) Minimum total acidity Maximum volatile acidity (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre) White wines with fermentable sugars Text description concise Successive harvests in the autumn (over-maturity, passerilla) produce sweet white wines with a balance marked by acidity and a lot of fat. Fruity aromas generally dominate and can evolve with aging towards more candied notes and honey. Fermentable sugar content greater than or equal to 45g/l;NMRV 14.5% General analytical characteristics Total alcoholic strength not exceeding 18.5 (% volume) Alcoholometric Title 11.5 minimum actual (% volume) Minimum total acidity Maximum volatile acidity (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre)",
+   "original": "Vins blancs secs Description textuelle concise ces vins secs sont aromatiques avec généralement des arômes de fruits blancs et de fruits exotiques, ou floraux. L’équilibre est marqué par une acidité, bien enrobée par le gras. Teneur en sucres fermentescibles inférieure ou égale à 4g/l TAVNM 11,5%;le TAVT ne dépasse pas après enrichissement 14 %. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre) Vins blancs avec sucres fermentescibles Description textuelle concise Les vendanges successives à l’automne (surmaturité,passerillage) permettent d’obtenir des vins blancs doux présentant un équilibre marqué par l’acidité et par beaucoup de gras. Les arômes fruités dominent généralement et peuvent évoluer au vieillissement vers des notes plus confites et de miel. Teneur en sucres fermentescibles supérieure ou égale à 45g/l;TAVNM 14,5% Caractéristiques analytiques générales Titre alcoométrique total 18,5 maximal (en % du volume) Titre alcoométrique 11,5 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre)",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0593",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0593_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "This area of steep slopes, with draining soils and subjected to heat and sunshine, favours with the effect of mature foehn and overmaturity of grapes. Varieties, tardish and alcoholic, are particularly well adapted to the humid climate thanks to their thick skin. Harvesting by successive sorting allows us to optimise the quality of the harvest (concentration in sugars, flavours and acidity) to obtain both dry white wines whose balance is marked by acidity coated with fat, and sweet white wines (thanks to overmaturity and passerillary) rich in sugars and aromas. These wines derive complexity and balance from the duration of the breeding and assembly of the grape varieties.",
+   "original": "Ce secteur de coteaux à fortes pentes,aux sols drainants et soumis à chaleur et ensoleillement,favorise avec l’effet de foehn maturité et surmaturité des raisins. Les cépages,tardifs et alcoogènes, sont particulièrement bien adaptés au climat humide grâce à leur peau épaisse.Les vendanges par tries successives permettent d’optimiser la qualité de récolte(concentration en sucres,arômes et acidité)pour obtenir à la fois des vins blancs secs dont l’équilibre est marqué par une acidité enrobée par le gras,et des vins blancs doux(grâce à la surmaturité et au passerillage)riches en sucres et en arômes. Ces vins tirent complexité et équilibre de la durée d’élevage et de l’assemblage des cépages.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0593",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0593_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

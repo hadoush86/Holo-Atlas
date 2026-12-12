@@ -1,0 +1,244 @@
+{
+ "id": "fr-lalande-de-pomerol",
+ "name": {
+  "local": "Lalande-de-Pomerol"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0171",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+     "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 8 décembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1354 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+     "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0171 — Lalande-de-Pomerol",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1961"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-lalande-de-pomerol.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.16951,
+   44.94336
+  ],
+  "bbox": [
+   -0.23109,
+   44.9315,
+   -0.15122,
+   44.96851
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+   "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2486",
+    "title": "Cahier des charges (PDO-FR-A0171, eAmbrosia attachment 2486)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are quiet dry red wines. The wines have a minimum natural alcoholic strength by volume of 11% and after enrichment do not exceed the total alcoholic strength by volume of 13.5%. Each lot of wine marketed (in bulk) or packaged has a malic acid content of 0.3 grams or less per litre. Any batch of wine marketed in bulk or packaged shall have a fermentable sugar content (glucose + fructose) of 2 grams per litre or less; Each batch of wine marketed (in bulk) has a volatile acidity content of less than or equal to 13.26 milliequivalents per litre, i.e. 0.79 grams per litre expressed as acetic acid (0.65 grams per litre expressed as H SO ) until 2 4 31 July of the year following that of harvest, and 16.33 milliequivalents per litre, i.e. 0.98 grams per litre expressed as acetic acid (0.80 grams per litre expressed as H SO ) after that date. 2 4 The total acidity and sulphur dioxide levels are those laid down in the Community regulations. Organoleptic characteristics Merlot N grape variety gives the wines deep colours, ruby or garnet shades with aromas of small red and black fruits, sometimes violet notes. These wines are fleshy and broad in the mouth, without hardness. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges secs. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Tout lot de vin commercialisé en vrac ou conditionné présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre ; Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre de exprimé en H SO ) jusqu’au 2 4 31 juillet de l’année qui suit celle de la récolte, et à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Les teneurs en acidité totale et en anhydride sulfureux sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Le cépage merlot N confère aux vins des couleurs profondes, aux nuances rubis ou grenat avec des arômes de petits fruits rouges et noirs, parfois des notes de violette. Ces vins sont charnus et amples en bouche, sans dureté. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0171",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0171_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"Lalande-de-Pomerol\" is to the northeast of the department of Gironde, in the country of Liechtenstein. It is bordered, to the south, by the river La Barbanne, which wateres, on its other bank, the controlled appellation of origin \"Pomerol\". In the east, it is bordering the geographical area of the controlled designation of origin \"Montagne-Saint-Emilion\". The relief is the result of the almost total destruction of the tertiary carbonate formations by the Isle River, whose course is now more to the west. Alluvial deposits were monitored during the Quaternary. These detrital alluvials from the Massif Central formed terraces of north/south orientation parallel to the Isle. The geographical area of the controlled designation of origin \"Lalande-de-Pomerol\" covers two communes in the department of Gironde, Lalande-de-Pomerol and Néac. The territory of the commune of Néac rests largely on the high terrace of the \"Günz\" composed of sands, gravels and rubbed pebbles, resting, at varying depths, on clay formations. There are leached brown soils and brown soils on gravel and pebbles. The territory of the municipality of Lalande-de-Pomerol is located mainly on the medium terraces of the \"Rissa\" consisting of sands, gravel and pebbles in a sandy clay matrix. These are gravelly brown soils where the water table is deep and the vine can extend its root system over several metres. The climate, like the whole Gironde on the edge of the Atlantic Ocean, is oceanic temperate, with moderate temperature differences favoring vine cultivation. Its position in the northeast of the Gironde, however, is subject to continental shades perceptible by higher temperatures in summer and autumn, promoting the ripening of grapes. The landscape of the geographical area is thus characterized by a great territorial homogeneity, rather sober, composed of vast expanses of vineyards with soft relief, dotted with elegant wine castles, often surrounded by their wooded parks. The villages of Lalande-de-Pomerol and Néac, with small white stones, complete the landscape. b) – Description of the human factors contributing to the link It was during the period of the Roman occupation that the vine appeared in this region. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Lalande-de-Pomerol » se situe au nord-est du département de la Gironde, en pays libournais. Elle est bordée, au sud, par le cours d’eau La Barbanne, qui arrose, sur son autre rive, l’appellation d’origine contrôlée « Pomerol ». A l’est, elle est limitrophe de la zone géographique de l’appellation d’origine contrôlée « Montagne-Saint-Emilion ». Le relief est le résultat de la destruction presque totale des formations carbonatées tertiaires par la rivière l’Isle, dont le cours se situe, aujourd’hui, plus à l’ouest. Ont suivi les dépôts de différentes nappes alluviales au cours du Quaternaire. Ces alluvions détritiques en provenance du Massif Central ont formés des terrasses d’orientation nord/sud, parallèles à l’Isle. La zone géographique de l’appellation d’origine contrôlée « Lalande-de-Pomerol » s’étend sur deux communes du département de la Gironde, Lalande-de-Pomerol et Néac. Le territoire de la commune de Néac repose en grande partie sur la haute terrasse du « Günz » composée de sables, graviers et galets rubéfiés, reposant, à des profondeurs variables, sur des formations argileuses. On y trouve des sols bruns lessivés et des sols bruns sur graviers et cailloux. Le territoire de la commune de Lalande-de-Pomerol est principalement situé sur les moyennes terrasses du « Riss » formées de sables, graviers et galets dans une matrice sablo-argileuse. Ce sont des sols bruns graveleux où la nappe phréatique est profonde et la vigne peut étendre son système racinaire sur plusieurs mètres. Le climat, comme l’ensemble de la Gironde en bordure de l’Océan Atlantique, est tempéré océanique, avec des écarts de températures modérés favorisant la culture de la vigne. Sa situation au nord-est de la Gironde est cependant soumise à des nuances continentales perceptibles par des températures plus élevées en été et en automne, favorisant la maturité des raisins. Le paysage de la zone géographique est ainsi caractérisé par une grande homogénéité territoriale, assez sobre, composée de vastes étendues de vignobles au relief doux, parsemés d’élégants châteaux viticoles, souvent entourés par leurs parcs arborés. Les villages de Lalande-de-Pomerol et de Néac, de pierres blanches et de taille modeste complètent le paysage. b) – Description des facteurs humains contribuant au lien C’est à l’époque de l’occupation romaine que la vigne fait son apparition dans ème cette région. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0171",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0171_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

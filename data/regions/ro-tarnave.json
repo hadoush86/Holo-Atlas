@@ -1,0 +1,177 @@
+{
+ "id": "ro-tarnave",
+ "name": {
+  "local": "Târnave"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0365",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10",
+  "other_register_ids": [
+   "PDO-RO-A1064"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0365 — Târnave",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4883"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1064 — Târnave",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6561"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-tarnave.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.97861,
+   46.16216
+  ],
+  "bbox": [
+   23.67983,
+   45.63387,
+   24.77651,
+   46.43635
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "iordan",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling De Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"Tarnavi\" must have the following composition characteristics: -actual alcoholic strength: minimum 11% vol; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): -maximum 18 milliequivalents per litre for white and pink wines; -maximum 20 milliequivalents per litre for red wines; -non-reducing sec extract: minimum 17 g / l for white wines and 18 g / l for red wines; - total sugars, expressed as fructose and glucose, depending on the type of wine: - sec: maximum 4 g / l or 9 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - demissec: maximum 12 g / l or 18 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - semi-sweet: maximum 45 g / l, - sweet: minimum 45 g / l....",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. “Târnave” trebuie să prezinte următoarele caracteristici de compoziţie: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric ): minim 4,5 g/l; -aciditate volatilă (acid acetic ): -maxim 18 miliechivalenţi pe litru pentru vinurile albe şi roze; -maxim 20 de miliechivalenţi pe litru pentru vinurile roşii; -extract sec nereducător: minim 17 g/l la vinurile albe şi 18 g/l la vinurile roşii; -zaharuri totale, exprimate ca fructoză şi glucoză, în funcţie de tipul vinului: * sec: maxim 4 g/l sau 9 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demisec: maxim 12 g/l sau 18 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demidulce: maxim 45 g/l; * dulce: minim 45 g/l. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0365",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link to geographical area Geographical detail: Târnavi vineyard is located in the river basin of the two rivers, Târnava Minor and Târnava Mare. Geographical coordinates: between parallels 45 ° 57 'and 46 ° 32' north latitude and between meridians 23 ° 52 'and 24 ° 48' east longitude, which attest to the favourability of vine cultivation. II. 1. Relief. Relief is troubled, characterized by a typical delusive configuration, with general south-western orientation. It includes almost all forms of relief and slope elements. The highest weight is the middle-altitude relief of 400-600 m. Starting with the altitude of 250- 270 m to 400- 450 m, the slope of the land is between 5- 20% and allows the mechanization of the works in vineyards. The slopes with sunny exhibitions (S, S-, S- V) on which the vine is grown are short, with higher inclination in the upper and middle third, being affected by erosion processes. The foot of the slopes of these slopes is uniform, slightly tilted, falling for agriculture. The vineyards are generally situated on the southern, southern and western slopes and on the valleys between the hills where there is heat and light resources; they constitute a shelter for the vine, against the winds, the late spring and early autumn bakes. The hydrographic network with underground supply through deep springs is also partly fed by coastal springs, which appear quite frequently on the slopes made up of alternating layers of waterproof clays or marns, tiles or permeable sands, characteristic. II.2. Heat regime. The climate is an essential ecological component in the formation and development of Târnavi vineyard. It is of moderate continental temperate type, with suitable summers of warm, harsh and moist winters, but with long and predominantly clear autumn, influenced by the western air masses and the presence of the carpathic arch that protects the region from cold currents in the north-east and east. The air temperature is the main factor that limits the vine culture, triggering and passing the vegetation phases, quantity and quality of production. The average multi-annual (1995- 2006) air temperature in the wine centre of Jidvei is 9,7 ° C, higher by 0,7 ° C than that recorded at Târnavi vineyard level....",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Podgoria Târnave este situată în bazinul hidrografic al celor două râuri, Târnava Mică şi Târnava Mare. Coordonatele geografice: între paralelele 45°57' şi 46°32' latitudine nordică şi între meridianele 23°52' şi 24°48' longitudine estică, care atestă favorabilitatea cultivării viţei de vie. II. 1. Relieful. Relieful este frământat, caracterizat printr-o configuraţie tipic deluroasă, cu orientare generală sud-vestică. Cuprinde aproape toate formele de relief şi elementele de pantă. Ponderea cea mai mare o au formele de relief cu altitudine mijlocie, de 400-600 m. Începând cu altitudinea de 250-270 m până la 400-450 m, panta terenurilor este cuprinsă între 5-20% şi permite mecanizarea lucrărilor în plantaţiile viticole. Versanţii cu expoziţii însorite (S, S-E, S-V) pe care se cultivă viţa de vie sunt scurţi, cu înclinări mai accentuate în treimea superioară şi mijlocie, fiind afectaţi de procesele de eroziune. Piciorul pantelor acestor versanţi este uniform, slab înclinat, pretându-se pentru agricultură. Plantaţiile viticole sunt situate în general pe versanţii sudici, sud-estici şi sud-vestici şi pe văile dintre dealuri unde există resurse de căldură şi lumină; acestea constitue un adăpost pentru viţa-de-vie, împotriva vânturilor, brumelor târzii de primăvară şi a brumelor timpurii de toamnă. Reţeaua hidrografică cu alimentare subterană prin izvoare de adâncime este alimentată parţial şi de către izvoarele de coastă, care apar destul de frecvent pe versanţii alcătuiţi din straturi alternante de argile sau marne impermeabile, gresii sau nisipuri permeabile, caracteristice. II.2. Regimul termic. Climatul reprezintă o componentă ecologică esenţială în formarea şi dezvoltarea podgoriei Târnave. Este de tip temperat continental moderat, cu veri potrivit de calde, ierni aspre şi umede, dar cu toamne lungi şi predominant senine, influenţate de masele de aer vestice şi de prezenţa arcului carpatic care protejează regiunea de curenţii reci din nord-est şi est. Temperatura aerului este factorul principal care limitează cultura viţei de vie, declanşarea şi parcurgerea fazelor de vegetaţie, cantitatea şi calitatea producţiei. Valoarea medie multianuală (1995-2006) a temperaturii aerului în centrul viticol Jidvei este de 9,7°C, mai ridicată cu 0,7°C decât cea înregistrată la nivelul podgoriei Târnave. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0365",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

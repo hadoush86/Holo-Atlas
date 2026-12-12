@@ -1,0 +1,177 @@
+{
+ "id": "it-colli-di-faenza",
+ "name": {
+  "local": "Colli di Faenza"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0291",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0291 — Colli di Faenza",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4284"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-di-faenza.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.73087,
+   44.19554
+  ],
+  "bbox": [
+   11.52496,
+   44.01229,
+   12.03063,
+   44.38007
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "merlot-noir",
+   "pignoletto",
+   "pinot-blanc",
+   "sangiovese",
+   "sauvignon-blanc",
+   "trebbiano-romagnolo"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "merlot-noir": "Merlot",
+   "pignoletto": "Pignoletto",
+   "pinot-blanc": "Pinot Bianco",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.5,
+   "max_yield_kg_ha": 11500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colli di Faenza Rosso also with specification of vine also reserves Short text description The proper placement of vines in relation to soil and climate allows to have well-structured red wines, ruby red color with a tendency to garnet in aged products, with characteristic smell reminiscent of violet, but at the same time ethereal and pleasingly herbaceous and with a dry taste, with bitter notes barely perceptible, that after refinement can pass Total minimum volume alcoholic strength 12% vol Minimum non-reducer extract 22,0 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Colli di Faenza white wine also with specification of vine Short text description The proper placement of vines in relation to soil and climate allows to have white wines of a certain importance, which are presented with a straw yellow color, also with greenish reflections, a smell that typically highlights a delicate and characteristic fruity, more intense if coming from soil rich in limestone and a taste ...",
+   "original": "Colli di Faenza Rosso anche con specificazione di vitigno anche riserva Breve descrizione testuale La adeguata collocazione dei vitigni in relazione a suolo e clima consente di avere vini rossi ben strutturati, di color rosso rubino con tendenza al granato nei prodotti invecchiati, con caratteristico odore che ricorda la viola, ma al tempo stesso etereo e gradevolmente erbaceo e con un sapore asciutto, con note amare appena percettibili, che dopo affinamento possono arricchirsi di note speziate, soprattutto se passati in legno. Titolo alcolometrico volumico totale minimo 12% vol Estratto non riduttore minimo 22,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli di Faenza vino bianco anche con specificazione di vitigno Breve descrizione testuale La adeguata collocazione dei vitigni in relazione a suolo e clima consente di avere vini bianchi di una certa importanza, che si presentano con un colore giallo paglierino, anche con riflessi verdognoli, un odore che in genere evidenzia un fruttato delicato e caratteristico, più intenso se provenienti dai terreni ricchi in calcare ed un sapore …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0291",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0291_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colli di Faenza At the end of the 1800s viticulture was mainly aimed at the domestic consumption of the peasant family and it was poly-varietal rows. The most recent wine tradition due to post-fillosserian and post-war reconstruction led to mono-varietal vineyards, with predilection for Sangiovese in tendentially clay soils and for Trebbiano in the richest ones in limestone. For reconstruction the technicians indicated as suitable for hilly soils the international vines Cabernet and Merlot, while beside Trebbiano were introduced white vines more precocious and with the most attractive sensorial profile like Pinot, Chardonnay, Sauvignon and Pignoletto.",
+   "original": "Colli di Faenza A fine ‘800 la viticoltura era finalizzata soprattutto al consumo interno della famiglia contadina e si trattava di filari poli-varietali. La tradizione viticola più recente dovuta alla ricostruzione post-fillosserica e post-bellica portò a vigneti mono-varietali, con predilezione per il Sangiovese nei terreni tendenzialmente argillosi e per il Trebbiano in quelli più ricchi in calcare. Per la ricostruzione i tecnici indicavano come adatti ai terreni collinari i vitigni internazionali Cabernet e Merlot, mentre accanto al Trebbiano furono introdotti vitigni bianchi più precoci e dal profilo sensoriale più accattivante come Pinot, Chardonnay, Sauvignon e Pignoletto.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0291",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0291_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

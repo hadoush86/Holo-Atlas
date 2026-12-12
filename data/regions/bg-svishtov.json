@@ -1,0 +1,152 @@
+{
+ "id": "bg-svishtov",
+ "name": {
+  "local": "Свищов",
+  "translit": "Svishtov"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0957",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0957 — Свищов",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6371"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-svishtov.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.36493,
+   43.53484
+  ],
+  "bbox": [
+   24.97235,
+   43.3719,
+   25.55347,
+   43.69976
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "kadarka-kek",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kadarka-kek": "Gamza",
+   "merlot-noir": "Merlot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cabernet Sauvignon Analytical characteristics: •Actual alcoholic strength of less than 11,5 vol.; •total sugar content of up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; •total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. Minor sediment of colorant material resulting from prolonged aging in bottles is permitted; •Colour: intense ruby; •Scent and taste: aroma of forest red fruits, with notes of chocolate and velvety, spicy aftertaste. Merlo Analytical characteristics: •Actual alcoholic strength of less than 11,5 volume; •total sugar content of up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; •total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. ...",
+   "original": "Каберне совиньон Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: наситен рубинен; •Аромат и вкус: аромат на горски червени плодове, с нотки на шоколад и кадифен, пикантен послевкус. Мерло Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0957",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0957_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Vineyards in the land of Svishtov - the \"Bitterness\" village of Byala water and the village of Svishtov The owls fall into the northern Danube hilly plain near the Danube River. Typical for this part is the continental climate - hot summer and cold winter. Terrains are hilly, covered with washed and carbonated blacks on a lees base. The amount of annual precipitation is about 540 mm. The total temperature amount for the period with average daily temperatures above 10 oC (April-October) is almost always above 3900 oC and often reaches 4100 oC. The average temperature of the warmest month is 24 oC. Product data The characteristics of the grapes allow obtaining wine with an alcoholic strength of about 11.5 vol.% -12,5 vol., saturated ruby color, characteristic bouquet with raspberry tones and harmonious, soft and flexible taste. Causal relationship The proximity of the Danube river and the hilly terrains on its right shore, covered with plentiful and carbonated black ground, favor the development of a powerful root system in vineyards, where even during the hottest summer days the plant does not suffer from lack of moisture. The moderate climate with the high temperature amount, combined with the typical soils of the region, is a prerequisite for obtaining grapes with a sugar content of more than 21 per cent and acidity of 7-8 g/dm3, from which are produced typical wines with a saturated ruby colour, a typical bouquet of raspberry tones and harmonious, soft and flexible taste.",
+   "original": "Данни за географския район Лозовите насаждения в землището на гр. Свищов -местност \"Горчивка\", с. Бяла вода и с. Совата, попадат в северната част на Дунавската хълмиста равнина в близост до река Дунав. Характерен за тази част е континенталният климат -горещо лято и студена зима. Терените са хълмисти, покрити с излужени и карбонатни черноземи върху льосова основа. Сумата на годишните валежи е около 540 mm. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) почти винаги е над 3900 ºC и често достига 4100 ºC. Средно-дневната температура на най-топлия месец е 24 ºC. Данни за продукта Характеристиките на гроздето позволяват получаване на вино с алкохолно съдържание около 11,5 об.% -12,5 об.%, наситен рубинен цвят, характерен букет с малинови тонове и хармоничен, мек и гъвкав вкус. Причинна взаимовръзка Близостта на река Дунав и хълмистите терени по десния й бряг, покрити с излужени и карбонатни черноземи върху льосова основа, благоприятстват върху развитието на мощна коренова система у лозята, при което дори и през най-горещите летни дни растението не страда от липсата на влага. Умереният климат с високата температурна сума, в съчетание с характерните за района почви са предпоставка за получаването на грозде със захарно съдържание над 21 % и киселинност 7-8 g/dm³, от което се произвеждат характерните за района вина с наситен рубинен цвят, характерен букет с малинови тонове и хармоничен, мек и гъвкав вкус.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0957",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0957_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "it-marsala",
+ "name": {
+  "local": "Marsala"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0785",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0785 — Marsala",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5782"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-marsala.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.71791,
+   37.87414
+  ],
+  "bbox": [
+   12.42415,
+   37.5594,
+   13.10028,
+   38.18987
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "grillo",
+   "nerello-mascalese",
+   "perricone",
+   "planta-fina"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "planta-fina": "Damaschino",
+   "grillo": "Grillo",
+   "nerello-mascalese": "Nerello Mascalese",
+   "perricone": "Perricone"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Marsala” Fine Gold, Fine Amber and Fine Ruby Short text description Color: gold more or less intense or amber yellow more or less intense or ruby red that, with ageing, acquires amber reflections; odor: characteristic; flavor: characteristic. minimum total volume alcoholic strength: 17.50% vol per distillation; extract not reduced minimum: 17.0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid 15 (in milliquivalents per liter): Maximum amount of total sulphur dioxide (in milligrams per liter): “Marsala” Superiore Oro, Superiore Ambra, Superior Rubino, Superior Riserva Oro, Superior Riserva Ambra Short text description Color: gold more or less intense or amber yellow more or less intense or ruby red that, with ageing, acquires amber reflections; odor: characteristic; flavor: characteristic. ...",
+   "original": "“Marsala” Fine Oro, Fine Ambra e Fine Rubino Breve descrizione testuale Colore: dorato più o meno intenso o giallo ambrato più o meno intenso o rosso rubino che, con l’invecchiamento, acquista riflessi ambrati; odore: caratteristico; sapore: caratteristico. titolo alcolometrico volumico totale minimo: 17,50% vol per distillazione; estratto non riduttore minimo: 17,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima 15 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Marsala” Superiore Oro, Superiore Ambra, Superiore Rubino, Superiore Riserva Oro, Superiore Riserva Ambra Breve descrizione testuale Colore: dorato più o meno intenso o giallo ambrato più o meno intenso o rosso rubino che, con l’invecchiamento, acquista riflessi ambrati; odore: caratteristico; sapore: caratteristico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0785",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0785_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Marsala The qualitative qualities of Marsala wine are the result of the organoleptic elements of the climatic, geological, cultural and cultural elements proper to this geographical area, but also from the custom that has always been perpetuated there. The human factor makes this area a unicum, an authentic cradle of the Mediterranean civilization of vine and wine. This is where the union between a widespread peasant wisdom and a recognized entrepreneurial capacity is realized. In fact, the happy combination between the described “eno/system” and the agrovital habits, has seen the emergence of industrial factories in which only one can obtain (after ritual processing and ageing) this liqueur doc.",
+   "original": "Marsala Le doti qualitative del vino Marsala sono la risultante organolettica degli elementi climatici, geologici, colturali e culturali propri di tale vocata area geografica, ma anche dalle consuetudini che da sempre vi si perpetuano. Il fattore umano rende questa zona un unicum, un’autentica culla della civiltà mediterranea della vite e del vino. Proprio qui si realizza il connubio fra una diffusa sapienza contadina e una riconosciuta capacità imprenditoriale. Infatti la felice combinazione fra il descritto “eno/sistema” e le consuetudini agroviticole, ha visto sorgere gli opifici industriali in cui soltanto si può ottenere (dopo rituali lavorazioni ed invecchiamenti) questo liquoroso doc.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0785",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0785_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

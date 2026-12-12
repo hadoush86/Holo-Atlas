@@ -1,0 +1,260 @@
+{
+ "id": "fr-pays-d-herault",
+ "name": {
+  "local": "Pays d'Hérault"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1370",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1370 — Pays d'Hérault",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2984"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "carmenere",
+   "landal",
+   "ravat-blanc",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gewuerztraminer",
+   "rubilande",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "baco-blanc",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "verdelho-branco",
+   "aspiran-blanc",
+   "aspiran-noir",
+   "parellada",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal"
+  ],
+  "unresolved": [
+   {
+    "name": "Seyval",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Valerien",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Plant Droit",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lival",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Picardan",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Listan",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Arvine",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1370",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1370_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pays-d-herault.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.38915,
+   43.59094
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1370",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1370_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication « Pays d'Hérault » is reserved for quiet, red, rosé and white wines. Wines benefiting from the protected geographical indication \"Country of Herault\" have a minimum actual alcoholic strength by volume of 9%. The levels (minimum or maximum) in total alcoholic strength by volume, total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines produced are marked by fruity aromas, often present, even if their intensity and nature vary according to the grape varieties and the technologies used. Red wines, are made to obtain a soft, suave structure. For white and rosé wines, the winemaking techniques allow to maintain excellent balance and preserve the freshness of the wines and the fruity.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Pays d’Hérault » est réservée aux vins tranquilles, rouges, rosés et blancs. Les vins bénéficiant de l’indication géographique protégée « Pays d’Hérault » présentent un titre alcoométrique volumique acquis minimum de 9%. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités, souvent présents, même si leur intensité et leur nature varient selon les cépages et les technologies utilisées. Les vins rouges, sont élaborés pour obtenir une structure douce, suave. Pour les vins blancs et rosés, les techniques de vinification permettent de maintenir d’excellents équilibre et de préserver la fraîcheur des vins et le fruité.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1370",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1370_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Located in the south of France, on the edge of the Mediterranean coast, the Hérault department presents a wide variety of soil conditions, with for the most representative, acid shales of hillsides, limestone soils of the wine plateaus and plains as well as alluvial stony terraces. From the mountains of the Cevennes and the Black Mountain to the lagoon coast, the Country of Herault, travelled by the river of the same name, forms a vast amphitheater facing the Mediterranean Sea. This combination of soil conditions benefits from a Mediterranean climate particularly conducive to vine cultivation. It is characterized by warm, dry summers and mild winters, with two rainy periods in autumn and spring. The rainfall increases with altitude and distance to the sea from 500 mm to nearly 1000 mm. The sea wind, especially during the ripening period of the grapes, moderates climatic excesses throughout the coastal zone. It is also in this climate conducive to the cultivation of the vine, that the two famous winds of Mistral and Tramontane join and add climate nuances depending on the exposure of the vineyards. Detailed product information: A region particularly suited for viticulture, it was the land of settlement of the first vineyards of Western Europe, with the installation several centuries before the Roman conquest of Phocaean counters (Agde, around 600 BC) but also Phoenicians. Sometimes destroyed during history, these vineyards have always been rebuilt, especially in medieval times thanks to a dense network of abbeys. In 1709, during the coldest winter in the history of recent France, culminating in the \"small ice age\", all the vines in France suffered heavy losses as a result of frost, with the exception of those on the Mediterranean coast. According to a royal order at the end of Louis XIV's reign, these vines served as a basis for re-supply of strains to replant the frozen vineyards of other French wine regions. It was in the 19th century that the Bas Languedoc, and more particularly the department of the Hérault, imposed as a territory almost exclusively devoted to viticulture. The development of the railway contributes to opening up outwards and allows for the expansion of viticulture with significant technological and economic developments. ...",
+   "original": "Informations détaillées sur la zone géographique: Situé au sud de la France, en bordure du littoral méditerranéen, le département de l’Hérault présente une grande variété de situations pédologiques, avec pour les plus représentatives, les schistes acides de hauts de coteaux, les sols calcaires des plateaux et plaines viticoles ainsi que les terrasses alluviales caillouteuses. Depuis les montagnes des Cévennes et de la Montagne Noire jusqu’au littoral lagunaire, le Pays d’Hérault, parcouru par le fleuve du même nom, forme un vaste amphithéâtre tourné vers la mer Méditerranée. Cette combinaison de situations pédologiques bénéfice d’un climat méditerranéen particulièrement propice à la culture de la vigne. Il est caractérisé par des étés chauds et secs et des hivers doux, avec deux périodes pluvieuses en automne et au printemps. La pluviométrie augmente avec l’altitude et la distance à la mer, passant de 500 mm à près de 1000 mm. Le vent marin, notamment durant la période de maturation des raisins, modère les excès climatiques sur toute la zone littorale. C’est aussi dans ce climat propice à la culture de la vigne, que les deux vents célèbres le Mistral et la Tramontane, se rejoignent et rajoutent encore des nuances climatiques en fonction de l’exposition des vignobles. Informations détaillées sur le produit: Région particulièrement adaptée à la viticulture, elle a été la terre d’implantation des premiers vignobles d’Europe occidentale, avec l’installation plusieurs siècles avant la conquête romaine de comptoirs phocéens (Agde, vers 600 av. J.-C) mais aussi phéniciens. Parfois détruits au cours de l’histoire, ces vignobles ont toujours été reconstruits, notamment à l’époque médiévale grâce à un dense réseau d’abbayes. En 1709, lors de l’hiver le plus froid de l’histoire de France récente, point culminant du « petit âge glaciaire », toutes les vignes de France ont subi de lourdes pertes du fait du gel, à l’exception de celles du littoral méditerranéen. Selon un ordre royal à la fin du règne de Louis XIV, ces vignes ont servi de base de réapprovisionnement de souches pour replanter les vignobles gelées des autres régions viticoles françaises. C’est au XIXème siècle que le Bas Languedoc et plus particulièrement le département de l’Hérault s’impose comme un territoire presque exclusivement consacré à la viticulture. Le développement du chemin de fer contribue à l’ouverture vers l’extérieur et permet une expansion de la viticulture avec des développements technologiques et économiques importants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1370",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1370_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

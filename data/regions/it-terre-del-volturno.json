@@ -1,0 +1,179 @@
+{
+ "id": "it-terre-del-volturno",
+ "name": {
+  "local": "Terre del Volturno"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0264",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0264 — Terre del Volturno",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5116"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "biancolella",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "ciliegiolo",
+   "casavecchia",
+   "pallagrello-nero",
+   "pallagrello-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "silvaner-gruen",
+   "sciascinoso",
+   "sangiovese",
+   "lagorthi",
+   "veltliner-gruen",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "welschriesling",
+   "riesling-weiss",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Falanghina",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CODA DI VOLPE",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0264",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0264_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-del-volturno.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.21831,
+   41.03588
+  ],
+  "bbox": [
+   13.7608,
+   40.5377,
+   14.67229,
+   41.50461
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF33 Napoli, ITF31 Caserta). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0264",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0264_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Terre del Volturno Bianco, amiable white, sparkling white, passito white also with the specification of the vine Short description of the textual color: more or less intense straw with green reflections and until golden yellow for the white and amber Pallagrello for the passito; smell: delicate, fruity; taste: dry, fresh, harmonious. minimum total volume alcoholic strength: 9,00% vol; total acidity minimum: 5,0 g/l; extract not reduced minimum: 13,0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Terre del Volturno Rosso, amiable red, sparkling red, passito red, red novello also with specification of the vine Short text description color: ruby red more or less intense tending to garnet with ageing; smell: pleasant, delicate, characteristic; taste: fresh, harmonious, dry, soft for the passito. ...",
+   "original": "Terre del Volturno Bianco, bianco amabile, bianco frizzante, bianco passito anche con la specificazione del vitigno Breve descrizione testuale colore: paglierino più o meno intenso con riflessi verdolini e fino al giallo dorato per il Pallagrello bianco ed ambrato per il passito; odore: delicato, fruttato; sapore: secco, fresco, armonico. titolo alcolometrico volumico totale minimo: 9,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 13,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terre del Volturno Rosso, rosso amabile, rosso frizzante, rosso passito, rosso novello anche con specificazione del vitigno Breve descrizione testuale colore: rosso rubino più o meno intenso tendente al granato con l’invecchiamento; odore: gradevole, delicato, caratteristico; sapore: fresco, armonico, asciutto, morbido per il passito. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0264",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0264_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Lands of Volturno Campania is run for 175 km from the Volturno river whose valley is rich in sandstone clay and limestone with potassium and calcium nitrogen. The viticulture, already practiced by local populations, was improved by the Greeks and the Romans who produced Caulinum and Trebulanum, perhaps the current Casavecchia, Aglianico, Asprinio,Coda di Volpe, Falanghina. As for the Pallagrello white and black (perhaps the ancient Pilleolata) typical of the Middle Volturno were present in the Vigna del Ventaglio borbonica.The wines have very evident and peculiar characteristics, described in article 6. The ventilated and luminous environment favours the right vegeto-productive functions of the plant.",
+   "original": "Terre del Volturno La Campania è percorsa per 175 km dal fiume Volturno la cui valle è ricca di argille marne arenarie e calcari con azoto potassio e calcio.La viticoltura, già praticata dalle popolazioni locali, fu migliorata dai Greci e dai Romani che qui producevano Caulinum e Trebulanum, forse l’attuale Casavecchia, Aglianico, Asprinio,Coda di Volpe,Falanghina. Per quanto concerne il Pallagrello bianco e nero (forse l’antica Pilleolata) tipici del Medio Volturno erano presenti nella Vigna del Ventaglio borbonica.I vini presentano caratteristiche molto evidenti e peculiari, descritte all’articolo 6. L' ambiente ventilato e luminoso favorisce le giuste funzioni vegeto-produttive della pianta.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0264",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0264_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

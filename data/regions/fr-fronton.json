@@ -1,0 +1,254 @@
+{
+ "id": "fr-fronton",
+ "name": {
+  "local": "Fronton"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0595",
+  "status": "registered",
+  "year_created": {
+   "value": 1975,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+     "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 7 février 1975 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1719 of 30 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+     "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0595 — Fronton",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1885"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-fronton.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.43078,
+   43.79321
+  ],
+  "bbox": [
+   1.26567,
+   43.7741,
+   1.52142,
+   43.94165
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cinsaut",
+   "cot",
+   "fer",
+   "gamay-noir",
+   "merille",
+   "negrette",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cinsaut": "Cinsaut",
+   "cot": "Cot",
+   "fer": "Fer",
+   "gamay-noir": "Gamay",
+   "merille": "Mérille",
+   "negrette": "Négrette",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Mérille",
+      "id": "merille"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_version": "30 novembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion du cépage négrette N est supérieure ou égale à 50 % de l'encépagement. - La proportion du cépage syrah N est inférieure ou égale à 40 % de l'encépagement. 1/11 - La proportion du cépage cot N est inférieure ou égale à 25 % de l'encépagement. - La proportion du cépage fer N est inférieure ou égale à 25 % de l'encépagement. - La proportion des cépages cabernet franc N et de cabernet-sauvignon N, ensembles ou séparément, est inférieure ou égale à 25 % de l'encépagement. - La proportion du cépage gamay N est inférieure ou égale à 15 % de l'encépagement. - La proportion des cépages cinsaut N et mérille N, ensembles ou séparément, est inférieure ou égale à 5 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+   "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5568",
+    "title": "Cahier des charges (PDO-FR-A0595, eAmbrosia attachment 5568)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red or rosé wines. Red wines have a minimum natural alcoholic strength by volume of 11% Rosé wines have a minimum natural alcoholic strength by volume of 10.5% The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. At the packaging stage, each batch of red wine has a malic acid content of less than or equal to 0.4 grams per litre. At the packaging stage, the wines have: - a fermentable sugar content (glucose + fructose), not exceeding 3 grams per litre, for red wines and not exceeding 4 grams per litre, for rosé wines; -a volatile acid content of 18 milliequivalents per litre or less for red wines. The volatile acidity content for rosé wines and the total acidity and sulphur dioxide content of the wines are those laid down by Community legislation. Organoleptic characteristics The wines can be from the sole negrette grape variety N or from an assembly in which the negrette grape variety N is the majority grape variety. Red wines are generally characterized in the palate by aromas of red and black fruits, flowers and spices, licorice. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges ou rosés. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 11 % Les vins rosés présentent un titre alcoométrique volumique naturel minimum de 10,5 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Au stade du conditionnement, tout lot de vin rouge présente une teneur en acidité malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement les vins présentent : -une teneur en sucres fermentescibles (glucose + fructose), inférieure ou égale à 3 grammes par litre, pour les vins rouges et inférieure ou égale à 4 grammes par litre, pour les vins rosés ; -une teneur en acidité volatile inférieure ou égale à 18 milliéquivalents par litre pour les vins rouges. La teneur en acidité volatile pour les vins rosés et les teneurs en acidité totale et anhydride sulfureux total des vins sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins peuvent être issus du seul cépage négrette N ou bien d’un assemblage dans lequel le cépage négrette N est le cépage majoritaire. Les vins rouges sont généralement caractérisés en bouche par des arômes de fruits rouges et noirs, de fleurs et d’épices, de réglisse. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0595",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0595_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) – Description of the natural factors contributing to the link The geographical area of the controlled designation of origin \"Fronton\" is located about twenty kilometers north of Toulouse, on the terraces of the ancient Tarn, deposited on the tertiary molass substrate during the various glaciations of the quaternary. The precisely defined parcels for the harvest of grapes are distributed over the 3 geomorphological levels of the Tarn low, medium and high terrace, excluding the low Tarn plain as well as the soils developed on the oligocene molasses appearing to the south and west of this area. Alluvials from the Massif Central are characterized by their richness in siliceous, severe and sandy elements and the absence of limestone. The low terrace, located at an average altitude of 130 metres, has heterogeneous soils, where silts, coarse sands and clays mix irregularly distributed. The altitude of the average terrace varies between 130 meters and 160 meters. The soils show a greater deterioration and leaching than on the lower terrace. Finally, the high terrace, the oldest and smallest terrace on the surface, peaks at 200 meters above sea level. The soil is rich in gravel and pebble, as the erosion has led to the finest elements. The geographical area is divided into 20 communes, divided between the departments of Haute-Garonne and Tarn-et-Garonne. The landscape presents an overall flat topography. Variations in the landscape are due to sparsely marked mounds, slope between terraces, and sparse slopes created by the tributary streams of the Tarn. The Frontonnais presents an oceanic climate with Mediterranean influence. Winters are relatively mild. Spring marks a sharp rise in temperatures and summer is characterized by high sunshine and high temperatures. Annual rainfall averages between 650 mm and 700 mm. It is regularly distributed throughout the year, except in spring, with a high rainfall peak. The prevailing winds are the west winds. Oceanic, they bring cloud formations and precipitation. A little less frequent, the Autan wind is a warm, dry wind coming from the southeast. ...",
+   "original": "Informations détaillées sur la zone géographique: a) – Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Fronton » se situe à une vingtaine de kilomètres au nord de Toulouse, sur les terrasses d’alluvions anciennes du Tarn, déposées sur le substrat molassique tertiaire au cours des différentes glaciations du quaternaire. Les parcelles précisément délimitées pour la récolte des raisins sont réparties sur les 3 niveaux géomorphologiques de la basse, moyenne et haute terrasse du Tarn, excluant la basse plaine du Tarn ainsi que les sols développés sur les molasses oligocènes apparaissant au sud et à l’ouest de cette zone. Les alluvions, provenant du Massif Central, sont caractérisées par leur richesse en éléments siliceux, graves et sables, et par l’absence de calcaire. La basse terrasse, située à une altitude moyenne de 130 mètres, présente des sols de nature hétérogène, où se mêlent limons, sables plus ou moins grossiers et argiles, irrégulièrement répartis. L’altitude de la moyenne terrasse varie entre 130 mètres et 160 mètres. Les sols présentent une altération et un lessivage plus important que sur la basse terrasse. Enfin, la haute terrasse, terrasse la plus ancienne et la plus réduite en surface, culmine à 200 mètres d’altitude. L’érosion ayant entraîné les éléments les plus fins, les sols y sont riches en graviers et galets. Ainsi la zone géographique se répartit sur 20 communes, partagées entre les départements de la Haute-Garonne et du Tarn-et-Garonne. Le paysage présente une topographie globalement plane. Les variations de paysage sont le fait de buttes peu marquées, des talus entre les terrasses et des versants peu accentués créés par les ruisseaux affluents du Tarn. Le Frontonnais présente un climat océanique à influence méditerranéenne. Les hivers sont relativement doux. Le printemps marque une nette élévation des températures et l’été est caractérisé par un ensoleillement important et des températures élevées. La pluviométrie annuelle oscille en moyenne entre 650 millimètres et 700 millimètres. Elle est régulièrement répartie le long de l’année, excepté au printemps, caractérisé par un pic de pluviométrie important. Les vents dominants sont les vents d'ouest. Océaniques, ils apportent des formations nuageuses et des précipitations. Un peu moins fréquent, le vent d'Autan est un vent chaud et sec venant du sud-est. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0595",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0595_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

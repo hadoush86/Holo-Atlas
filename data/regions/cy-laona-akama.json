@@ -1,0 +1,198 @@
+{
+ "id": "cy-laona-akama",
+ "name": {
+  "local": "Λαόνα Ακάμα",
+  "translit": "Laona Akama"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CY-A1626",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CY-A1626 — Λαόνα Ακάμα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6781"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-laona-akama.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   32.36185,
+   34.97113
+  ],
+  "bbox": [
+   32.27093,
+   34.8808,
+   32.45755,
+   35.0614
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "flouriko",
+   "kanella",
+   "kypreiko-kokkino",
+   "maratheftico",
+   "merlot-noir",
+   "morocanella",
+   "omio",
+   "ophtalmo",
+   "promara",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "spourtico",
+   "welschriesling",
+   "xynisteri",
+   "yiannoudhi"
+  ],
+  "unresolved": [
+   {
+    "name": "Mataro N",
+    "why": "ambiguous: [2098, 7915]"
+   },
+   {
+    "name": "Mavro N",
+    "why": "ambiguous homonym in VIVC: MAURO (27628); AGIORGITIKO (102); MAVRUD (7539); VERTZAMI (13011); KYPREIKO (24974); XYNOMAVRO (13284)"
+   },
+   {
+    "name": "Shiraz N",
+    "why": "ambiguous: [3738, 11748]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kanella": "Canella",
+   "chardonnay-blanc": "Chardonnay",
+   "yiannoudhi": "Giannoudhi",
+   "kypreiko-kokkino": "Kypreiko Kokkino",
+   "maratheftico": "Maratheftiko",
+   "merlot-noir": "Merlot",
+   "morocanella": "Morocanella",
+   "ophtalmo": "Ofthalmo",
+   "omio": "Omio",
+   "promara": "Promara",
+   "welschriesling": "Riesling Italian",
+   "riesling-weiss": "Riesling Rhine",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "spourtico": "Spourtiko",
+   "flouriko": "Vlouriko",
+   "xynisteri": "Xinisteri"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: In white wines of Xynisteri variety: Average 12% vol — reducing sugars: Average 1 g/l-total sulphuric acid: Average 100 mg/l -ptetic acidity: Average 4 meq/l -total acidity: Average 65 meq/l Organoleptic characteristics: White wines are characterized by: -scents of exotic fruit with some notes of citrus, -typicality, -moderate body, -tasteful balance, - lemony acidity, -moderate aftertaste",
+   "original": "Αναλυτικά χαρακτηριστικά: Σε λευκούς οίνους της ποικιλίας Ξυνιστέρι: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 12% vol -ανάγοντα σάκχαρα: Μέσος όρος 1 g/l -ολικό θειώδες οξύ: Μέσος όρος 100 mg/l -πτητική οξύτητα: Μέσος όρος 4 meq/l -ολική οξύτητα: Μέσος όρος 65 meq/l Οργανοληπτικά χαρακτηριστικά: Οι λευκοί οίνοι χαρακτηρίζονται από: -αρώματα εξωτικών φρούτων με κάποιες νότες εσπεριδοειδών, -τυπικότητα, -μέτριο σώμα, -γευστική ισορροπία, -λεμονάτη οξύτητα, -μέτρια επίγευση",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1626",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1626_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: 1. Natural factors: The area \"Laona Akamas\" is located west of the province of Pafos with vineyards with an altitude of between 400m and 650 m.A relief/ soil characteristics: semi-mountain territorial relief, gentle the natural slope with an average slope of 10 to 20 , with many canyons. The territory of the area is characterized by limestone rocks and poor surface soil. Climatic characteristics: The area is affected by the marine climate and western winds. Summer is warm with high moisture and winter relatively mild. Based on measurements from 1991 to 2005, the average daily temperature is 18.2 degrees Celsius. The temperature during the day in the summer ranges between 22.3 and 25.2 degrees Celsius, while in winter it ranges between 12 and 13.7 degrees Celsius. The average daily sunshine duration is 9.3 hours a day. The average annual rainfall ranges to 386,7mm. The months of December, January, February and March present the highest rainfall while the remaining months show minimal or no rainfall. 2. Anthropogenic agents: In the area of Laona – Akama the variety that holds the largest percentage of the planted area of the area is Xynisteri at 76% and follows the Local Black at 11.9%. Following are the Malaga and Sultanina varieties with about 2%. Efforts have been made to cultivate other wine varieties with deterrent effects. This is due to weather conditions and high humidity in the region, resulting in the production of quality grapes from other varieties being extremely difficult. Still, due to the rocky soil, the rooting of other varieties is superficial and do not last in time (microzoa). The pruning system is cuplike and rarely linear. Vineyards don't irrigate. Crop care is done by mechanical cultivation, because the area is in the majority flat. The maximum yields were determined by their own producers (vine growers and winemakers) on the basis of empirical data collected over time and established in 2004 through national decrees. The permitted oenological practices are laid down in Community legislation, but traditional practices concerning acidification, addition of sulphite and clarification and stabilization of wines are mainly applied. ...",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η περιοχή «Λαόνα Ακάμα» βρίσκονται δυτικά της επαρχίας Πάφου με αμπελώνες με υψόμετρο μεταξύ 400μ και 650 μ. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ημιορεινό εδαφικό ανάγλυφο, ήπιας ο ο φυσικής κλίσης με μέση κλίση από 10 έως 20 , με πολλές χαράδρες. Το έδαφος της περιοχής χαρακτηρίζεται από ασβεστολιθικά πετρώματα και φτωχό επιφανειακό χώμα. Κλιματολογικά χαρακτηριστικά: Η περιοχή επηρεάζεται από το θαλάσσιο κλίμα και τους δυτικούς ανέμους. Το καλοκαίρι είναι ζεστό με υψηλές υγρασίες ενώ ο χειμώνας σχετικά ήπιος. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 18,2 βαθμούς Κελσίου. Η θερμοκρασία κατά τη διάρκεια της μέρας το καλοκαίρι κυμαίνεται μεταξύ 22,3 και 25,2 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 12 και 13,7 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 9,3 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 386,7mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη ή καθόλου βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Στην περιοχή Λαόνα – Ακάμα η ποικιλία η οποία κατέχει το μεγαλύτερο ποσοστό σε σχέση με τη φυτεμένη έκταση της εν λόγω περιοχής είναι το Ξυνιστέρι σε ποσοστό 76% και ακολουθεί το Ντόπιο Μαύρο σε ποσοστό 11,9%. Ακολουθούν οι ποικιλίες Μαλάγα και Σουλτανίνα με ποσοστό 2% περίπου. Έχουν γίνει προσπάθειες καλλιέργειας άλλων οινοποιήσιμων ποικιλιών με αποτρεπτικά αποτελέσματα. Αυτό οφείλεται στις καιρικές συνθήκες και της υψηλής υγρασίας που επικρατούν στην περιοχή, με αποτέλεσμα η παραγωγή ποιοτικών σταφυλιών από άλλες ποικιλίες να είναι εξαιρετικά δύσκολο. Ακόμα, λόγω του πετρώδους εδάφους, το ρίζωμα των άλλων ποικιλιών είναι επιφανειακό και δεν αντέχουν στο χρόνο (μικροζωία). Το σύστημα κλαδέματος είναι κυπελλοειδές και σπάνια γραμμικό. Οι αμπελώνες δεν αρδεύονται. Η καλλιεργητική φροντίδα γίνεται με μηχανική καλλιέργεια, επειδή η περιοχή είναι στην πλειοψηφία επίπεδη. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1626",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1626_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

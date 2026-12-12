@@ -1,0 +1,195 @@
+{
+ "id": "fr-pays-d-oc",
+ "name": {
+  "local": "Pays d'Oc"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1367",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17",
+  "other_register_ids": [
+   "PGI-FR-A1367-AM05"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1367 — Pays d'Oc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3341"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1367-AM05 — Pays d'Oc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22619"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "carmenere",
+   "terret-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "marselan",
+   "marsanne",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-blanc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "viura",
+   "carignan-noir",
+   "portan"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1367",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1367_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pays-d-oc.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.6781,
+   43.65584
+  ],
+  "bbox": [
+   1.68842,
+   42.33339,
+   4.84333,
+   44.97572
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR815 Pyrénées-Orientales, FR814 Lozère, FR813 Hérault, FR812 Gard, FR811 Aude). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1367",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1367_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Country of Oc\" is reserved for still wines, quality sparkling wines, and wines of red, rosé, white, grey and grey overripe grapes. Still wines benefiting from the protected geographical indication \"Country of Oc\" have an actual alcoholic strength by volume of at least 10% vol. In case of de-alcoholisation, the minimum actual alcoholic strength by volume may be reduced to 9% vol. Rosé wines and white wines with the protected geographical indication \"Country of Oc\" have a maximum iron content of 10 mg/litre. Malolactic fermentation is completed at the stage of the first organoleptic tasting, for red wines benefiting from the protected geographical indication \"Country of Oc\" with the exception of wines marked \"first\" or \"new\" red and red overripened grape wines. For wines of overripened grapes with the protected geographical indication \"Country of Oc\" having a total alcoholic strength by volume not less than 15% vol., the must has a minimum natural sugar richness (glucose + fructose) of 252 g/L. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Pays d’Oc » est réservée aux vins tranquilles, vins mousseux de qualité, et vins de raisins surmûris rouges, rosés, blancs, gris et gris de gris. Les vins tranquilles bénéficiant de l’indication géographique protégée « Pays d’Oc » présentent un titre alcoométrique volumique acquis minimum de 10 % vol. En cas de désalcoolisation, le titre alcoométrique volumique acquis minimum peut être abaissé à 9% vol. Les vins rosés et les vins blancs bénéficiant de l’indication géographique protégée « Pays d’Oc » présentent une teneur en fer maximale de 10 mg/litre. La fermentation malolactique est achevée au stade de la première dégustation organoleptique, pour les vins rouges bénéficiant de l’indication géographique protégée « Pays d’Oc » à l’exception des vins portant la mention « primeur » ou « nouveau » rouges et des vins de raisins surmûris rouges. Pour les vins de raisins surmûris bénéficiant de l’indication géographique protégée « Pays d’Oc » ayant un titre alcoométrique volumique total non inférieur à 15 % vol., le moût présente une richesse naturelle minimale en sucre (glucose + fructose) de 252 g/L. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1367",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1367_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area of production covers all the departments of Languedoc-Roussillon, Aude, Gard, Hérault and Pyrénées-Orientales and six communes of the Lozère. It forms a vast amphitheatre with successive mountain ranges to the north from the Pyrenees to the Cevennes, going down to the Mediterranean Sea through a variety of geological situations, from the primary to the quaternary era. The whole vineyard enjoys a Mediterranean environment with a climate characterized by warm and dry summers and mild winters, and a wind regime either dry-winding north and west (mistral, cers and tramontane), or maritime (sea, Greek, Spain) whose moisture tempers the excess heat of summer. The rainfall increases with altitude and distance to the sea from 400mm to nearly 1000mm. This climate variability, while remaining Mediterranean in character, allows the successful establishment of many grape varieties, from early to late. Detailed product information: If the first Languedoc vineyard was created by the Greeks in the sixth century B.C., it was in the Roman era that the first large vineyard established, and will not cease to experience, periods of growth and decline according to economic hazards. In the 19th century, with the development of the railway established a quasi-monoculture of the vine, and since that time the vineyard has ceased to evolve and undergo major technical transformations. In 1979, the country wines were created and the decree of 10 October 1987 recognized a wine from countries with a regional dimension: the wine from the Country of Oc. Perpetuating the Mediterranean tradition of exchanges, which has always experienced a significant circulation of grape varieties, the PGI \"Country of Oc\" was built on the promotion of Languedoc varieties, but also extra-regional. 56 grape varieties are currently recognized for the production of the \"Country of Oc\" PGI. Mediterranean varieties such as grenaches, cinsault and syrah, preferably used to produce rosé wines, are alongside recently established international French varieties such as merlot, cabernet-sauvignon and pinot noir in red, chardonnay, sauvignon and viognier in white, for the most important. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de production s’étend sur l’ensemble des départements du Languedoc-Roussillon, Aude, Gard, Hérault et Pyrénées-Orientales en totalité ainsi que sur six communes de la Lozère. Elle forme un vaste amphithéâtre adossé au nord à des chaînons montagneux successifs allant des Pyrénées aux Cévennes, pour descendre jusqu’à la mer Méditerranée en traversant une diversité de situations géologiques, de l’ère primaire à l’ère quaternaire. L’ensemble du vignoble bénéficie d’un environnement méditerranéen avec un climat caractérisé par des étés chauds et secs et des hivers doux, et un régime de vents soit desséchants orientés nord et ouest (mistral, cers et tramontane), soit maritimes (marin, grec, Espagne) dont l’humidité tempère les excès de chaleur de l’été. La pluviométrie augmente avec l’altitude et la distance à la mer, passant de 400mm à près de 1000mm. Cette variabilité climatique, tout en restant à caractère méditerranéen, permet l’implantation avec succès de nombreux cépages, des plus précoces aux tardifs. Informations détaillées sur le produit: Si le premier vignoble languedocien est créé par les Grecs au VIème siècle avant Jésus-Christ, c’est à l’époque romaine que le premier grand vignoble s’est installé, et ne cessera de connaître depuis, des périodes de croissance et décroissance en fonction des aléas économiques. Au XIXème siècle, avec le développement du chemin de fer s’installe une quasi-monoculture de la vigne, et depuis cette période le vignoble n’a cessé d’évoluer et de connaître des transformations techniques importantes. En 1979 sont créés les vins de pays et le décret du 10 octobre 1987 reconnaît un vin de pays à dimension régionale : le vin de Pays d’Oc. Perpétuant la tradition méditerranéenne d’échanges, qui a de tous temps connu une circulation importante des cépages, l’IGP « Pays d’Oc » s’est construite sur la mise en avant de variétés languedociennes, mais aussi extra-régionales. 56 cépages sont actuellement reconnus pour la production de l’IGP « Pays d’Oc ». Les variétés méditerranéennes comme les grenaches, cinsault et syrah, préférentiellement utilisés pour élaborer des vins rosés, côtoient des cépages français de renommée internationale implantés récemment tels que merlot, cabernet-sauvignon et pinot noir en rouge, chardonnay, sauvignon et viognier en blanc, pour les plus importants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1367",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1367_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

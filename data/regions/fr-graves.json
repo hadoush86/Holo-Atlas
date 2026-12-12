@@ -1,0 +1,190 @@
+{
+ "id": "fr-graves",
+ "name": {
+  "local": "Graves"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1012",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6013",
+     "title": "Cahier des charges (PDO-FR-A1012, eAmbrosia attachment 6013)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 4 mars 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1787 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6013",
+     "title": "Cahier des charges (PDO-FR-A1012, eAmbrosia attachment 6013)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1012 — Graves",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1613"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-graves.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.53051,
+   44.69907
+  ],
+  "bbox": [
+   -0.68155,
+   44.48519,
+   -0.17865,
+   44.82984
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "verdot-petit": "Petit Verdot",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The controlled label of origin « Graves » is reserved for still red and dry white wines. Red wines have a minimum natural alcoholic strength by volume of 11% and after enrichment do not exceed the total alcoholic strength by volume of 13.5%. Malolactic fermentation is mandatory for red wines. Each batch of red wine marketed (in bulk) or packaged has a malic acid content of 0.30 grams per litre or less. Dry white wines have a minimum natural alcoholic strength by volume of 10.5% and do not exceed, after enrichment, the total alcoholic strength by volume of 13%. ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Graves » est réservée aux vins tranquilles rouges et blancs secs. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 11 %.et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. La fermentation malo-lactique est obligatoire pour les vins rouges. Tout lot de vin rouge commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Les vins blancs secs présentent un titre alcoométrique volumique naturel minimum de 10, 5 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1012_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link: The geographical area of the controlled designations of origin \" Graves\" and \"Superior Graves\" forms a band of about ten kilometers wide on the left bank of the Garonne, from north of Bordeaux to south-east of Langon, bypassing the enclave of the controlled designations of origin \"Sauternes\" and \"Barsac\". As the names of these controlled designations of origin indicate, the territory of the \"graves\" consists of pebbles, pebbles, more or less coarse gravels, sands mixed with silts and clays, resting in places on limestones but generally on pure sand or alios (aggregated sands containing iron particles) or clays. It covers 43 communes in the Gironde department, The soils of the Graves are the result of a long and complex geological history, closely linked to the birth of the Garonne, to changes in its course and to successive glacial episodes of the quaternary era. During these periods, the Pyrenean glaciers erode their valleys and prepare the rocky stocks that the rivers will then roll to the Bordeaux region. Of these successive deposits remain only relics in the form of serious croupes of all sizes and types. Soils that have since formed have in common a high permeability due to their richness in gravel and pebbles. If they are not the only very qualitative soils of the \"graves\", they are the backbone and image of excellence. Their slopes, by promoting the flow of water, guarantee perfect superficial sanitation. This drainage is also reinforced by a large hydrographic network of small streams, tributaries of the Garonne. These are soils where the water supply of the vine is highly regulated. Protected from the weather to the west by the pine forest playing an important thermoregulatory role, high heats and excess moisture by aeration and natural ventilation due to the proximity of the Garonne, benefiting from the moderate oceanic influences on the spring frost, the vineyard of the \"graves\" enjoys a special and favorable climate. The wine-growing landscapes of the Graves, made up of gentle slopes where the light and polished stones reflect the light on the grapes, fit between river and pine forests. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien : La zone géographique des appellations d’origine contrôlées « Graves » et « Graves supérieures » forme une bande d’environ dix kilomètres de largeur sur la rive gauche de la Garonne, du nord de Bordeaux au sud-est de Langon, en contournant l’enclave des appellations d’origine contrôlées « Sauternes » et « Barsac ». Comme les noms de ces appellations d’origine contrôlées l'indiquent, le territoire des « Graves » est constitué de galets, cailloux, graviers plus ou moins grossiers, de sables mêlés à des limons et argiles, reposant par endroit sur des calcaires mais généralement sur du sable pur ou de l'alios (sables agrégés contenant des particules de fer) ou des argiles. Il s’étend sur 43 communes du département de la Gironde, Les sols des « Graves » sont issus d'une histoire géologique longue et complexe, étroitement liée à la naissance de la Garonne, aux modifications de son tracé et aux épisodes glaciaires successifs de l’ère quaternaire. Au cours de ces périodes, les glaciers pyrénéens érodent leurs vallées et préparent les stocks rocheux que les rivières rouleront ensuite jusqu’à la région bordelaise. De ces dépôts successifs ne restent plus que des reliques sous la forme de croupes de graves de toutes dimensions et de tous types. Les sols qui depuis s'y sont formés ont en commun une grande perméabilité due à leur richesse en graviers et galets. S'ils ne sont pas les seuls sols très qualitatifs des « Graves », ils en constituent l'ossature et l'image même de l'excellence. Leurs pentes, en favorisant l'écoulement des eaux sont garantes d'un parfait assainissement superficiel. Ce drainage est par ailleurs renforcé par un réseau hydrographique important de petits cours d’eau, affluents de la Garonne. Ce sont des sols où l'alimentation hydrique de la vigne est très fortement régulée. Protégé des intempéries à l'ouest par la forêt de pins jouant un rôle thermorégulateur important, des grosses chaleurs et des excès d'humidité par une aération et une ventilation naturelle dues à la proximité de la Garonne, bénéficiant des influences océaniques modératrices sur le gel de printemps, le vignoble des « Graves » jouit d'un climat particulier et propice. Les paysages viticoles des Graves, constitués de pentes douces où les cailloux clairs et polis réfléchissent la lumière sur les raisins, s’inscrivent entre fleuve et forêts de pins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1012_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

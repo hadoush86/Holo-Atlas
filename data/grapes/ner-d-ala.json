@@ -1,0 +1,167 @@
+{
+ "id": "ner-d-ala",
+ "prime_name": "NER D'ALA",
+ "display_name": "Ner d'Ala",
+ "vivc": 22749,
+ "wikidata": "Q1977904",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "BARAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DURAS",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 3735",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "FIORI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROS VIEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEIRET DAL PICUL RUS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NERDALLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NERDELA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PROVINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PRUINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "UVA DI BIELLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERDES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERNASSA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=22749",
+    "title": "VIVC passport 22749 — NER D'ALA",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=22749",
+   "title": "VIVC passport 22749 — NER D'ALA",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1977904",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "it-alba",
+  "it-alta-langa",
+  "it-barbera-d-asti",
+  "it-brachetto-d-acqui",
+  "it-calosso",
+  "it-canavese",
+  "it-carema",
+  "it-cisterna-d-asti",
+  "it-colli-tortonesi",
+  "it-collina-torinese",
+  "it-colline-novaresi",
+  "it-colline-saluzzesi",
+  "it-coste-della-sesia",
+  "it-dolcetto-di-ovada",
+  "it-freisa-di-chieri",
+  "it-langhe",
+  "it-monferrato",
+  "it-piemonte",
+  "it-pinerolese",
+  "it-roero",
+  "it-sizzano",
+  "it-terre-alfieri",
+  "it-valle-d-aosta",
+  "it-valli-ossolane",
+  "it-valsusa",
+  "it-verduno-pelaverga"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

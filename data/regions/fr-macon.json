@@ -1,0 +1,225 @@
+{
+ "id": "fr-macon",
+ "name": {
+  "local": "Mâcon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-macon-aze",
+  "fr-macon-aze-rouge-exclusif",
+  "fr-macon-bray",
+  "fr-macon-bray-rouge-exclusif",
+  "fr-macon-burgy",
+  "fr-macon-bussieres",
+  "fr-macon-chaintre",
+  "fr-macon-chaintre-rouge-exclusif",
+  "fr-macon-chardonnay",
+  "fr-macon-charnay-les-macon",
+  "fr-macon-cruzille",
+  "fr-macon-cruzille-rouge-exclusif",
+  "fr-macon-davaye",
+  "fr-macon-fuisse",
+  "fr-macon-fuisse-blanc-exclusif",
+  "fr-macon-ige",
+  "fr-macon-la-roche-vineuse",
+  "fr-macon-la-roche-vineuse-rouge-exclusif",
+  "fr-macon-loche",
+  "fr-macon-lugny",
+  "fr-macon-lugny-rouge-exclusif",
+  "fr-macon-mancey",
+  "fr-macon-mancey-rouge-exclusif",
+  "fr-macon-milly-lamartine",
+  "fr-macon-milly-lamartine-rouge-exclusif",
+  "fr-macon-montbellet",
+  "fr-macon-pierreclos",
+  "fr-macon-prisse",
+  "fr-macon-prisse-rouge-exclusif",
+  "fr-macon-peronne",
+  "fr-macon-saint-gengoux-le-national",
+  "fr-macon-saint-gengoux-le-national-rouge-exclusif",
+  "fr-macon-serrieres",
+  "fr-macon-solutre-pouilly",
+  "fr-macon-uchizy",
+  "fr-macon-vergisson",
+  "fr-macon-verze",
+  "fr-macon-villages",
+  "fr-macon-villages-blanc",
+  "fr-macon-vinzelles"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0649",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5725",
+     "title": "Cahier des charges (PDO-FR-A0649, eAmbrosia attachment 5725)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1804 of 6 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5725",
+     "title": "Cahier des charges (PDO-FR-A0649, eAmbrosia attachment 5725)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0649 — Mâcon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2487"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-macon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.66131,
+   46.30432
+  ],
+  "bbox": [
+   4.56351,
+   46.24309,
+   4.94385,
+   46.6451
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "gamay-noir",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 7000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5725",
+    "title": "Cahier des charges (PDO-FR-A0649, eAmbrosia attachment 5725)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are white, red or rosy dry wines. White, red and rosé wines have a minimum natural alcoholic strength by volume of 10%. White wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.50%. Red and rosé wines do not, after enrichment, exceed the total alcoholic strength by 13%. Finished wines, ready for consumption, have the following levels of fermentable sugars (glucose + fructose): MAXIMUMTENEUR IN SUGRES COLOR OF FERMENTESCIBLE WINE (glucose and fructose) -3 grams per litre; -or 4 grams per litre, if total acidity is greater than or equal to 55.10 Milliequivalent white wines per litre, i.e. 4.13 grams per litre, expressed as tartaric acid (or 2.7 grams per litre, expressed as H SO). 2 4 Rosé wine 3 grams per litre Red wine 2 grams per litre Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Unpackaged wines eligible for the entry \"first\" or \"new\" have a maximum volatile acidity content of 10.2 milliequivalents per litre. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs, rouges ou rosés. Les vins blancs, rouges et rosés ont un titre alcoométrique volumique naturel minimum de 10%. Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50%. Les vins rouges et rosés ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. Les vins finis, prêts à être mis à la consommation présentent les teneurs en sucres fermentescibles (glucose + fructose) suivantes : TENEUR MAXIMALE EN SUCRES COULEUR DES VINS FERMENTESCIBLES (glucose et fructose) -3 grammes par litre ; -ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 Vins blancs milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H SO ). 2 4 Vins rosés 3 grammes par litre Vins rouges 2 grammes par litre Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins non conditionnés susceptibles de bénéficier de la mention « primeur » ou « nouveau » présentent une teneur maximale en acidité volatile de 10,2 milliéquivalents par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0649",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0649_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"Mâcon\" corresponds to the natural region of \"Mâconnais\", located in southern Burgundy. It covers a set of hills with wooded peaks and slopes covered with vines, bordered by the plain of the Saône, to the north and east, and the valley of the Grosne and the Charollais, to the west. To the south, it is extended by the \"Monts du Beaujolais\". It thus extends over the territory of 91 communes, of which 80 constitute the geographical area of the wines entitled to the mention \"Villages\". The \"Mâconnais\" is a set of long parallel ridges, elongated in a north-north-east/south-south-west direction and separated by a system of parallel faults. Each of these \"links\" is tilted towards the east and makes follow, from west to east, the granite or paleozoic schistose base, then the limestone or clay sedimentary layers, triasic and Jurassic, which cover it. In addition, tertiary formations occupy depressions and are represented by siliceous sands, flint clays, or limestone conglomerates. Granite outcrops are more frequent in the south and west of the geographical area. They are absent from the Eastern \"links\". Piedmonts are frequently impounded by argilo-limonous formations, resulting from the alteration of limestones and marnes, up to a thickness of several metres. Depending on the substrates, the soils are extremely varied: -Silicious and acidic soils on the paleozoic, sandy and filtering base on granitic arenas, very stony and more clayy on shale formations; - calcareous soils, sometimes very stony, on the sides of the reliefs exposed to the east, on the substrates of the Jurassic; -decarbonated silt soils, surface on marnous substrates, deeper on low-column alterations. The morphology of \"links\" is marked by the preponderance of the slopes, towards the east and west. Slopes looking north and south, are present along valleys facing east and Saone. The region is bathed in an oceanic climate with a southern trend. The \"Mâconnais\" is subject to rhodanian influences penetrating the Saône valley and limiting excess moisture. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Mâcon » correspond à la région naturelle du « Mâconnais », située en Bourgogne méridionale. Elle couvre un ensemble de collines aux sommets boisés et aux pentes couvertes de vignes, bordées par la plaine de la Saône, au nord et à l'est, et la vallée de la Grosne et le Charollais, à l'ouest. Au sud, elle se prolonge par les « Monts du Beaujolais ». Elle s’étend ainsi sur le territoire de 91 communes, parmi lesquelles, 80 constituent la zone géographique des vins bénéficiant de la mention « Villages ». Le « Mâconnais » se présente comme un ensemble de longues crêtes parallèles, allongées selon une direction nord-nord-est/sud-sud-ouest et séparées par un système de failles parallèles. Chacun de ces « chaînons » est basculé vers l’orient et fait se succéder, d’ouest en est, le socle granitique ou schisteux paléozoïque, puis les couches sédimentaires calcaires ou argileuses, triasiques et jurassiques, qui le recouvrent. En outre, des formations tertiaires occupent les dépressions et sont représentées par des sables siliceux, des argiles à silex, ou des conglomérats calcaires. Les affleurements granitiques sont plus fréquents, au sud et à l’ouest, de la zone géographique. Ils sont absents des « chaînons » orientaux. Les piémonts sont fréquemment empâtés par des formations argilo-limoneuses, issues de l’altération des calcaires et des marnes, pouvant atteindre une épaisseur de plusieurs mètres. Selon les substrats, les sols sont extrêmement variés : -sols siliceux et acides sur le socle paléozoïque, sableux et filtrants sur les arènes granitiques, très caillouteux et plus argileux sur les formations schisteuses ; -sols calcaires, parfois très pierreux, sur les flancs des reliefs exposés à l'est, sur les substrats du Jurassique ; -sols limoneux décarbonatés, superficiels sur les substrats marneux, plus profonds sur les altérites de bas de coteau. La morphologie en « chaînons » est marquée par la prépondérance des expositions des coteaux, vers l’est et l’ouest. Des versants regardant vers le nord et le sud, sont présents le long des vallées orientées vers l’est et la Saône. La région baigne dans un climat océanique à tendance méridionale. Le « Mâconnais » est soumis aux influences rhodaniennes pénétrant par la vallée de la Saône et qui limitent les excès d’humidité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0649",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0649_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

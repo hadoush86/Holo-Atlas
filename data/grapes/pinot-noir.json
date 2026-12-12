@@ -1,0 +1,4241 @@
+{
+ "id": "pinot-noir",
+ "prime_name": "PINOT NOIR",
+ "display_name": "Pinot noir",
+ "vivc": 9279,
+ "wikidata": "Q223701",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AFFENTHALER",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 79",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "AFFENTHALER BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "APROFEKETE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARBST",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARBST BLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARBST BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARNAISON GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ASERAT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ASSMANNSHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUGUSTINER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUGUSTINIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AURERNAT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERGNAT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERGNAT NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAS GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAS ROUGE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUVERNAT TEINT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUXENOIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUXERROIS AUXOIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AUXOIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BEAUJOLAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BERLIGOUT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BEUROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLACK BURGUNDY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLACK CLUSTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLACK MORILLON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAK BURGUNDY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAU BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER ARBST",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER AUGUSTINER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER CLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER CLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER KLAEVER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER KLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER KLEWNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER NUERNBERG",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER NUERNBERGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER RISCHLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER SEEKLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER SEEKLVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER SPAETBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAUER SYLVANER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BLAURER STATBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BODENSEETRAUBE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOEHMISCHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BON PLANT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORDEAUX PETIT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORGOGNA NERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORGOGNA ROSSO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGIGNON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGIGNON NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGOIGNON NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGUIGNON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGUIGNON GROS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGUIGNON NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOURGUIGNON PETIT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BROMBESTA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BRUENLAEUBLER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUND",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUND MARE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUND MIC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUND MIC ALBASTRU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDAC CERNII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDAC CRNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDAC CRNI POZNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER BLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER GROSSE BLAUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER KLEINE BLAUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER ROTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDER SCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI CRNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI KEK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI KEK APIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI KEK APRO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI KEK APROSZEMUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDI MIC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDSKE MODRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BURGUNDY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BUROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CERNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CERNA OKRUGLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CERNA OKRUGTA BANKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CERNA RANKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHAMBERTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHAMPAGNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHERNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHIAVENASE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHIAVENNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHPATCHOK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLAEVNER BLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLAEVNER SCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLAVENSIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLEVNER MARIAFELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CLUSTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CORAILLOD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CORTAILLOD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CORTAILLOD ROUGE NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CORTON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CRVENA KLEVANJKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CZERNA OKRUGLA RAUKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DE BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DE BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DERICE AUVERNAS NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DICKBLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DITTRICH",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DOLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DRUSEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "EARLY BLACK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ECHTER SCHWARZBLAUER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "EDELKLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ELSASSER ROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ELSASSER ROTHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FEKETE CILIFANT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FEKETE CILIFAUT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FIN NOIR DE TOULON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FIN PLANT DORE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FORMENTIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRAENKISCHE SCHWARZE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANC NOIREN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANC NOIRIEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANC PINEAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANC PINOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANC PINOT LANGEDET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRANCOIS NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRISCHSCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FROMENTEAU GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRUEHBLAUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRUEHBLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRUEHSCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FRUHBLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GAMAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GENETIN DE ST. MENIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GENTIL NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GIBOUDOT NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GIBOUDOT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GLAEVINGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GLASSCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GORTAILLOD NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRAUCLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRAUER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRIBALET NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRIS CUMMUN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROBES SUESSCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROSSE BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROSSE FRUEHSCHWARZE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROSSER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GUSSROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GUT BLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GUTBLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "HOHMANN 28/95/46/4+5",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "JAKABSZOELOE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KAPUZINERKUTTEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KARAPINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KEK BURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KEK KISBURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KEK KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KEK RULANDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KIS BURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KIS BURGUNDIKEK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KISBURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KISBURGUNDI KEK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KISBURGUNDIKEK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLAEVNER SCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEBROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEBROTH",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEBROTT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEINE BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEINER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEINROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEINROTH",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVINGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVNER KEK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVNER MARIAFELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVNER SCHWARZBLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEVROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KOCINKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KORAI KEKBURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LANGEDET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MADELEINE VIOLETTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MAEHRCHEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALAIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALTERDINGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALTERTINGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MARILLON NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MARIO FELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MASSOUQUET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MASSOUTEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MASSOUTET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MAURILLON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MAURILLON DE BOURGOGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MAUSERL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MENSOIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRA BURGUNDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRA KLEVANJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRA KLEVANJKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRA KLEVANYKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRA KLEVNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRI BURGUNDEC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MODRI PINOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOEHRCHEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOEHRCHEN BLAUES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOEHRLEIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOHRENKOENIGIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOHRENKOENIGIN FRUEHBLAUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOR BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOREOT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOREOTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOREOTE GRIS-ROUGE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOREOTE NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOREOTISCHE TRAUBE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MORILLON",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 20368",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "MORILLON NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MOURILLON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NAGYBURGUNDI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NERE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NESKORE CERNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEYRAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEYRON PETIT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOBLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOBLE JOUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIR DE FRANCONIE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIR DE FRANCONIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIR DE VERSITCH",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIR MEAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIR MENU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIRIEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIRIEN FRANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIRIEN TERNENT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIRIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOIRUN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OKRUGLA RANKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ORDINAERER BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ORDINAERER ROTHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ORLEANAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ORLEANS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT BOURGUIGNON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT NOIRIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT PLANT DORE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT VEROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETITE LYONNAISE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGNOL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGNOLA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 40585",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "PIGNOLET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGNOLO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 9255",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "PIGNOLUS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGNUOLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIMBART",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU DE BOURGOGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU DE BOURGOYNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU DE CHAMBERTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU DE GEVREY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU DE PERNANT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU FRANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU GRIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINEAU NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO BLACK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CEREN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CERNII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CERNYJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CHEREN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CHERNYI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CHERNYJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO CORNIJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO FRAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO GO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO NEGRU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINO NUAR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT BIANCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT CERNII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT CLEVNER CL. MARIA- FELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT CRNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT D'AY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE BOURGOGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE CHAMBERTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE FLEURY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE GEVREY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE MIGRAINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE RIBEAUVILLERS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE TREPAIL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE VOLNAY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DE VOUGEOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT DROIT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT FIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT FRANC NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT GIBOUDOT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT GRIGIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT GRIS",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 9275",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "PINOT LIEBAULT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT MARE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT MARIAFELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NEGRO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NEGRU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NOIR CORTAILLOD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NOIR DE RIBEAUVILLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NOIR MARIAFELD",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT NOIR SALVAGNIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT SALVAGNIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT TINTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINOT VERT DORE D'AY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLACK MORILLON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT A BON VIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT D'ABRAHAM",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT D'ABRAHAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DAE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE CUMIERE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE CUMIERES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE LA DOLE NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE S. MARTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DE TREPAIL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT DORE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT FIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT MEDAILLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PLANT NOBLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PRECOCE DE RIBEAUVILLERS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PYNOZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "QARA PINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAISIN DE BOURGOGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAUCI VELKE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAUCJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAUCY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAUCY MALE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAUKA DRUGE STRUKE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAULAENDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "REHFAHL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RHEINGRAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RHEINTRAUBE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROLANDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER ASSMANNHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER ASSMANNHAUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER ASSMANNSHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER CLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTHER ASSMANNSHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROTHER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUCI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUCI MALE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUCI MODRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUCI SEDIVE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUCIMODRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUGET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROUNCI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RULANDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RULANDSKE MODRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SACHEMO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAGNIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SALVAGNIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SALVAGNIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAMOIREAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAMOIREAU ROUGET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAMOREAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAMTROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAUMENSOIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAUMOIREAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAVAGIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAVAGNIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHNETZLER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARTZ KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARTZ KLEWNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARTZER AUSSENMANNSHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZ TRAEUBLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZBLAUER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZE BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZE FRAENKISCHE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER ASSMANNSHAEUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER ASSMANNSHAUSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER CHAMPAGNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER KLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER KLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER RISSLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER SUESSLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZER TOKAYER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZKLAEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZKLEVNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SCHWARZTRAEUBLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SERVAGNIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SERVAGNIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SERVAGNIN NOIR DE SEYSSEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SEVAGNIN NOIR",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SHPACHOCK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SHPACHOK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SMALL BLAC CLUSTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SMALL BLACK CLUSTER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPACOK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETBURGUNDER BLAUER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETER BURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETES MOEHRCHEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETES MOERCHEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPAETROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPATBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPETBURGUNDER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SPEYERER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "STOLLE 514",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSBLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSCHWARZ GROBER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSEDEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSROTH",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSSCHVARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUESSSCHWARZ",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 24940",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "SUESSSCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUSSCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUSSEDEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUSSROT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SUSSSCHWARZER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALVAGNERE ROUGE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALVAGNUES ROUGES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TERNENT",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "THALROTHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TRAMINER BLAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TRAMINER SCHWARZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TRUE BURGUNDY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERT DORE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERT DORE D'AY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VILIBONER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VRAI AUVERNAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WALTERTINGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ZUNCIC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "FRANCE",
+  "parents": [
+   "SAVAGNIN BLANC"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9279",
+    "title": "VIVC passport 9279 — PINOT NOIR",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9279",
+   "title": "VIVC passport 9279 — PINOT NOIR",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q223701",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "at-bergland",
+  "at-burgenland",
+  "at-carnuntum",
+  "at-karnten",
+  "at-neusiedlersee",
+  "at-niederosterreich",
+  "at-oberosterreich",
+  "at-salzburg",
+  "at-steiermark",
+  "at-steirerland",
+  "at-sudsteiermark",
+  "at-thermenregion",
+  "at-tirol",
+  "at-vorarlberg",
+  "at-vulkanland-steiermark",
+  "at-wachau",
+  "at-wagram",
+  "at-weinland",
+  "at-weststeiermark",
+  "at-wien",
+  "be-cotes-de-sambre-et-meuse",
+  "be-cremant-de-wallonie",
+  "be-hagelandse-wijn",
+  "be-haspengouwse-wijn",
+  "be-heuvellandse-wijn",
+  "be-maasvallei-limburg",
+  "be-vin-de-pays-des-jardins-de-wallonie",
+  "be-vin-mousseux-de-qualite-de-wallonie",
+  "be-vlaamse-mousserende-kwaliteitswijn",
+  "bg-chernomorski-rayon",
+  "bg-dolinata-na-struma",
+  "bg-ivaylovgrad",
+  "bg-karnobat",
+  "bg-lom",
+  "bg-lovech",
+  "bg-lyubimets",
+  "bg-montana",
+  "bg-nova-zagora",
+  "bg-plovdiv",
+  "bg-sliven",
+  "bg-sungurlare",
+  "bg-targovishte",
+  "bg-yuzhno-chernomorie",
+  "br-altos-de-pinto-bandeira",
+  "br-altos-montes",
+  "br-campanha-gaucha",
+  "br-monte-belo",
+  "br-pinto-bandeira",
+  "br-santa-catarina",
+  "br-sul-de-minas",
+  "br-vale-dos-vinhedos",
+  "br-vale-dos-vinhedos-ip",
+  "cy-larnaka",
+  "cy-lemesos",
+  "cy-pafos",
+  "cz-cechy",
+  "cz-ceske",
+  "cz-litomericka",
+  "cz-melnicka",
+  "cz-mikulovska",
+  "cz-morava",
+  "cz-moravske",
+  "cz-novosedelske-slamove-vino",
+  "cz-slovacka",
+  "cz-sobes",
+  "cz-velkopavlovicka",
+  "cz-znojemska",
+  "de-ahr",
+  "de-ahrtaler-landwein",
+  "de-baden",
+  "de-badischer-landwein",
+  "de-bayerischer-bodensee-landwein",
+  "de-brandenburger-landwein",
+  "de-burgstadter-berg",
+  "de-franken",
+  "de-hessische-bergstrasse",
+  "de-landwein-der-mosel",
+  "de-landwein-der-ruwer",
+  "de-landwein-der-saar",
+  "de-landwein-main",
+  "de-landwein-neckar",
+  "de-landwein-oberrhein",
+  "de-landwein-rhein",
+  "de-landwein-rhein-neckar",
+  "de-mecklenburger-landwein",
+  "de-mitteldeutscher-landwein",
+  "de-mittelrhein",
+  "de-mosel",
+  "de-nahe",
+  "de-nahegauer-landwein",
+  "de-pfalz",
+  "de-pfalzer-landwein",
+  "de-regensburger-landwein",
+  "de-rheinburgen-landwein",
+  "de-rheingau",
+  "de-rheingauer-landwein",
+  "de-rheinhessen",
+  "de-rheinischer-landwein",
+  "de-saale-unstrut",
+  "de-saarlandischer-landwein",
+  "de-sachsen",
+  "de-sachsischer-landwein",
+  "de-schwabischer-landwein",
+  "de-starkenburger-landwein",
+  "de-taubertaler-landwein",
+  "de-wurttemberg",
+  "dk-bornholm",
+  "dk-dons",
+  "dk-fyn",
+  "dk-jylland",
+  "dk-sjaelland",
+  "fr-aloxe-corton",
+  "fr-aloxe-corton-premier-cru",
+  "fr-aloxe-corton-premier-cru-clos-des-marechaudes",
+  "fr-aloxe-corton-premier-cru-clos-du-chapitre",
+  "fr-aloxe-corton-premier-cru-la-coutiere",
+  "fr-aloxe-corton-premier-cru-la-marechaude",
+  "fr-aloxe-corton-premier-cru-la-toppe-au-vert",
+  "fr-aloxe-corton-premier-cru-les-chaillots-blanc",
+  "fr-aloxe-corton-premier-cru-les-fournieres",
+  "fr-aloxe-corton-premier-cru-les-guerets",
+  "fr-aloxe-corton-premier-cru-les-marechaudes",
+  "fr-aloxe-corton-premier-cru-les-moutottes",
+  "fr-aloxe-corton-premier-cru-les-paulands",
+  "fr-aloxe-corton-premier-cru-les-petites-folieres",
+  "fr-aloxe-corton-premier-cru-les-valozieres",
+  "fr-aloxe-corton-premier-cru-les-vercots",
+  "fr-alpes-de-haute-provence",
+  "fr-alpes-maritimes",
+  "fr-alpilles",
+  "fr-alsace",
+  "fr-alsace-bergheim",
+  "fr-alsace-blienschwiller",
+  "fr-alsace-cote-de-rouffach",
+  "fr-alsace-coteaux-du-haut-koenigsbourg",
+  "fr-alsace-cotes-de-barr",
+  "fr-alsace-grand-cru-altenberg-de-bergheim",
+  "fr-alsace-klevener-de-heiligenstein",
+  "fr-alsace-ottrott",
+  "fr-alsace-rodern",
+  "fr-alsace-saint-hippolyte",
+  "fr-alsace-scherwiller",
+  "fr-alsace-val-saint-gregoire",
+  "fr-alsace-vallee-noble",
+  "fr-alsace-wolxheim",
+  "fr-arbois",
+  "fr-arbois-pupillin",
+  "fr-ardeche",
+  "fr-ariege",
+  "fr-atlantique",
+  "fr-aude",
+  "fr-auxey-duresses",
+  "fr-auxey-duresses-ou-auxey-duresses-cote-de-beaune",
+  "fr-auxey-duresses-premier-cru",
+  "fr-auxey-duresses-premier-cru-bas-des-duresses",
+  "fr-auxey-duresses-premier-cru-climat-du-val",
+  "fr-auxey-duresses-premier-cru-clos-du-val",
+  "fr-auxey-duresses-premier-cru-la-chapelle",
+  "fr-auxey-duresses-premier-cru-les-breterins",
+  "fr-auxey-duresses-premier-cru-les-duresses",
+  "fr-auxey-duresses-premier-cru-les-ecussaux",
+  "fr-auxey-duresses-premier-cru-les-grands-champs",
+  "fr-auxey-duresses-premier-cru-reugne",
+  "fr-beaujolais",
+  "fr-beaujolais-beaujeu",
+  "fr-beaujolais-blace",
+  "fr-beaujolais-cercie",
+  "fr-beaujolais-charentay",
+  "fr-beaujolais-denice",
+  "fr-beaujolais-emeringes",
+  "fr-beaujolais-jullie",
+  "fr-beaujolais-la-chapelle-de-guinchay",
+  "fr-beaujolais-lancie",
+  "fr-beaujolais-lantignie",
+  "fr-beaujolais-le-perreon",
+  "fr-beaujolais-les-ardillats",
+  "fr-beaujolais-leynes",
+  "fr-beaujolais-marchampt",
+  "fr-beaujolais-montmelas-saint-sorlin",
+  "fr-beaujolais-odenas",
+  "fr-beaujolais-pruzilly",
+  "fr-beaujolais-quincie-en-beaujolais",
+  "fr-beaujolais-rivolet",
+  "fr-beaujolais-romaneche-thorins",
+  "fr-beaujolais-saint-didier-sur-beaujeu",
+  "fr-beaujolais-saint-etienne-des-oullieres",
+  "fr-beaujolais-saint-etienne-la-varenne",
+  "fr-beaujolais-saint-julien",
+  "fr-beaujolais-saint-lager",
+  "fr-beaujolais-salles-arbuissonnas-en-beaujolais",
+  "fr-beaujolais-vaux-en-beaujolais",
+  "fr-beaujolais-vauxrenard",
+  "fr-beaujolais-villages",
+  "fr-beaune",
+  "fr-beaune-premier-cru",
+  "fr-beaune-premier-cru-a-l-ecu",
+  "fr-beaune-premier-cru-aux-coucherias",
+  "fr-beaune-premier-cru-aux-cras",
+  "fr-beaune-premier-cru-belissand",
+  "fr-beaune-premier-cru-blanches-fleurs",
+  "fr-beaune-premier-cru-champs-pimont",
+  "fr-beaune-premier-cru-clos-de-l-ecu",
+  "fr-beaune-premier-cru-clos-de-la-feguine",
+  "fr-beaune-premier-cru-clos-de-la-mousse",
+  "fr-beaune-premier-cru-clos-des-avaux",
+  "fr-beaune-premier-cru-clos-des-ursules",
+  "fr-beaune-premier-cru-clos-du-roi",
+  "fr-beaune-premier-cru-clos-saint-landry",
+  "fr-beaune-premier-cru-en-genet",
+  "fr-beaune-premier-cru-en-l-orme",
+  "fr-beaune-premier-cru-la-mignotte",
+  "fr-beaune-premier-cru-le-bas-des-teurons",
+  "fr-beaune-premier-cru-le-clos-des-mouches",
+  "fr-beaune-premier-cru-les-aigrots",
+  "fr-beaune-premier-cru-les-avaux",
+  "fr-beaune-premier-cru-les-boucherottes",
+  "fr-beaune-premier-cru-les-bressandes",
+  "fr-beaune-premier-cru-les-cents-vignes",
+  "fr-beaune-premier-cru-les-chouacheux",
+  "fr-beaune-premier-cru-les-epenotes",
+  "fr-beaune-premier-cru-les-feves",
+  "fr-beaune-premier-cru-les-greves",
+  "fr-beaune-premier-cru-les-marconnets",
+  "fr-beaune-premier-cru-les-montrevenots",
+  "fr-beaune-premier-cru-les-perrieres",
+  "fr-beaune-premier-cru-les-reverses",
+  "fr-beaune-premier-cru-les-sceaux",
+  "fr-beaune-premier-cru-les-seurey",
+  "fr-beaune-premier-cru-les-sizies",
+  "fr-beaune-premier-cru-les-teurons",
+  "fr-beaune-premier-cru-les-toussaints",
+  "fr-beaune-premier-cru-les-tuvilains",
+  "fr-beaune-premier-cru-les-vignes-franches",
+  "fr-beaune-premier-cru-montee-rouge",
+  "fr-beaune-premier-cru-pertuisots",
+  "fr-beaune-premier-cru-sur-les-greves",
+  "fr-beaune-premier-cru-sur-les-greves-clos-saint-anne",
+  "fr-blagny",
+  "fr-blagny-premier-cru",
+  "fr-blagny-premier-cru-hameau-de-blagny",
+  "fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne",
+  "fr-blagny-premier-cru-la-jeunellotte",
+  "fr-blagny-premier-cru-la-piece-sous-le-bois",
+  "fr-blagny-premier-cru-sous-blagny",
+  "fr-blagny-premier-cru-sous-le-dos-d-ane",
+  "fr-blagny-premier-cru-sous-le-puits",
+  "fr-bonnes-mares",
+  "fr-bourgogne",
+  "fr-bourgogne-chitry",
+  "fr-bourgogne-cote-chalonnaise",
+  "fr-bourgogne-cote-d-or",
+  "fr-bourgogne-cote-saint-jacques",
+  "fr-bourgogne-cotes-d-auxerre",
+  "fr-bourgogne-cotes-du-couchois",
+  "fr-bourgogne-coulanges-la-vineuse",
+  "fr-bourgogne-epineuil",
+  "fr-bourgogne-hautes-cotes-de-beaune",
+  "fr-bourgogne-hautes-cotes-de-nuits",
+  "fr-bourgogne-la-chapelle-notre-dame",
+  "fr-bourgogne-le-chapitre",
+  "fr-bourgogne-montrecul-ou-montre-cul-ou-en-montre-cul",
+  "fr-bourgogne-mousseux",
+  "fr-bourgogne-passe-tout-grains",
+  "fr-bourgogne-tonnerre",
+  "fr-bugey",
+  "fr-bugey-cerdon",
+  "fr-bugey-manicle",
+  "fr-bugey-montagnieu",
+  "fr-calvados",
+  "fr-cevennes",
+  "fr-chambertin",
+  "fr-chambertin-clos-de-beze",
+  "fr-chambolle-musigny",
+  "fr-chambolle-musigny-premier-cru",
+  "fr-chambolle-musigny-premier-cru-aux-beaux-bruns",
+  "fr-chambolle-musigny-premier-cru-aux-combottes",
+  "fr-chambolle-musigny-premier-cru-aux-echanges",
+  "fr-chambolle-musigny-premier-cru-derriere-la-grange",
+  "fr-chambolle-musigny-premier-cru-la-combe-d-orveau",
+  "fr-chambolle-musigny-premier-cru-les-amoureuses",
+  "fr-chambolle-musigny-premier-cru-les-baudes",
+  "fr-chambolle-musigny-premier-cru-les-borniques",
+  "fr-chambolle-musigny-premier-cru-les-carrieres",
+  "fr-chambolle-musigny-premier-cru-les-chabiots",
+  "fr-chambolle-musigny-premier-cru-les-charmes",
+  "fr-chambolle-musigny-premier-cru-les-chatelots",
+  "fr-chambolle-musigny-premier-cru-les-combottes",
+  "fr-chambolle-musigny-premier-cru-les-cras",
+  "fr-chambolle-musigny-premier-cru-les-feusselottes-ou-les-feusselotes",
+  "fr-chambolle-musigny-premier-cru-les-fuees",
+  "fr-chambolle-musigny-premier-cru-les-groseilles",
+  "fr-chambolle-musigny-premier-cru-les-gruenchers",
+  "fr-chambolle-musigny-premier-cru-les-hauts-doix",
+  "fr-chambolle-musigny-premier-cru-les-lavrottes",
+  "fr-chambolle-musigny-premier-cru-les-noirots",
+  "fr-chambolle-musigny-premier-cru-les-plantes",
+  "fr-chambolle-musigny-premier-cru-les-sentiers",
+  "fr-chambolle-musigny-premier-cru-les-veroilles",
+  "fr-champagne",
+  "fr-chapelle-chambertin",
+  "fr-charentais",
+  "fr-charmes-chambertin",
+  "fr-chassagne-montrachet",
+  "fr-chassagne-montrachet-premier-cru",
+  "fr-chassagne-montrachet-premier-cru-abbaye-de-morgeot",
+  "fr-chassagne-montrachet-premier-cru-blanchot-dessus",
+  "fr-chassagne-montrachet-premier-cru-bois-de-chassagne",
+  "fr-chassagne-montrachet-premier-cru-cailleret",
+  "fr-chassagne-montrachet-premier-cru-champs-jendreau",
+  "fr-chassagne-montrachet-premier-cru-chassagne",
+  "fr-chassagne-montrachet-premier-cru-chassagne-du-clos-saint-jean",
+  "fr-chassagne-montrachet-premier-cru-clos-chareau",
+  "fr-chassagne-montrachet-premier-cru-clos-pitois",
+  "fr-chassagne-montrachet-premier-cru-clos-saint-jean",
+  "fr-chassagne-montrachet-premier-cru-dent-de-chien",
+  "fr-chassagne-montrachet-premier-cru-en-cailleret",
+  "fr-chassagne-montrachet-premier-cru-en-remilly",
+  "fr-chassagne-montrachet-premier-cru-en-virondot",
+  "fr-chassagne-montrachet-premier-cru-ez-crets",
+  "fr-chassagne-montrachet-premier-cru-ez-crottes",
+  "fr-chassagne-montrachet-premier-cru-francemont",
+  "fr-chassagne-montrachet-premier-cru-guerchere",
+  "fr-chassagne-montrachet-premier-cru-la-boudriotte",
+  "fr-chassagne-montrachet-premier-cru-la-cardeuse",
+  "fr-chassagne-montrachet-premier-cru-la-chapelle",
+  "fr-chassagne-montrachet-premier-cru-la-grande-borne",
+  "fr-chassagne-montrachet-premier-cru-la-grande-montagne",
+  "fr-chassagne-montrachet-premier-cru-la-maltroie",
+  "fr-chassagne-montrachet-premier-cru-la-romanee",
+  "fr-chassagne-montrachet-premier-cru-la-roquemaure",
+  "fr-chassagne-montrachet-premier-cru-les-baudines",
+  "fr-chassagne-montrachet-premier-cru-les-boirettes",
+  "fr-chassagne-montrachet-premier-cru-les-bondues",
+  "fr-chassagne-montrachet-premier-cru-les-brussonnes",
+  "fr-chassagne-montrachet-premier-cru-les-champs-gain",
+  "fr-chassagne-montrachet-premier-cru-les-chaumees",
+  "fr-chassagne-montrachet-premier-cru-les-chaumes",
+  "fr-chassagne-montrachet-premier-cru-les-chenevottes",
+  "fr-chassagne-montrachet-premier-cru-les-combards",
+  "fr-chassagne-montrachet-premier-cru-les-commes",
+  "fr-chassagne-montrachet-premier-cru-les-embazees",
+  "fr-chassagne-montrachet-premier-cru-les-fairendes",
+  "fr-chassagne-montrachet-premier-cru-les-grandes-ruchottes",
+  "fr-chassagne-montrachet-premier-cru-les-grands-clos",
+  "fr-chassagne-montrachet-premier-cru-les-macherelles",
+  "fr-chassagne-montrachet-premier-cru-les-murees",
+  "fr-chassagne-montrachet-premier-cru-les-pasquelles",
+  "fr-chassagne-montrachet-premier-cru-les-petites-fairendes",
+  "fr-chassagne-montrachet-premier-cru-les-petits-clos",
+  "fr-chassagne-montrachet-premier-cru-les-places",
+  "fr-chassagne-montrachet-premier-cru-les-rebichets",
+  "fr-chassagne-montrachet-premier-cru-les-vergers",
+  "fr-chassagne-montrachet-premier-cru-morgeot",
+  "fr-chassagne-montrachet-premier-cru-petingeret",
+  "fr-chassagne-montrachet-premier-cru-tete-du-clos",
+  "fr-chassagne-montrachet-premier-cru-tonton-marcel",
+  "fr-chassagne-montrachet-premier-cru-vide-bourse",
+  "fr-chassagne-montrachet-premier-cru-vigne-blanche",
+  "fr-chassagne-montrachet-premier-cru-vigne-derriere",
+  "fr-chateaumeillant",
+  "fr-chatillon-en-diois",
+  "fr-cheverny",
+  "fr-chorey-les-beaune",
+  "fr-chorey-les-beaune-ou-chorey-les-beaune-cote-de-beaune",
+  "fr-clos-de-la-roche",
+  "fr-clos-de-tart",
+  "fr-clos-de-vougeot",
+  "fr-clos-des-lambrays",
+  "fr-clos-saint-denis",
+  "fr-collines-rhodaniennes",
+  "fr-comte-tolosan",
+  "fr-comtes-rhodaniens",
+  "fr-corton",
+  "fr-corton-basses-mourottes",
+  "fr-corton-clos-des-meix",
+  "fr-corton-hautes-mourottes",
+  "fr-corton-la-toppe-au-vert",
+  "fr-corton-la-vigne-au-saint",
+  "fr-corton-le-clos-du-roi",
+  "fr-corton-le-corton",
+  "fr-corton-le-meix-lallemand",
+  "fr-corton-le-rognet-et-corton",
+  "fr-corton-les-bressandes",
+  "fr-corton-les-carrieres",
+  "fr-corton-les-chaumes",
+  "fr-corton-les-combes",
+  "fr-corton-les-fietres",
+  "fr-corton-les-grandes-lolieres",
+  "fr-corton-les-greves",
+  "fr-corton-les-languettes",
+  "fr-corton-les-marechaudes",
+  "fr-corton-les-moutottes",
+  "fr-corton-les-paulands",
+  "fr-corton-les-perrieres",
+  "fr-corton-les-pougets",
+  "fr-corton-les-renardes",
+  "fr-corton-les-vergennes",
+  "fr-cote-de-beaune",
+  "fr-cote-de-beaune-villages",
+  "fr-cote-de-nuits-villages",
+  "fr-cote-vermeille",
+  "fr-coteaux-bourguignons",
+  "fr-coteaux-champenois",
+  "fr-coteaux-d-enserune",
+  "fr-coteaux-de-beziers",
+  "fr-coteaux-de-coiffy",
+  "fr-coteaux-de-l-ain",
+  "fr-coteaux-de-l-auxois",
+  "fr-coteaux-de-peyriac",
+  "fr-coteaux-de-tannay",
+  "fr-coteaux-du-cher-et-de-l-arnon",
+  "fr-coteaux-du-giennois",
+  "fr-coteaux-du-pont-du-gard",
+  "fr-coteaux-du-vendomois",
+  "fr-cotes-catalanes",
+  "fr-cotes-d-auvergne",
+  "fr-cotes-d-auvergne-boudes",
+  "fr-cotes-d-auvergne-chanturgue",
+  "fr-cotes-d-auvergne-chateaugay",
+  "fr-cotes-d-auvergne-corent",
+  "fr-cotes-d-auvergne-madargues",
+  "fr-cotes-de-gascogne",
+  "fr-cotes-de-la-charite",
+  "fr-cotes-de-meuse",
+  "fr-cotes-de-thau",
+  "fr-cotes-de-thongue",
+  "fr-cotes-de-toul",
+  "fr-cotes-du-jura",
+  "fr-cotes-du-lot",
+  "fr-cremant-d-alsace",
+  "fr-cremant-de-bourgogne",
+  "fr-cremant-de-limoux",
+  "fr-cremant-de-loire",
+  "fr-cremant-du-jura",
+  "fr-echezeaux",
+  "fr-estaing",
+  "fr-fiefs-vendeens",
+  "fr-fixin",
+  "fr-fixin-premier-cru",
+  "fr-fixin-premier-cru-arvelets",
+  "fr-fixin-premier-cru-clos-de-la-perriere",
+  "fr-fixin-premier-cru-clos-du-chapitre",
+  "fr-fixin-premier-cru-clos-napoleon",
+  "fr-fixin-premier-cru-hervelets",
+  "fr-fixin-premier-cru-les-meix-bas",
+  "fr-franche-comte",
+  "fr-gard",
+  "fr-gers",
+  "fr-gevrey-chambertin",
+  "fr-gevrey-chambertin-premier-cru",
+  "fr-gevrey-chambertin-premier-cru-au-closeau",
+  "fr-gevrey-chambertin-premier-cru-aux-combottes",
+  "fr-gevrey-chambertin-premier-cru-bel-air",
+  "fr-gevrey-chambertin-premier-cru-champeaux",
+  "fr-gevrey-chambertin-premier-cru-champonnet",
+  "fr-gevrey-chambertin-premier-cru-cherbaudes",
+  "fr-gevrey-chambertin-premier-cru-clos-des-varoilles",
+  "fr-gevrey-chambertin-premier-cru-clos-du-chapitre",
+  "fr-gevrey-chambertin-premier-cru-clos-prieur",
+  "fr-gevrey-chambertin-premier-cru-clos-saint-jacques",
+  "fr-gevrey-chambertin-premier-cru-combe-au-moine",
+  "fr-gevrey-chambertin-premier-cru-craipillot",
+  "fr-gevrey-chambertin-premier-cru-en-ergot",
+  "fr-gevrey-chambertin-premier-cru-estournelles-saint-jacques",
+  "fr-gevrey-chambertin-premier-cru-fonteny",
+  "fr-gevrey-chambertin-premier-cru-issarts",
+  "fr-gevrey-chambertin-premier-cru-la-bossiere",
+  "fr-gevrey-chambertin-premier-cru-la-perriere",
+  "fr-gevrey-chambertin-premier-cru-la-romanee",
+  "fr-gevrey-chambertin-premier-cru-lavaut-saint-jacques",
+  "fr-gevrey-chambertin-premier-cru-les-cazetiers",
+  "fr-gevrey-chambertin-premier-cru-les-corbeaux",
+  "fr-gevrey-chambertin-premier-cru-les-goulots",
+  "fr-gevrey-chambertin-premier-cru-petite-chapelle",
+  "fr-gevrey-chambertin-premier-cru-petits-cazetiers",
+  "fr-gevrey-chambertin-premier-cru-poissenot",
+  "fr-givry",
+  "fr-givry-premier-cru",
+  "fr-givry-premier-cru-a-vigne-rouge",
+  "fr-givry-premier-cru-champ-nalot",
+  "fr-givry-premier-cru-clos-charle",
+  "fr-givry-premier-cru-clos-de-la-baraude",
+  "fr-givry-premier-cru-clos-du-cellier-aux-moines",
+  "fr-givry-premier-cru-clos-du-cras-long",
+  "fr-givry-premier-cru-clos-du-vernoy",
+  "fr-givry-premier-cru-clos-jus",
+  "fr-givry-premier-cru-clos-marceaux",
+  "fr-givry-premier-cru-clos-marole",
+  "fr-givry-premier-cru-clos-saint-paul",
+  "fr-givry-premier-cru-clos-saint-pierre",
+  "fr-givry-premier-cru-clos-salomon",
+  "fr-givry-premier-cru-crausot",
+  "fr-givry-premier-cru-cremillons",
+  "fr-givry-premier-cru-en-choue",
+  "fr-givry-premier-cru-en-veau",
+  "fr-givry-premier-cru-la-brulee",
+  "fr-givry-premier-cru-la-grande-berge",
+  "fr-givry-premier-cru-la-matrosse",
+  "fr-givry-premier-cru-la-petite-berge",
+  "fr-givry-premier-cru-la-plante",
+  "fr-givry-premier-cru-le-champ-lalot",
+  "fr-givry-premier-cru-le-medenchot",
+  "fr-givry-premier-cru-le-paradis",
+  "fr-givry-premier-cru-le-petit-pretan",
+  "fr-givry-premier-cru-le-pied-de-chaume",
+  "fr-givry-premier-cru-le-pied-du-clou",
+  "fr-givry-premier-cru-le-vigron",
+  "fr-givry-premier-cru-les-bois-chevaux",
+  "fr-givry-premier-cru-les-bois-gautiers",
+  "fr-givry-premier-cru-les-combes",
+  "fr-givry-premier-cru-les-galaffres",
+  "fr-givry-premier-cru-les-grandes-vignes",
+  "fr-givry-premier-cru-les-grands-pretans",
+  "fr-givry-premier-cru-petit-marole",
+  "fr-givry-premier-cru-servoisine",
+  "fr-grands-echezeaux",
+  "fr-griotte-chambertin",
+  "fr-haut-poitou",
+  "fr-haute-marne",
+  "fr-haute-vallee-de-l-aude",
+  "fr-haute-vallee-de-l-orb",
+  "fr-haute-vienne",
+  "fr-hautes-alpes",
+  "fr-ile-de-beaute",
+  "fr-irancy",
+  "fr-isere",
+  "fr-la-grande-rue",
+  "fr-la-romanee",
+  "fr-la-tache",
+  "fr-ladoix",
+  "fr-ladoix-ou-ladoix-cote-de-beaune",
+  "fr-ladoix-premier-cru",
+  "fr-ladoix-premier-cru-basses-mourottes",
+  "fr-ladoix-premier-cru-bois-roussot",
+  "fr-ladoix-premier-cru-en-naget",
+  "fr-ladoix-premier-cru-hautes-mourottes",
+  "fr-ladoix-premier-cru-la-corvee",
+  "fr-ladoix-premier-cru-la-micaude",
+  "fr-ladoix-premier-cru-le-clou-d-orge",
+  "fr-ladoix-premier-cru-le-rognet-et-corton",
+  "fr-ladoix-premier-cru-les-buis",
+  "fr-ladoix-premier-cru-les-grechons-et-foutrieres",
+  "fr-ladoix-premier-cru-les-joyeuses",
+  "fr-latricieres-chambertin",
+  "fr-le-pays-cathare",
+  "fr-macon",
+  "fr-macon-aze",
+  "fr-macon-aze-rouge-exclusif",
+  "fr-macon-bray",
+  "fr-macon-bray-rouge-exclusif",
+  "fr-macon-burgy",
+  "fr-macon-bussieres",
+  "fr-macon-chaintre",
+  "fr-macon-chaintre-rouge-exclusif",
+  "fr-macon-chardonnay",
+  "fr-macon-charnay-les-macon",
+  "fr-macon-cruzille",
+  "fr-macon-cruzille-rouge-exclusif",
+  "fr-macon-davaye",
+  "fr-macon-fuisse",
+  "fr-macon-fuisse-blanc-exclusif",
+  "fr-macon-ige",
+  "fr-macon-la-roche-vineuse",
+  "fr-macon-la-roche-vineuse-rouge-exclusif",
+  "fr-macon-loche",
+  "fr-macon-lugny",
+  "fr-macon-lugny-rouge-exclusif",
+  "fr-macon-mancey",
+  "fr-macon-mancey-rouge-exclusif",
+  "fr-macon-milly-lamartine",
+  "fr-macon-milly-lamartine-rouge-exclusif",
+  "fr-macon-montbellet",
+  "fr-macon-peronne",
+  "fr-macon-pierreclos",
+  "fr-macon-prisse",
+  "fr-macon-prisse-rouge-exclusif",
+  "fr-macon-saint-gengoux-le-national",
+  "fr-macon-saint-gengoux-le-national-rouge-exclusif",
+  "fr-macon-serrieres",
+  "fr-macon-solutre-pouilly",
+  "fr-macon-uchizy",
+  "fr-macon-vergisson",
+  "fr-macon-verze",
+  "fr-macon-villages",
+  "fr-macon-villages-blanc",
+  "fr-macon-vinzelles",
+  "fr-macvin-du-jura",
+  "fr-maranges",
+  "fr-maranges-ou-maranges-cote-de-beaune",
+  "fr-maranges-premier-cru",
+  "fr-maranges-premier-cru-clos-de-la-boutiere",
+  "fr-maranges-premier-cru-clos-de-la-fussiere",
+  "fr-maranges-premier-cru-la-fussiere",
+  "fr-maranges-premier-cru-le-clos-des-loyeres",
+  "fr-maranges-premier-cru-le-clos-des-rois",
+  "fr-maranges-premier-cru-le-croix-moines",
+  "fr-maranges-premier-cru-les-clos-roussots",
+  "fr-marsannay",
+  "fr-marsannay-rose",
+  "fr-marsannay-rouge-et-blanc",
+  "fr-maures",
+  "fr-mazis-chambertin",
+  "fr-mazoyeres-chambertin",
+  "fr-mediterranee",
+  "fr-menetou-salon",
+  "fr-mercurey",
+  "fr-mercurey-premier-cru",
+  "fr-mercurey-premier-cru-clos-de-paradis",
+  "fr-mercurey-premier-cru-clos-des-barraults",
+  "fr-mercurey-premier-cru-clos-des-grands-voyens",
+  "fr-mercurey-premier-cru-clos-des-montaigus",
+  "fr-mercurey-premier-cru-clos-des-myglands",
+  "fr-mercurey-premier-cru-clos-du-chateau-de-montaigu",
+  "fr-mercurey-premier-cru-clos-marcilly",
+  "fr-mercurey-premier-cru-clos-tonnerre",
+  "fr-mercurey-premier-cru-clos-voyens",
+  "fr-mercurey-premier-cru-grand-clos-fortoul",
+  "fr-mercurey-premier-cru-grifferes",
+  "fr-mercurey-premier-cru-la-bondue",
+  "fr-mercurey-premier-cru-la-cailloute",
+  "fr-mercurey-premier-cru-la-chassiere",
+  "fr-mercurey-premier-cru-la-levriere",
+  "fr-mercurey-premier-cru-la-mission",
+  "fr-mercurey-premier-cru-le-clos-du-roy",
+  "fr-mercurey-premier-cru-le-clos-l-eveque",
+  "fr-mercurey-premier-cru-les-byots",
+  "fr-mercurey-premier-cru-les-champs-martin",
+  "fr-mercurey-premier-cru-les-combins",
+  "fr-mercurey-premier-cru-les-crets",
+  "fr-mercurey-premier-cru-les-croichots",
+  "fr-mercurey-premier-cru-les-fourneaux",
+  "fr-mercurey-premier-cru-les-montaigus",
+  "fr-mercurey-premier-cru-les-naugues",
+  "fr-mercurey-premier-cru-les-puillets",
+  "fr-mercurey-premier-cru-les-ruelles",
+  "fr-mercurey-premier-cru-les-saumonts",
+  "fr-mercurey-premier-cru-les-vasees",
+  "fr-mercurey-premier-cru-les-velley",
+  "fr-mercurey-premier-cru-sazenay",
+  "fr-meursault",
+  "fr-meursault-ou-meursault-cote-de-beaune",
+  "fr-meursault-premier-cru",
+  "fr-meursault-premier-cru-blagny",
+  "fr-meursault-premier-cru-charmes",
+  "fr-meursault-premier-cru-clos-des-perrieres",
+  "fr-meursault-premier-cru-genevrieres",
+  "fr-meursault-premier-cru-la-jeunellotte",
+  "fr-meursault-premier-cru-la-piece-sous-le-bois",
+  "fr-meursault-premier-cru-le-porusot",
+  "fr-meursault-premier-cru-les-boucheres",
+  "fr-meursault-premier-cru-les-caillerets",
+  "fr-meursault-premier-cru-les-cras",
+  "fr-meursault-premier-cru-les-gouttes-d-or",
+  "fr-meursault-premier-cru-les-plures",
+  "fr-meursault-premier-cru-les-ravelles",
+  "fr-meursault-premier-cru-les-santenots-blancs",
+  "fr-meursault-premier-cru-les-santenots-du-milieu",
+  "fr-meursault-premier-cru-perrieres",
+  "fr-meursault-premier-cru-porusot",
+  "fr-meursault-premier-cru-sous-blagny",
+  "fr-meursault-premier-cru-sous-le-dos-d-ane",
+  "fr-mont-caume",
+  "fr-monthelie",
+  "fr-monthelie-premier-cru",
+  "fr-monthelie-premier-cru-clos-des-toisieres",
+  "fr-monthelie-premier-cru-la-taupine",
+  "fr-monthelie-premier-cru-le-cas-rougeot",
+  "fr-monthelie-premier-cru-le-chateau-gaillard",
+  "fr-monthelie-premier-cru-le-clos-gauthey",
+  "fr-monthelie-premier-cru-le-clou-des-chenes",
+  "fr-monthelie-premier-cru-le-meix-bataille",
+  "fr-monthelie-premier-cru-le-village",
+  "fr-monthelie-premier-cru-les-barbieres",
+  "fr-monthelie-premier-cru-les-champs-fulliots",
+  "fr-monthelie-premier-cru-les-clous",
+  "fr-monthelie-premier-cru-les-duresses",
+  "fr-monthelie-premier-cru-les-riottes",
+  "fr-monthelie-premier-cru-les-vignes-rondes",
+  "fr-monthelie-premier-cru-sur-la-velle",
+  "fr-morey-saint-denis",
+  "fr-morey-saint-denis-premier-cru",
+  "fr-morey-saint-denis-premier-cru-aux-charmes",
+  "fr-morey-saint-denis-premier-cru-aux-cheseaux",
+  "fr-morey-saint-denis-premier-cru-clos-baulet",
+  "fr-morey-saint-denis-premier-cru-clos-des-ormes",
+  "fr-morey-saint-denis-premier-cru-clos-sorbe",
+  "fr-morey-saint-denis-premier-cru-cote-rotie",
+  "fr-morey-saint-denis-premier-cru-la-bussiere",
+  "fr-morey-saint-denis-premier-cru-la-riotte",
+  "fr-morey-saint-denis-premier-cru-le-village",
+  "fr-morey-saint-denis-premier-cru-les-blanchards",
+  "fr-morey-saint-denis-premier-cru-les-chaffots",
+  "fr-morey-saint-denis-premier-cru-les-charrieres",
+  "fr-morey-saint-denis-premier-cru-les-chenevery",
+  "fr-morey-saint-denis-premier-cru-les-faconnieres",
+  "fr-morey-saint-denis-premier-cru-les-genavrieres",
+  "fr-morey-saint-denis-premier-cru-les-gruenchers",
+  "fr-morey-saint-denis-premier-cru-les-millandes",
+  "fr-morey-saint-denis-premier-cru-les-ruchots",
+  "fr-morey-saint-denis-premier-cru-les-sorbes",
+  "fr-morey-saint-denis-premier-cru-monts-luisants",
+  "fr-moselle",
+  "fr-musigny",
+  "fr-nuits-saint-georges",
+  "fr-nuits-saint-georges-premier-cru",
+  "fr-nuits-saint-georges-premier-cru-aux-argillas",
+  "fr-nuits-saint-georges-premier-cru-aux-boudots",
+  "fr-nuits-saint-georges-premier-cru-aux-bousselots",
+  "fr-nuits-saint-georges-premier-cru-aux-chaignots",
+  "fr-nuits-saint-georges-premier-cru-aux-champs-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-cras",
+  "fr-nuits-saint-georges-premier-cru-aux-murgers",
+  "fr-nuits-saint-georges-premier-cru-aux-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-thorey",
+  "fr-nuits-saint-georges-premier-cru-aux-vignerondes",
+  "fr-nuits-saint-georges-premier-cru-chaines-carteaux",
+  "fr-nuits-saint-georges-premier-cru-chateau-gris",
+  "fr-nuits-saint-georges-premier-cru-clos-arlot",
+  "fr-nuits-saint-georges-premier-cru-clos-de-la-marechale",
+  "fr-nuits-saint-georges-premier-cru-clos-des-argillieres",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees-pagets",
+  "fr-nuits-saint-georges-premier-cru-clos-des-forets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-clos-des-grandes-vignes",
+  "fr-nuits-saint-georges-premier-cru-clos-des-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-clos-saint-marc",
+  "fr-nuits-saint-georges-premier-cru-en-la-perriere-noblot",
+  "fr-nuits-saint-georges-premier-cru-la-richemone",
+  "fr-nuits-saint-georges-premier-cru-les-argillieres",
+  "fr-nuits-saint-georges-premier-cru-les-cailles",
+  "fr-nuits-saint-georges-premier-cru-les-chaboeufs",
+  "fr-nuits-saint-georges-premier-cru-les-crots",
+  "fr-nuits-saint-georges-premier-cru-les-damodes",
+  "fr-nuits-saint-georges-premier-cru-les-didiers",
+  "fr-nuits-saint-georges-premier-cru-les-hauts-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-perrieres",
+  "fr-nuits-saint-georges-premier-cru-les-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-les-poulettes",
+  "fr-nuits-saint-georges-premier-cru-les-proces",
+  "fr-nuits-saint-georges-premier-cru-les-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-saints-georges",
+  "fr-nuits-saint-georges-premier-cru-les-terres-blanches",
+  "fr-nuits-saint-georges-premier-cru-les-vallerots",
+  "fr-nuits-saint-georges-premier-cru-les-vaucrains",
+  "fr-nuits-saint-georges-premier-cru-ronciere",
+  "fr-nuits-saint-georges-premier-cru-rue-de-chaux",
+  "fr-orleans",
+  "fr-pays-d-herault",
+  "fr-pays-d-oc",
+  "fr-pays-des-bouches-du-rhone",
+  "fr-perigord",
+  "fr-pernand-vergelesses",
+  "fr-pernand-vergelesses-premier-cru",
+  "fr-pernand-vergelesses-premier-cru-clos-berthet",
+  "fr-pernand-vergelesses-premier-cru-creux-de-la-net",
+  "fr-pernand-vergelesses-premier-cru-en-caradeux",
+  "fr-pernand-vergelesses-premier-cru-ile-des-vergelesses",
+  "fr-pernand-vergelesses-premier-cru-les-fichots",
+  "fr-pernand-vergelesses-premier-cru-sous-fretille",
+  "fr-pernand-vergelesses-premier-cru-vergelesses",
+  "fr-pernand-vergelesses-premier-cru-village-de-pernand",
+  "fr-pommard",
+  "fr-pommard-premier-cru",
+  "fr-pommard-premier-cru-clos-blanc",
+  "fr-pommard-premier-cru-clos-de-la-commaraine",
+  "fr-pommard-premier-cru-clos-de-verger",
+  "fr-pommard-premier-cru-clos-des-epeneaux",
+  "fr-pommard-premier-cru-derriere-saint-jean",
+  "fr-pommard-premier-cru-en-largilliere",
+  "fr-pommard-premier-cru-la-chaniere",
+  "fr-pommard-premier-cru-la-platiere",
+  "fr-pommard-premier-cru-la-refene",
+  "fr-pommard-premier-cru-le-clos-micot",
+  "fr-pommard-premier-cru-le-village",
+  "fr-pommard-premier-cru-les-arvelets",
+  "fr-pommard-premier-cru-les-bertins",
+  "fr-pommard-premier-cru-les-boucherottes",
+  "fr-pommard-premier-cru-les-chanlins-bas",
+  "fr-pommard-premier-cru-les-chaponnieres",
+  "fr-pommard-premier-cru-les-charmots",
+  "fr-pommard-premier-cru-les-combes-dessus",
+  "fr-pommard-premier-cru-les-croix-noires",
+  "fr-pommard-premier-cru-les-fremiers",
+  "fr-pommard-premier-cru-les-grands-epenots",
+  "fr-pommard-premier-cru-les-jarolieres",
+  "fr-pommard-premier-cru-les-petits-epenots",
+  "fr-pommard-premier-cru-les-pezerolles",
+  "fr-pommard-premier-cru-les-poutures",
+  "fr-pommard-premier-cru-les-rugiens-bas",
+  "fr-pommard-premier-cru-les-rugiens-hauts",
+  "fr-pommard-premier-cru-les-saussilles",
+  "fr-puligny-montrachet",
+  "fr-puligny-montrachet-ou-puligny-montrachet-cote-de-beaune",
+  "fr-puligny-montrachet-premier-cru",
+  "fr-puligny-montrachet-premier-cru-champ-canet",
+  "fr-puligny-montrachet-premier-cru-champ-gain",
+  "fr-puligny-montrachet-premier-cru-clavaillon",
+  "fr-puligny-montrachet-premier-cru-clos-de-la-garenne",
+  "fr-puligny-montrachet-premier-cru-clos-de-la-mouchere",
+  "fr-puligny-montrachet-premier-cru-hameau-de-blagny",
+  "fr-puligny-montrachet-premier-cru-la-garenne",
+  "fr-puligny-montrachet-premier-cru-la-truffiere",
+  "fr-puligny-montrachet-premier-cru-le-cailleret",
+  "fr-puligny-montrachet-premier-cru-les-chalumaux",
+  "fr-puligny-montrachet-premier-cru-les-combettes",
+  "fr-puligny-montrachet-premier-cru-les-demoiselles",
+  "fr-puligny-montrachet-premier-cru-les-folatieres",
+  "fr-puligny-montrachet-premier-cru-les-perrieres",
+  "fr-puligny-montrachet-premier-cru-les-pucelles",
+  "fr-puligny-montrachet-premier-cru-les-referts",
+  "fr-puligny-montrachet-premier-cru-sous-le-puits",
+  "fr-puy-de-dome",
+  "fr-reuilly",
+  "fr-richebourg",
+  "fr-romanee-conti",
+  "fr-romanee-saint-vivant",
+  "fr-rose-de-loire",
+  "fr-rose-des-riceys",
+  "fr-ruchottes-chambertin",
+  "fr-rully",
+  "fr-rully-premier-cru",
+  "fr-rully-premier-cru-agneux",
+  "fr-rully-premier-cru-champs-cloux",
+  "fr-rully-premier-cru-chapitre",
+  "fr-rully-premier-cru-clos-du-chaigne",
+  "fr-rully-premier-cru-clos-st-jacques",
+  "fr-rully-premier-cru-cloux",
+  "fr-rully-premier-cru-gresigny",
+  "fr-rully-premier-cru-la-bressande",
+  "fr-rully-premier-cru-la-fosse",
+  "fr-rully-premier-cru-la-pucelle",
+  "fr-rully-premier-cru-la-renarde",
+  "fr-rully-premier-cru-le-meix-cadot",
+  "fr-rully-premier-cru-le-meix-caillet",
+  "fr-rully-premier-cru-les-pierres",
+  "fr-rully-premier-cru-margotes",
+  "fr-rully-premier-cru-marissou",
+  "fr-rully-premier-cru-molesme",
+  "fr-rully-premier-cru-montpalais",
+  "fr-rully-premier-cru-pillot",
+  "fr-rully-premier-cru-preaux",
+  "fr-rully-premier-cru-rabource",
+  "fr-rully-premier-cru-raclot",
+  "fr-rully-premier-cru-vauvry",
+  "fr-saint-aubin",
+  "fr-saint-aubin-ou-saint-aubin-cote-de-beaune",
+  "fr-saint-aubin-premier-cru",
+  "fr-saint-aubin-premier-cru-bas-de-vermarain-a-l-est",
+  "fr-saint-aubin-premier-cru-derriere-chez-edouard",
+  "fr-saint-aubin-premier-cru-derriere-la-tour",
+  "fr-saint-aubin-premier-cru-echaille",
+  "fr-saint-aubin-premier-cru-en-creot",
+  "fr-saint-aubin-premier-cru-en-la-ranche",
+  "fr-saint-aubin-premier-cru-en-montceau",
+  "fr-saint-aubin-premier-cru-en-remilly",
+  "fr-saint-aubin-premier-cru-en-vollon-a-l-est",
+  "fr-saint-aubin-premier-cru-es-champs",
+  "fr-saint-aubin-premier-cru-la-chateniere",
+  "fr-saint-aubin-premier-cru-le-bas-de-gamay-a-l-est",
+  "fr-saint-aubin-premier-cru-le-charmois",
+  "fr-saint-aubin-premier-cru-le-puits",
+  "fr-saint-aubin-premier-cru-les-castets",
+  "fr-saint-aubin-premier-cru-les-champlots",
+  "fr-saint-aubin-premier-cru-les-combes",
+  "fr-saint-aubin-premier-cru-les-combes-au-sud",
+  "fr-saint-aubin-premier-cru-les-cortons",
+  "fr-saint-aubin-premier-cru-les-frionnes",
+  "fr-saint-aubin-premier-cru-les-murgers-des-dents-de-chien",
+  "fr-saint-aubin-premier-cru-les-perrieres",
+  "fr-saint-aubin-premier-cru-les-travers-de-marinot",
+  "fr-saint-aubin-premier-cru-marinot",
+  "fr-saint-aubin-premier-cru-pitangeret",
+  "fr-saint-aubin-premier-cru-sous-roche-dumay",
+  "fr-saint-aubin-premier-cru-sur-gamay",
+  "fr-saint-aubin-premier-cru-sur-le-sentier-du-clou",
+  "fr-saint-aubin-premier-cru-vignes-moingeon",
+  "fr-saint-aubin-premier-cru-village",
+  "fr-saint-guilhem-le-desert",
+  "fr-saint-pourcain",
+  "fr-saint-romain",
+  "fr-saint-romain-ou-saint-romain-cote-de-beaune",
+  "fr-sainte-marie-la-blanche",
+  "fr-sancerre",
+  "fr-santenay",
+  "fr-santenay-ou-santenay-cote-de-beaune",
+  "fr-santenay-premier-cru",
+  "fr-santenay-premier-cru-beauregard",
+  "fr-santenay-premier-cru-beaurepaire",
+  "fr-santenay-premier-cru-clos-de-tavannes",
+  "fr-santenay-premier-cru-clos-des-mouches",
+  "fr-santenay-premier-cru-clos-faubard",
+  "fr-santenay-premier-cru-clos-rousseau",
+  "fr-santenay-premier-cru-grand-clos-rousseau",
+  "fr-santenay-premier-cru-la-comme",
+  "fr-santenay-premier-cru-la-maladiere",
+  "fr-santenay-premier-cru-les-gravieres",
+  "fr-santenay-premier-cru-les-gravieres-clos-de-tavannes",
+  "fr-santenay-premier-cru-passetemps",
+  "fr-saone-et-loire",
+  "fr-saumur",
+  "fr-saumur-mousseux",
+  "fr-savigny-les-beaune",
+  "fr-savigny-les-beaune-ou-savigny-les-beaune-cote-de-beaune",
+  "fr-savigny-les-beaune-premier-cru",
+  "fr-savigny-les-beaune-premier-cru-aux-clous",
+  "fr-savigny-les-beaune-premier-cru-aux-fourneaux",
+  "fr-savigny-les-beaune-premier-cru-aux-gravains",
+  "fr-savigny-les-beaune-premier-cru-aux-guettes",
+  "fr-savigny-les-beaune-premier-cru-aux-serpentieres",
+  "fr-savigny-les-beaune-premier-cru-basses-vergelesses",
+  "fr-savigny-les-beaune-premier-cru-bataillere",
+  "fr-savigny-les-beaune-premier-cru-champ-chevrey",
+  "fr-savigny-les-beaune-premier-cru-la-dominode",
+  "fr-savigny-les-beaune-premier-cru-les-charnieres",
+  "fr-savigny-les-beaune-premier-cru-les-hauts-jarrons",
+  "fr-savigny-les-beaune-premier-cru-les-hauts-marconnets",
+  "fr-savigny-les-beaune-premier-cru-les-jarrons",
+  "fr-savigny-les-beaune-premier-cru-les-lavieres",
+  "fr-savigny-les-beaune-premier-cru-les-marconnets",
+  "fr-savigny-les-beaune-premier-cru-les-narbantons",
+  "fr-savigny-les-beaune-premier-cru-les-peuillets",
+  "fr-savigny-les-beaune-premier-cru-les-rouvrettes",
+  "fr-savigny-les-beaune-premier-cru-les-talmettes",
+  "fr-savigny-les-beaune-premier-cru-les-vergelesses",
+  "fr-savigny-les-beaune-premier-cru-petits-godeaux",
+  "fr-savigny-les-beaune-premier-cru-redrescul",
+  "fr-touraine",
+  "fr-touraine-amboise",
+  "fr-touraine-azay-le-rideau",
+  "fr-touraine-chenonceaux",
+  "fr-touraine-mesland",
+  "fr-touraine-noble-joue",
+  "fr-touraine-oisly",
+  "fr-urfe",
+  "fr-val-de-loire",
+  "fr-valencay",
+  "fr-vallee-du-paradis",
+  "fr-vallee-du-torgan",
+  "fr-var",
+  "fr-vaucluse",
+  "fr-vicomte-d-aumelas",
+  "fr-vin-de-savoie",
+  "fr-vin-de-savoie-abymes-ou-les-abymes",
+  "fr-vin-de-savoie-apremont",
+  "fr-vin-de-savoie-arbin",
+  "fr-vin-de-savoie-ayze",
+  "fr-vin-de-savoie-chautagne",
+  "fr-vin-de-savoie-chignin",
+  "fr-vin-de-savoie-chignin-bergeron",
+  "fr-vin-de-savoie-crepy",
+  "fr-vin-de-savoie-cruet",
+  "fr-vin-de-savoie-jongieux",
+  "fr-vin-de-savoie-marignan",
+  "fr-vin-de-savoie-marin",
+  "fr-vin-de-savoie-montmelian",
+  "fr-vin-de-savoie-ripaille",
+  "fr-vin-de-savoie-saint-jean-de-la-porte",
+  "fr-vin-de-savoie-saint-jeoire-prieure",
+  "fr-vin-des-allobroges",
+  "fr-volnay",
+  "fr-volnay-premier-cru",
+  "fr-volnay-premier-cru-carelle-sous-la-chapelle",
+  "fr-volnay-premier-cru-champans",
+  "fr-volnay-premier-cru-clos-de-l-audignac",
+  "fr-volnay-premier-cru-clos-de-la-barre",
+  "fr-volnay-premier-cru-clos-de-la-bousse-d-or",
+  "fr-volnay-premier-cru-clos-de-la-cave-des-ducs",
+  "fr-volnay-premier-cru-clos-de-la-chapelle",
+  "fr-volnay-premier-cru-clos-de-la-rougeotte",
+  "fr-volnay-premier-cru-clos-des-60-ouvrees",
+  "fr-volnay-premier-cru-clos-des-chenes",
+  "fr-volnay-premier-cru-clos-des-ducs",
+  "fr-volnay-premier-cru-clos-du-chateau-des-ducs",
+  "fr-volnay-premier-cru-clos-du-verseuil",
+  "fr-volnay-premier-cru-en-chevret",
+  "fr-volnay-premier-cru-fremiets",
+  "fr-volnay-premier-cru-fremiets-clos-de-la-rougeotte",
+  "fr-volnay-premier-cru-la-gigotte",
+  "fr-volnay-premier-cru-lassolle",
+  "fr-volnay-premier-cru-le-ronceret",
+  "fr-volnay-premier-cru-le-village",
+  "fr-volnay-premier-cru-les-angles",
+  "fr-volnay-premier-cru-les-brouillards",
+  "fr-volnay-premier-cru-les-caillerets",
+  "fr-volnay-premier-cru-les-lurets",
+  "fr-volnay-premier-cru-les-mitans",
+  "fr-volnay-premier-cru-pitures-dessus",
+  "fr-volnay-premier-cru-robardelle",
+  "fr-volnay-premier-cru-santenots",
+  "fr-volnay-premier-cru-taille-pieds",
+  "fr-vosne-romanee",
+  "fr-vosne-romanee-premier-cru",
+  "fr-vosne-romanee-premier-cru-au-dessus-des-malconsorts",
+  "fr-vosne-romanee-premier-cru-aux-brulees",
+  "fr-vosne-romanee-premier-cru-aux-malconsorts",
+  "fr-vosne-romanee-premier-cru-aux-raignots",
+  "fr-vosne-romanee-premier-cru-clos-des-reas",
+  "fr-vosne-romanee-premier-cru-cros-parantoux",
+  "fr-vosne-romanee-premier-cru-en-orveaux",
+  "fr-vosne-romanee-premier-cru-la-croix-rameau",
+  "fr-vosne-romanee-premier-cru-les-beaux-monts",
+  "fr-vosne-romanee-premier-cru-les-chaumes",
+  "fr-vosne-romanee-premier-cru-les-gaudichots",
+  "fr-vosne-romanee-premier-cru-les-petis-monts",
+  "fr-vosne-romanee-premier-cru-les-rouges",
+  "fr-vosne-romanee-premier-cru-les-suchots",
+  "fr-vougeot",
+  "fr-vougeot-premier-cru",
+  "fr-vougeot-premier-cru-clos-de-la-perriere",
+  "fr-vougeot-premier-cru-le-clos-blanc",
+  "fr-vougeot-premier-cru-les-cras",
+  "fr-vougeot-premier-cru-les-petits-vougeots",
+  "fr-yonne",
+  "gb-english",
+  "gb-welsh",
+  "gr-florina",
+  "hr-dalmatinska-zagora",
+  "hr-hrvatska-istra",
+  "hr-hrvatsko-podunavlje",
+  "hr-hrvatsko-primorje",
+  "hr-istocna-kontinentalna-hrvatska",
+  "hr-moslavina",
+  "hr-plesivica",
+  "hr-pokuplje",
+  "hr-prigorje-bilogora",
+  "hr-primorska-hrvatska",
+  "hr-slavonija",
+  "hr-zagorje-medimurje",
+  "hr-zapadna-kontinentalna-hrvatska",
+  "hu-badacsony",
+  "hu-balaton",
+  "hu-balaton-felvidek",
+  "hu-balatonboglar",
+  "hu-balatonfured-csopak",
+  "hu-balatonmelleki",
+  "hu-bukk",
+  "hu-duna",
+  "hu-duna-tisza-kozi",
+  "hu-dunantuli",
+  "hu-eger",
+  "hu-etyek-buda",
+  "hu-felso-magyarorszag",
+  "hu-hajos-baja",
+  "hu-kali",
+  "hu-kunsag",
+  "hu-matra",
+  "hu-monor",
+  "hu-mor",
+  "hu-neszmely",
+  "hu-pannon",
+  "hu-pannonhalma",
+  "hu-pecs",
+  "hu-sopron",
+  "hu-szekszard",
+  "hu-tihany",
+  "hu-tolna",
+  "hu-villany",
+  "hu-zala",
+  "it-abruzzo",
+  "it-aglianico-del-taburno",
+  "it-alba",
+  "it-alcamo",
+  "it-aleatico-di-gradoli",
+  "it-alghero",
+  "it-allerona",
+  "it-alpi-retiche",
+  "it-alta-langa",
+  "it-alta-valle-della-greve",
+  "it-alto-adige",
+  "it-alto-livenza",
+  "it-alto-mincio",
+  "it-amarone-della-valpolicella",
+  "it-amelia",
+  "it-aprilia",
+  "it-arborea",
+  "it-arcole",
+  "it-asolo-montello",
+  "it-asolo-prosecco",
+  "it-assisi",
+  "it-atina",
+  "it-avola",
+  "it-bagnoli-di-sopra",
+  "it-bagnoli-friularo",
+  "it-barbagia",
+  "it-barbera-d-asti",
+  "it-barco-reale-di-carmignano",
+  "it-bardolino",
+  "it-bardolino-superiore",
+  "it-barletta",
+  "it-basilicata",
+  "it-benaco-bresciano",
+  "it-bettona",
+  "it-biferno",
+  "it-bolgheri",
+  "it-bolgheri-sassicaia",
+  "it-bosco-eliceo",
+  "it-botticino",
+  "it-brachetto-d-acqui",
+  "it-breganze",
+  "it-brindisi",
+  "it-cagliari",
+  "it-calosso",
+  "it-camarro",
+  "it-campania",
+  "it-campi-flegrei",
+  "it-campidano-di-terralba",
+  "it-canavese",
+  "it-candia-dei-colli-apuani",
+  "it-cannara",
+  "it-cannonau-di-sardegna",
+  "it-capalbio",
+  "it-capri",
+  "it-capriano-del-colle",
+  "it-carema",
+  "it-carignano-del-sulcis",
+  "it-carmignano",
+  "it-carso",
+  "it-casavecchia-di-pontelatone",
+  "it-casteggio",
+  "it-castel-del-monte",
+  "it-castel-del-monte-bombino-nero",
+  "it-castel-del-monte-nero-di-troia-riserva",
+  "it-castel-del-monte-rosso-riserva",
+  "it-castel-san-lorenzo",
+  "it-castelli-romani",
+  "it-cellatica",
+  "it-cerasuolo-d-abruzzo",
+  "it-cesanese-del-piglio",
+  "it-cesanese-di-affile",
+  "it-cesanese-di-olevano-romano",
+  "it-chianti",
+  "it-chianti-classico",
+  "it-cilento",
+  "it-circeo",
+  "it-cisterna-d-asti",
+  "it-civitella-d-agliano",
+  "it-colli-albani",
+  "it-colli-altotiberini",
+  "it-colli-berici",
+  "it-colli-bolognesi",
+  "it-colli-cimini",
+  "it-colli-d-imola",
+  "it-colli-del-limbara",
+  "it-colli-del-trasimeno",
+  "it-colli-dell-etruria-centrale",
+  "it-colli-della-sabina",
+  "it-colli-della-toscana-centrale",
+  "it-colli-di-conegliano",
+  "it-colli-di-luni",
+  "it-colli-di-parma",
+  "it-colli-di-scandiano-e-di-canossa",
+  "it-colli-etruschi-viterbesi",
+  "it-colli-euganei",
+  "it-colli-lanuvini",
+  "it-colli-maceratesi",
+  "it-colli-martani",
+  "it-colli-perugini",
+  "it-colli-pesaresi",
+  "it-colli-piacentini",
+  "it-colli-romagna-centrale",
+  "it-colli-tortonesi",
+  "it-colli-trevigiani",
+  "it-collina-del-milanese",
+  "it-collina-torinese",
+  "it-colline-joniche-tarantine",
+  "it-colline-lucchesi",
+  "it-colline-novaresi",
+  "it-colline-saluzzesi",
+  "it-collio-goriziano",
+  "it-conselvano",
+  "it-contessa-entellina",
+  "it-controguerra",
+  "it-cori",
+  "it-corti-benedettine-del-padovano",
+  "it-cortona",
+  "it-costa-d-amalfi",
+  "it-costa-toscana",
+  "it-coste-della-sesia",
+  "it-curtefranca",
+  "it-daunia",
+  "it-delia-nivolelli",
+  "it-dell-emilia",
+  "it-dolcetto-di-ovada",
+  "it-dugenta",
+  "it-elba",
+  "it-eloro",
+  "it-erice",
+  "it-esino",
+  "it-falerno-del-massico",
+  "it-forli",
+  "it-franciacorta",
+  "it-freisa-di-chieri",
+  "it-friuli",
+  "it-friuli-annia",
+  "it-friuli-aquileia",
+  "it-friuli-colli-orientali",
+  "it-friuli-grave",
+  "it-friuli-isonzo",
+  "it-friuli-latisana",
+  "it-frusinate",
+  "it-galatina",
+  "it-galluccio",
+  "it-garda",
+  "it-garda-colli-mantovani",
+  "it-genazzano",
+  "it-grance-senesi",
+  "it-grottino-di-roccanova",
+  "it-i-terreni-di-sanseverino",
+  "it-irpinia",
+  "it-ischia",
+  "it-isola-dei-nuraghi",
+  "it-lacrima-di-morro",
+  "it-lago-di-caldaro",
+  "it-lago-di-corbara",
+  "it-langhe",
+  "it-lazio",
+  "it-lessini-durello",
+  "it-leverano",
+  "it-lison-pramaggiore",
+  "it-lizzano",
+  "it-mamertino",
+  "it-mandrolisai",
+  "it-marca-trevigiana",
+  "it-marche",
+  "it-maremma-toscana",
+  "it-marmilla",
+  "it-matera",
+  "it-menfi",
+  "it-merlara",
+  "it-mitterberg",
+  "it-modena",
+  "it-molise",
+  "it-monferrato",
+  "it-monica-di-sardegna",
+  "it-monreale",
+  "it-montecarlo",
+  "it-montecucco",
+  "it-montecucco-sangiovese",
+  "it-montefalco",
+  "it-montello-rosso",
+  "it-montepulciano-d-abruzzo",
+  "it-monteregio-di-massa-marittima",
+  "it-montescudaio",
+  "it-monti-lessini",
+  "it-morellino-di-scansano",
+  "it-murgia",
+  "it-narni",
+  "it-negroamaro-di-terra-d-otranto",
+  "it-nettuno",
+  "it-noto",
+  "it-nurra",
+  "it-offida",
+  "it-ogliastra",
+  "it-oltrepo-pavese",
+  "it-oltrepo-pavese-metodo-classico",
+  "it-oltrepo-pavese-pinot-grigio",
+  "it-orcia",
+  "it-ortona",
+  "it-osco",
+  "it-parrina",
+  "it-parteolla",
+  "it-penisola-sorrentina",
+  "it-pentro-di-isernia",
+  "it-pergola",
+  "it-piave",
+  "it-piave-malanotte",
+  "it-piemonte",
+  "it-pinerolese",
+  "it-pinot-nero-dell-oltrepo-pavese",
+  "it-planargia",
+  "it-pomino",
+  "it-pompeiano",
+  "it-primitivo-di-manduria",
+  "it-prosecco",
+  "it-provincia-di-mantova",
+  "it-provincia-di-nuoro",
+  "it-provincia-di-pavia",
+  "it-puglia",
+  "it-quistello",
+  "it-ravenna",
+  "it-recioto-della-valpolicella",
+  "it-riesi",
+  "it-rimini",
+  "it-riviera-del-brenta",
+  "it-riviera-del-garda-classico",
+  "it-roero",
+  "it-roma",
+  "it-romagna",
+  "it-romangia",
+  "it-rosso-conero",
+  "it-rosso-di-montepulciano",
+  "it-rosso-orvietano",
+  "it-rosso-piceno",
+  "it-rotae",
+  "it-rubicone",
+  "it-sabbioneta",
+  "it-salaparuta",
+  "it-salento",
+  "it-salice-salentino",
+  "it-salina",
+  "it-sambuca-di-sicilia",
+  "it-san-colombano-al-lambro",
+  "it-san-gimignano",
+  "it-san-ginesio",
+  "it-san-severo",
+  "it-san-torpe",
+  "it-sangue-di-giuda",
+  "it-sannio",
+  "it-sant-antimo",
+  "it-santa-margherita-di-belice",
+  "it-sciacca",
+  "it-sebino",
+  "it-serrapetrona",
+  "it-sforzato-di-valtellina",
+  "it-sibiola",
+  "it-sicilia",
+  "it-siracusa",
+  "it-sizzano",
+  "it-sovana",
+  "it-spello",
+  "it-squinzano",
+  "it-suvereto",
+  "it-tarantino",
+  "it-tarquinia",
+  "it-taurasi",
+  "it-tavoliere-delle-puglie",
+  "it-terra-d-otranto",
+  "it-terratico-di-bibbona",
+  "it-terre-alfieri",
+  "it-terre-aquilane",
+  "it-terre-del-colleoni",
+  "it-terre-del-volturno",
+  "it-terre-dell-alta-val-d-agri",
+  "it-terre-di-casole",
+  "it-terre-di-pisa",
+  "it-terre-lariane",
+  "it-terre-siciliane",
+  "it-terre-tollesi",
+  "it-tharros",
+  "it-tintilia-del-molise",
+  "it-todi",
+  "it-torgiano",
+  "it-torgiano-rosso-riserva",
+  "it-toscano",
+  "it-trentino",
+  "it-trento",
+  "it-trevenezie",
+  "it-trexenta",
+  "it-umbria",
+  "it-val-d-arbia",
+  "it-val-d-arno-di-sopra",
+  "it-val-di-cornia",
+  "it-val-di-cornia-rosso",
+  "it-valdadige",
+  "it-valdadige-terradeiforti",
+  "it-valdichiana-toscana",
+  "it-valdinievole",
+  "it-vallagarina",
+  "it-valle-belice",
+  "it-valle-d-aosta",
+  "it-valle-d-itria",
+  "it-valle-del-tirso",
+  "it-valli-di-porto-pino",
+  "it-valli-ossolane",
+  "it-valpolicella",
+  "it-valpolicella-ripasso",
+  "it-valsusa",
+  "it-valtellina-rosso",
+  "it-valtellina-superiore",
+  "it-velletri",
+  "it-veneto",
+  "it-veneto-orientale",
+  "it-venezia",
+  "it-venezia-giulia",
+  "it-verduno-pelaverga",
+  "it-vernaccia-di-serrapetrona",
+  "it-verona",
+  "it-vicenza",
+  "it-vignanello",
+  "it-vigneti-della-serenissima",
+  "it-vigneti-delle-dolomiti",
+  "it-villamagna",
+  "it-vin-santo-del-chianti",
+  "it-vin-santo-del-chianti-classico",
+  "it-vin-santo-di-carmignano",
+  "it-vin-santo-di-montepulciano",
+  "it-vino-nobile-di-montepulciano",
+  "it-vittoria",
+  "lu-moselle-luxembourgeoise",
+  "md-codru",
+  "md-dealul-cravet",
+  "md-stefan-voda",
+  "md-tigheci",
+  "md-valul-lui-traian",
+  "mt-gozo",
+  "mt-malta",
+  "mt-maltese-islands",
+  "nl-mergelland",
+  "nl-vijlen",
+  "pt-acores",
+  "pt-alentejano",
+  "pt-alentejo",
+  "pt-algarve",
+  "pt-bairrada",
+  "pt-beira-interior",
+  "pt-dao",
+  "pt-dotejo",
+  "pt-douro",
+  "pt-duriense",
+  "pt-lisboa",
+  "pt-madeirense",
+  "pt-minho",
+  "pt-obidos",
+  "pt-peninsula-de-setubal",
+  "pt-tavora-varosa",
+  "pt-tejo",
+  "pt-transmontano",
+  "ro-adamclisi",
+  "ro-aiud",
+  "ro-babadag",
+  "ro-banat",
+  "ro-banu-maracine",
+  "ro-bohotin",
+  "ro-colinele-dobrogei",
+  "ro-cotesti",
+  "ro-crisana",
+  "ro-dealu-mare",
+  "ro-dealurile-munteniei",
+  "ro-dealurile-vrancei",
+  "ro-dragasani",
+  "ro-husi",
+  "ro-iana",
+  "ro-iasi",
+  "ro-lechinta",
+  "ro-mehedinti",
+  "ro-minis",
+  "ro-murfatlar",
+  "ro-odobesti",
+  "ro-oltina",
+  "ro-panciu",
+  "ro-pietroasa",
+  "ro-recas",
+  "ro-samburesti",
+  "ro-sarica-niculitel",
+  "ro-sebes-apold",
+  "ro-segarcea",
+  "ro-stefanesti",
+  "ro-tarnave",
+  "ro-terasele-dunarii",
+  "si-bela-krajina",
+  "si-bizeljcan",
+  "si-bizeljsko-sremic",
+  "si-cvicek",
+  "si-dolenjska",
+  "si-goriska-brda",
+  "si-kras",
+  "si-metliska-crnina",
+  "si-podravje",
+  "si-posavje",
+  "si-prekmurje",
+  "si-primorska",
+  "si-slovenska-istra",
+  "si-stajerska-slovenija",
+  "si-vipavska-dolina",
+  "sk-juznoslovenska",
+  "sk-karpatska-perla",
+  "sk-malokarpatska",
+  "sk-nitrianska",
+  "sk-slovenska",
+  "sk-stredoslovenska",
+  "sk-vychodoslovenska"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

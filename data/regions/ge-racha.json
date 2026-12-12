@@ -1,0 +1,168 @@
+{
+ "id": "ge-racha",
+ "name": {
+  "local": "რაჭა",
+  "translit": "Racha"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 989",
+  "status": "registered",
+  "year_created": {
+   "value": 2025,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1033",
+     "title": "National Wine Agency of Georgia: Racha",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1033 (registration number taken from the Georgian page)"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 07/04/2025."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/1033",
+   "title": "National Wine Agency of Georgia: Racha",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1033 (registration number taken from the Georgian page)"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "alexandroouli",
+   "saperavi"
+  ],
+  "unresolved": [
+   "Mujuretuli",
+   "Kabistoni",
+   "Dzelshavi"
+  ],
+  "note": "Varieties named in the specification's section on vine varieties (Georgian text; shares and blending limits are in the text). Not linked: Mujuretuli, Kabistoni, Dzelshavi (VIVC lists Mujuretuli as a synonym of Aleksandrouli although Georgian law names them as two varieties; Kabistoni and Dzelshavi match several VIVC varieties; Chitistvala and Kakhuri Mtsvivani are not resolved to a VIVC record).",
+  "rule_text": "ღვინო „რაჭა“ შეიძლება დამზადდეს მხოლოდ რაჭის მიკროზონაში მოწეული ალექსანდროულის და მუჯურეთულის ჯიშის ყურძნიდან. დასაშვებია 15%-მდე, ჯამურად, ამავე მიკროზონის კაბისტონის, ძელშავის და საფერავის ჯიშების გამოყენებაც.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-racha.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   43.09761,
+   42.54584
+  ],
+  "bbox": [
+   42.92497,
+   42.48439,
+   43.39963,
+   42.59586
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: hull of the 31 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words)."
+ },
+ "topography": {
+  "alt_min_m": 450,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "ღვინის ეროვნული სააგენტო: რაჭა, specification (Georgian; Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Georgian text only; variety and place names transliterated for this app."
+   }
+  ],
+  "note": "Altitude range given in the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_by_variety": [
+    {
+     "variety": "Aleksandrouli",
+     "kg_ha": 10000
+    },
+    {
+     "variety": "Mujuretuli",
+     "kg_ha": 10000
+    }
+   ],
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "11.5%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "Appellation of origin specification: Racha",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Georgian-language specification (PDF on this page); read in Georgian."
+   }
+  ]
+ }
+}

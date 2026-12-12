@@ -1,0 +1,152 @@
+{
+ "id": "gr-rapsani",
+ "name": {
+  "local": "Ραψάνη",
+  "translit": "Rapsani"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A0116",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A0116 — Ραψάνη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3566"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-rapsani.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   22.56169,
+   39.88446
+  ],
+  "bbox": [
+   22.48617,
+   39.81783,
+   22.67869,
+   39.95087
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "krassato",
+   "stavroto",
+   "xynomavro"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "krassato": "Krassato",
+   "stavroto": "Stavroto",
+   "xynomavro": "Xinomavro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red Dry Wine Analytical characteristics: - Minimum natural alcoholic strength: 11% vol. - Total alcoholic strength: Minimum 11% vol. - Minimum alcohol content: 11% vol. - Total sugar content: 0-4 gr/l - Total acidity (g/l): Minimum 5 - Maximum 6.5 - Voltility (g/l): Maximum 1 - Maximum content of wines in total sulphur dioxide (mg/l): 150 mg/l 1. View: Bright, deep red or ruby color. 2. Smell: High aromatic intensity and purity. Bouquet, characterized by aromas of dried fruits and spices. 3. Taste: Velvet character, full and balanced in mouth, with a long aftertaste. They dominate the characteristics of the Xinomavro variety with tannins, complexed during aging and yield volume and oiliness. Its natural acidity in combination with tannins enables wines to be aged long. 4. Harmony: The combination of the three varieties gives wines with soft tannins, time resistance and aromatic complexity. Red dry wine Selected (Réserve) Analytical characteristics: - Minimum natural alcoholic strength: 11% vol. - Total alcoholic strength: Minimum 11% vol. - Minimum obtained alcoholic strength: 11% vol. ...",
+   "original": "Οίνος Ερυθρός Ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11% vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11% vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11% vol. -Περιεκτικότητα σε ολικά σάκχαρα : 0-4 gr/l -Ολική οξύτητα (g/l): Ελάχιστη 5 -Μέγιστη 6,5 -Πτητική οξύτητα (g/l): Μέγιστη 1 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 150 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Όψη: Λαμπερό, βαθύ κόκκινο ή ρουμπινί χρώμα. 2. Οσμή: Υψηλή αρωματική ένταση και καθαρότητα. Μπουκέτο, που χαρακτηρίζεται από αρώματα αποξηραμένων φρούτων και μπαχαρικών. 3. Γεύση: Βελούδινο χαρακτήρα, γεμάτο και ισορροπημένο στο στόμα, με μια επίγευση μεγάλης διάρκειας. Κυριαρχούν τα χαρακτηριστικά της ποικιλίας Ξινόμαυρο με τανίνες, που συμπλοκοποιούνται κατά την παλαίωση και προσδίδουν όγκο και λιπαρότητα. Η φυσική του οξύτητα σε συνδυασμό με τις τανίνες δίνει στους οίνους δυνατότητα μακρόχρονης παλαίωσης. 4. Αρμονία: Ο συνδυασμός των τριών ποικιλιών δίνει οίνους με μαλακές τανίνες, αντοχή στο χρόνο και αρωματική πολυπλοκότητα. Οίνος ερυθρός ξηρός Επιλεγμένος (Réserve) Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11% vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11% vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11% vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A0116",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A0116_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social bond, quality and geographical environment Details of the geographical area: a. Quality Arractos is the bond of Rapsani wine with quality. For its historical roots we must go back, to the Dionysian myth, to the writers of the time mentioned in \"Ptelatikon\" or \"Thessalian wine\", \"the health and the rome of preparation\". In younger writers, long before the institutionalization of designations of origin, we find references to Rapsani wine, already famous for its quality: \"... by altering its vines to sea vines—which produce the caliston Rapsani wine.\" \"And even the wine producing vines are fruitful and -excellent, digested\". the \"in Byzantine times and during 18, 19 and 20 centuries, it is recognized that the wine of Rapsani is one of the most robust and rich in color, aroma and taste of wines\". This link of Rapsani wine with quality is also confirmed in our day by the award of wines O.P.P. Rapsani (Rapsani) with series of awards in international wine competitions (gold, silver, bronze medals, as well as great distinctions, praises and honors). In order to ensure the historical link between P.O.P. Rapsani wines and quality, wines of each year shall be subjected to an organoleptic examination by an institutionalized committee. b. Historical link The region of Rapsani is among the oldest areas in Greece producing named wines. During the Byzantine period, viticulture does not leave the region of Rapsani and still plays an important role in the region's economy. The 19th and 20th century Rapsani is a rural society with two main productions: wine and cocoons. During the 19th century the Rapanians progress to the vineyard's regurgitation and change \"the mountain's oaks into thawy vines\". Despite the difficult times past in the first half of the 20th century, the vineyard of Rapsani retains its Olympian figure: ‘The vineyard of Rapsan, as long as it wanted to be reconstituted by appropriate varieties, defined under the relevant D/s, would be likely to be advertised as one of the finest Greek vineyards V.Q.P.R.D., due to the palliation of the wine-growing zone of Rapsani, which is located in the suburb of Olympus’. This regurgitation began in the second half of the 20th century and continues. c. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός, ποιότητα και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Άρρηκτος είναι ο δεσμός του οίνου Ραψάνης (Rapsani) με την ποιότητα. Για τις ιστορικές του ρίζες πρέπει να γυρίσουμε πολύ πίσω, στο Διονυσιακό μύθο, στους συγγραφείς της εποχής που αναφέρονται στον «Πτελεατικόν» ή «Θεσσαλικόν οίνον», «τον υγείας και ρώμης παρασκευαστικόν». Σε νεότερους συγγραφείς, πολύ πριν τη θεσμοθέτηση των ονομασιών προέλευσης, βρίσκουμε αναφορές στον οίνο Ραψάνης (Rapsani), που ήταν ήδη ονομαστός για την ποιότητά του: «… μεταβαλλόντων τους αγόνους κλιτύας του όρους εις θαλεράς αμπέλους -αίτινες παράγουσι τον κάλλιστον Ραψανιώτικον οίνον». «Εκαλλιέργουν δε ακόμη και την άμπελον παράγοντες οίνον ευωδέστατον και -εξαίρετον, πεφημισμένoν». ο ο ο «κατά τους Βυζαντινούς χρόνους και κατά τον 18 , 19 και 20 αιώνα, -αναγνωρίζεται ότι ο οίνος της Ραψάνης είναι από τους πιο εύρωστους και πλούσιους σε χρώμα, άρωμα και γεύση οίνους». Ο δεσμός αυτός του οίνου Ραψάνης (Rapsani) με την ποιότητα, επιβεβαιώνεται και στις ημέρες μας με την επιβράβευση οίνων Ο.Π.Α.Π. Ραψάνη (Rapsani) με σειρά βραβείων σε διεθνείς διαγωνισμούς οίνου (χρυσά, αργυρά, χάλκινα μετάλλια, καθώς και μεγάλες διακρίσεις, έπαινοι και τιμητικές διακρίσεις). Προκειμένου να διασφαλισθεί ο ιστορικός δεσμός των οίνων Π.Ο.Π. Ραψάνη (Rapsani) με την ποιότητα, οι οίνοι κάθε χρονιάς υποβάλλονται σε οργανοληπτική εξέταση από θεσμοθετημένη επιτροπή. β. Ιστορικός δεσμός Η περιοχή της Ραψάνης συγκαταλέγεται μεταξύ των πιο παλαιών περιοχών της Ελλάδας παραγωγής ονομαστών οίνων. Κατά την Βυζαντινή περίοδο, η αμπελοκαλλιέργεια δεν εγκαταλείπει την περιοχή της Ραψάνης και εξακολουθεί να ου παίζει σημαντικό ρόλο στην οικονομία της περιοχής. Η Ραψάνη του 19 και των ου αρχών του 20 αιώνα είναι μια αγροτική κοινωνία με δυο βασικές παραγωγές: το ο κρασί και τα κουκούλια. Κατά τον 19 αιώνα οι Ραψανιώτες προχωρούν στην αναμπέλωση του αμπελώνα και μεταβάλλουν «τας αγόνους κλιτύας του όρους εις θαλεράς αμπέλους». Παρά τους δύσκολους καιρούς που πέρασαν το πρώτο ήμισυ ου του 20 αιώνα, ο αμπελώνας της Ραψάνης διατηρεί την Ολύμπια φυσιογνωμία του: «Ο αμπελών της Ραψάνης, εφ’ όσον ήθελεν ανασυσταθή διά των ενδεδειγμένων ποικιλιών, των καθοριζομένων υπό του σχετικού Δ/τος θα ήτο δυνοτόν να διαφημισθεί ως εις εκ των ωραιότερων ελληνικών αμπελώνων V.Q.P.R.D., λόγω της αναγλύφου όψεως της αμπελουργικής ζώνης της Ραψάνης, της κειμένης εις τας υπορείας του Ολύμπου». ου Αυτή η αναμπέλωση άρχισε στο δεύτερο ήμισυ του 20 αιώνα και συνεχίζεται. γ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A0116",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A0116_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

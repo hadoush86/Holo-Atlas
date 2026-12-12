@@ -1,0 +1,198 @@
+{
+ "id": "ro-minis",
+ "name": {
+  "local": "Miniş"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0029",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0029 — Miniş",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4987"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-minis.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   21.68941,
+   46.2422
+  ],
+  "bbox": [
+   21.46035,
+   45.97469,
+   21.9953,
+   46.50917
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-regala",
+   "furmint",
+   "kadarka-kek",
+   "merlot-noir",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "novac",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kadarka-kek": "Cadarcă",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-regala": "Fetească Regală",
+   "furmint": "Furmint",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "mustoasa-de-maderat": "Mustoasă De Măderat",
+   "novac": "Novac",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling De Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 112.5,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: -acquired alcoholic strength: minimum 11% by volume - total acidity (tartaric acid): minimum 5.5 g / l in white varieties and minimum 4,5 g / l in volatile red acidity (acetic acid): * 18 milliequivalents per litre or 1,08 g / l for white wines and rosé; * 20 milliequivalents per litre or 1.2 g / l for red wines. -non-reducing dry extract: minimum 17 g / l for white wines and dried rosé D.O.C.-C.M.D. and minimum 19 g / l for red wines D.O.C.-C.M.D. -total sulphur dioxide, maximum: * 150 mg / l for dry red wines; * 200 mg / l for white wines and dried rosé; * 200 mg / l for red wines, whose content in sugars is greater than or equal to 5 g / l; * 250 mg / l for white wines and rosses, whose content in sugars is greater than or equal to 5 g / l; sulphur dioxide in sugars is greater than or equal to 5 mg / l, depending on the type of wine, depending on the type of white wines, to 20 mg / 100 mg for sugars, and to 100 mg / 100 mg for blends; The wines with the D.O.C. \"Minis,\" need a slow and plenty of malolactic fermentation....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % în volume -aciditate totală (acid tartric): minim 5,5 g/l la soiurile albe şi minim 4,5 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii. -extract sec nereducător: minim 17 g/l la vinurile albe şi roze D.O.C.-C.M.D. şi minim 19 g/l la vinurile roşii D.O.C.-C.M.D. -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l -la vinurile cu rest de zahăr, 50-60 mg/l Cantităţi prea mari de dioxid de sulf liber, în vinurile roşii, împiedică fermentaţia malolactică. Vinurile cu D.O.C. ”MINIŞ”, au nevoie de o fermentaţie malolactică lentă şi îndestulătoare. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0029",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0029_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with the defined area Details of the geographical area: The quality and characteristics of the wines produced in the area bounded for the designation of origin controlled \"MINIS\" are essentially due to the geographical environment, with its natural and human factors and the grapes from which they are produced come exclusively from this geographical area, provided that all the provisions of this specification are complied with. The characteristic natural factor is the carolinary area, the endings of the Deeds of Zarand, with skeletal soils, rich in iron and microelements. The human factor brings the tradition of harvest by choice or several passes, especially to the varieties which are suitable for the late harvest or for the ennobling of grains. The wines obtained in this area are very extractive, the red ones requiring a longer period of maturation and ageing than in other wine-growing regions in the Romanian area. The vineyards benefit from predominantly southern exhibition, with the exception of south-west or south-east. It results in a distinct variety of topoclimatic situations, specific to the vineyards in that area, under the same conditions of latutidine, longitude and cultivated variety. The Mediterranean climate brings long, warm and dry autumn into the area. Ecolimatic data: average annual temperature 11.2 C, sum of annual precipitation 644 mm, sum of active temperatures 3.291 C, sum of insolation hours 1.490 and sum of active precipitation 365 mm. The relative humidity of the air is about 75%, the average over 10 years. The oenoclimatic capacity of the wine-growing region (the thermohelium index of 4,600 - 5.100) in which the area defined for D.O.C. \"MINISH\" by 4,666 is favourable for the production of high quality red wines. The steep, terraced slopes for the cultivation of vines fragment and hold back the strength of cold winds and currents. In calm time, the heating of the slopes ensures a smooth circulation of air, favourable to the physiological processes of plants and qualitative accumulation in grape grains. The slopes prevent overwater from stagnating, facilitating soil heating and preventing the installation of the grey rot of grapes. The amount of anthocyanical pigments in the Cadarca variety is 60% higher on the slope than on the base of the slope. The content of anthocyanis may reach 1,647 mg / kg grapes at Cabernet Sauvignon. The sugar sash is 11% higher on the slope and 8% higher on the plateau or terrace than on the low sites....",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Calitatea şi caracteristicile vinurilor produse în arealul delimitat pentru denumirea de origine controlată “MINIŞ” se datorează în mod esenţial mediului geografic, cu factorii săi naturali şi umani şi strugurii din care sunt produse provin exclusiv din această arie geografică, cu condiţia respectării tuturor prevederilor din prezentul caiet de sarcini. Factorul natural caracteristic este zona colinară, terminaţiile Dealurilor Zărandului, cu soluri scheletice, bogate în fier şi microelemente. Factorul uman aduce tradiţia recoltării pe ales sau în mai multe treceri, cu precădere la soiurile care se pretează la culesul târziu sau la înnobilarea boabelor. Vinurile obţinute în acest areal sunt foarte extractive, cele roşii necesitând o perioadă mai mare de maturare şi învechire decât în alte regiuni viticole din arealul românesc Plantaţiile viticole beneficiază de expoziţie predominant sudică, cu excepţii sud-vest sau sud-est. Rezultă o varietate distinctă de situaţii topoclimatice, specifice plaiurilor viticole din acest areal, în aceleaşi condiţii de latutidine, longitudine şi soi cultivat. Microclimatul cu influenţe mediteraneene aduce în zonă toamne lungi, o călduroase şi uscate. Date ecoclimatice: temperatura medie anuală 11,2 C, suma o precipitaţiilor anuale 644 mm, suma temperaturilor active 3.291 C, suma orelor de insolaţie 1.490 şi suma precipitaţiilor active 365 mm. Umiditatea relativă a aerului este de circa 75 %, media pe 10 ani. Aptitudinea oenoclimatică a regiunii viticole (indicele termoheliohidric cuprins între 4.600 – 5.100) în care se încadrează arealul delimitat pentru D.O.C. ”MINIŞ” cu 4.666, este pregnant favorabilă pentru producerea vinurilor roşii de înaltă calitate. Pantele abrupte, terasate pentru cultivarea viţei de vie fragmentează şi frânează forţa vânturilor şi curenţilor reci. Pe timp calm, prin încălzirea versanţilor, se asigură o circulaţie domoală a aerului, favorabilă desfăşurării proceselor fiziologice ale plantelor şi acumulărilor calitative în boabele de struguri. Pantele previn stagnarea excesului de apă, înlesnind încălzirea solului şi prevenind instalarea putregaiului cenuşiu al strugurilor. Cantitatea de pigmenţi antocianici la soiul Cadarcă este cu 60 % mai mare pe pantă, decât pe amplasamentul de la baza pantei. Conţinutul de antociani poate ajunge la 1.647 mg/kg struguri, la Cabernet Sauvignon. Sporul de zaharuri este mai mare cu 11 % pe pantă si cu 8 % pe platou sau terasă, decât pe amplasamentele joase. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0029",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0029_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

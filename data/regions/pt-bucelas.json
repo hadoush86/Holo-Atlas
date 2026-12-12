@@ -1,0 +1,161 @@
+{
+ "id": "pt-bucelas",
+ "name": {
+  "local": "Bucelas"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1463",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1463 — Bucelas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5565"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-bucelas.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -9.15064,
+   38.88708
+  ],
+  "bbox": [
+   -9.19091,
+   38.83248,
+   -9.07043,
+   38.94082
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "arinto",
+   "rabo-de-ovelha",
+   "sercial"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arinto": "Arinto",
+   "rabo-de-ovelha": "Rabo De Ovelha",
+   "sercial": "Sercial"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine and sparkling wine Bucelas Analytical characteristics: Bucelas wines must have the general characteristics defined in the legislation in force and have an actual alcoholic strength of at least 10.5% vol. and a minimum fixed acidity of 4,0 g/l expressed as tartaric acid. The technological method to be used in the preparation of sparkling wines Bucelas must be the classical fermentation method in bottle and the product must have an actual alcoholic strength of at least 10.5% vol. and a minimum fixed acidity of 4,0 g/l expressed as tartaric acid. Organoleptic characteristics: Wine with the right to DO Bucelas must be clear. The white wine must be coloured between citrus and golden straw and the red wine must be coloured between ruby and garnet. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. ...",
+   "original": "Vinho e vinho espumante Bucelas Características analíticas: Os vinhos Bucelas devem apresentar as características gerais definidas na legislação em vigor e ter um título alcoométrico volúmico adquirido mínimo de 10,5% vol. e uma acidez fixa mínima de 4,0 g/l, expressa em ácido tartárico. O método tecnológico a utilizar na preparação dos vinhos espumantes Bucelas deve ser o método de fermentação clássica em garrafa, devendo o produto apresentar um título alcoométrico volúmico adquirido mínimo de 10,5% vol. e uma acidez fixa mínima de 4,0 g/l, expressa em ácido tartárico. Características organolépticas: O vinho com direito à DO Bucelas deve apresentar-se límpido. O vinho branco deve apresentar cor entre citrino e palha dourado e o vinho tinto deve apresentar cor entre rubi e granada. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1463_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine and sparkling wine Bucelas The production area of the designation of origin Bucelas is located mainly on the slopes of the valley of the River Trancão and benefits from a typical microclimate of the area, quite cold in winter and temperate in summer. The soils are poor, predominantly derived from hard margas and limestones corresponding to traditional “falls”, deep watering and coarse materials. Product data: BUCELAS wine consists predominantly of the Arinto variety (minimum 75%), which qualifies them as holders of a “strong personality”. The white wines BUCELAS have a citrus color, a fruity flavor and aroma and a characteristic acid of the Arinto variety. They are dry, smooth and when aged they gain a sublime golden yellow tone and complex tertiary aromas. The sparkling wines display a very fruity aroma and flavor, accentuated freshness and a very fine and persistent bubble that gives them excellent quality. Cause: Bucelas is hidden and encased among its tight and muffled valleys through the high hills. Wellington met and enjoyed the bucella wine that was also very popular in the English court after the Peninsular War, having made known to Prince Regent, later George III. The main characteristics of these wines, which, when new, are very light and acidic wines and when older, present themselves more full-bodied but with more complex aromas, are a consequence of the good combination between the reduced diversity of the environment and the region's soils. These characteristics are also the main elements that influence bucelas sparkling wines.",
+   "original": "Vinho e vinho espumante Bucelas Elementos relativos à área geográfica: A área de produção da denominação de origem Bucelas localiza-se principalmente nas encostas do vale do Rio Trancão e beneficia dum microclima típico da zona, bastante frio no Inverno e temperado no Verão. Os solos são pobres, predominantemente derivados de margas e calcários duros correspondentes às tradicionais “caeiras\", em rega profundos e com materiais grosseiros. Dados sobre o produto: O vinho BUCELAS é constituído predominantemente pela casta Arinto (mínimo de 75%), o que os qualifica como detentores de uma “personalidade forte”. Os vinhos brancos BUCELAS apresentam uma cor citrina, um sabor e aroma frutados e um acídulo característico da casta Arinto. São secos, suaves e quando envelhecidos ganham um sublime tom amarelo dourado e aromas terciários complexos. Os vinhos espumantes exibem-se com aroma e sabor bastante frutados, acentuada frescura e uma bolha muito fina e persistente que lhes confere uma excelente qualidade. Nexo causal: Bucelas encontra-se escondida e encastoada entre os seus vales apertados e abafados pelas altas colinas. Wellington conheceu e apreciou bastante o vinho de bucelas que foi aliás muito popular na corte inglesa, após a guerra peninsular, tendo dado a conhecer ao Príncipe Regente, mais tarde Jorge III. As principais características destes vinhos, que quando novos são vinhos levíssimos e acídulos e quando mais velhos se apresentam mais encorpados mas com aromas mais complexos, são uma consequência da boa conjugação entre a reduzida diversidade do encepamento com o clima e os solos da região. Estas características são também os principais elementos que influenciam os vinhos espumantes de Bucelas.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1463_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

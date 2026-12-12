@@ -1,0 +1,165 @@
+{
+ "id": "ge-mukuzani",
+ "name": {
+  "local": "მუკუზანი",
+  "translit": "Mukuzani"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 2",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/11",
+     "title": "National Wine Agency of Georgia: Mukuzani",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/11"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 2005 30 08. The National Wine Agency's regions page (https://wine.gov.ge/En/WineMakingRegions) names it under Kakheti (a descriptive viticulture region, not a legal unit). Also protected in the UK as \"მუკუზანი Mukuzani\" (registered 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/11",
+   "title": "National Wine Agency of Georgia: Mukuzani",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/11"
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/mukuzani-mukuzani",
+   "title": "UK GI register: მუკუზანი Mukuzani",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK under the UK-Georgia agreement."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Mukuzani\" shall be prepared only from the grapes of Saperavi, usage of other varieties is prohibited at the winemaking.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/11",
+    "title": "National Wine Agency of Georgia: product specification of Mukuzani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-mukuzani.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.7123,
+   41.81443
+  ],
+  "bbox": [
+   45.62051,
+   41.75179,
+   45.79137,
+   41.87272
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/11",
+    "title": "National Wine Agency of Georgia: product specification of Mukuzani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Chumlaki, Akhasheni, Zegaani, Mukuzani, Velistsikhe, Vazisubani, Shashiani, Vachnadziani, Kakhipari). Outline: hull of the 9 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 700,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/11",
+    "title": "National Wine Agency of Georgia: product specification of Mukuzani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/11",
+    "title": "Appellation of origin specification: Mukuzani",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/mukuzani-mukuzani",
+    "title": "მუკუზანი Mukuzani: UK protected wine name and product specification",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register); Open Government Licence v3.0",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Same specification as protected in the UK under the UK-Georgia agreement; PDF: https://assets.publishing.service.gov.uk/media/641466a1e90e07769ff38107/Mukuzani_wine.pdf"
+   }
+  ]
+ }
+}

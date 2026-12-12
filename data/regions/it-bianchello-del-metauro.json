@@ -1,0 +1,165 @@
+{
+ "id": "it-bianchello-del-metauro",
+ "name": {
+  "local": "Bianchello del Metauro"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0444",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0444 — Bianchello del Metauro",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4837"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bianchello-del-metauro.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.7819,
+   43.73536
+  ],
+  "bbox": [
+   12.43502,
+   43.58844,
+   13.13334,
+   43.88156
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-lunga"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bianchello del Metauro Short text description The wines Bianchello del Metauro DOP are straw yellow, have a delicate and characteristic smell, dry, fresh, harmonious and pleasant taste General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Bianchello del Metauro Superiore Short text description The wines Bianchello del Metauro Superiore DOP are of straw yellow colour, have delicate and characteristic smell and dry taste, fresh, harmonious and agreeable General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Bianchello del Metauro wine passito Short text description The wines Bianchello del Metauro passito DOP are of yellow color that goes from straw to amber, characteristic smell, intense, sweet taste, harmonic, velvety characteristic Features analytical general Title alcoholic ...",
+   "original": "Bianchello del Metauro Breve descrizione testuale I vini Bianchello del Metauro DOP sono di colore giallo paglierino, hanno odore delicato e caratteristico, sapore secco, fresco, armonico e gradevole Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianchello del Metauro Superiore Breve descrizione testuale I vini Bianchello del Metauro Superiore DOP sono di colore giallo paglierino, hanno odore delicato e caratteristico e sapore secco, fresco, armonico e gradevole Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianchello del Metauro vino passito Breve descrizione testuale I vini Bianchello del Metauro passito DOP sono di colore giallo che va dal paglierino all'ambrato, odore caratteristico, intenso, sapore dolce, armonico, vellutato caratteristico Caratteristiche analitiche generali Titolo alcolometrico  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0444",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0444_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Bianchello del Metauro The cultivation of the vine is of ancient tradition in the area of production of wines Bianchello del Metauro, like the production of sparkling wine that has been known for centuries, if they have already evidenced in the writings of Francesco Scacchi of 1577 (De salubri potu dissertatio). The human factors have influenced the apelographic choices, the evolution of crop and wine techniques over time, which interacts with the natural factors of the area such as the imbriferous basin of the Metauro river, the apennines and the Adriatic sea, which create an ideal microclimate to the cultivation of the Bianchello and Malvasia long vines, give Bianchello wines of Metauro unique peculiar characteristics.",
+   "original": "Bianchello del Metauro La coltivazione della vite è di antica tradizione nell'area di produzione dei vini Bianchello del Metauro, come la produzione di spumante che è nota da secoli, se ne hanno prove già negli scritti di Francesco Scacchi del 1577 (De salubri potu dissertatio). I fattori umani hanno influenzato le scelte ampelografiche, l'evoluzione delle tecniche colturali e quelle enologiche nel tempo, che interagendo con i fattori naturali dell'area quali ìl bacino imbrifero del fiume Metauro, gli appennini e il mare Adriatico, che creano un microclima ideale alla coltivazione dei vitigni Bianchello e Malvasia lunga, conferiscono ai vini Bianchello del Metauro caratteristiche peculiari uniche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0444",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0444_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

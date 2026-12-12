@@ -1,0 +1,204 @@
+{
+ "id": "pt-algarve",
+ "name": {
+  "local": "Algarve"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1448",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1448 — Algarve",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5001"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "verdot-petit",
+   "siria",
+   "pinot-noir",
+   "viognier",
+   "tamarez",
+   "manteudo",
+   "malvasia-fina",
+   "syrah",
+   "verdelho-branco",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "trincadeira",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "castelao",
+   "antao-vaz",
+   "trincadeira-das-pratas",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "terrantez",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "planta-fina",
+   "garnacha-tinta",
+   "alfrocheiro",
+   "caladoc",
+   "tinto-cao",
+   "cinsaut",
+   "touriga-franca",
+   "touriga-nacional",
+   "tinta-carvalha",
+   "parraleta",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "baga",
+   "monvedro",
+   "moreto",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Perrum",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pau Ferro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pexem",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negra Mole",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Galego Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1448",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-algarve.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.14726,
+   37.2563
+  ],
+  "bbox": [
+   -8.98761,
+   36.95961,
+   -7.40192,
+   37.52626
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT150 Algarve). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1448",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines with IG Algarve Analytical characteristics: Wines with a geographical indication Alagrve must have a minimum acquired alcoholic strength of: Red wine – 11.5%vol White and pink wine – 11.0%vol Liqueur red wine – 19.0%vol Liqueur white wine - 15.5%vol Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the Technical Procedures. For Clearness, the wine should be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. As for color, white wine usually has an open straw color. Red wine usually has the ruby color that with aging evolves to a topaz tone. As for Aroma and Flavour, white wines are usually delicate and soft and very fruity. The red wines are dry, soft, full-bodied, fruity with aromas of tropical fruits and little acid, noting alcohol. They must have a rating of 50 points or more according to the test report table.",
+   "original": "Vinhos com IG Algarve Características analíticas: Os vinhos com indicação geográfica Alagrve, devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto – 11,5%vol Vinho branco e rosado – 11,0%vol Vinho licoroso tinto – 19,0%vol Vinho licoroso branco -15,5%vol Características organolépticas: Do ponto de vista organoléptico, os vinhos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Relativamente à Limpidez, o vinho deve apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado. Quanto à Cor, o vinho branco apresenta geralmente uma cor palha aberta. O vinho tinto apresenta geralmente a cor rubi que com o envelhecimento evolui para um tom topázio. Quanto ao Aroma e Sabor, os vinhos brancos são normalmentedelicados e suaves e muito frutados. Os vinhos tintos são secos, macios, encorpados, frutados com aromas a frutos tropicais e pouco acídulos, notando-se o álcool. Devem ter uma notação igual ou superior a 50 pontos, de acordo com a tabela do boletim de prova.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1448",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wines with IG Algarve Details of the geographical area: The soils on which vineyards for the production of wine products entitled to IG Algarve may be installed (white, red and pink wines and white and red liqueur wines) contribute largely to their differentiation, quality and intrinsic characteristics. Vineyards intended for the production of wine and wine products entitled to GI Algarve should be or should be installed in non-humic litholic soils of sands and sandstones, sand psamitic regosols, brown or red calcareous soils, modern alluviossoles normally limestone, Mediterranean red soils of limestone, hard or dolomias, Lytosols (skeletal shale or gravaque soils), Litosols associated with Mediterranean soils, and also brown or red shale or gravak soils, and present a suitable exposure to that production. The vines suitable for IG production Algarve are generally installed on limestone soils (which allow better control of the vigor of vineyards and the health status of grapes) and are protected from the warm winds of North Africa (Sara) north by the Serra; temperatures are still reduced by the Atlantic Ocean. Grape varieties also contribute to the specificity of wine products entitled to GI Algarve in conjunction with other natural and human factors. In addition to the many indigenous varieties that print a strong regional character, there are varieties perfectly adapted to the geography and constraints of the landscape in the Algarve, there are other varieties of relatively recent introduction, well-known varieties that reinforce the importance of the Algarve wine. The grape varieties specifically recommended as suitable for the production of wines entitled to IG Algarve are defined in the region's own regulation. Product data: The white wines are usually delicate and soft and very fruity and the red wines are dry, soft, full-bodied, fruity with tropical fruit aromas and little acid, noting alcohol. They must have a rating of 50 points or more according to the test report table. Wine with a quality designation must, in addition to the requirements mentioned above, present outstanding organoleptic characteristics, in particular in the aromatic and gustatory structure and balance, with a rating of more than or equal to 60 according to the test report table. The development technologies and legally authorized oenological practices and treatments are followed. ...",
+   "original": "Vinhos com IG Algarve Elementos relativos à área geográfica: Os solos nos quais podem estar instaladas as vinhas destinadas à produção de produtos vínicos com direito à IG Algarve( vinhos brancos, tintos e rosados e vinhos licorosos brancos e tintos) contribuem em grande parte para a sua diferenciação, qualidade e as suas características intrínsecas. As vinhas destinadas à produção de vinhos e produtos vitivinícolas com direito à IG Algarve devem estar ou ser instaladas em solos litólicos não húmicos de areias e arenitos, Regossolos psamíticos de areias, Solos calcários pardos ou vermelhos, Aluviossolos modernos normalmente calcários, Solos vermelhos mediterrânicos de calcários, duros ou dolomias, Litossolos (solos esqueléticos de xistos ou grauvaques), Litossolos associados a solos mediterrânicos e ainda os pardos ou vermelhos de xistos ou grauvaques e apresentar exposição aconselhável àquela produção. As vinhas aptas à produção da IG Algarve estão geralmente instaladas em solos calcários (que permitem um melhor controlo do vigor das vinhas e do estado sanitário das uvas) e encontram-se protegidas dos ventos quentes do norte de África (Sara) a norte pela Serra; as temperaturas são ainda amenizadas pelo Oceano Atlântico. As castas contribuem igualmente para a especificidade dos produtos vínicos com direito à IG Algarve em conjugação com outros factores naturais e humanos. Para além das muitas castas autóctones que imprimem um forte carácter regional, existem no Algarve variedades perfeitamente adaptadas à geografia e às condicionantes da paisagem, existem outras variedades de introdução relativamente recente, castas de valor reconhecido que reforçam a importância vitivinícola do Algarve. As castas especificamente recomendadas como sendo as aptas à produção de vinhos com direito à IG Algarve, encontram-se definidas em regulamento próprio da região. Dados sobre o produto: Os vinhos brancos são normalmentedelicados e suaves e muito frutados e os tintos são secos, macios, encorpados, frutados com aromas a frutos tropicais e pouco acídulos, notando-se o álcool. Devem ter uma notação igual ou superior a 50 pontos, de acordo com a tabela do boletim de prova. O vinho com designativo de qualidade deve apresentar, para além dos requisitos anteriormente referidos, características organolépticas destacadas, nomeadamente na estrutura e no equilíbrio aromático e gustativo, com notação superior ou igual a 60 de acordo com a tabela do boletim de prova. São seguidas as tecnologias de elaboração e as práticas e tratamentos enológicos legalmente autorizadas. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1448",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

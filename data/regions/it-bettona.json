@@ -1,0 +1,219 @@
+{
+ "id": "it-bettona",
+ "name": {
+  "local": "Bettona"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0853",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0853 — Bettona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5701"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-nera",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "VERDELLO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0853",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bettona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.40252,
+   43.11043
+  ],
+  "bbox": [
+   11.91236,
+   42.59685,
+   13.26416,
+   43.61672
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE21 Perugia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0853",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with specification of vine Short description textual color: straw yellow with green reflections; odor: vinous, delicate, fruity; taste: savory, lively, fresh, harmonious. All white wines have chemical-physical characteristics balanced in all types, while the flavor and smell are typical of the vines. Minimum total volume alcoholic strength:: 10,00% vol. Minimum non-reducer extract: 13.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine also with specification of vine Short description of textual color: ruby red, lively, more or less intense, tending to garnet with ageing; odor: vinous, delicate, pleasing; spicy when subjected to aging; flavor: full, soft, harmonious, and pleasantly bitter, fruity, characteristic, delicately herbaceous; pleasantly tannic. All red wines have chemical-physical characteristics balanced in all types, while the flavor and smell are typical of the vines. ...",
+   "original": "Vino Bianco anche con specificazione di vitigno Breve descrizione testuale colore: giallo paglierino con riflessi verdognoli; odore: vinoso, delicato, fruttato; sapore: sapido, vivace, fresco, armonico. Tutti i vini bianchi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. Titolo alcolometrico volumico totale minimo:: 10,00% vol. Estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con specificazione di vitigno Breve descrizione testuale colore: rosso rubino, vivace, più o meno intenso, tendente al granato con l'invecchiamento; odore: vinoso, delicato, gradevole; speziato quando sottoposto ad invecchiamento; sapore: pieno, morbido, armonico, e piacevolmente amarognolo, fruttato, caratteristico, delicatamente erbaceo; piacevolmente tannico. Tutti i vini rossi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0853",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "BETTONA Igp The Bettona Geographical Indication is located on the slopes of Monte Martano with altitudes between 200 and 500 mt.s.l. It is characterized by plain soils on terraced floods and Inceptisuoli on a hill. The last decade showed an average increase in annual rainfall. The thermal framework is in line with the values found in the past. The cultivation of the vine has characterized for many centuries the landscape of this area. Already the Etruscans devoted great care to this activity, and Pliny the Elder (I century AD) in his “Historia Naturalis” described the degree of evolution reached by local viticulture.",
+   "original": "BETTONA Igp L’ Indicazione Geografica Bettona è ubicata alle pendici del Monte Martano con altimetria compresa tra i 200 ed i 500 mt.s.l.m.. E’ caratterizzata da suoli di pianura su alluvioni terrazzate e da Inceptisuoli in collina. L’ultimo decennio ha fatto registrare un aumento medio delle precipitazioni annuali. Il quadro termico risulta invece in linea con i valori riscontrati nel passato. La coltivazione della vite caratterizza da molti secoli il paesaggio di quest’ area. Già gli etruschi dedicavano gran cura a questa attività, e Plinio il Vecchio (I sec. d.C.) nella sua “Historia Naturalis” descrisse il grado di evoluzione raggiunto dalla vitivinicoltura locale.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0853",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "gr-samos",
+ "name": {
+  "local": "Σάμος",
+  "translit": "Samos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1564",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1564 — Σάμος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8113"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-samos.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.88782,
+   37.72457
+  ],
+  "bbox": [
+   26.62709,
+   37.62396,
+   27.06853,
+   37.81296
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Moschato Aspro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 95.37,
+   "max_yield_kg_ha": 10000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine Sweet Natural summary textual description : : , , . . . . . . . . . General detailed characteristics Maximum total alcoholic strength (in % vol): Minimum obtained 15,0 alcoholic strength (in % vol): Minimum total acidity: 4.0 , Maximum volatile acidity 30 (in milliequivalents per litre): Maximum total sulphite of 200 anhydride (in milligrams per litre): Sweet wine Concise textual description : : , , , , , , , . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  Minimum obtained 15,0 alcoholic strength (in % vol): Minimum total acidity: 3,5 Maximum volatile acidity 30 (in milliequivalents per litre): Maximum total sulphite of 200 anhydride (in milligrams per litre): Wine Sweet Natural from selected vineyards Summary textual description : : , , , , , , . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Minimum obtained 15,0 alcoholic strength (in % vol): Minimum total acidity: 4.0 , Maximum volatile acidity 30 (in milliequivalents per litre): Maximum total sulphite of 200 anhydride (in milligrams per litre): Wine Natural Sweets Concise textual description : : : , , , , , . : , . . ...",
+   "original": "Οίνος Γλυκύς Φυσικός Συνοπτική κειμενική περιγραφή : : , , : . , . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 4,0 , Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Γλυκύς Συνοπτική κειμενική περιγραφή : . : , , , &nu;. : . . . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 3,5 Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Γλυκύς Φυσικός από διαλεχτούς αμπελώνες Συνοπτική κειμενική περιγραφή : . : , , , , .. :, . . . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 4,0 , Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Φυσικώς Γλυκύς Συνοπτική κειμενική περιγραφή : . : , , , , . : , . . . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1564",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1564_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Sweet natural wine (Vin doux Naturel) 1 .. 18 . 80% , 70000HL. 900 . . , , . . Sweet wine from selected vineyards (Vin doux Naturel-Grand Cru) 1 .. 18 . 80% , 70000HL. 900 . . , , . . Sweet Wine (Vin doux) 1 .. 18 . 80% , 70000HL. 900 . , , . . Wine naturally sweet (Vin Naturellement Doux) 1 .. 18 . 80% , 70000HL. 900.",
+   "original": "Οίνος γλυκύς φυσικός (Vin doux Naturel) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος γλυκύς φυσικός από διαλεχτούς αμπελώνες (Vin doux Naturel-Grand Cru) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος γλυκύς (Vin doux) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος φυσικώς γλυκύς (Vin Νaturellement Doux) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . .",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1564",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1564_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "id": "it-gravina",
+ "name": {
+  "local": "Gravina"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0550",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0550 — Gravina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4901"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-gravina.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.46151,
+   40.86553
+  ],
+  "bbox": [
+   15.97188,
+   40.70086,
+   16.69821,
+   41.02834
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "bianco-d-alessano",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "fiano",
+   "greco",
+   "lagorthi",
+   "malvasia-bianca",
+   "malvasia-bianca-lunga",
+   "merlot-noir",
+   "montepulciano",
+   "primitivo",
+   "uva-di-troia"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "fiano": "Fiano",
+   "greco": "Greco",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "primitivo": "Primitivo",
+   "uva-di-troia": "Uva Di Troia",
+   "lagorthi": "Verdeca"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "(1) DOC “GRAVINA” Bianco Short text description Color: panglierino tendente al verdolino. Odor: characteristic, pleasant. Flavour: dry or loving, fresh, wise, harmonious, delicate, sometimes slightly lively. Minimum total volume alcoholic strength: 11,00% vol. Extract not reduced minimum:20,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum amount of total sulphur dioxide (in milligrams per liter): (1) DOC “GRAVINA” Rosato Short text description Color: bright pink. Odor: characteristic, pleasing, fruity. Flavour: dry, fresh, sapid, mineral, harmonious, delicate; Minimum total volume alcoholic strength: 11,00% vol. Extract not reduced minimum:20,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Total sulphur dioxide (in milligrams per liter): (1) DOC “GRAVINA” Red Short text description Color: brilliant ruby red. ...",
+   "original": "(1) DOC “GRAVINA” Bianco Breve descrizione testuale Colore: paglierino tendente al verdolino. Odore: caratteristico, gradevole. Sapore: secco o amabile, fresco, sapido, armonico, delicato, talvolta lievemente vivace. Titolo alcolometrico volumico totale minimo: 11,00% vol. Estratto non riduttore minimo:20,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): (1) DOC “GRAVINA” Rosato Breve descrizione testuale Colore: rosato brillante. Odore: caratteristico, gradevole, fruttato. Sapore: secco, fresco, sapido, minerale, armonico, delicato; Titolo alcolometrico volumico totale minimo: 11,00% vol. Estratto non riduttore minimo:20,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): (1) DOC “GRAVINA” Rosso Breve descrizione testuale Colore: rosso rubino brillante. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0550",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0550_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Gravina\" Geography, climate, hydrograph, in the karst territory in which production is carried out, is an essential condition for obtaining the wine \"Gravina\" the area concerned, is the north-western murgian plateau consisting of calcareous stratification and underlying fertile soil in which the vine sinks the roots. The influence of human factors over the centuries has contributed, with experience and technology research to optimize wine production. The climate, of a pseudo-steppic type, the non-ferrous vegetation and the scarcity of water “in the period April-October amounts to 300 mm”, determines natural habitat the vine in species, which is supported by irrigation of artesian water.",
+   "original": "DOC \"Gravina\" La geografia, il clima, l’idrografia, nel territorio carsico in cui si realizza la produzione, è condizione essenziale all’ottenimento del vino “Gravina” la zona interessata, è l’altopiano murgiano nord-occidentale costituito da stratificazione calcarea e sottostante terreno fertile in cui la vite affonda le radici. L’influenza di fattori umani nei secoli ha contribuito, con l’esperienza e la ricerca tecnologia ad ottimizzare la produzione vitivinicole. Il clima, di tipo pseudo-steppico, la vegetazione non florida e la scarsità di acqua “nel periodo aprile-ottobre ammonta a 300 mm”, determina habitat naturale la vite in specie, la quale è sostenuta da irrigazione di acqua artesiana.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0550",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0550_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

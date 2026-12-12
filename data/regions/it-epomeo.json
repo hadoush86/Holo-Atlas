@@ -1,0 +1,166 @@
+{
+ "id": "it-epomeo",
+ "name": {
+  "local": "Epomeo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0258",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0258 — Epomeo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5224"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "guarnaccia",
+   "greco-nero",
+   "catalanesca",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "sangiovese",
+   "san-lunardo",
+   "lagorthi",
+   "trebbiano-toscano",
+   "primitivo",
+   "piedirosso"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CODA DI VOLPE",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0258",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-epomeo.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.46505,
+   40.79553
+  ],
+  "bbox": [
+   13.85252,
+   40.5377,
+   14.67229,
+   41.01746
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF33 Napoli). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0258",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Epomeo Bianco, red and rosé also lovely, sparkling, passito and novello Short text description White: straw yellow color more or less intense for whites, ruby red more or less intense for reds and roses; smell: fruity, floral for whites and reds and passiti; taste: dry and balanced for whites and reds, loving or sweet of body for passiti. Rose: more or less intense pink color; smell: floral characteristic; taste: dry, balanced, sometimes loving. Red: ruby red color more or less intense; smell: fruity, floral and characteristic; taste: from dry to sweet, savory, of good body. Tit alc vol tot min: from 9 % vol white to 14 % vol passito bacca nero Extract not reduced minimum from 15 g/l white to 19 g/l passito bacca black Features analytical general alcoholic strength total maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Epomeo Bianco, rosso e rosato anche amabile, frizzante, passito e novello Breve descrizione testuale Bianco:colore giallo paglierino più o meno intenso per i bianchi, rosso rubino piu' o meno intenso per i rossi e rosa per i rosati; odore: fruttato, floreale per i bianchi e rossi e passiti; sapore: secco ed equilibrato per i bianchi e rossi, amabile o dolce di corpo per i passiti. Rosato: colore rosa più o meno intenso; odore: floreale caratteristico; sapore: dal secco ,equilibrato, a volte amabile. Rosso: colore rosso rubino più o meno intenso; odore: fruttato, floreale e caratteristico; sapore: dall’asciutto al dolce, sapido, di buon corpo. Tit alc vol tot min: da 9 % vol bianco a 14 % vol passito bacca nera Estratto non ridutore minimo da 15 g/l bianco a 19 g/l passito bacca nera Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0258",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Epomeo The viticulture in Ischia has millennial origins, the fortuitous discovery of an ancient Greek farm held by farmers wealthy to the locality Punta Chiarito is an example. Testimony of Greek colonization and ancient Pithaecussai is the discovery of the Nestore Cup in 1953 and dating back to 725 BC, which is the oldest example of Greek language writing in Italy. The “heroic” viticulture continues to this day among a thousand difficulties in a territory that",
+   "original": "Epomeo La viticoltura ad Ischia ha origini millenarie, il ritrovamento fortuito di un'antica fattoria greca tenuta da agricoltori benestanti alla località Punta Chiarito ne è un esempio. Testimonianza della colonizzazione greca e dell'antica Pithaecussai è il ritrovamento della Coppa di Nestore avvenuta nel 1953 e risalente al 725 a.c.,costituisce il piu' antico esempio di scrittura in lingua greca presente in Italia. La viticoltura “eroica”continua ancora ad oggi tra mille difficoltà in un territorio che",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0258",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "id": "de-wurttemberg",
+ "name": {
+  "local": "Württemberg"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1276",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "other_register_ids": [
+   "PDO-DE-A1276-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1276 — Württemberg",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4656"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1276-AM03 — Württemberg",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 23083"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-wurttemberg.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   9.19106,
+   48.99316
+  ],
+  "bbox": [
+   8.45048,
+   47.53364,
+   10.1617,
+   49.79148
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "accent",
+   "acolon",
+   "albalonga",
+   "allegro",
+   "arnsburger",
+   "auxerrois",
+   "bacchus-weiss",
+   "baron",
+   "blauburger",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-carbon",
+   "cabernet-carol",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "fontanara",
+   "freisamer",
+   "goldriesling",
+   "helfensteiner",
+   "helios",
+   "heroldrebe",
+   "hibernal",
+   "hoelder",
+   "huxelrebe",
+   "johanniter",
+   "juwel",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "mariensteiner",
+   "merlot-noir",
+   "merzling",
+   "monarch",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "neronet",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "osteiner",
+   "palas",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "piroso",
+   "portugieser-blau",
+   "prinzipal",
+   "prior",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-rot",
+   "riesling-weiss",
+   "rondo",
+   "rotberger",
+   "rubinet",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "siegerrebe",
+   "silcher",
+   "silvaner-blau",
+   "silvaner-gruen",
+   "sirius",
+   "solaris",
+   "souvignier-gris",
+   "staufer",
+   "syrah",
+   "tauberschwarz",
+   "viognier",
+   "wuerzer",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Früher Roter Malvasier N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Hegel B",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Roter Gutedel Rs",
+    "why": "ambiguous: [2493, 17272]"
+   },
+   {
+    "name": "Roter Muskateller Rg",
+    "why": "ambiguous: [8186, 8248, 12931]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "allegro": "Allegro",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blauburger": "Blauburger",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "silvaner-blau": "Blauer Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "bolero": "Bolero",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "fontanara": "Fontanara",
+   "freisamer": "Freisamer",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldriesling": "Goldriesling",
+   "silvaner-gruen": "Grüner Silvaner",
+   "helfensteiner": "Helfensteiner",
+   "helios": "Helios",
+   "heroldrebe": "Heroldrebe",
+   "hibernal": "Hibernal",
+   "huxelrebe": "Huxelrebe",
+   "hoelder": "Hölder",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "mariensteiner": "Mariensteiner",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "morio-muskat": "Morio Muskat",
+   "muscaris": "Muscaris",
+   "muscat-ottonel": "Muskat Ottonel",
+   "muscat-hamburg": "Muskat Trollinger",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "neronet": "Neronet",
+   "nobling": "Nobling",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "osteiner": "Osteiner",
+   "palas": "Palas",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "piroso": "Piroso",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "rotberger": "Rotberger",
+   "elbling-rot": "Roter Elbling",
+   "riesling-rot": "Roter Riesling",
+   "rubinet": "Rubinet",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "silcher": "Silcher",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "souvignier-gris": "Souvignier Gris",
+   "staufer": "Staufer",
+   "syrah": "Syrah",
+   "tauberschwarz": "Tauberschwarz",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer",
+   "baron": "Baron",
+   "optima": "Optima",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 150.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values, which must or may be achieved for the wine varieties indicated in order to use the designation: · Qualitätswein and the Prädikatsweine Kabinett, Spätlese or Auslese must have at least 7 % vol. actual alcohol, the Prädikatsweine Beerenauslese, Trockenbeerenauslese and Eiswein must have at least 5,5 % vol. actual alcohol. · Sparkling wine psr: not less than 10 % vol · total alcoholic strength after enrichment max. 15% vol · sugar content in the case of products with flavour indications in accordance with Part A +B of Annex XIV to Regulation (EC) No 607/2009, flavour indication in the case of still wine (quality wine and sugar content: Prädikatswein) dry If the sugar content does not exceed the following values: -4 g/l or 9 g/l, if the total acid content expressed in g/l of tartaric acid is not more than 2 g/l lower than the semi-dry sugar content If the sugar content exceeds the abovementioned maximum but does not exceed the following values: -12 g/l or -18 g/l, if the total acid content expressed in g/l of tartaric acid is not more than 10 g/l lower than the sugar content. ...",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: · Qualitätswein und die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 % vol vorhandenen Alkohol, die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 % vol vorhandenen Alkohol aufweisen. · Sekt b.A.: mindestens 10 % vol · Gesamtalkoholgehalt nach Anreicherung max. 15%vol · Zuckergehalt bei Erzeugnissen mit Geschmacksangaben gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Geschmacksangabe bei Stillwein (Qualitätswein und Zuckergehalt: Prädikatswein) trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder 9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1276",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1276_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Landscape, Geology The cultivation area extends from Weikersheim near Bad Mergentheim to Metzingen, east of Tübingen, between the northern area Kocher-Jagst-Tauber, which adjoins Franken, along the Neckartal via Heilbronn and Stuttgart to Tübingen. A small area on Lake Constance between Friedrichshafen and Lindau is also part of the demarcated area. The Neckar tributaries Kocher and Jagst have cut deep into the shell lime of the Hohenloher plain. The rocky and fossil-rich soil is particularly evident in the steep vineyard slopes along the river courses. The wine landscape is similar to that of Tauber in Württemberg. Along the rivers one finds skeleton-rich mussel lime, the rest of Hohenloh wine country is characterized by the reddish and nutrient-rich marls of the Keuperformation. Kocher-Jagst-Tauber as the northernmost Württemberg winegrowing area is particularly favoured by the southern orientation of the vineyards. The harsh climate, which occurs increasingly in autumn, prefers above all early-ripe white grape varieties, which produce rather acid-rich light and kernely white wines and are characterized by their sprayiness, filigreeness and elegance. The Neckar, which has changed its course several times, is with the sun-warm flat and skeletal steep slopes in the shell lime, the main vein of the Württemberg wine-growing region. Deep loess soils of the valley flanks and higher levels as well as soils on plaster kepper are also used for wine cultivation. 7.2. Natural influences altitude of the vineyards and climate characteristics area sea level Anniversary temperature Precipitation m.s.d.M. tur Average annual total ° C mm Tauber-Jagst-180 -380 9.5 -9.8 550 -650 Kocher Hohenlohe 220 -350 9.5 -9.8 750 -850 Lower Neckar 150 -250 10.0 -10.5 700 -10.0 700 -800 Heuchelberg Bottwar-, 220 -410 9.6 -10.0 750 -900 Schozachtal Mitttlerer Neckar 180 -300 10.0 -10.5 650 -750 Stuttgart-Esslingen 220 -380 9.4 -9.8 700 -850 Remstal 300 -430 9.6 -9.8 720 -900 Upper Neckar, 400 -510 9.3 -9.5 750 -850 Albtrauf Bodensee 400 -500 9.3 -9.6 1000 -1050 7.4. Human influences The Württemberg region is characterised by the interaction of natural conditions, historical developments and economic necessities. A long tradition is especially the labour-intensive steep slopes. ...",
+   "original": "Angaben zum geografischen Gebiet 7.1. Einzelheiten des geografischen Gebiets Landschaft, Geologie Das Anbaugebiet erstreckt sich von Weikersheim bei Bad Mergentheim bis nach Metzingen, östlich von Tübingen, zwischen dem nördlichen Bereich Kocher-Jagst-Tauber, der an Franken anschließt, entlang dem Neckartal über Heilbronn und Stuttgart bis Tübingen. Ein kleiner Bereich am Bodensee zwischen Friedrichshafen und Lindau ist ebenfalls Bestandteil des abgegrenzten Gebiets. Die Neckarzuflüsse Kocher und Jagst haben sich tief in den Muschelkalk der Hohenloher Ebene eingeschnitten. Der steinige und fossilreiche Boden zeigt sich vor allem in den steilen Weinbergshängen entlang der Flussläufe. Ähnlich ist die Weinlandschaft an der württembergischen Tauber. Entlang der Flüsse findet man skelettreichen Muschelkalk, das übrige Hohenloher Weinland ist durch die rötlichen und nährstoffreichen Mergel der Keuperformation geprägt. Kocher-Jagst-Tauber als den nördlichsten württembergischen Weinbaubereich ist besonders durch die südliche Ausrichtung der Weinberge begünstigt. Das vermehrt im Herbst auftretende, raue Klima, bevorzugt vor allem frühreife weiße Rebsorten, die eher säurereiche leichte und kernige Weißweine ergeben und sich durch ihre Spritzigkeit, Filigranität und Eleganz auszeichnen. Der Neckar, der seinen Lauf mehrfach geändert hat, ist mit den sonnenwarmen flachgründigen und skelettreichen Steilhängen im Muschelkalk die Hauptader des württembergischen Weinbaugebiets. Tiefgründige Lößböden der Talflanken und höher gelegenen Ebenen sowie Böden auf Gipskeuper werden ebenfalls weinbaulich genutzt. 7.2. Natürliche Einflüsse Höhenlage der Rebflächen und Klimakennwerte Gebiet Meereshöhe JahresmitteltemperaNiederschlag m.ü.d.M. tur Mittlere Jahressumme ° C mm Tauber-Jagst-180 -380 9,5 -9,8 550 -650 Kocher Hohenlohe 220 -350 9,5 -9,8 750 -850 Unterer Neckar 150 -250 10,0 -10,5 700 -900 Stromberg-220 -390 9,8 -10,0 700 -800 Heuchelberg Bottwar-, 220 -410 9,6 -10,0 750 -900 Schozachtal Mitttlerer Neckar 180 -300 10,0 -10,5 650 -750 Stuttgart-Esslingen 220 -380 9,4 -9,8 700 -850 Remstal 300 -430 9,6 -9,8 720 -900 Oberer Neckar, 400 -510 9,3 -9,5 750 -850 Albtrauf Bodensee 400 -500 9,3 -9,6 1000 -1050 7.4. Menschliche Einflüsse Das Anbaugebiet Württemberg ist geprägt durch das Zusammenwirken von naturräumlichen Gegebenheiten, historischen Entwicklungen und wirtschaftlichen Notwendigkeiten. Lange Tradition haben ganz besonders die arbeitsintensiven Steillagen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1276",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1276_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "bg-evksinograd",
+ "name": {
+  "local": "Евксиноград",
+  "translit": "Evksinograd"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0881",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0881 — Евксиноград",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6256"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-evksinograd.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.87396,
+   43.33424
+  ],
+  "bbox": [
+   27.66377,
+   43.098,
+   28.0646,
+   43.481
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "dimyat",
+   "misket-cherven",
+   "muscat-ottonel",
+   "pecsi-szagos",
+   "riesling-weiss",
+   "savagnin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "dimyat": "Dimiat",
+   "misket-cherven": "Misket Cherven",
+   "pecsi-szagos": "Misket Vrachanski",
+   "muscat-ottonel": "Muscat Ottonel",
+   "riesling-weiss": "Riesling",
+   "savagnin-blanc": "Traminer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dimate Analytical characteristics: •actual alcoholic strength: a minimum of 10,5 vol.; •total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. Minor sediment of colorant material resulting from long aging in bottles is allowed; •Colour: straw yellow with greenish shades; •Scent and taste: aroma of ripe fruits, honey and vanilla, tender and structured taste. Muscat Otone Analytical Characteristics: •Actual alcoholic strength: at least 10.5 vol.; • Total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • Total acidity, such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. ...",
+   "original": "Димят Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; • обща киселинност, като винена киселина – минимум 4 g/l; • летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: сламено жълт със зеленикави нюанси; •Аромат и вкус:аромат на зрели плодове, мед и ванилия, нежен и структуриран вкус. Мускат отонел Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0881",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0881_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Vineyards in the grounds of Galata - Varna, Sunny village and Konstantinovo, Varna district fall within the region of the Northern Black Sea coast of the Continental and Mediterranean climate region. The proximity of the Black Sea affects climate conditions that are softer than those within the Danube Plain. Winter is soft and summer is dry, moderately warm, sunny and with well expressed brizzy circulation most days. The average altitude is 100-150 m. The total temperature amount for the period with average daily temperatures above 10 oC (April-October) is 3700 oC. The average daily temperature of the warmest month of July is 22-24 oC. The amount of annual precipitation is 400 to 700 mm. Product data The climatic characteristics combined with soil types - served and carbonated blacks, sandy-gly and alluvial soils favour the obtaining of aromatic grapes. The characteristics of the grapes allow wine with a natural alcoholic strength of about 11 vol. -11,5 vol. The wines are straw-yellow with greenish hue, pleasant freshness and density, rich in floral fragrances that are durable and memorable. Causal relationship The climate conditions of the area make it extremely suitable for the production of white dry wines. The soils are sandy clays with good water-air properties and powerful profile. The climate is strongly influenced by the immediate proximity of the Black Sea. Winter is soft, spring is cool, summer is not hot and autumn is long, which favors the ripening of grapes and the accumulation of flavors. Soil-climatic conditions combined with the limitations of the human factor are a prerequisite for the production of white wines with straw-yellow color with greenish tint, pleasant freshness and density rich in floral flavors.",
+   "original": "Данни за географския район Лозовите насаждения в землищата на кв. Галата -гр. Варна, с. Слънчево и с. Константиново, обл. Варна попадат в района на Северното Черноморие към Континентално-средиземноморската климатична област. Близостта на Черно море оказва влияние върху климатичните условия, които са по-меки в сравнение с тези във вътрешността на Дунавската равнина. Зимата е мека, а лятото е сухо, умерено топло, слънчево и с добре изразена бризова циркулация през повечето дни. Средната надморска височина е 100-150 m. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е 3700 ºC. Средно-дневната температура на най-топлия месец – юли е 22-24 ºC. Сумата на годишните валежи е от 400 до 700 mm. Данни за продукта Климатичните характеристики в съчетание с почвените типове -излужени и карбонатни черноземи, песъкливо-глинести и алувиални почви благоприятстват получаването на богато на ароматични вещества грозде. Характеристиките на гроздето позволяват получаването на вино с естествено алкохолно съдържание около 11 об. % -11,5 об. %. Вината са със сламено-жълт цвят със зеленикав оттенък, приятна свежест и плътност, богати на цветисти аромати, които са трайни и запомнящи се. Причинна взаимовръзка Климатичните условия на района го правят изключително подходящ за производство на бели сухи вина. Почвите са песъчливо-глинести с добри водно-въздушни свойства и мощен профил. Климатът е силно повлиян от непосредствената близост на Черно море. Зимата е мека, пролетта е прохладна, лятото не е горещо а есента е продължителна, което благоприятства узряването на гроздето и натрупването на аромати. Почвено-климатични условия, съчетани с ограниченията на човешкия фактор са предпоставка за производството на бели вина със сламено-жълт цвят със зеленикав оттенък, приятна свежест и плътност, богати на цветисти аромати.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0881",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0881_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

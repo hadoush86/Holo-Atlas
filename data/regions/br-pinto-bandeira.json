@@ -1,0 +1,146 @@
+{
+ "id": "br-pinto-bandeira",
+ "name": {
+  "local": "Pinto Bandeira"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/PintoBandeira.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Pinto Bandeira (IG200803)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/PintoBandeira.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/PintoBandeira.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Pinto Bandeira",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI IG200803",
+  "status": "registered",
+  "year_created": {
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/PintoBandeira.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Pinto Bandeira (IG200803)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/PintoBandeira.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (13/07/2010)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 13/07/2010. Product: Vinho tinto, branco e espumante."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-pinto-bandeira.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.4554,
+   -29.09215
+  ],
+  "bbox": [
+   -51.5222,
+   -29.1687,
+   -51.4116,
+   -29.0161
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/PintoBandeira.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Pinto Bandeira (IG200803)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/PintoBandeira.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names (IBGE). The sheet places the area in Bento Gonçalves (7,418 ha) and Farroupilha (543 ha); the district of Pinto Bandeira became its own municipality in 2013, so the outline is that municipality. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 80 km²; this outline covers about 105 km².",
+  "area_text": "A área geográfica delimitada se situa na região nordeste do estado do Rio Grande do Sul, entre a Serra Geral e o Planalto dos Campos Gerais. A área geográfica delimitada totaliza 7.960,66 ha, sendo que, destes, 7.418 ha estão no Município de Bento Gonçalves e 543 ha estão no Município de Farroupilha."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinotage",
+   "sangiovese",
+   "tannat",
+   "pinot-noir",
+   "chardonnay-blanc",
+   "gewuerztraminer",
+   "malvasia-bianca",
+   "sauvignon-blanc",
+   "moscato-giallo",
+   "viognier",
+   "welschriesling",
+   "semillon",
+   "trebbiano-toscano",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia de Candia",
+    "why": "VIVC Malvasia di Candia aromatica is not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Branco",
+    "why": "Brazilian Moscato Branco is its own variety; not in the atlas grape list"
+   },
+   {
+    "name": "Peverella",
+    "why": "VIVC Peverella is not in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Nazareno",
+    "why": "no VIVC match found"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/PintoBandeira.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-pinto-bandeira.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

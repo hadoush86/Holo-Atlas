@@ -1,0 +1,164 @@
+{
+ "id": "fr-roussette-du-bugey",
+ "name": {
+  "local": "Roussette du Bugey"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-roussette-du-bugey-montagnieu",
+  "fr-roussette-du-bugey-virieu-le-grand"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0588",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-13",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1722 of 30 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4683",
+     "title": "Cahier des charges (PDO-FR-A0588, eAmbrosia attachment 4683)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0588 — Roussette du Bugey",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2302"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-roussette-du-bugey.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.34689,
+   46.12215
+  ],
+  "bbox": [
+   5.32225,
+   45.64566,
+   5.82321,
+   46.19742
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "altesse"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "altesse": "Altesse"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The controlled label of origin \"Roussette du Bugey\" is reserved for still white wines. The wines have a minimum natural alcoholic strength by volume of 9.5% and after enrichment do not exceed the total alcoholic strength by volume of 12.5 %; The fermentable sugar content (glucose and fructose) of wines ready to be marketed in bulk or packaged shall be less than or equal to the total acidity content expressed in grams per litre of tartaric acid plus two, up to a maximum of 8 grams per litre. The levels of volatile acidity, sulphur dioxide, are those laid down by Community legislation. Organoleptic characteristics The wine benefiting from the controlled label of origin \"Roussette du Bugey\" is a still white wine generally dry. His mouth attack is lively and fresh, then he delivers a bouquet marked mainly by notes of white flowers.",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Roussette du Bugey » est réservée aux vins blancs tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 9,5 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 % ; La teneur en sucres fermentescibles (glucose et fructose) des vins prêts à être commercialisés en vrac ou conditionnés est inférieure ou égale à la teneur en acidité totale exprimée en gramme par litre d’acide tartrique plus deux, dans la limite de 8 grammes par litre. Les teneurs en acidité volatile, anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin bénéficiant de l’appellation d’origine contrôlée « Roussette du Bugey » est un vin blanc tranquille généralement sec. Son attaque en bouche est vive et fraîche, puis il délivre un bouquet principalement marqué par des notes de fleurs blanches.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0588",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0588_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area extends over a set of small rugged mountains, covered by narrow valleys dominated by the Grand Colombier and its 1534 meters altitude. In a landscape marked by the pristine presence of the forest and large groves, covering crets and slopes, the vineyard is inserted into a set of clearings, with a predominantly south-southeast to south-southwest orientation, and moraine domes shaped during the glaciations of the Quaternary. The geographical area is located in the Rhône-Alpes region. It extends to the south-east of the department of Ain, in the heart of the triangle constituted by the cities of Lyon, Grenoble and Geneva. The country of \"Bugey\", at the southern tip of the Jura massif, is nestled in a loop of the Rhone River. The main cities are Ambérieu-en-Bugey, Belley and Culoz. The geographical area covers the territory of 67 communes, as the bugists usually say: \"a very small vineyard in the heart of a large natural region\". The vineyard occupies very different geological situations. These results from the folding, in the Tertiary era, during the Alpine uprising, of the Jura chain which organizes itself into a complex system of folds and faults. The relief is shaped at the Quaternary by the Alpine glaciers that cover the whole region. Precisely delimited area for the collection of grapes classifies plots situated on steep slopes based both on the limestone and marry formations (claystones) of the Jurassic or Lower Cretaceous, as well as on molasses (sea deposits resulting from the erosion of the Alps) of the Miocene and covered with argilo-calcar eboulis or on the soft slopes of the glacial moraines. The site of \"Virieu-le-Grand\", an amphitheatre exposed towards the east, is nestled at the foot of high calcareous massifs, and its well sheltered vineyard is located on clay-calcareous marnes. To the south-west, on the banks of the Rhône, the vineyard of \"Montagnieu\" is installed at the foot of the reliefs of Jurassic limestone, on magnificent hillsides whose steep slopes are exposed to the south and have shallow argilo-calcar soils, sometimes with outcropping of the mother rock. The climate is oceanic, with abundant and regular annual precipitation, from 1100 mm to 1300 mm. However, the geographical area remains under southern and continental influences. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique s’étend sur un ensemble de petites montagnes accidentées, entaillées par des vallées étroites que dominent le Grand Colombier et ses 1534 mètres d’altitude. Dans un paysage marqué par la présence prégnante de la forêt et de larges bosquets, recouvrant crêts et pentes, le vignoble s’insère dans un ensemble de clairières, à l’orientation majoritairement sud/sud-est à sud/sud-ouest, et de dômes morainiques façonnés lors des glaciations du Quaternaire. La zone géographique est située en région Rhône-Alpes. Elle s’étend au sud-est du département de l’Ain, au cœur du triangle constitué par les villes de Lyon, Grenoble et Genève. Le pays du « Bugey », à la pointe méridionale du massif jurassien, est lové dans une boucle du fleuve Rhône. Les villes principales en sont Ambérieu-en-Bugey, Belley et Culoz. La zone géographique couvre le territoire de 67 communes qui abritent, comme ont coutume de dire les bugistes : « un tout petit vignoble au cœur d’une grande région naturelle ». Le vignoble occupe des situations géologiques bien différentes. Celles-ci résultent du plissement, à l'ère Tertiaire, pendant le soulèvement alpin, de la chaîne du Jura qui s’organise en un système complexe de plis et de failles. Le relief est façonné au Quaternaire sous l'action des glaciers alpins qui recouvrent l'ensemble de la région. L’aire parcellaire précisément délimitée pour la récolte des raisins classe les parcelles situées sur des fortes pentes reposant tant sur les formations calcaires et marneuses (calcaires argileux) du Jurassique ou du Crétacé inférieur, que sur des molasses (dépôts marins issus de l'érosion des Alpes) du Miocène et recouvertes d’éboulis argilo-calcaires ou sur les pentes douces des moraines glaciaires. Le site de « Virieu-le-Grand », amphithéâtre exposé vers l’orient, est niché au pied de massifs calcaires élevés, et son vignoble, bien abrité est implanté sur des marnes argilo-calcaires. Au sud-ouest, en bordure du Rhône, le vignoble de « Montagnieu » est installé au pied des reliefs de calcaires jurassiques, sur de magnifiques coteaux dont les fortes pentes sont exposées au sud et présentent des sols argilo-calcaires peu profonds, avec quelquefois affleurement de la roche-mère. Le climat est océanique, avec des précipitations annuelles abondantes et régulières, de 1100 millimètres à 1300 millimètres. La zone géographique reste cependant sous les influences méridionale et continentale. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0588",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0588_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

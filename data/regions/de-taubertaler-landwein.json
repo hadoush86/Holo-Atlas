@@ -1,0 +1,208 @@
+{
+ "id": "de-taubertaler-landwein",
+ "name": {
+  "local": "Taubertäler Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1307",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1307 — Taubertäler Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4709"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "cabernet-dorsa",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "bronner-17129",
+   "merlot-noir",
+   "merzling",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "muscat-ottonel",
+   "deckrot",
+   "prior",
+   "palas",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "auxerrois",
+   "dakapo",
+   "johanniter",
+   "bacchus-weiss",
+   "zweigeltrebe-blau",
+   "acolon",
+   "muscat-a-petits-grains-blancs",
+   "ehrenfelser",
+   "pinot-precoce-noir",
+   "perle",
+   "nobling",
+   "freisamer",
+   "silvaner-blau",
+   "monarch",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "bouvier",
+   "pinot-meunier",
+   "gewuerztraminer",
+   "viognier",
+   "baron",
+   "cabernet-franc",
+   "muscat-hamburg",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Schwarzriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Traminer",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1307",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1307_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-taubertaler-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.90252,
+   48.9224
+  ],
+  "bbox": [
+   7.51386,
+   47.27011,
+   13.83951,
+   50.56292
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE2 Bayern, DE1 Baden-Württemberg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1307",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1307_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: 2.1 Analytical properties The analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values, which must or may be reached for the specified wine varieties in order to be able to use the designation: • Existing alcohol content at least 4.5% vol. • Total alcohol content after increasing the natural alcohol content: max. 11,5 % vol. (vine zone A) and 12 % vol. (vine zone B) for white and rosé wine and 12,0 % vol. (vine zone A) and 12,5 % vol. (vine zone B) for red wine. • Total alcoholic strength without increasing the natural alcoholic strength by volume not exceeding 15 % vol. • Sugar content for products with flavour claims Sugar content (maximum 1 g/l) dry If its sugar content does not exceed the following values: -4 g/l or -9 g/l, provided that the total acidity expressed in g/l tartaric acid is not more than 2 g/l lower than the sugar content. Semi-arid If its sugar content exceeds the abovementioned maximum but does not exceed: -12 g/l or -18 g/l, provided that the total acidity expressed in g/l of tartaric acid is not more than 10 g/l lower than the sugar content. • Total acidity: at least 3,5 g/l • Volatile acidity contents: a) max. ...",
+   "original": "Analysemerkmale: 2.1 Analytische Eigenschaften Nachfolgend aufgeführte Analysenwerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt mindestens 4,5% vol. •· Gesamtalkoholgehalt nach Erhöhung des natürlichen Alkoholgehalts: max. 11,5 % vol (Weinbauzone A) bzw. 12 % vol (Weinbauzone B) bei Weiß-und Roséwein sowie 12,0 %vol (Weinbauzone A) bzw. 12,5 % vol (Weinbauzone B) bei Rotwein. •· Gesamtalkoholgehalt ohne Erhöhung des natürlichen Alkoholgehaltes maximal 15 %vol. •· Zuckergehalt bei Erzeugnissen mit Geschmacksangaben zulässige Geschmacksangaben Zuckergehalt (Abweichung höchstens 1 g/l) trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. •· Gesamtsäure: mindestens 3,5 g/l •· Gehalte an flüchtiger Säure: a) max. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1307",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1307_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details 7.1 Geographical conditions 7.1.1 Landscape and morphology The growing area extends over the municipalities and districts of the Main-Tauber district in Baden-Württemberg mentioned under 4.1 and over municipalities in Bavaria mentioned under 4.2. The majority of the vineyards lies between 220 -300 m above sea level.1.2 Geology Whereas downstream below Tauberbischofsheim and in the northwest of the area the reddish Buntsandstein increasingly emerges, at Lauda, Beckstein, Bad Mergentheim and further upriver above all the lower and the middle mussel lime are starting material for the vineyard soils. This means that grape sites are usually flat bottom and the medium shell lime source material for the vineyard soils. Thus, vineyards are usually flat and skeletal. A testimony of ancient vine culture are the reading stone piles and stone bars on the edge of the vineyards. 7.2 Natural influences The climate and weather conditions in Taubergrund are comparable to Franken. The slightly continental tint is shown by low precipitation with an average annual precipitation (1971-2000) of 600 mm, hot summers, an average long-term sunshine duration (1971-2000) of 1500-1550 hours and sometimes quite cold winters. The long-term average of the temperature (1971-2000) is 9.0 - 9.5 ° C. Late frosts are not rare. Information on the product: Red wines: -clear, medium to dark red, with brown or blue reflexes where appropriate, -flavourings mainly reminiscent of fruits and spices, -mostly strong in taste. rosé wines: clear, light pink to light red, with or without red gold or bluish shades; flavors which are predominantly reminiscent of flowers, fruits and spices; Blanc de Noirs white wine-coloured, at most minimal reddish tinge, -depending on the grape varieties used and ripeness taste light to material, usually mild in acidity, equipped to a noticeable acid skeleton, at most minimal tanning note. White wines: -clear; more or less pale yellowish, optionally with greenish or gold shades, -flavors which are mainly reminiscent of flowers, fruits and spices, -depending on the grape varieties used and ripeness slightly to pulpy, usually mild in acidity up to a noticeable acid structure. Rotling -clear-coloured pink to light red, optionally with red golden or bluish shades, -flavors which are mainly reminiscent of flowers, fruits and spices, -depending on the grape varieties used and ripeness, slightly to pulpy, usually mild in acidity. ...",
+   "original": "Angaben zum geografischen Gebiet 7.1 Geografische Verhältnisse 7.1.1 Landschaft und Morphologie Das Anbaugebiet erstreckt sich über die unter 4.1 genannten Gemeinden und Gemarkungen des Main-Tauber Kreises in Baden-Württemberg und über unter 4.2 genannten Gemeinden in Bayern. Die Mehrzahl der Rebflächen liegt zwischen 220 -300 m ü.d.M. 7.1.2 Geologie Während tauberabwärts unterhalb von Tauberbischofsheim und im Nordwesten des Gebiets zunehmend der rötliche Buntsandstein zum Vorschein tritt, sind bei Lauda, Beckstein, Bad Mergentheim und weiter flussaufwärts vor allem der untere und der mittlere Muschelkalk Ausgangsmaterial für die Weinbergsböden. Damit sind Rebstandorte meist flachgründig untere und der mittlere Muschelkalk Ausgangsmaterial für die Weinbergsböden. Damit sind Rebstandorte meist flachgründig und skelettreich. Ein Zeugnis alter Rebkultur sind die Lesesteinhaufen und Steinriegel am Rand der Weinberge. 7.2 Natürliche Einflüsse Die Klima-und Wetterverhältnisse im Taubergrund sind mit Franken vergleichbar. Die leicht kontinentale Tönung zeigt sich durch geringe Niederschlagsmengen bei einem mittleren Jahresniederschlag (1971-2000) von 600 mm, heiße Sommer, einer mittleren langjährigen Sonnenscheindauer (1971-2000) von 1500 -1550 Stunden und mitunter recht kalte Winter. So liegt das langjährige Jahresmittel der Temperatur (1971-2000) bei 9,0 -9,5° C. Spätfröste sind nicht selten. Angaben zum Erzeugnis: Wein Rotweine: -klar, mittleres bis dunkles Rot, ggf. mit bräunlichen oder blauen Reflexen, -Aromen, die überwiegend an Früchte und Gewürze erinnern, -meist kräftig im Geschmack. Roséweine: -klar, helles Rosa bis helles Rot, ggf. mit rotgoldenen oder bläulichen Tönen; -Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern; Blanc de Noirs weißweinfarben, allenfalls minimale rötliche Tönung, -je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild, bis hin zu einem spürbaren Säuregerüst ausgestattet, allenfalls minimale Gerbstoffnote. Weißweine: -klar; mehr oder weniger hellgelblich, ggf. mit grünlichen oder goldenen Tönen, -Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, -je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild bis hin zu einem spürbaren Säuregerüst. Rotling -klarhelles Rosa bis helles Rot, ggf. mit rotgoldenen oder bläulichen Tönen, -Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, -je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1307",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1307_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

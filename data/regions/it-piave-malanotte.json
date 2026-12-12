@@ -1,0 +1,240 @@
+{
+ "id": "it-piave-malanotte",
+ "name": {
+  "local": "Piave Malanotte",
+  "alt": [
+   "Malanotte del Piave"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0463",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-12",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0463 — Piave Malanotte / Malanotte del Piave",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2962"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-piave-malanotte.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.32204,
+   45.75
+  ],
+  "bbox": [
+   11.99254,
+   45.23459,
+   12.8171,
+   46.08256
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "blaufraenkisch",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "corbina",
+   "cot",
+   "fertilia",
+   "garnacha-tinta",
+   "julius",
+   "lambrusco-di-sorbara",
+   "manzoni-2-15",
+   "manzoni-moscato",
+   "marselan",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "nigra",
+   "pinot-noir",
+   "prior",
+   "prodest",
+   "raboso-piave",
+   "raboso-veronese",
+   "rebo",
+   "recantina",
+   "refosco-dal-peduncolo-rosso",
+   "regent",
+   "syrah",
+   "turchetta",
+   "verdot-petit",
+   "wildbacher-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Incrocio Manzoni 2-14 N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "corbina": "Corbina",
+   "fertilia": "Fertilia",
+   "blaufraenkisch": "Franconia",
+   "manzoni-2-15": "Incrocio Manzoni 2. 15",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "cot": "Malbech",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "nigra": "Nigra",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "prodest": "Prodest",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "recantina": "Recantina",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "syrah": "Syrah",
+   "garnacha-tinta": "Tocai Rosso",
+   "turchetta": "Turchetta",
+   "wildbacher-blau": "Wildbacher",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "prior": "Prior"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 74.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Piave Malanotte” or “Malanotte del Piave” Short text description The wine is characterized by an intense ruby red color with purple reflections, tending to garnet with ageing. The smell stands out the typical scent of marasca with the background of blackberry, cherry, blueberry; with ageing it evolves into spicy notes and mint and eucalyptus. Taste is austere, savory, tannicity is high but soft and, if aged in cask, it can have wooden scents. Total alcoholic strength minimum 12.50 % vol; extract not reduced minimum 26.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.50 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "“Piave Malanotte” o “Malanotte del Piave” Breve descrizione testuale Il vino è caratterizzato da un colore rosso rubino intenso con riflessi violacei, tendente al granato con l’invecchiamento. All’olfatto spicca il tipico profumo di marasca con sottofondo di mora, ciliegia, mirtillo; con l’invecchiamento si evolve in note speziate e di menta ed eucalipto. Al sapore è austero, sapido, la tannicità è elevata ma morbida e, se viene invecchiato in botte, può avere sentori di legno. Titolo alcolometrico volumico totale minimo 12,50 % vol; estratto non riduttore minimo 26,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0463_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Piave Malanotte or Malanotte del Piave The “caldi” soils with a high percentage of skeletons, allow the roots of the “rabosi” to explore the soil to reach the water even in the warmer season. The poor organic substance and the balanced presence of mineral elements reduce the vigory of the plants, highlighting in the grapes a high concentration of the coloring substances, acidity, tannins and aromatic substances that thanks to the experience of the operators, are managed through the traditional cut of wine obtained from fresh and dried grapes. The temperate climate favors the perfect maturation of the grapes.",
+   "original": "Piave Malanotte o Malanotte del Piave I suoli “caldi” con elevata percentuale di scheletro, permettono alle radici dei “rabosi” di esplorare il terreno per raggiungere l’acqua anche nella stagione più calda. La scarsa sostanza organica e l’equilibrata presenza di elementi minerali riducono la vigoria delle piante evidenziando nelle uve un’elevata concentrazione delle sostanze coloranti, acidità, tannini e sostanze aromatiche che grazie alla esperienza degli operatori, sono gestite attraverso il taglio tradizionale di vino ottenuto da uve fresche e appassite. Il clima temperato favorisce la perfetta maturazione delle uve.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0463_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

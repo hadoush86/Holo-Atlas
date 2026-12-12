@@ -1,0 +1,200 @@
+{
+ "id": "fr-cahors",
+ "name": {
+  "local": "Cahors"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0302",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 avril 1971 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1367 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0302 — Cahors",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1982"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cahors.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.49607,
+   44.38469
+  ],
+  "bbox": [
+   1.0117,
+   44.3487,
+   1.57938,
+   44.58371
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "merlot-noir",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red wines. The wines have a minimum natural alcoholic strength by volume of 11.5%. The wines shall not exceed, after enrichment, a total alcoholic strength by volume of 13.5%. At the packaging stage, each batch of red wine has a malic acid content of less than or equal to 0.40 grams per litre. At the packaging stage, wines shall have: - a fermentable sugar content (glucose + fructose), less than or equal to 3 grams per litre for lots of wine having a natural alcoholic strength by volume of less than or equal to 14 %, and less than or equal to 4 grams per litre for lots of wine having a natural alcoholic strength by volume of more than 14 %. - before 1 October of the year following the harvest, a volatile acid content of not more than 16.32 milliequivalents per litre (0.80 grams per litre expressed as H2SO4). After this date, and for all wines without vintage, the maximum volatile acidity content is 18.35 milliequivalents per litre (0, 90 grams per litre expressed in H2SO4). - before 1 October of the second year following harvest, a modified colour intensity greater than or equal to 11 (sum of optical densities at 420, 520 and 620 nanometres). ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 11, 5 %. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. Au stade du conditionnement, tout lot de vin rouge présente une teneur en acide malique inférieure ou égale à 0,40 gramme par litre. Au stade du conditionnement, les vins présentent : -une teneur en sucres fermentescibles (glucose + fructose), inférieure ou égale à 3 grammes par litre pour les lots de vin présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 %, et inférieure ou égale à 4 grammes par litre pour les lots de vin présentant un titre alcoométrique volumique naturel supérieur à 14 %. -avant le 1er octobre de l'année qui suit celle de la récolte, une teneur en acidité volatile inférieure ou égale à 16,32 milliéquivalents par litre (0,80 gramme par litre exprimé en H2SO4). Au-delà de cette date et pour tous les vins sans millésime, la teneur maximale en acidité volatile est fixée à 18,35 milliéquivalents par litre (0, 90 gramme par litre exprimé en H2SO4). -avant le 1er octobre de la deuxième année qui suit celle de la récolte, une intensité colorante modifiée supérieure ou égale à 11 (somme des densités optiques à 420, 520 et 620 nanomètres). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0302",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0302_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"Cahors\" extends across the Lot, a river that has dug its valley and spread its meanders in the limestone plateaus of the Quercy causses. It covers three distinct geomorphological entities: -The caussenard plateaus, consisting of Jurassic and Cretaceous limestones, which spread on both sides of the Lot. These plateaux are covered by secondary valleys and valleys, giving rise to a landscape of high hills, at the top plan, culminating at about 300 meters of altitude and on steep slopes. -The \"white\" Quercy plateau corresponds to the outcroppings of lake mounds and limestones of the Oligocene and Miocene, located in the southern part of the geographical area. -The Lot Valley, enclosed in the causse from east to west, which has alluvial terraces and meanders shaped by the river during the Quaternary era. The climate is oceanic, with continental and Mediterranean influences. Winters are cold while spring marks a sharp rise in temperatures. Summers are characterized by high sunshine and high temperatures. The average annual rainfall is 700 mm. It is well distributed throughout the year, with a higher rainfall peak in the spring. The prevailing winds are the west winds. These ocean-like winds bring cloud formations and precipitation. A little less frequent, the Autan wind is a warm, dry wind coming from the southeast. It blows in short periods of a few days in spring and autumn. A gradient of Atlantic influence between the eastern and western boundaries of the geographical area produces significant precocity differences. The geographical area is thus defined in the territory of 45 communes of the Lot department. b) -Description of human factors contributing to the link The vine is implanted in Quercy after the Roman conquest. From the 7th century, Saint Paul, Bishop of Verdun, thanked Saint Didier, Bishop of Cahors, for a highly appreciated shipment of ten wine vases from Quercy (J. Baudel, Le vin de Cahors, 1972). The marriage of Alienor d'Aquitaine with Henry II, king of England, in 1152, is at the origin of an important development of the Bordeaux vineyards, and of all the vineyards of the \"highland\". ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Cahors » s’étend de part et d’autre du Lot, rivière qui a creusé sa vallée et déployé ses méandres dans les plateaux calcaires des causses du Quercy. Elle recouvre trois entités géomorphologiques distinctes : -Les plateaux caussenards, constitués de calcaires jurassiques et crétacés, qui s’étendent de part et d’autre du Lot. Ces plateaux sont entaillés par des vallées et vallons secondaires, donnant naissance à un paysage de hautes collines, au sommet plan, culminant à environ 300 mètres d’altitude et aux versants à forte pente. -Le plateau du Quercy « blanc » correspond aux affleurements de marnes et calcaires lacustres de l'Oligocène et du Miocène, situés dans la partie sud de la zone géographique. -La vallée du Lot, encaissée dans le causse d’est en ouest, qui présente des terrasses alluviales étagées et d’amples méandres modelés par le fleuve au cours de l’ère Quaternaire. Le climat est de type océanique, avec des influences continentales et méditerranéennes. Les hivers sont froids alors que le printemps marque une nette élévation des températures. Les étés sont caractérisés par un ensoleillement important et des températures élevées. La pluviométrie annuelle moyenne est de 700 millimètres. Elle est bien répartie tout au long de l’année, avec un pic de pluviométrie plus important au printemps. Les vents dominants sont les vents d'ouest. Ces vents de type océaniques amènent les formations nuageuses et les précipitations. Un peu moins fréquent, le vent d'Autan est un vent chaud et sec venant du sud-est. Il souffle par courtes périodes de quelques jours au printemps et en automne. Un gradient d'influence atlantique entre les limites orientales et occidentales de la zone géographique engendre des écarts de précocité notables. La zone géographique est ainsi délimitée sur le territoire de 45 communes du département du Lot. b) -Description des facteurs humains contribuant au lien La vigne est implantée dans le Quercy après la conquête romaine. Dès le VIIème siècle, Saint-Paul, Evêque de Verdun, remercie Saint-Didier, Evêque de Cahors, d’un envoi fort apprécié de dix vases de vin du Quercy (J. Baudel, Le vin de Cahors, 1972). Le mariage d’Aliénor d’Aquitaine avec Henri II, roi d’Angleterre, en 1152, est à l’origine d’un important développement du vignoble bordelais, et de tous les vignobles du « haut-pays ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0302",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0302_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

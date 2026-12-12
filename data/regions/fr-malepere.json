@@ -1,0 +1,240 @@
+{
+ "id": "fr-malepere",
+ "name": {
+  "local": "Malepère"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0196",
+  "status": "registered",
+  "year_created": {
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1965",
+     "title": "Cahier des charges (PDO-FR-A0196, eAmbrosia attachment 1965)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 2 mai 2007 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1164 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1965",
+     "title": "Cahier des charges (PDO-FR-A0196, eAmbrosia attachment 1965)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0196 — Malepère",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1321"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-malepere.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.26138,
+   43.17801
+  ],
+  "bbox": [
+   1.97,
+   43.06918,
+   2.32893,
+   43.24796
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cinsaut",
+   "cot",
+   "garnacha-peluda",
+   "garnacha-tinta",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cinsaut": "Cinsaut",
+   "cot": "Cot",
+   "garnacha-tinta": "Grenache",
+   "garnacha-peluda": "Lledoner Pelut",
+   "merlot-noir": "Merlot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     }
+    ]
+   }
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "RÈGLES DE PROPORTION À COULEUR DES VINS L'EXPLOITATION - L'encépagement comporte au moins 2 cépages ; - La proportion du cépage principal est supérieure ou égale à 50% de l'encépagement ; Vins rouges - La proportion des cépages complémentaires, ensemble ou séparément, est supérieure ou égale à 20% de l'encépagement. - L'encépagement comporte au moins 2 cépages ; - La proportion du cépage principal est supérieure ou égale à 50 % de l'encépagement ; Vins rosés - La proportion des cépages complémentaires, ensemble ou séparément, est supérieure ou égale à 20% de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1965",
+   "title": "Cahier des charges (PDO-FR-A0196, eAmbrosia attachment 1965)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red and rosy dry wines. Red and rosé wines have a minimum natural alcoholic strength by volume of 12%. At the stage of packaging and marketing to the consumer, red wines have a malic acid content of less than or equal to 0.4 grams per litre. Red wines with a natural alcoholic strength by volume of less than or equal to 14% have a fermentable sugar content (glucose + fructose) of not more than 3 grams per litre at the stage of packaging and marketing to the consumer; Red wines with an alcoholic strength by volume exceeding 14 % have a fermentable sugar content (glucose + fructose) of 4 grams per litre or less; rosé wines have a content of fermentable sugars (glucose + fructose) not exceeding 4 grams per litre; The total acidity, volatile acidity, total sulphur dioxide and total alcoomeric strength are those laid down by Community legislation. Organoleptic characteristics Red wine is a dry wine, in which the early merlot N grape variety, which reaches a phenolic maturity and an optimal sugar richness, is the main grape variety. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges et rosés. Les vins rouges et rosés présentent un titre alcoométrique volumique naturel minimum de 12 %. Au stade du conditionnement et de la mise en marché à destination du consommateur les vins rouges, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement et de la mise en marché à destination du consommateur les vins rouges ayant un titre alcoométrique volumique naturel inférieur ou égal à 14% présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre; les vins rouges ayant un titre alcoométrique volumique supérieur à 14% présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre; les vins rosés présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre; Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total et le titre alcoomètrique total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin rouge est un vin sec, dans lequel le cépage merlot N, précoce, et qui atteint une maturité phénolique et une richesse en sucres optimale, est le cépage principal. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0196",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0196_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of natural factors contributing to the link The geographical area is bordered: -to the south, by the geographical area of the controlled designation of origin \"Limoux\"; -to the east, by the river \"Aude\" which separates the massif from the Malepère and the Corbières; -in the north by the Lauragais furrow extended by the plain of Fresquel and bordered to the south by the Canal du Midi; -to the west, by the limestone cuesta of Fanjeaux which limits the separation between the oceanic watershed and the Mediterranean watershed. A topography inherited from the formation of the Pyrenees, and although it seems compact, the massif of the Malepère is cut from the top, in its softest areas, by sometimes deep valleys with canyon-like appearances. All around the massif, lentils of pudingues or sandstone resisted erosion, forming nipples called \"Pech\" distributed in garlands and forming part of various landscapes marked by the softness and harmony of forms. At the bottom of the slope, the argilo-calcar slopes connect to the sablo-limono-gravelous alluvial plains of Aude (east), Sou (southwest), and Fresquel (north). Wood and tillage dominate in the centre of the massif, on the steep slopes and the low fertile soils, while the vineyard, limited to 350 meters of altitude in south exposure, and 300 meters in north exposure, settles on the perimeter, occupying hillsides and terraces. The geographical area is thus delimited on the territory of 39 communes west of the department of Aude, grouped all around the massif of the Malepère, whose summit (Pech de Mont-Naut) is 442 meters above sea level. The most characteristic soils come from molasses. Depending on the horizons and proportion of the elements, they are varied in nature from hard but friable sandstone to soft clays. Pudingues and sandstones give light soils easily penetrable by roots. The clays in combination with the sandy to gravely elements allow optimal water retention. This ensures a continuous water supply under sub-Mediterranean climate. The vineyard is also located on alluvial terraces, with argilo-gravelous or well drained stone floors. The geographical area benefits from an original climate of transition between Mediterranean and oceanic influence. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique est bordée : -au sud, par la zone géographique de l’appellation d’origine contrôlée « Limoux » ; -à l'est, par le fleuve « Aude » qui sépare le massif de la Malepère de celui des Corbières ; -au nord par le sillon du Lauragais prolongé par la plaine du Fresquel et bordé au sud par le canal du Midi; -à l'ouest, par la cuesta calcaire de Fanjeaux qui délimite la séparation entre le bassin versant océanique et le bassin versant méditerranéen. Topographie héritée de la formation des Pyrénées, et bien que paraissant compact, le massif de la Malepère est entaillé depuis le sommet, dans ses zones les plus tendres, par des vallées parfois profondes aux allures de canyons. Tout autour du massif, des lentilles de poudingues ou de grès ont résisté à l'érosion, formant des mamelons appelés « Pech » répartis en guirlandes et s'inscrivant dans des paysages divers marqués par la douceur et l'harmonie des formes. Au bas de pente, les coteaux argilo-calcaires se raccordent aux plaines alluviales sablo-limono-graveleuses de l'Aude (à l’est), du Sou (au sud-ouest), et du Fresquel (au nord). Bois et taillis dominent au centre du massif, sur les fortes pentes et les sols peu fertiles, alors que le vignoble, limité à 350 mètres d’altitude en exposition sud, et 300 mètres en exposition nord, s'installe sur le pourtour, occupant coteaux et terrasses. La zone géographique est ainsi délimitée sur le territoire de 39 communes à l’ouest du département de l’Aude, regroupées tout autour du massif de la Malepère, dont le sommet (Pech de Mont-Naut) se situe à 442 mètres d’altitude Les sols les plus caractéristiques sont issus de molasses. Selon les horizons et la proportion des éléments, ils sont de nature variée allant du calcaire gréseux dur mais friable aux argiles tendres. Poudingues et grès donnent des sols légers facilement pénétrables par les racines. Les argiles en association avec les éléments sableux à graveleux permettent une rétention en eau optimale. Ceci assure sous climat subméditerranéen une alimentation hydrique continue. Le vignoble est aussi implanté sur les terrasses alluviales, aux sols argilo-graveleux ou caillouteux bien drainés. La zone géographique bénéficie d’un climat original de transition entre l’influence méditerranéenne et océanique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0196",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0196_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

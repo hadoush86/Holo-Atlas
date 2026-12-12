@@ -1,0 +1,187 @@
+{
+ "id": "gr-sterea-ellada",
+ "name": {
+  "local": "Στερεά Ελλάδα",
+  "translit": "Sterea Ellada"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1609",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1609 — Στερεά Ελλάδα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8115"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "semillon",
+   "cabernet-franc",
+   "moschofilero",
+   "aglianico",
+   "sauvignon-blanc",
+   "verdicchio-bianco",
+   "merlot-noir",
+   "aidani-aspro",
+   "chardonnay-blanc",
+   "robola",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "limniona",
+   "karabraimis",
+   "athiri-lefko-kotinis",
+   "garnacha-blanca",
+   "trebbiano-toscano",
+   "mandilaria",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mavroudi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Monemvasia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mouchtaro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ritino",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kontokladi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Refosco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Scioppettino",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1609",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-sterea-ellada.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.53193,
+   38.70883
+  ],
+  "bbox": [
+   21.37463,
+   37.9562,
+   24.68185,
+   39.27231
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR24 Sterea Ellada). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1609",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine dry, semi-dry, semi-sweet and sweet Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum of 11,0 % vol. - Minimum natural alcoholic strength: 10.0 % Vol. - Content in total sugars (gr/l): Maximum 9.0* - Total acidity expression in tartaric acid (gr/l): Minimum 3.5 - Maximum 7,5 -Phtactic acidity expression in acetic acid (gr/l): Max 1.08 - Content of wines in sulphur dioxide (total): 200 mg/L 2. White semi-dry wine - Minimum alcohol strength obtained: 11.0 % Vol. - Minimum natural alcoholic strength: 10.0% Vol. - Content in total sugars (gr/l): Minimum 4,5 -maximum 17,5** - Total acidity expression in tartaric acid (gr/l ): Minimum 3.5 - Maximum 7.5 - Volcanic acidity expression in acetic acid (gr/l): Maximum 1,08 - Content of wines in sulphur dioxide (total): 250 mg/L *** 3. White semi-glucose wine - Minimum alcohol content: 11.0 % Vol -Minimum natural alcoholic strength: 10.0% Vol. -Content in total sugars (gr/ l): Minimum 12,5 -Max. 45-total acidity expression in tartaric acid (gr/l): Minimum 3.5 -Max. 7.5 -Vest acidity expression in acetic acid (gr/l): Maximum 1,08 -Content of wines in sulphur dioxide (total): 250 mg/L. 4. ...",
+   "original": "Oίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Μέγιστη 9,0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L. 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1609",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment (Category 1) Details of the geographical area: A. Historical bond. The historical vineyards of central Greece find their continuity in Central Greece. Hesiodos drank bible wine there, derived from vine books, as well as Pangeo (historic vineyards of Northern Greece). Further down, in the vineyard in Attica (and Evia), the vine has been cultivated since antiquity and fed Athens and other areas. In recent centuries a great tradition has been created in the production of retsina. When, according to legend, the god of Dionysus wine wandering in Attica was found in Ikaria, he was accepted by Icarios with many honors. Out of gratitude for the hospitality of the lord Dionysus taught him the art of viticulture and winemaking. Since then all residents of Attica have learned how to grow vineyards and produce wine. The Athenians in Euripides' time had no winter ceremonies year after year, no dances in the mountains, no shoulder eatings from them were enough to send an embassy of women to represent them in the dionysian triennial. As far as we know, their dionysian festivals were very different: opportunities for some old rural age, such as in the ‘Dionysia field’; either for pious and sleazy drunkenness, such as “Hoes”; or for demonstration of the political and cultural grandeur of Athens, such as “the Dionysias stei”. Piraeus in antiquity, as today, was mainly an introductory port, with a great maritime and freight traffic, particularly from October to April, which weather conditions facilitated sailing trips. Most of the cargo came from the ports of the Mediterranean and the Black Sea and especially Scythia. from which cereals were imported. Export trade was limited, with loads of certain Attica products (such as oil, wine, honey) and pottery items. The Athenians sold oil, especially in Crimea in the northern Black Sea, as well as Egypt, where there were no olives. They also sold wine in different places, such as Egypt, and exported vases, which have been found at every end of the Mediterranean. The ancient Athenians were particularly frugal. This very simple diet of theirs Aristphanes considers it a great advantage. He argued that the progress and spiritual cultivation of the Athenians is largely due to these very shortcomings. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον (κατηγορία 1) Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Οι ιστορικοί αμπελώνες κεντρικής Ελλάδας βρίσκουν την συνέχεια τους στη Στερεάς Ελλάδας. Ο Ησίοδος έπινε εκεί βίβλινο οίνο, που προερχόταν από κλήματα της βιβλίας αμπέλου, όπως και στο Παγγαίο (ιστορικοί αμπελώνες Βόρειας Ελλάδας). Ακόμα πιο κάτω, στον αμπελώνα στην Αττική (και στην Εύβοια), το αμπέλι καλλιεργείται από την αρχαιότητα και τροφοδοτούσε την Αθήνα και άλλες περιοχές. Τους τελευταίους αιώνες δημιουργήθηκε μεγάλη παράδοση στην παραγωγή ρετσίνας. Όταν, σύμφωνα με τον μύθο, ο θεός του κρασιού Διόνυσος περιπλανώμενος στην Αττική βρέθηκε στην Ικαρία, έγινε δεκτός από τον Ικάριο με πολλές τιμές. Από ευγνωμοσύνη για τη φιλοξενία του άρχοντα ο Διόνυσος του έμαθε την τέχνη της αμπελουργίας και της οινοποιίας. Από τότε όλοι οι κάτοικοι της Αττικής έμαθαν πώς να καλλιεργούν τα αμπέλια και να παράγουν κρασί. Οι Αθηναίοι στον καιρό του Ευριπίδη δεν είχαν χειμωνιάτικες τελετές χρόνο παρά χρόνο, ούτε χορούς στα βουνά, ούτε ωμοφαγίες τους έφτανε να στέλνουν μια πρεσβεία γυναικών για να τους αντιπροσωπεύσει στη διονυσιακή τριετηρίδα. Όσο ξέρουμε, τα δικά τους διονυσιακά πανηγύρια ήταν πολύ διαφορετικά: ευκαιρίες για κάτι παλαιικές αγροτικές γητειές, όπως στα “κατ' αγρούς Διονύσια”· είτε για ευλαβικό και φαιδρό μεθύσι, όπως στους “Χόες”· είτε για επίδειξη του πολιτικού και πολιτιστικού μεγαλείου της Αθήνας, όπως στα “εv άστει Διονύσια”. Ο Πειραιάς στην αρχαιότητα, όπως και σήμερα, ήταν κυρίως εισαγωγικό λιμάνι, με μεγάλη ναυτιλιακή και εμπορευματική κίνηση, ιδιαίτερα από τον Οκτώβριο έως τον Απρίλιο, που οι καιρικές συνθήκες διευκόλυναν τα ταξίδια των ιστιοφόρων. Το μεγαλύτερο μέρος των φορτίων προερχόταν από τα λιμάνια της Μεσογείου και της Μαύρης Θάλασσας και ιδιαίτερα της Σκυθίας. από την οποία εισάγονταν σιτηρά. Το εξαγωγικό εμπόριο ήταν περιορισμένο, με φορτώσεις ορισμένων προϊόντων της Αττικής (όπως λάδι, κρασί, μέλι) και ειδών αγγειοπλαστικής. Οι Αθηναίοι πουλούσαν λάδι, ιδίως στην Κριμαία στο βόρειο Εύξεινο Πόντο, καθώς και στην Αίγυπτο, όπου δεν υπήρχαν ελιές. Πουλούσαν επίσης κρασί σε διάφορα μέρη, όπως στην Αίγυπτο, και έκαναν εξαγωγή αγγείων, που έχουν βρεθεί σε κάθε άκρη της Μεσογείου. Οι αρχαίοι Αθηναίοι ήταν ιδιαίτερα λιτοδίαιτοι. Αυτή ακριβώς την λιτή διατροφή τους ο Αριστφάνης θεωρεί μεγάλο πλεονέκτημα. Υποστήριζε οτι η πρόοδος και η πνευματική καλλιέργεια των Αθηναίων οφείλεται κατά μεγάλο βαθμό σε αυτές ακριβώς τις στερήσεις τους. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1609",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

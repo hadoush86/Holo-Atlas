@@ -1,0 +1,404 @@
+{
+ "id": "pt-porto",
+ "name": {
+  "local": "Porto",
+  "alt": [
+   "Port",
+   "vinho do Porto",
+   "Port Wine",
+   "vin de Porto",
+   "Oporto",
+   "Portvin",
+   "Portwein",
+   "Portwijn"
+  ]
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1540",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1540 — Porto / Port / vinho do Porto / Port Wine / vin de Porto / Oporto / Portvin / Portwein / Portwijn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6172"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-porto.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.6124,
+   41.18978
+  ],
+  "bbox": [
+   -7.91441,
+   40.92284,
+   -6.74921,
+   41.55732
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "alva-verdial",
+   "alvarelhao",
+   "alvarelhao-ceitao",
+   "aramon-noir",
+   "arinto",
+   "avesso",
+   "baga",
+   "barca",
+   "barreto",
+   "batoca",
+   "bical",
+   "bourboulenc",
+   "branco-gouvaes",
+   "branco-guimaraes",
+   "carignan-noir",
+   "carrega-branco",
+   "carrega-tinto",
+   "casculho",
+   "castela",
+   "castelao",
+   "cayetana-blanca",
+   "cercial",
+   "chasselas-blanc",
+   "cidadelhe",
+   "cinsaut",
+   "codega-do-larinho",
+   "concieira",
+   "corbeau",
+   "cornifesto",
+   "donzelinho-branco",
+   "donzelinho-tinto",
+   "durif",
+   "engomada",
+   "espadeiro-tinto",
+   "estreito-macio",
+   "etraire-de-la-dui",
+   "fernao-pires",
+   "folgasao",
+   "folha-de-figueira",
+   "goncalo-pires",
+   "gouveio",
+   "gouveio-estimado",
+   "gouveio-real",
+   "grand-noir",
+   "grangeal",
+   "heunisch-weiss",
+   "jaen-tinto",
+   "jampal",
+   "lourela",
+   "luglienga-bianca",
+   "madeleine-royale",
+   "malandra",
+   "malvasia-fina",
+   "malvasia-parda",
+   "malvasia-preta",
+   "marufo",
+   "melra",
+   "meslier-saint-francois",
+   "moreto",
+   "moscatel-galego-branco",
+   "mourisco-de-semente",
+   "mourisco-de-trevoes",
+   "nevoeira",
+   "parraleta",
+   "patorra",
+   "peloursin-noir",
+   "portugieser-blau",
+   "praca",
+   "preto-martinho",
+   "rabigato",
+   "rabigato-moreno",
+   "rabo-de-ovelha",
+   "ratinho",
+   "roseira",
+   "rufete",
+   "samarrinho",
+   "semillon",
+   "sercial",
+   "siria",
+   "tamarez",
+   "tempranillo-tinto",
+   "tinta-aguiar",
+   "tinta-barroca",
+   "tinta-carvalha",
+   "tinta-de-tabuaco",
+   "tinta-fontes",
+   "tinta-francisca",
+   "tinta-martins",
+   "tinta-mesquita",
+   "tinta-pereira",
+   "tinta-pomar",
+   "tinto-cao",
+   "tinto-sem-nome",
+   "touriga-femea",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "valdosa",
+   "varejoa",
+   "verdelho-branco",
+   "vinhao",
+   "viosinho",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   },
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   },
+   {
+    "name": "Mourisco Branco B",
+    "why": "ambiguous: [5335, 5648]"
+   },
+   {
+    "name": "Mourisco N",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   },
+   {
+    "name": "Petit Bouschet N",
+    "why": "ambiguous: [304, 1619, 1929]"
+   },
+   {
+    "name": "Pinheira Branca B",
+    "why": "ambiguous: [5662, 17676]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alfrocheiro": "Alfrocheiro",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alvarelhao-ceitao": "Alvarelhão Ceitão",
+   "alvarelhao": "Alvarelhão",
+   "tempranillo-tinto": "Aragonez",
+   "aramon-noir": "Aramon",
+   "arinto": "Arinto",
+   "avesso": "Avesso",
+   "baga": "Baga",
+   "barreto": "Barreto",
+   "batoca": "Batoca",
+   "bical": "Bical",
+   "madeleine-royale": "Branco Especial",
+   "branco-gouvaes": "Branco Gouvães",
+   "branco-guimaraes": "Branco Guimarães",
+   "luglienga-bianca": "Caramela",
+   "carignan-noir": "Carignan",
+   "carrega-branco": "Carrega Branco",
+   "carrega-tinto": "Carrega Tinto",
+   "casculho": "Casculho",
+   "castela": "Castelã",
+   "castelao": "Castelão",
+   "cercial": "Cercial",
+   "chasselas-blanc": "Chasselas",
+   "cidadelhe": "Cidadelhe",
+   "concieira": "Concieira",
+   "cornifesto": "Cornifesto",
+   "codega-do-larinho": "Côdega Do Larinho",
+   "donzelinho-branco": "Donzelinho Branco",
+   "donzelinho-tinto": "Donzelinho Tinto",
+   "engomada": "Engomada",
+   "espadeiro-tinto": "Espadeiro",
+   "estreito-macio": "Estreito Macio",
+   "fernao-pires": "Fernão Pires",
+   "folgasao": "Folgasão",
+   "folha-de-figueira": "Folha De Figueira",
+   "goncalo-pires": "Gonçalo Pires",
+   "gouveio": "Gouveio",
+   "gouveio-estimado": "Gouveio Estimado",
+   "gouveio-real": "Gouveio Real",
+   "grand-noir": "Grand Noir",
+   "grangeal": "Grangeal",
+   "jaen-tinto": "Jaen",
+   "jampal": "Jampal",
+   "lourela": "Lourela",
+   "malandra": "Malandra",
+   "malvasia-fina": "Malvasia Fina",
+   "malvasia-parda": "Malvasia Parda",
+   "malvasia-preta": "Malvasia Preta",
+   "marufo": "Marufo",
+   "melra": "Melra",
+   "durif": "Mondet",
+   "moreto": "Moreto",
+   "meslier-saint-francois": "Moscadet",
+   "moscatel-galego-branco": "Moscatel Galego Branco",
+   "mourisco-de-semente": "Mourisco De Semente",
+   "mourisco-de-trevoes": "Mourisco De Trevões",
+   "nevoeira": "Nevoeira",
+   "patorra": "Patorra",
+   "portugieser-blau": "Português Azul",
+   "praca": "Praça",
+   "preto-martinho": "Preto Martinho",
+   "bourboulenc": "Pé Comprido",
+   "rabigato": "Rabigato",
+   "rabigato-moreno": "Rabigato Moreno",
+   "rabo-de-ovelha": "Rabo De Ovelha",
+   "ratinho": "Ratinho",
+   "roseira": "Roseira",
+   "rufete": "Rufete",
+   "samarrinho": "Samarrinho",
+   "etraire-de-la-dui": "Santareno",
+   "cayetana-blanca": "Sarigo",
+   "semillon": "Semillon",
+   "sercial": "Sercial",
+   "corbeau": "Sevilhão",
+   "siria": "Síria",
+   "tamarez": "Tamarez",
+   "tinta-aguiar": "Tinta Aguiar",
+   "tinta-barroca": "Tinta Barocca",
+   "parraleta": "Tinta Caiada",
+   "tinta-carvalha": "Tinta Carvalha",
+   "tinta-fontes": "Tinta Fontes",
+   "tinta-francisca": "Tinta Francisca",
+   "tinta-martins": "Tinta Martins",
+   "tinta-mesquita": "Tinta Mesquita",
+   "peloursin-noir": "Tinta Penajoia",
+   "tinta-pereira": "Tinta Pereira",
+   "tinta-pomar": "Tinta Pomar",
+   "tinta-de-tabuaco": "Tinta Tabuaço",
+   "tinto-cao": "Tinto Cao",
+   "tinto-sem-nome": "Tinto Sem Nome",
+   "touriga-franca": "Touriga Franca",
+   "touriga-femea": "Touriga Fêmea",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "valdosa": "Valdosa",
+   "varejoa": "Varejoa",
+   "verdelho-branco": "Verdelho",
+   "alva-verdial": "Verdial Branco",
+   "vinhao": "Vinhão",
+   "viosinho": "Viosinho",
+   "vital": "Vital",
+   "barca": "Barca",
+   "cinsaut": "S. Saul",
+   "heunisch-weiss": "Valente"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 3000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines with DO Porto Analytical characteristics: The designation of origin Porto can only be used by the generous wine to integrate into the category of liqueur wine. In accordance with Article 16 of the Statute of designations of origin and geographical indication of the Douro demarcated region approved by Decree-Law No 173/2009 of 3 August (Annex I to this specification), and without prejudice to the regulations of IVDP, I.P., wines of the Douro demarcated region, in relation to physicochemical characteristics, shall comply with the regulations of IVDP, I.P., after hearing the interprofessional council (see Annex I to this specification). To be entitled to the designation of origin Port the alcoholic strength by volume average natural potential of musts is at least 11 % vol., and wines must have an actual alcoholic strength by volume of between 19 % vol. and 22 % vol., with the exception of light dry white wine which may be at least 16,5 % vol. ...",
+   "original": "Vinhos com DO Porto Características analíticas: A denominação de origem Porto só pode ser utilizada pelo vinho generoso a integrar na categoria de vinho licoroso. Nos termos do art. 16.º do Estatuto das denominações de origem e indicação geográfica da região demarcada do Douro aprovado pelo Decreto-Lei n.º 173/2009, de 3 de Agosto (anexo I ao presente caderno de especificações), e sem prejuízo da regulamentação do IVDP, I. P., os vinhos da região demarcada do Douro, em relação às características físico-químicas, devem obedecer à regulamentação do IVDP, I. P., ouvido o conselho interprofissional (vide anexo I ao presente caderno de especificações). Para ter direito à denominação de origem Porto o título alcoométrico volúmico potencial natural médio dos mostos é no mínimo de 11 % vol., e os vinhos têm de apresentar um título alcoométrico volúmico adquirido compreendido entre 19 % vol. e 22 % vol., com excepção do vinho do Porto branco leve seco que pode ter, no mínimo, 16,5 % vol. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1540",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1540_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wines with DO Porto Details of the geographical area: The region extends over a total area of 250 000 hectares and is divided into three naturally distinct sub-regions (Lower Corgo, Cima Corgo and Douro Superior). Located in the northeast of Portugal, in the Douro river basin, it is surrounded by mountains that give it particular mesological and climatic characteristics. Viticulture, as the main activity for most farmers in the region, takes place under particularly harsh weather conditions in rocky soils without alternative use. For the installation of the vineyard in the region it was necessary to resort to land frame techniques in terraces in the areas of greater slopes. The forms of conduction with which the vineyard is presented are the solution found to adjust the influence of the climate and soil to the needs of the plant and the production objectives and the cultivation of the vineyard is extreme in most cases, coexisting with almond trees and olive trees in the embroidery of the plots. Product data: Port wine is a liqueur wine, produced in the region demarcated from the Douro, under peculiar conditions derived from natural factors and human factors, and is distinguished from common wines by its particular characteristics: a huge diversity of types in which it surprises a richness and intensity of incomparable aroma, a very high persistence of both aroma and flavor, a high alcoholic content (between 19 and 22% vol., with the exception of light dry white wine), in a wide range of sweetness and great diversity of colors. There is a set of traditional mentions that enable the identification of different types of Port wine. The set of natural and human elements mentioned above allows the qualitative richness of Port wine. ...",
+   "original": "Vinhos com DO Porto Elementos relativos à área geográfica: A região estende-se por uma área total de 250 000 hectares e está dividida em três sub-regiões naturalmente distintas (Baixo Corgo, Cima Corgo e Douro Superior). Situada no nordeste de Portugal, na bacia hidrográfica do Douro, encontra-se rodeada de montanhas que lhe dão características mesológicas e climáticas particulares. A viticultura, enquanto actividade principal para a maioria dos agricultores da região, desenrola-se em condições climatéricas particularmente rudes, em solos pedregosos, sem utilização alternativa. Para a instalação da vinha na região houve que recorrer a técnicas de armação do terreno em socalcos nas zonas de maiores declives. As formas de condução com que a vinha se apresenta são a solução encontrada para ajustar a influência do clima e do solo às necessidades da planta e aos objectivos de produção e a cultura da vinha é extreme na maioria dos casos, coexistindo com amendoeiras e oliveiras na bordadura das parcelas. Dados sobre o produto: O vinho do Porto é um vinho licoroso, produzido na região demarcada do Douro, sob condições peculiares derivadas de factores naturais e de factores humanos e distingue-se dos vinhos comuns pelas suas características particulares: uma enorme diversidade de tipos em que surpreende uma riqueza e intensidade de aroma incomparáveis, uma persistência muito elevada quer de aroma quer de sabor, um teor alcoólico elevado (compreendido entre os 19 e os 22% vol., com excepção do vinho branco leve seco), numa vasta gama de doçuras e grande diversidade de cores. Existe um conjunto de menções tradicionais que possibilitam a identificação dos diferentes tipos de vinho do Porto. O conjunto dos elementos naturais e humanos supra referidos permite a riqueza qualitativa do vinho do Porto. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1540",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1540_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

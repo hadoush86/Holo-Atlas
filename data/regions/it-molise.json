@@ -1,0 +1,236 @@
+{
+ "id": "it-molise",
+ "name": {
+  "local": "Molise",
+  "alt": [
+   "del Molise"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0575",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0575 — Molise / del Molise",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4892"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-molise.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.46148,
+   41.71703
+  ],
+  "bbox": [
+   13.97293,
+   41.36393,
+   15.16159,
+   42.07002
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "barbera-nera",
+   "bombino-bianco",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "fiano",
+   "garganega",
+   "greco",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "merlot-noir",
+   "montepulciano",
+   "moscato-giallo",
+   "moscato-nero-di-acqui",
+   "muscat-a-petits-grains-blancs",
+   "negro-amaro",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "primitivo",
+   "riesling-weiss",
+   "sagrantino",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Tintilia N",
+    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); TINTILIA DEL MOLISE (26012)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "fiano": "Fiano",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "negro-amaro": "Negro Amaro",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Molise White and White sparkling quality Short description of the text White Molise: color: straw yellow, more or less intense; smell: delicate, pleasing, characteristic; taste: dry, intense, harmonious; Minimum total volume alcoholic strength: 11% vol Extract not reducer minimum: 16 g/l. Molise White sparkling quality: foam: fine and persistent; color: straw yellow, more or less intense, sometimes golden; smell: intense, characteristic, harmonious; taste: demi-sec or sweet, harmonious, fragrant, characteristic; Minimum total volume alcoholic strength: 10.5% vol; Minimum non-reducer extract: 16 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Molise Sparkling white Moscato and sparkling white Moscato Short text description Spuma: fine and persistent; color: straw yellow, more or less intense, sometimes golden; smell: characteristic, harmonious; taste: demi-sec or sweet, harmonious, characteristic; Minimum total volume alcoholic strength: 10.5% vol; Minimum non-reducer extract: 16 g/l. ...",
+   "original": "Molise Bianco e Bianco spumante di qualità Breve descrizione testuale Molise Bianco: colore: giallo paglierino, più o meno intenso; odore: delicato, gradevole, caratteristico; sapore: secco, intenso, armonico; Titolo alcolometrico volumico totale minimo: 11% vol Estratto non riduttore minimo: 16 g/l. Molise Bianco spumante di qualità: spuma: fine e persistente; colore: giallo paglierino, più o meno intenso, a volte dorato; odore: intenso, caratteristico, armonico; sapore: demi-sec o dolce, armonico, fragrante, caratteristico; Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 16 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Molise Moscato bianco spumante di qualità e Moscato bianco frizzante Breve descrizione testuale Spuma: fine e persistente; colore: giallo paglierino, più o meno intenso, a volte dorato; odore: caratteristico, armonico; sapore: demi-sec o dolce, armonico, caratteristico; Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 16 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0575",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0575_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Molise or Molise The area under review, covering about two-thirds of the region, although having rather homogeneous and not very tormented orography and pedology, is characterized by slightly diferring climatic conditions, an annual average temperature of 13.5-14,8°C, and annual average rainfall of 696,8-1067 mm, which associated with the different nature of the soils and the exposure influence the quality of the grapes obtained. The autochthonous vines have well defined and easily identifiable characters that, thanks to the tangible interactions between environmental factors and used wine and wine making practices, give rise to wines with strong elements of typicality and allow to identify products in an unmistakable way",
+   "original": "Molise o del Molise La zona in esame, che copre circa i due terzi della regione, pur avendo orografia e pedologia piuttosto omogenea e non molto tormentata, è caratterizzato da condizioni climatiche leggermente diferrenti, temperatura media annua di 13,5-14,8°C, e precipitazioni medie annue di 696,8-1067 mm, che associate alla diversa natura dei suoli ed all’esposizione influenzano molto la qualità delle uve ottenute. I vitigni autoctoni hanno caratteri ben definiti e facilmente identificabili che, grazie alle tangibili interazioni tra fattori ambientali e pratiche colturali ed enologiche usate, danno origine a vini con forti elementi di tipicità e permettono di identificare i prodotti in maniera inconfondibile",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0575",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0575_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

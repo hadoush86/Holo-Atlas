@@ -1,0 +1,186 @@
+{
+ "id": "de-burgstadter-berg",
+ "name": {
+  "local": "Bürgstadter Berg"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-N1822",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2017-05-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-N1822 — Bürgstadter Berg",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14909"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-burgstadter-berg.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   9.30146,
+   49.72216
+  ],
+  "bbox": [
+   9.25858,
+   49.70346,
+   9.35638,
+   49.7417
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "bacchus-weiss",
+   "cabernet-carbon",
+   "cabernet-carol",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "kerner",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "regent",
+   "rieslaner",
+   "riesling-weiss",
+   "rondo",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "scheurebe",
+   "silvaner-blau",
+   "silvaner-gruen",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "silvaner-blau": "Blauer Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "silvaner-gruen": "Grüner Silvaner",
+   "kerner": "Kerner",
+   "merlot-noir": "Merlot",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "regent": "Regent",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "saint-laurent": "Saint Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "pinot-blanc": "Weißer Burgunder",
+   "riesling-weiss": "Weißer Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ }
+}

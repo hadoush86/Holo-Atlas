@@ -1,0 +1,114 @@
+{
+ "id": "helfensteiner",
+ "prime_name": "HELFENSTEINER",
+ "display_name": "Helfensteiner",
+ "vivc": 5345,
+ "wikidata": "Q1602105",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "BLAUER WEINSBERGER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "HELFENSTEYNER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WE S 5332",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WEINSBERG S 5332",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GERMANY",
+  "parents": [
+   "PINOT PRECOCE NOIR",
+   "SCHIAVA GROSSA"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "FRUEHBURGUNDER X SCHIAVA GROSSA",
+  "breeder": "Herold, August",
+  "year_crossed": 1931,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=5345",
+    "title": "VIVC passport 5345 — HELFENSTEINER",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=5345",
+   "title": "VIVC passport 5345 — HELFENSTEINER",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1602105",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "de-bayerischer-bodensee-landwein",
+  "de-brandenburger-landwein",
+  "de-franken",
+  "de-hessische-bergstrasse",
+  "de-landwein-main",
+  "de-landwein-neckar",
+  "de-landwein-rhein",
+  "de-landwein-rhein-neckar",
+  "de-mittelrhein",
+  "de-pfalz",
+  "de-pfalzer-landwein",
+  "de-regensburger-landwein",
+  "de-rheinburgen-landwein",
+  "de-rheingau",
+  "de-rheingauer-landwein",
+  "de-schwabischer-landwein",
+  "de-starkenburger-landwein",
+  "de-taubertaler-landwein",
+  "de-wurttemberg"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

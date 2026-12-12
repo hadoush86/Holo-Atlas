@@ -1,0 +1,246 @@
+{
+ "id": "it-gioia-del-colle",
+ "name": {
+  "local": "Gioia del Colle"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0549",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0549 — Gioia del Colle",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5503"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-gioia-del-colle.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.96742,
+   40.86621
+  ],
+  "bbox": [
+   16.61566,
+   40.69197,
+   17.2578,
+   41.03997
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "antinello",
+   "bianco-d-alessano",
+   "biancolella",
+   "bombino-bianco",
+   "bratkovina-bijela",
+   "cococciola",
+   "coda-di-volpe-bianca",
+   "fiano",
+   "garganega",
+   "greco",
+   "grillo",
+   "lagorthi",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "manzoni-bianco",
+   "marchione",
+   "minutolo",
+   "montepulciano",
+   "montonico-bianco",
+   "moscatello-selvatico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "negro-amaro",
+   "pinot-blanc",
+   "primitivo",
+   "ragusano",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "vermentino",
+   "welschriesling",
+   "zlatarica-vrgorska"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aléatico",
+   "antinello": "Antinello",
+   "ragusano": "Asprinio Bianco",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "cococciola": "Cococciola",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fiano": "Fiano",
+   "zlatarica-vrgorska": "Francavidda",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "grillo": "Grillo",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marchione": "Marchione",
+   "bratkovina-bijela": "Maresco",
+   "minutolo": "Minutolo",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "negro-amaro": "Negro Amaro",
+   "lagorthi": "Pampanuto",
+   "pinot-blanc": "Pinot Bianco",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 13000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "1.Vino DOC Gioia del Colle rosso Short text description Color: red from ruby to garnet; Odor: pleasant wine with characteristic perfume; Taste: dry, harmonious, rightly tannic; Total volume alcohol content minimum:11,50 % vol. Extract not reduced minimum:22,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Wine DOC “Gioia del Colle” White Short text description Color: white tending to the straw; Odor: pleasant with fruity, delicate characteristics; flavor: dry, fresh, harmonious. Total volume alcohol content minimum 10.50 % vol. Extract not reducer minimum 16,00 g/l. ...",
+   "original": "1.Vino DOC Gioia del colle rosso Breve descrizione testuale Colore: rosso dal rubino al granato; Odore: vinoso gradevole con profumo caratteristico; Sapore: asciutto, armonico, giustamente tannico; Titolo alcolometrico volumico totale minimo:11,50 % vol. Estratto non riduttore minimo:22,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino DOC “Gioia del Colle” Bianco Breve descrizione testuale Colore: bianco tendente al paglierino; Odore: gradevole con caratteristiche di fruttato, delicato; sapore: asciutto, fresco, armonico. Titolo alcolometrico volumico totale minimo:10,50 % vol. Estratto non riduttore minimo:16,00 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0549",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0549_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine DOC Gioia del Colle, Rosato, Rosso Riserva \"Gioia del Colle\" Bianco, \"Gioia del Colle\" Primitivo, Aleatico Dolce, Aleatico Li The area of the \"DOC Gioia del Colle\" extends in the Murgia that determines and strongly influences the climate, the exposure of the vineyards and the ventilated environment give to the particular characters, found in the typicality of the wines in 1799, the abbot denoted it “Primatics or Primative” from the Latin “primativus”, the intervention of man in the territory, over the centuries, handed down first, then developed the traditional techniques of cultivation of vine and wine.",
+   "original": "Vino DOC Gioia del colle, Rosato, Rosso Riserva \"Gioia del Colle\" Bianco,\"Gioia del Colle\" Primitivo, Aleatico Dolce, Aleatico Li L'areale della “DOC Gioia del colle” si estende nella Murgia che ne determinano e influenzano fortemente il clima, l’esposizione dei vigneti e l’ambiente ventilato conferiscono alle uve caratteri particolari, riscontrabili nella tipicità dei vini nel 1799, l’abate primicerio Francesco Filippo Indellicati fu il primo a effettuare una sorta di “selezione clonale” del Primitivo, varietà che maturava prima delle altre, pur avendo una fioritura abbastanza tardiva. la denominò “Primaticcia o Primativo” dal latino “primativus”, l’intervento dell’uomo nel territorio, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0549",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0549_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

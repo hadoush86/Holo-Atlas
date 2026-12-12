@@ -1,0 +1,322 @@
+{
+ "id": "fr-les-baux-de-provence",
+ "name": {
+  "local": "Les Baux de Provence"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0272",
+  "status": "registered",
+  "year_created": {
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3472",
+     "title": "Cahier des charges (PDO-FR-A0272, eAmbrosia attachment 3472)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 20 avril 1995 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1565 of 16 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3472",
+     "title": "Cahier des charges (PDO-FR-A0272, eAmbrosia attachment 3472)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0272 — Les Baux de Provence",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 301"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-les-baux-de-provence.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.87401,
+   43.70036
+  ],
+  "bbox": [
+   4.70467,
+   43.69325,
+   4.92389,
+   43.78598
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "roussanne",
+   "syrah",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_version": "16 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. DISPOSITIONS GENERALES - La présence d'au moins 2 cépages principaux est obligatoire dans l'encépagement ; - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion de chacun des cépages principaux est inférieure ou égale à 90 % de l'encépagement. DISPOSITIONS PAR COULEUR DES VINS - La proportion de chacun des cépages carignan N, cinsaut N et counoise N est inférieure ou égale à 30 % de l'encépagement ; Vins rouges - La proportion du cépage cabernet-sauvignon N est inférieure ou égale à 20 % de l'encépagement. - La proportion de chacun des cépages carignan N, counoise N et mourvèdre N est inférieure ou égale à 30 % de l'encépagement ; - La proportion du cépage cabernet-sauvignon N est inférieure ou égale à 20 % de Vins rosés l'encépagement ; - L'encépagement pourra, en outre, comporter les cépages listés au 1°c) ci-dessus pour la production des vins blancs, dans une proportion inférieure ou égale à 10 % de l'encépagement. - La proportion du cépage complémentaire roussanne B est comprise entre 10 % et 30 % de l'encépagement ; Vins blancs - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à celle du cépage roussanne B.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3472",
+   "title": "Cahier des charges (PDO-FR-A0272, eAmbrosia attachment 3472)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3472",
+    "title": "Cahier des charges (PDO-FR-A0272, eAmbrosia attachment 3472)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 16 novembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The appellation of origin \"Les Baux de Provence\" is reserved for still red, rosé and white wines. The wines have a minimum natural alcoholic strength by volume of 11.5%. At the packaging stage, red wines have a malic acid content of less than or equal to 0.4 grams per litre. After fermentation, the wines have a fermentable sugar content (glucose and fructose) of 4 grams per litre or less. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines, which account for 60% of production, have, thanks to a particularly favourable eco-geo-pedological context, a potential for guarding from 5 years to 10 years. They come mostly from the grenache N and syrah N (sometimes associated with the morvèdre N and cabernet-sauvignon N varieties). These wines combine robustness and finesse with a ruby and dark garnet dress, with a flattering nose of spices, \"confited\" black fruits and cocoa. Carpented, however, they have tannins of great finesse. The rosé wines (30% of production) are made more generally from the genache N and cinsaut N grape varieties. These wines have a dress ranging from salmon pink to peony. ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine « Les Baux de Provence » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de 11.5 %. Au stade du conditionnement, les vins rouges présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 4 grammes par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges, qui représentent 60 % de la production, ont, grâce à un contexte éco-géo-pédologique particulièrement favorable, un potentiel de garde de 5 ans à 10 ans. Ils sont issus majoritairement des cépages grenache N et syrah N (associés parfois aux cépages mourvèdre N et cabernet-sauvignon N). Ces vins concilient robustesse et finesse avec une robe rubis et grenat foncé, au nez flatteur d’épices, de fruits noirs « confiturés » et de cacao. Charpentés, ils présentent cependant des tanins d’une grande finesse. Les vins rosés (30 % de la production) sont élaborés plus généralement à partir des cépages grenache N et cinsaut N. Ces vins présentent une robe allant du rose saumon à la pivoine. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0272",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0272_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area corresponds to the western part of the Alpilles chain, whose highest points reach 490 meters and whose central part is occupied by the territory of the commune of Baux de Provence. This chain consists of limestone reliefs oriented east-west stretching about thirty kilometers between the Rhône, Durance and the plain of La Crau. Eroded massif, with picturesque bevel-cut reliefs in the lower Cretaceous marno-calcary formations and in the hard limestones of the Jurassic, contains small stony flats and small depressions dug in the upper Cretaceous argilites or in the sandy and limestone molasses of the Miocene, sheltering traditional vineyards and olive orchards. This topography induces a Mediterranean climate in warm and dry summers, particularly rainy autumns and spring, giving average annual precipitation of 750 mm. The Mistral, wind coming from the north, cold, often violent, blows about a hundred days a year. The average duration of insolation is 2800 hours per year. The southern slopes of the Alpilles range, by their shelter position, benefit from maritime influences, while the open north slopes, exposed to the Mistral, are cooler. Wine-growing soils develop on the application of stony slopes and collusions, in the form of glacis, dejection cones, scoops or bedded grazes. Vine plots are mainly located on terraces or hillsides on both sides of this chain. The geographical area is thus included in the territory of 7 communes of the Bouches-du-Rhône department, and the parcels intended for the harvest of grapes are defined so that the well drained foothills and stony grounds are preferred. The exceptional and rare landscapes with shredded and sparkling reliefs, at whose feet viticulture and olive cultivation have developed since Antiquity and still live in symbiosis, were immortalized by Van Gogh and made dream Alphonse Daudet on the heights of his Fontvieille mill. Description of Human Factors Contributing to Linkage As in the whole of Provence, the history of this vineyard began around 600 BC, when the Phoceans founded Marseille and introduced the vine for the first time in France. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique correspond à la partie occidentale de la chaîne des Alpilles, dont les points culminants atteignent 490 mètres et dont la partie centrale est occupée par le territoire de la commune des Baux de Provence. Cette chaîne est constituée de reliefs calcaires orientés est-ouest s’étirant sur une trentaine de kilomètres entre le Rhône, la Durance et la plaine de La Crau. Massif érodé, aux reliefs pittoresques taillés en biseau dans les formations marno-calcaires du Crétacé inférieur et dans les calcaires durs du Jurassique, il renferme de petits replats caillouteux et de petites dépressions creusées dans les argilites du Crétacé supérieur ou dans les molasses sableuses et calcaires du Miocène, abritant vignobles et vergers oléicoles traditionnels. Cette topographie induit un climat méditerranéen aux étés chauds et secs, aux automnes et aux printemps particulièrement pluvieux donnant des précipitations moyennes annuelles de 750 millimètres. Le Mistral, vent venant du nord, froid, souvent violent, souffle une centaine de jour par an. La durée d’insolation moyenne est de 2800 heures par an. Les versants méridionaux de la chaîne des Alpilles, par leur position d’abris, bénéficient d’influences maritimes, tandis que les versants nord, ouverts, exposés au Mistral, sont plus frais. Les sols viticoles se développent sur les épandages de pente et de colluvions caillouteux, prenant la forme de glacis, de cônes de déjection, d’éboulis ou de grèzes litées. Les parcelles de vigne sont principalement implantées en terrasses ou en coteaux, sur les deux versants de cette chaîne. La zone géographique est ainsi inscrite au sein du territoire de 7 communes du département des Bouches-du-Rhône, et les parcelles destinées à la récolte des raisins sont délimitées afin que soient privilégiés les piedmonts et les terrains caillouteux bien drainés. Les paysages, exceptionnels et rares, aux reliefs déchiquetés et étincelants, aux pieds desquels viticulture et oléiculture se sont développées depuis l’Antiquité et vivent encore en symbiose, ont été immortalisés par Van Gogh et ont fait rêver Alphonse Daudet sur les hauteurs de son moulin de Fontvieille. Description des facteurs humains contribuant au lien Comme au sein de l’ensemble de la Provence, l’histoire de ce vignoble a débuté vers 600 avant JC, quand les Phocéens fondent Marseille et introduisent la vigne ème pour la première fois en France. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0272",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0272_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "it-moscato-di-trani",
+ "name": {
+  "local": "Moscato di Trani"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0555",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0555 — Moscato di Trani",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5562"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-moscato-di-trani.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.25,
+   41.19281
+  ],
+  "bbox": [
+   15.87031,
+   40.94376,
+   16.75803,
+   41.44168
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "(1) DOC “Moscato di Trani” Sweet natural Short text description Color: golden yellow; Perfume: intense aroma, characteristic. Taste: sweet, velvety, harmonious. Total volume alcohol content minimum 12.50% vol. Volume alcoholic strength to be performed minimum: 2,00% vol. Extract not reduced minimum:22,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “Moscato di Trani” Liquoroso Short description textual title alcoholic total volume minimum: 18,00% vol; minimum actual volume alcoholic strength: 16,00% vol; volume alcoholic strength to be performed minimum: 2,00% vol; total acidity minimum: 4,0 g/l; extract not reduced minimum: 20,0 g/l; color: golden yellow until amber; perfume: slightly aromatic, intense, characteristic; taste: sweet, velvety, warm. ...",
+   "original": "(1) DOC “Moscato di Trani” Dolce naturale Breve descrizione testuale Colore: giallo dorato; Profumo: aroma intenso, caratteristico. Sapore: dolce, vellutato, armonico. Titolo alcolometrico volumico totale minimo:12,50% vol. Titolo alcolometrico volumico da svolgere minimo:2,00% vol. Estratto non riduttore minimo:22,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Moscato di Trani” Liquoroso Breve descrizione testuale titolo alcolometrico volumico totale minimo: 18,00% vol; titolo alcolometrico volumico effettivo minimo: 16,00% vol; titolo alcolometrico volumico da svolgere minimo: 2,00% vol; acidità totale minima: 4,0 g/l; estratto non riduttore minimo: 20,0 g/l; colore: giallo dorato sino ad ambrato; profumo: lievemente aromatico, intenso, caratteristico; sapore: dolce, vellutato, caldo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0555",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0555_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Moscato di Trani\" Located in the central part of the Murge plateau on the eastern side of the peninsula, the territory is protected by the Apennine chain from cold and humid winds. Notable is the location in the most widespread type of soils, of modest depth and high pietrosity and “complex heats” of the Moscato di Trani vines. The influence of human factors over the centuries has contributed, with experience and technology research to optimize wine production. The climate is very warm and in cold winter, with an average rainfall of 560 mm. the scarcity of water generated also by the karst phenomenon, is therefore the enchantment of artesian water.",
+   "original": "DOC \"Moscato di Trani\" Posto nella parte centrale dell’altopiano delle Murge sul versante orientale della penisola, il territorio è protetta dalla catena appenninica dai venti freddi ed umidi. Notevole è l’ubicazione nella più diffusa tipologia di suoli, di modesta profondità ed elevate pietrosità e “calcari compatti” dei vitigni Moscato di Trani. L’influenza di fattori umani nei secoli ha contribuito, con l’esperienza e la ricerca tecnologia ad ottimizzare la produzione vitivinicole. Il clima, di tipo sub-mediterraneo, in estate molto caldo ed in inverno freddo; la piovosità annuale media è di 560 mm. la scarsità di acqua generata anche dal fenomeno carsico, è conseguenza l’incetta di acqua artesiana.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0555",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0555_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

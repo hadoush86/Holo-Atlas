@@ -1,0 +1,246 @@
+{
+ "id": "fr-coteaux-du-loir",
+ "name": {
+  "local": "Coteaux du Loir"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0299",
+  "status": "registered",
+  "year_created": {
+   "value": 1948,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3104",
+     "title": "Cahier des charges (PDO-FR-A0299, eAmbrosia attachment 3104)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 12 mai 1948 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1262 of 7 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3104",
+     "title": "Cahier des charges (PDO-FR-A0299, eAmbrosia attachment 3104)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0299 — Coteaux du Loir",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1222"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-loir.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.5276,
+   47.71051
+  ],
+  "bbox": [
+   0.27683,
+   47.58626,
+   0.66565,
+   47.7856
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "chenin-blanc",
+   "cot",
+   "gamay-noir",
+   "grolleau-noir",
+   "pineau-d-aunis"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "chenin-blanc": "Chenin",
+   "cot": "Cot",
+   "gamay-noir": "Gamay",
+   "grolleau-noir": "Grolleau",
+   "pineau-d-aunis": "Pineau D'Aunis"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chenin-blanc"
+  ],
+  "roles_version": "7 octobre 2011",
+  "proportion_rules": {
+   "text": "Pour les vins rouges et rosés, la proportion du cépage pineau d'Aunis N est supérieure ou égale à 65 % de l'encépagement. La proportion de chacun des cépages accessoires est inférieure ou égale à 30 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3104",
+   "title": "Cahier des charges (PDO-FR-A0299, eAmbrosia attachment 3104)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, red or rosé wines. White wines have a minimum natural alcoholic strength by volume of 10 % Red and rosé wines have a minimum natural alcoholic strength by volume of 9.5% White and rosé wines with a fermentable sugar content (glucose+fructose) exceeding 12 g/l have a minimum natural alcoholic strength by volume of 12.5 % After packaging, the wines meet the following analytical standards: -Red wines have a fermentable sugar content (glucose + fructose) of 2 grams per litre or less. -Dried white and dried rosé wines have a fermentable sugar content (glucose + fructose) of 8 grams per litre or less. The total acidity content expressed in grams of tartaric acid per litre is not less than 2 grams per litre than the sugar content -Volatile acidity is less than or equal to: -12.2 milliequivalents per litre until 31 December of the year following that of harvest; -15.3 milliequivalents per litre until 31 December of the following year. Malolactic fermentation is completed for red wines, their malic acid content is less than or equal to 0.3 grams per litre. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges ou rosés. Les vins blancs présentent un titre alcoométrique volumique naturel minimum de 10 % Les vins rouges et rosés présentent un titre alcoométrique volumique naturel minimum de 9,5 % Les vins blancs et rosés ayant une teneur en sucres fermentescibles (glucose+fructose) supérieure à 12 g/l présentent un titre alcoométrique volumique naturel minimum de 12,5 % Après conditionnement, les vins répondent aux normes analytiques suivantes : -Les vins rouges présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. -Les vins blancs secs et les vins rosés secs présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre. La teneur en acidité totale exprimée en grammes d’acide tartrique par litre n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres -L’acidité volatile est inférieure ou égale à : -12,2 milliéquivalents par litre jusqu’au 31 décembre de l’année qui suit celle de la récolte ; -15,3 milliéquivalents par litre jusqu’au 31 décembre de l’année suivante. La fermentation malolactique est achevée pour les vins rouges, leur teneur en acide malique est inférieure ou égale à 0,3 gramme par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0299",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0299_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the link Located at the border of three provinces, Touraine, Maine and Anjou, about 40 kilometres north of the city of Tours, the geographical area covers about 30 kilometres on either side of the Loir valley and its tributary valleys. At this point, the Loir and its tributaries cut a plateau located at about 100 meters above sea level and dig deep valleys at a height of 50 meters. Cliffs, oriented mainly from east to west, and secondaryly from north to south, border these valleys. In these cliffs, hollowed cellars sink 15 metres or 20 metres underground and sometimes reach more than 150 metres in length. The width of the Loir Valley offers an open landscape, while the secondary valleys are narrower and more closed. The geographical area comprises 21 communes, including 16 south-east of the Sarthe department and 5 north-west of the Indre-et-Loire department. The precisely defined parcels for the production of grapes, are mainly installed on the slopes of the hillsides and plateau edges, have stony and healthy soils from the turonian tuff and senonian flint clays. Some plots have soils from the detritic formations of the Eocene or incorporating elements from alluvial terraces of the Loir. The climate of the geographical area is a degraded ocean climate, at the crossroads of oceanic and continental influences. The Loir acts as a thermal regulator, as well as the valleys draining cold air from the slopes. Precipitation is about 680 millimetres per year. b) - Description of Human Factors Contributing to the Link According to oral tradition, the vine was planted in the sixth century by Saint Lézin, then bishop of Angers, in the south of Sarthe in the vicinity of the commune of Marçon. It is on this commune that monks founded the priory of Saint-Lézin, attached to the abbey Saint-Julien de Tours to which he supplied a certain quantity of wines. They set up pine trees on their lands in Chahaignes more often named plant of Mayet, Gros Veronais, Black Mançais or Plant of Aunis. At that time, the Loir was already the preferred means of transport for various foodstuffs intended for the countries of northern Europe, passing through the Loire to Nantes. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Située à la limite de trois provinces, la Touraine, le Maine et l’Anjou, à environ 40 kilomètres au nord de la ville de Tours, la zone géographique s’étend sur une trentaine de kilomètres de part et d'autre de la vallée du Loir et de ses vallées affluentes. A cet endroit, le Loir et ses affluents entaillent un plateau situé à environ 100 mètres d’altitude et creusent des vallées profondes au dénivelé de 50 mètres. Des falaises, orientées principalement d’est en ouest, et secondairement du nord au sud, bordent ces vallées. Dans ces falaises, des caves creusées s’enfoncent à 15 mètres ou 20 mètres sous terre et atteignent parfois plus de 150 mètres de longueur. La largeur de la vallée du Loir offre un paysage ouvert, tandis que les vallées secondaires sont plus étroites et plus fermées. La zone géographique regroupe le territoire de 21 communes, dont 16 au sud-est du département de la Sarthe et 5 au nord-ouest du département d’Indre-et-Loire. Les parcelles précisément délimitées pour la production des raisins, sont essentiellement installées sur les pentes des coteaux et rebords de plateau, présentent des sols caillouteux et sains issus du tuffeau du Turonien et des argiles à silex du Sénonien. Quelques parcelles présentent des sols issus des formations détritiques de l’Eocène ou intégrant des éléments issus de terrasses alluviales du Loir. Le climat de la zone géographique est un climat océanique dégradé, au carrefour des influences océaniques et continentales. Le Loir exerce un rôle de régulateur thermique, ainsi que les vallées qui drainent l’air froid des coteaux. Les précipitations sont d’environ 680 millimètres par an. b) -Description des facteurs humains contribuant au lien Selon la tradition orale, de la vigne a été plantée au VIème siècle par Saint Lézin, alors évêque d’Angers, dans le sud de la Sarthe aux alentours de la commune de Marçon. C’est sur cette commune que des moines fondent le prieuré de Saint-Lézin, rattaché à l’abbaye Saint-Julien de Tours à laquelle il fournit une certaine quantité de vins. Ils implantent du pineau d’Aunis sur leurs terres à Chahaignes plus souvent nommés plant de Mayet, Gros Véronais, Mançais noir ou Plant d’Aunis. Le Loir est déjà, à cette époque, le moyen de transport privilégié pour diverses denrées destinées aux pays du nord de l'Europe, transitant par la Loire jusqu'à Nantes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0299",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0299_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

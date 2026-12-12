@@ -1,0 +1,171 @@
+{
+ "id": "ge-akhmeta",
+ "name": {
+  "local": "ახმეტა (ახმეტის მწვანე)",
+  "translit": "Akhmeta",
+  "alt": [
+   "Akhmetis Mtsvane"
+  ]
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 979",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1023",
+     "title": "National Wine Agency of Georgia: Akhmeta",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1023"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 11/05/2020. The National Wine Agency's regions page (https://wine.gov.ge/En/WineMakingRegions) names it under Kakheti (a descriptive viticulture region, not a legal unit)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/1023",
+   "title": "National Wine Agency of Georgia: Akhmeta",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1023"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mtsvane-kakhuri",
+   "khikhvi",
+   "kisi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Akhmeta\" white shall be prepared exclusively from the grapes of Kakhuri Mtsvane, vintage takes place in the micro-zone Akhmeta. Usage of other grape varieties is not permitted. Wine \"Akhmeta\" amber shall be prepared from the grapes of Kakhuri Mtsvane, and adding of Kisi and/or Khikhvi, 15 % together, from the same region, is permitted.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-akhmeta.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.30718,
+   42.01635
+  ],
+  "bbox": [
+   45.17588,
+   41.93906,
+   45.40145,
+   42.12994
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Sakobiano, Matani, Kistauri, Arashenda, Akhshani, Akhshnisvelebi, Ingeti, Osiauri, Sachale, Ozhio, Alaverdi, Chabinaani, Khorkheli, Zemo Khodasheni, Atskuri, Akhaldaba, Charekauli, Zemo Alvani, Khorbalo, Kvemo Alvani, Maghraani, Pichkhovani, Argokhi). Outline: hull of the 23 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "National Wine Agency of Georgia: product specification of Akhmeta (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "orange"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "white",
+    "sweetness": "naturally semi-dry",
+    "sugar": "4–18 g/l"
+   },
+   {
+    "colour": "white",
+    "sweetness": "naturally semi-sweet",
+    "sugar": "18–45 g/l"
+   },
+   {
+    "colour": "orange",
+    "sweetness": "dry"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 8000,
+   "min_alcohol": "white dry 11%, amber 12%, semi-dry and semi-sweet 10.5%",
+   "method": "Amber wine is fermented on its skins and stems only in qvevri (clay jars) and stays on them until at least 1 February after the harvest."
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "Appellation of origin specification: Akhmeta",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
+ }
+}

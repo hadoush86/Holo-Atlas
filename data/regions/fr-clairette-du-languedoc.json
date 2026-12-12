@@ -1,0 +1,201 @@
+{
+ "id": "fr-clairette-du-languedoc",
+ "name": {
+  "local": "Clairette du Languedoc"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-clairette-du-languedoc-adissan",
+  "fr-clairette-du-languedoc-aspiran",
+  "fr-clairette-du-languedoc-cabrieres",
+  "fr-clairette-du-languedoc-ceyras",
+  "fr-clairette-du-languedoc-fontes",
+  "fr-clairette-du-languedoc-le-bosc",
+  "fr-clairette-du-languedoc-lieuran-cabrieres",
+  "fr-clairette-du-languedoc-nizas",
+  "fr-clairette-du-languedoc-paulhan",
+  "fr-clairette-du-languedoc-peret",
+  "fr-clairette-du-languedoc-saint-andre-de-sangonis"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0486",
+  "status": "registered",
+  "year_created": {
+   "value": 1948,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1862",
+     "title": "Cahier des charges (PDO-FR-A0486, eAmbrosia attachment 1862)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 septembre 1948 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de liqueur, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1389 of 26 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1862",
+     "title": "Cahier des charges (PDO-FR-A0486, eAmbrosia attachment 1862)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0486 — Clairette du Languedoc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 541"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-clairette-du-languedoc.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.34159,
+   43.5823
+  ],
+  "bbox": [
+   3.30591,
+   43.50007,
+   3.49544,
+   43.69086
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "clairette-blanche"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "clairette-blanche": "Clairette"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "tranquilles",
+     "wine_en": "still wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1862",
+    "title": "Cahier des charges (PDO-FR-A0486, eAmbrosia attachment 1862)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 26 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the controlled label of origin \"Clairette du Languedoc\" are still white wines and white liqueur wines. The wines meet the following analytical standards: a) -White wines: After fermentation, the wines have a fermentable sugar content (glucose and fructose) of 45 grams or less per litre and a minimum natural alcoholic strength by volume of 12 % (b) -Liqueur wine: The wines have a minimum actual alcoholic strength by volume of 17 % and a minimum total alcoholic strength by volume of 21.5 %. Fermentable sugars (glucose and fructose) range from 9 grams per litre to 40 grams per litre. (c) -White wines and white liqueur wines: The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics -Dried white wines have a light yellow to strong colour and generally citrus aromas with, at the end of the mouth, a characteristic bitterness tip that prolongs the length of the wine. Consumers often recognize it as tannic. -The soft white wines may have a maximum fermentable sugar content of 45 grams per litre after fermentation. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation d'origine contrôlée \"Clairette du Languedoc\" sont des vins blancs tranquilles et des vins de liqueur blancs. Les vins répondent aux normes analytiques suivantes : a) -Vins blancs : Les vins présentent, après fermentation, une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 45 grammes par litre et un titre alcoométrique volumique naturel minimum de 12% b) -Vins de liqueur : Les vins présentent un titre alcoométrique volumique acquis minimum de 17 % et un titre alcoométrique volumique total minimum de 21,5 %. La teneur en sucres fermentescibles (glucose et fructose) est comprise entre 9 grammes par litre et 40 grammes par litre. c) -Vins blancs et vins de liqueur blancs: Les teneurs en acidité totale, en acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques -Les vins blancs secs présentent une robe jaune clair à soutenu et généralement des arômes d’agrumes avec, en fin de bouche, une pointe d’amertume caractéristique qui prolonge la longueur du vin. Les consommateurs lui reconnaissent souvent un aspect tannique. -Les vins blancs moelleux peuvent présenter après fermentation, une teneur maximale en sucres fermentescibles de 45 grammes par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0486",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0486_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The landscape of the geographical area gradually passes, from east to west, from terraces of the Hérault River, with their hills and valleys on gentle slopes, to the steeper slopes of the Shale area of Cabrières. The geographical area is bordered: -in the north, by the foothills of the Larzac plateau; -in the east, by the \"Rocher des Vierges\" and the Hérault River; -to the south, by the basaltic plateau of Nizas; -To the west, by the plateau of Neffiès, the Pic du Vissou and the Salagou region. This area is the meeting place between the primary grounds of the eastern end of the Black Mountain and the marine deposits of the Miocene, on which the Hérault and its tributaries have spread their stony alluvies. Locally, basaltic flows and pitons glaze the landscape with their dark footprint. The most characteristic soils are developed: - essentially, on medium and high stony terraces; -on the most indurable outcrops of the Miocene limestones; - on the primary grounds of the Trias; -locally, on limestones and sandstones: -on the Shale of Cabrières. The river system is formed by the tributaries of Hérault, Lergue, to the northwest and Boyne, to the southwest. The climate is Mediterranean, warm summer, mild winter. The geographical area is protected from northerly winds. The influence of sea entrances is more noticeable in the south than in the north, resulting in an average annual rainfall graduated from 500 mm to 800 mm. The geographical area covers 11 communes in the Hérault department. b) - Description of Human Factors Contributing to the Link The presence of the clairette B grape variety is widely attested throughout the central part of the Hérault department, as far as can be traced back in the history of Languedoc winemaking. In the Middle Ages, then, after the Renaissance, the wine from grapes harvested at great maturity, often \"maderid\", is known as \"Picardan\" when it drys, and \"Clairette\" when it is mellow. From the 15th century onwards, wines rich in fermentable sugars are gradually produced by mutation with alcohol. They demonstrate, as well as dry wines of type \"rancio\", a great natural aptitude for conservation. History holds that they accept both the transport by land and by sea, for the great pleasure of the Dutch, who, from 1680 onwards, made a large trade. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Le paysage de la zone géographique passe progressivement, d’est en ouest, des terrasses du fleuve Hérault, avec leurs collines et leurs vallons aux pentes douces, aux coteaux plus escarpés du secteur schisteux de Cabrières. La zone géographique est bordée : -au nord, par les contreforts du plateau du Larzac ; -à l’est, par le « Rocher des Vierges » et le fleuve Hérault; -au sud, par le plateau basaltique de Nizas ; -à l’ouest, par le plateau de Neffiès, le Pic du Vissou et la région du Salagou. Cette zone est le lieu de rencontre entre les terrains primaires de l’extrémité orientale de la Montagne Noire et les dépôts marins du Miocène, sur lesquels l’Hérault et ses affluents ont épandus leurs alluvions caillouteuses. Localement, les coulées et pitons basaltiques émaillent le paysage de leur empreinte sombre. Les sols les plus caractéristiques sont développés : -essentiellement, sur les moyennes et hautes terrasses caillouteuses ; -sur les affleurements les plus indurés des calcaires miocènes ; -sur les terrains primaires du Trias ; -localement, sur calcaires et grès : -sur les schistes de Cabrières. Le réseau hydrographique est formé par les affluents de l’Hérault, la Lergue, au nord-ouest et la Boyne, au sud-ouest. Le climat est méditerranéen, chaud l’été, doux l’hiver. La zone géographique est protégée des vents du nord. L’influence des entrées maritimes est plus perceptible au sud qu’au nord, avec pour conséquence, une pluviométrie moyenne annuelle graduée de 500 millimètres à 800 millimètres. La zone géographique s’étend sur 11 communes du département de l’Hérault. b) -Description des facteurs humains contribuant au lien La présence du cépage clairette B est très largement attestée dans toute la partie centrale du département de l’Hérault, aussi loin que l’on puisse remonter dans l’histoire de la viticulture languedocienne. Au Moyen-Âge, puis, après la Renaissance, le vin issu de raisins récoltés à grande maturité, souvent « madérisé », est connu sous le nom de « Picardan » quand il sec, et « Clairette » quand il est moelleux. ème A partir du XV siècle, les vins riches en sucres fermentescibles sont progressivement élaborés par mutage à l’alcool. Ils démontrent, ainsi que les vins secs de type « rancio », une grande aptitude naturelle à la conservation. L’histoire retient qu’ils acceptent aussi bien le transport par terre que par mer, pour le grand plaisir des Hollandais qui, dès 1680, en font grand commerce. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0486",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0486_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

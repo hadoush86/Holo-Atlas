@@ -1,0 +1,165 @@
+{
+ "id": "it-dugenta",
+ "name": {
+  "local": "Dugenta"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0256",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0256 — Dugenta",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5403"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "sciascinoso",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "primitivo",
+   "pinot-noir",
+   "piedirosso"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CODA DI VOLPE",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0256",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-dugenta.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.70397,
+   41.24264
+  ],
+  "bbox": [
+   14.35523,
+   40.97552,
+   15.1492,
+   41.48636
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF32 Benevento). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0256",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dugenta rosso novello Short description textual color: ruby red more or less intense; odor: vinoso, fruitto; taste: dry or tanned, balanced; total volume alcoholic strength minimum: 11,00% vol; total acidity minimum: 4.5 g/l; extract not reduced minimum: 18 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red Dugenta Short description textual color: ruby red more or less intense; odor: floral, fruity; taste: dry or tanned, balanced; minimum total volume alcoholic strength: 10.50% vol; total acidity minimum: 4.5 g/l; extract not reduced minimum: 18 g/l. ...",
+   "original": "Dugenta rosso novello Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: vinoso, fruttato; sapore: secco o abboccato, equilibrato; titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 18 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Dugenta rosso Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: floreale, fruttato; sapore: secco o abboccato, equilibrato; titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0256",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Dugenta The area includes the entire administrative territory of Dugenta. The surface morphology is characterized by reliefs always interspersed with karst depressions at flat bottom, and by engravings that witness the violence of ancient quaternary erosive phases as a result of localized and intense events. From the overall examination of the general characteristics of the territory, of the constitutional characteristics of the dominant soils and from the examination of the analytical data, it emerges that the area is strongly suited to the cultivation of the vine, especially if supported by suitable cultivation practices related to the workings of the soil that is hilly with altimetry between 200 and 650 meters slm",
+   "original": "Dugenta La zona comprende l’intero territorio amministrativo di Dugenta.La morfologia superficiale è caratterizzata da rilievi sempre intervallati da depressioni carsiche a fondo pianeggiante, e da incisioni che testimoniano la violenza di antiche fasi erosive quaternarie in conseguenza di eventi localizzati ed intensi. Dall’esame complessivo dei caratteri generali del territorio, dei caratteri costituzionali dei suoli dominanti e dall’esame dei dati analitici, emerge che l’area risulta fortemente vocata alla coltivazione della vite, specie se supportata da idonee pratiche colturali relative alle lavorazioni del terreno che si presenta collinare con altimetria compresa tra i 200 e i 650 metri slm",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0256",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "md-tigheci",
+ "name": {
+  "local": "Tigheci"
+ },
+ "country": "MD",
+ "parent": "md-valul-lui-traian",
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=6049",
+   "title": "AGEPI national register of appellations of origin: Tigheci (DO-16)",
+   "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_6049.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Republic of Moldova: national register of appellations of origin (DOP) (Law 66/2008 on the protection of geographical indications, appellations of origin and traditional specialities)",
+  "level": "DOP (denumire de origine protejată)",
+  "eu_type": null,
+  "register_id": "AGEPI DO-16",
+  "status": "registered",
+  "year_created": {
+   "value": 2026,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=6049",
+     "title": "AGEPI national register of appellations of origin: Tigheci (DO-16)",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_6049.txt."
+    }
+   ],
+   "note": "Year of national registration (13.04.2026)."
+  },
+  "governing_body": "AGEPI (register); National Office of Vine and Wine (ONVV)",
+  "status_note": "Registered 13.04.2026 (filed 11.09.2025). Product: 33 vinuri din struguri proaspeţi albe, roze şi roşii; vinuri albe cu macerare; vinuri spumante, vinuri spumante de calitate şi vinuri spumante de calitate de tip aromat; vinuri licoroase; vinuri din struguri stafidiţi; vinuri din struguri supracopţi / îngheţaţi."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "onitskanskii-belyi",
+   "feteasca-regala",
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "feteasca-alba",
+   "babeasca-neagra",
+   "chardonnay-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "tempranillo-tinto",
+   "floricica",
+   "sauvignon-blanc",
+   "ancellotta",
+   "carmenere",
+   "alvarinho",
+   "saperavi",
+   "aligote",
+   "viorika",
+   "kopchak",
+   "cot",
+   "merlot-noir",
+   "riton",
+   "novac",
+   "syrah"
+  ],
+  "unresolved": [
+   "Traminer rosé"
+  ],
+  "note": "Varieties named in the single document (amended version where one exists). Not linked: Traminer rosé (VIVC gives \"Traminer rosé\" as a synonym of both Gewürztraminer and Savagnin Rose).",
+  "rule_text": "Soiurile de struguri din care sunt produse vinurile cu DOP „Tigheci”. Vinurile cu DOP „Tigheci” sunt produse din soiurile sau ansamblul soiurilor de struguri clasate în „Registrul Soiurilor de Plante al Republicii Moldova” ca struguri pentru vin şi/sau în Catalogul comun al soiurilor de viță-de-vie al Uniunii Europene (The Common Catalogue of Varieties of Vine) și care sunt indicate în lista următoare: Soiuri pentru producerea vinurilor: - Cu bobul alb: Albarino A, Aligote A, Alb de Oniţcani A, Chardonnay A, Fetească Albă A, Fetească Regală A, Floricica A, Muscat Ottonel A, Pinot Gris S, Riesling de Rhin A, Riton A, Sauvignon A, Traminer rosé A, Viorica A; - Cu bobul negru: Ancelotta N, Cabernet Sauvignon N, Carmenere N, Copceac N, Feteasca Neagră N, Malbec N, Merlot N, Novac N, Pinot Noir N, Rară Neagră N, Saperavi N, Syrah N, Tempranilo N.",
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=6049",
+    "title": "AGEPI: single document (Documentul unic) for Tigheci",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_6049.pdf."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/md/md-tigheci.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   28.36526,
+   46.37677
+  ],
+  "bbox": [
+   28.13601,
+   46.09409,
+   28.57213,
+   46.68517
+  ],
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=6049",
+    "title": "AGEPI national register of appellations of origin: Tigheci (DO-16)",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_6049.txt."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/MD.zip",
+    "title": "GeoNames gazetteer, Moldova (MD.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: hull of the 90 localities the register lists, widened by 1.5 km. Approximate, not the legal limit (the register describes the area in words)."
+ }
+}

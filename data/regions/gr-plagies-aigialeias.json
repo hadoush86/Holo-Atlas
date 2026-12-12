@@ -1,0 +1,160 @@
+{
+ "id": "gr-plagies-aigialeias",
+ "name": {
+  "local": "Πλαγιές Αιγιαλείας",
+  "translit": "Plagies Aigialeias"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1563",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1563 — Πλαγιές Αιγιαλείας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7323"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "riesling-weiss",
+   "chardonnay-blanc",
+   "robola",
+   "syrah",
+   "lagorthi",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Sideritis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Volitsa Mavri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kalavritino Mavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chondromavro Kalavriton",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Psilomavro Kalavryton",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1563",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-aigialeias.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.88522,
+   38.05096
+  ],
+  "bbox": [
+   21.35107,
+   37.7809,
+   22.37297,
+   38.33868
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR232 Achaia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1563",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, red and red dry wine Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum of 11,0 % vol. - Minimum natural alcoholic strength: 10,5 % Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 -maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 -Content of wines in sulphur dioxide (total): 200 mg/L 2. 11,5 % Vol — Total alcoholic strength: Minimum 11,5 % vol. - Minimum natural alcoholic strength: 11,0 % Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 -maximum 7,0 -Flat acidity expressed in acetic acid (g/l): Maximum 1,2 -Content of wines in sulphur dioxide (total): 150 mg/L 3.Wine Dry-Wine -Minimum alcohol obtained: 11,0 % Vol. -Minimum natural alcoholic strength: - Total alcoholic strength: Minimum 11,0 % Vol. ...",
+   "original": "Οίνος λευκός , ερυθρός και ερυθρωπός ξηρός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος Ερυθρός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,2 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L 3.Οίνος Ερυθρωπός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1563",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. The \"vine plantation is an expert\" writes the traveler Pausanias in the 2nd century AD about the slopes of Aegialea, northern slopes -balconia above the Corinthian Gulf, to the outskirts of Kalavryta. The vines are cultivated here at an altitude of 300-850 m, with an unbroken continuity from ancient times to our day, by local winegrowers with special knowledge and quality discipline. Here there is the Great Cave, the monastery that in the years of the Turkish rule kept the art of winemaking alive in its underground cellars with the huge wine bars! Old Greek varieties such as Roditis and Lagthri are cultivated here and the best international ones (Chardonnay, Cabernet Sauvignon etc.) are also planted. Finally, wineries known either for their excellent quality (Oinophoros-ASPROLIthi) or for their export performance (CAVINO) or for their organic products (TETRAmythos). B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. Aegialea is a semi-mountain and mountainous vast vineyard divided into individual vineyards from Aegialea is a semi-mountain and mountainous vast vineyard divided into individual vineyards by deep ravines that have formed the rivers - torrents that pour the waters of the mountain Peloponnese into the Corinthian Gulf (Phoenika – Megani – Selinous – Kerynitis – Vuraikos – Aries - Krathi). The northern – northeastern exhibition of the slopes of Aegialea is a desirable feature for the Mediterranean vineyards because they avoid the excessive effect of the sun and exploit the cool summer meltemia. The region's general Mediterranean climate is characterized as the altitude of 270m. water with mild winter (mean the minimum temperature of the coldest January 2.9 C) and then up to 800 m. altitude as a cold-watered liquid (corresponding average minimum temperature of the coldest January 0 C) The above elements are results of the geomorphological conditions of the region that have to do with the high average elevation of B.A. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ο «ες φυτείαν αμπέλων εστίν επιτήδεια» γράφει ο περιηγητής Παυσανίας τον 2 μ.Χ. αιώνα για τις πλαγιές της Αιγιάλειας, βορεινές πλαγιές -μπαλκόνια πάνω από τον Κορινθιακό κόλπο, ως τις παρυφές των Καλαβρύτων. Τα αμπέλι καλλιεργείται εδώ σε υψόμετρο 300-850μ., με αδιάσπαστη συνέχεια από την αρχαιότητα μέχρι τις μέρες μας, από ντόπιους αμπελουργούς με ξεχωριστή γνώση και πειθαρχία ποιότητας. Εδώ υπάρχει το Μέγα Σπήλαιο, το μοναστήρι που τα χρόνια της Τουρκοκρατίας κράτησε ζωντανή την τέχνη της οινοποίησης στις υπόγειες κάβες του με τα πελώρια κρασοβάρελα! Εδώ καλλιεργούνται παλιές ελληνικές ποικιλίες όπως ο Ροδίτης και το Λαγόρθι ενώ φυτεύονται και οι καλλίτερες διεθνείς (Chardonnay, Cabernet Sauvignon κ.α.) Τέλος εδώ δραστηριοποιούνται οινοποιεία γνωστά είτε για την εξαιρετική τους ποιότητα (ΟΙΝΟΦΟΡΟΣ-ΑΣΠΡΟΛΙΘΙ) είτε για τις εξαγωγικές τους επιδόσεις (CAVINO) είτε για τας βιολογικά τους προϊόντα (ΤΕΤΡΑΜΥΘΟΣ). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η Αιγιάλεια είναι ένας ημιορεινός και ορεινός απέραντος αμπελότοπος ο οποίος διαιρείται σε επιμέρους αμπελοτόπια από Η Αιγιάλεια είναι ένας ημιορεινός και ορεινός απέραντος αμπελότοπος ο οποίος διαιρείται σε επιμέρους αμπελοτόπια από βαθιές χαράδρες που έχουν διαμορφώσει οι ποταμοί -χείμαρροι που εκβάλουν τα νερά της ορεινής Πελοποννήσου στον Κορινθιακό κόλπο (Φοίνικας – Μεγανίτης – Σελινούς -Κερυνίτης -Βουραϊκος – Κριός -Κράθις). Η βορεινή – βορειοανατολική έκθεση των πλαγιών της Αιγιάλειας είναι επιθυμητό χαρακτηριστικό για τους Μεσογειακούς αμπελώνες γιατί έτσι αποφεύγουν την υπερβολική επίδραση του ήλιου και αξιοποιούν τα δροσερά μελτέμια του καλοκαιριού. Το γενικότερο μεσογειακό κλίμα της περιοχής χαρακτηρίζεται ως το υψόμετρο των 270μ. ύφυγρο με ήπιο χειμώνα (μέση ο ελάχιστη θερμοκρασία του ψυχρότερου Ιανουαρίου 2,9 C) ενώ στην συνέχεια ως τα 800μ. υψόμετρο ως υγρό με ψυχρό ο χειμώνα (αντίστοιχη μέση ελάχιστη θερμοκρασία του ψυχρότερου Ιανουαρίου 0 C) Τα παραπάνω στοιχεία είναι αποτελέσματα των γεωμορφολογικών συνθηκών της περιοχής που έχουν να κάνουν με το υψηλό μέσο υψόμετρο της Β.Α. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1563",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

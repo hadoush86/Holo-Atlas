@@ -1,0 +1,233 @@
+{
+ "id": "it-bivongi",
+ "name": {
+  "local": "Bivongi"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0605",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0605 — Bivongi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4652"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bivongi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.48518,
+   38.45293
+  ],
+  "bbox": [
+   16.30943,
+   38.33146,
+   16.58264,
+   38.57378
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "alicante-42205",
+   "ansonica",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "castiglione",
+   "gaglioppo",
+   "greco-nero",
+   "guardavalle",
+   "guarnaccia",
+   "magliocco-canino",
+   "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-nera-di-brindisi",
+   "manzoni-bianco",
+   "marsigliana-nera",
+   "merlot-noir",
+   "montepulciano",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "nocera",
+   "pecorello",
+   "pinot-blanc",
+   "prunesta",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "alicante-42205": "Alicante",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "castiglione": "Castiglione",
+   "gaglioppo": "Gaglioppo",
+   "greco-nero": "Greco Nero",
+   "guardavalle": "Guardavalle",
+   "guarnaccia": "Guarnaccia",
+   "magliocco-canino": "Magliocco Canino",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsigliana-nera": "Marsigliana Nera",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "prunesta": "Prunesta",
+   "welschriesling": "Riesling Italico",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "pecorello": "Pecorello",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bivongi reserve Short description of textual color: more or less intense red, tending to garnet with ageing; odor: vinous, characteristic, delicate; flavor: dry, harmonious, pleasing, sometimes fruity. minimum total volume alcoholic strength: 12.5% vol; extract not reducer minimum: 20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Bivongi novello Short description textual color: ruby red more or less intense; smell: delicate, vinous, fruity; taste: from dry to crisp, fruity, fresh, harmonious. minimum total volume alcoholic strength: 12% vol; extract not reducer minimum: 20 g/l. ...",
+   "original": "Bivongi riserva Breve descrizione testuale colore: rosso più o meno intenso, tendente al granata con l’invecchiamento; odore: vinoso, caratteristico, delicato; sapore: asciutto, armonico, gradevole, talvolta fruttato. titolo alcolometrico volumico totale minimo: 12,5% vol; estratto non riduttore minimo: 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bivongi novello Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: delicato, vinoso, fruttato; sapore: da secco ad abboccato, fruttato, fresco, armonico. titolo alcolometrico volumico totale minimo: 12% vol; estratto non riduttore minimo: 20 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0605",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0605_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Bivongi The geographical area delimited includes the entire administrative territory of the municipalities of Bivongi, Camini, Caulonia, Monasterace, Pazzano, Placanica, Riace, Stignano, Stilo in the province of Reggio Calabria and Guardavalle in the province of Catanzaro. In the Bivongi area, the cultivation of the vine and the production of wine have remote origin whose territories were the cradle of the town of Kaulonia in 700 to C. Bivongi is appreciated by admirers and young people also for the round taste created by a balanced presence of glycerin and a contained alcohol.",
+   "original": "DOC Bivongi La zona geografica delimitata comprende l'intero territorio amministrativo dei comuni di Bivongi, Camini, Caulonia, Monasterace, Pazzano, Placanica, Riace, Stignano, Stilo in provincia di Reggio Calabria e Guardavalle in provincia di Catanzaro. Nella zona di Bivongi, la coltivazione della vite e la produzione del vino hanno origine remote i cui territori sono stati la culla della città di Kaulonia nel 700 a C. Il Bivongi viene apprezzato da estimatori e giovani anche per il gusto rotondo creato da una equilibrata presenza di glicerina e da una alcolicità contenuta.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0605",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0605_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

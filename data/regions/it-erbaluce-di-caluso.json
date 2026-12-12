@@ -1,0 +1,160 @@
+{
+ "id": "it-erbaluce-di-caluso",
+ "name": {
+  "local": "Erbaluce di Caluso",
+  "alt": [
+   "Caluso"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1315",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1315 — Erbaluce di Caluso / Caluso",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4828"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-erbaluce-di-caluso.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.87149,
+   45.37401
+  ],
+  "bbox": [
+   7.73128,
+   45.24459,
+   8.0922,
+   45.50288
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "erbaluce-bianca"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "erbaluce-bianca": "Erbaluce"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 11000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Erbaluce of Caluso or Caluso” also in the typology” Spumante” Short text description The Herbaluce of Caluso is straw yellow; winey smell, fine, characteristic; dry taste, fresh, characteristic. The Erbaluce of sparkling Caluso has fine and persistent foam; straw yellow color; characteristic delicate smell; fresh, fruity, characteristic flavor. Minimum total volume alcoholic strength: Stop 11,00% Vol; Spumante 11.50% Vol. Minimum actual alcoholic strength: Stop 11,00% Vol; Spumante 11.50% Vol. Minimum non-reducer extract: Stop 17,0 g/l; Spumante 17,0 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Passed Caluso Short text description Passed Caluso grass is coloured from golden yellow to dark amber; intense, characteristic smell; sweet, harmonious, full, velvety taste. Total volume alcoholic strength minimum:17,00% Vol. Minimum non-reducer extract: 26,0 g/l. ...",
+   "original": "“Erbaluce di Caluso o Caluso” anche nella tipologia” Spumante” Breve descrizione testuale L’Erbaluce di Caluso è di colore giallo paglierino; odore vinoso, fine, caratteristico; sapore secco, fresco, caratteristico. L’Erbaluce di Caluso spumante ha spuma fine e persistente; colore giallo paglierino; odore delicato caratteristico; sapore fresco, fruttato, caratteristico. Titolo alcolometrico volumico totale minimo: Fermo 11,00% Vol; Spumante 11,50% Vol. Titolo alcolometrico volumico effettivo minimo: Fermo 11,00% Vol; Spumante 11,50% Vol. Estratto non riduttore minimo: Fermo 17,0 g/l; Spumante 17,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Caluso passito Breve descrizione testuale L’erbaluce di Caluso passito è di colore dal giallo oro all’ambrato scuro; odore intenso, caratteristico; sapore dolce, armonico, pieno, vellutato. Titolo alcolometrico volumico totale minimo:17,00% Vol. Estratto non riduttore minimo: 26,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1315",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1315_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "ERBALUCE OF CALUDED or CALUDED The Erbaluce vine is an autochthonous vine introduced on site by the Romans and with good probability derived from the Greek of Fiano. It is a versatile and unique vine in the white landscape because it can be vinified the three different types: white, sparkling, passito. The cultivation technique is the bald pergola formed by an interfila of more than 5 meters with about a thousand strains per hectare. The pruning is long branches because Erbaluce is not productive on the first three or four basal gems. Particular is the collection of grapes for the passito typology that is placed on the graticci in local specials for the natural appearance.",
+   "original": "ERBALUCE di CALUSO o CALUSO Il vitigno Erbaluce è un vitigno autoctono introdotto in loco dai romani e con buona probabilità derivante dal Greco di Fiano. E’ un vitigno versatile e unico nel panorama dei bianchi perché può essere vinificato i tre tipologie diverse: bianco, spumante, passito. La tecnica di coltura è la pergola calusiese formata da un’interfila di oltre 5 metri con circa mille ceppi per ettaro. La potatura è a tralci lunghi perché l’Erbaluce non è produttiva sui prime tre o quattro gemme basali. Particolare è la raccolta dell’uva per la tipologia passito che viene adagiata sui graticci in appositi locali per l’appassimento naturale.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1315",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1315_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

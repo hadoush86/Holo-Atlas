@@ -1,0 +1,187 @@
+{
+ "id": "pt-lagos",
+ "name": {
+  "local": "Lagos"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1454",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1454 — Lagos",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5202"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-lagos.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.79087,
+   37.21752
+  ],
+  "bbox": [
+   -8.99711,
+   36.9935,
+   -8.61915,
+   37.44277
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "arinto",
+   "cabernet-sauvignon",
+   "castelao",
+   "manteudo",
+   "monvedro",
+   "muscat-of-alexandria",
+   "siria",
+   "tempranillo-tinto",
+   "touriga-nacional"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   },
+   {
+    "name": "Negra Mole N",
+    "why": "ambiguous homonym in VIVC: NEGRU MOALE (8464); MOLLAR CANO (7901); MOLAR (15678)"
+   },
+   {
+    "name": "Perrum B",
+    "why": "ambiguous homonym in VIVC: PERRUM BRANCO (9183); PALOMINO FINO (8888)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "castelao": "Castelão",
+   "manteudo": "Manteúdo",
+   "monvedro": "Monvedro",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "siria": "Síria",
+   "touriga-nacional": "Touriga Nacional"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines with DO Lakes Analytical characteristics: Red wines with DO Lagos must have a minimum alcoholic strength of 12% vol. while white wines should have a minimum alcoholic strength of 11.5% . Organoleptic characteristics: From an organoleptic point of view, wines with DO Lagos must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the Technical Procedures. Wines with DO Lagos, white and red should be clear or slightly opaline, only if the wine is slightly opal when it is in storage or in other packaging, except bottled or packed wine. The white wine should have a color between citrus and straw yellow and red wine that is usually opened of color and should have a ruby tone that with aging evolves to a topaz tone. White wines are usually delicate and soft with aroma and taste characteristic of a hot zone, with some minerality; red wines, usually more robust and tanninous, are velvety and little full-bodied, slightly acidic and with very fruity aromas.",
+   "original": "Vinhos com DO Lagos Características analíticas: Os vinhos tintos com DO Lagos devem apresentar um Título Alcoométrico Mínimo de 12% vol. enquanto que os vinhos brancos, dever ter um Título Alcoométrico Mínimo de 11,5% . Características organolépticas: Do ponto de vista organoléptico, os vinhos com DO Lagos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Os vinhos com DO Lagos, brancos e tintos devem apresentar-se límpidos ou ligeiramente opalinos, apenas sendo admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado. O vinho branco deve apresentar uma cor entre citrino e o amarelo palha e o vinho tinto que é geralmente aberto de cor e deve apresentar um tom rubi que com o envelhecimento evolui para um tom topázio. Os vinhos brancos são normalmente delicados e suaves apresentam aroma e sabor característicos duma zona quente, com alguma mineralidade; os vinhos tintos, geralmente mais robustos e taninosos, são aveludados e pouco encorpados, ligeiramente acídulos e com aromas bastante frutados.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1454",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1454_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine DO Lagos Elements for the geographical area: The southern location of this region and the protection provided by the mountainous barrier against the cold winds of the North and the exposure in south-facing amphitheatre cause the climate to be markedly Mediterranean: hot, dry, low windy, very low thermal amplitudes and with an average of sunstroke above 3000 hours per year. The natural limit of DO Lagos, in the municipality of Aljezur, is the river of Odeceixe and the soils on which vineyards for the production of wine products with the right to DO Lagos can be installed contribute to a large extent to their differentiation, quality and intrinsic characteristics. The soils are litholic, non-humic, sandstones, Silves gres or similar, normal psamitic and parahydromorphic regosols, red or yellow Mediterranean soils of sandstones and breed, or related deposits and podzollized soils of coarse sands and sandstones. The vineyards suitable for the production of DO Lagos are located in rougher areas, more rocky and less fertility land and usually with the N/S orientation. They are subject to the maritime influence of the Atlantic Ocean, are also flogged by winds, so the climate has higher relative humidity and higher thermal amplitudes. The harvests are usually later in this region. The vines intended for the production of wines and wine products DO Lagos shall be, or shall be installed, on soils with the characteristics indicated and shall be exposed to that production. Product data: From an organoleptic point of view, wines with DO Lagos must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the Technical Procedures. Wines with DO Lagos, white and red should be clear or slightly opaline, with a colour between citrus and straw yellow, while red wine is generally more open in color, and should have a ruby hue that with aging evolves to a topaz tone. White wines are usually delicate and soft with aroma and taste characteristic of a hot zone, with some minerality; red wines, usually more robust and tanninous, are velvety and little full-bodied, slightly acidic and with very fruity aromas. ...",
+   "original": "Vinhos DO Lagos Elementos relativos à área geográfica: A localização meridional desta região e a protecção assegurada pela barreira montanhosa contra os ventos frios do Norte e a exposição em anfiteatro virado ao Sul fazem com que o clima seja acentuadamente mediterrânico: quente, seco, pouco ventoso, amplitudes térmicas muito reduzidas e com uma média de insolação acima das 3000 horas de sol por ano. O limite natural da DO Lagos, no município de Aljezur é a ribeira de Odeceixe e os solos nos quais podem estar instaladas as vinhas destinadas à produção de produtos vínicos com direito à DO Lagos contribuem em grande parte para a sua diferenciação, qualidade e as suas características intrínsecas. Os solos são litólicos, não húmicos, de arenitos, grés de Silves ou afins, regossolos psamíticos normais e para-hidromórficos, solos mediterrânicos vermelhos ou amarelos de arenitos e de raña, ou depósitos afins e solos podzolizados de areias e arenitos grosseiros. As vinhas aptas à produção da DO Lagos encontram-se instaladas em zonas mais agrestes, de terrenos mais pedregosos e de menor fertilidade e geralmente com a orientação N/S. Estão sujeitas à influência marítima do oceano atlântico, também são fustigadas por ventos, pelo que o clima apresenta uma humidade relativa mais elevada e maiores amplitudes térmicas. As vindimas são geralmente mais tardias nesta região. As vinhas destinadas à produção dos vinhos e produtos vitivinícolas DO Lagos devem estar, ou ser instaladas, em solos com as características indicadas e apresentar exposição aconselhável àquela produção. Dados sobre o produto: Do ponto de vista organoléptico, os vinhos com DO Lagos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Os vinhos com DO Lagos, brancos e tintos devem apresentar-se límpidos ou ligeiramente opalinos, comuma cor entre citrino e o amarelo palha enquanto que o vinho tinto se apresenta geralmente mais aberto de cor, devendo ter uma tonalidade rubi que com o envelhecimento evolui para um tom topázio. Os vinhos brancos são normalmente delicados e suaves apresentam aroma e sabor característicos duma zona quente, com alguma mineralidade; os vinhos tintos, geralmente mais robustos e taninosos, são aveludados e pouco encorpados, ligeiramente acídulos e com aromas bastante frutados. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1454",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1454_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

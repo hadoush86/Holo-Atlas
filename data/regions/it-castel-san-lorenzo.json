@@ -1,0 +1,305 @@
+{
+ "id": "it-castel-san-lorenzo",
+ "name": {
+  "local": "Castel San Lorenzo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0242",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0242 — Castel San Lorenzo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4803"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-castel-san-lorenzo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.20365,
+   40.44069
+  ],
+  "bbox": [
+   15.06688,
+   40.32771,
+   15.35411,
+   40.55417
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "barbera-nera",
+   "barbera-sarda",
+   "biancolella",
+   "bombino-bianco",
+   "bombino-nero",
+   "bovale",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "caddiu",
+   "calabrese",
+   "canaiolo-nero",
+   "carignan-noir",
+   "cesanese-comune",
+   "coda-di-volpe-bianca",
+   "cot",
+   "croatina",
+   "dolcetto",
+   "fenile",
+   "fiano",
+   "fiudedda",
+   "forastera",
+   "gaglioppo",
+   "garnacha-tinta",
+   "ginestra",
+   "giro-nero",
+   "graciano",
+   "greco",
+   "gregu-nieddu",
+   "lagorthi",
+   "malvasia-bianca",
+   "marzemino",
+   "medrulinu",
+   "merlot-noir",
+   "molinera",
+   "monica-nera",
+   "montepulciano",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "nera-del-ponte",
+   "nieddera",
+   "nieddu-mannu",
+   "nigheddu-polchinu",
+   "pascale-di-cagliari",
+   "pepella",
+   "piedirosso",
+   "pinot-noir",
+   "primitivo",
+   "procu-nieddu",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "ripolo",
+   "saluda-e-passa",
+   "sangiovese",
+   "sciaccarello",
+   "sciascinoso",
+   "syrah",
+   "teroldego",
+   "tintore",
+   "trebbiano-toscano",
+   "tronto"
+  ],
+  "unresolved": [
+   {
+    "name": "Bovale Grande N",
+    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); NIEDDU MANNU (8546)"
+   },
+   {
+    "name": "Caricagiola N",
+    "why": "ambiguous: [761, 8951]"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "molinera": "Albaranzeuli Nero",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "barbera-sarda": "Barbera Sarda",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "bovale": "Bovale",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caddiu": "Caddiu",
+   "graciano": "Cagnulari",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "carignan-noir": "Carignano",
+   "cesanese-comune": "Cesanese Comune",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "fenile": "Fenile",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "gaglioppo": "Gaglioppo",
+   "ginestra": "Ginestra",
+   "greco": "Greco",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "monica-nera": "Monica",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nebbiolo": "Nebbiolo",
+   "nieddera": "Nieddera",
+   "nieddu-mannu": "Nieddu Mannu",
+   "pascale-di-cagliari": "Pascale",
+   "pepella": "Pepella",
+   "piedirosso": "Piedirosso",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "ripolo": "Ripolo",
+   "sangiovese": "Sangiovese",
+   "sciascinoso": "Sciascinoso",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "tintore": "Tintore",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "tronto": "Tronto",
+   "lagorthi": "Verdeca",
+   "fiudedda": "Fiudedda",
+   "giro-nero": "Giro'",
+   "gregu-nieddu": "Gregu Nieddu",
+   "medrulinu": "Medrulinu",
+   "nera-del-ponte": "Nera Del Ponte",
+   "sciaccarello": "Niedda Carta",
+   "nigheddu-polchinu": "Nigheddu Polchinu",
+   "procu-nieddu": "Procu Nieddu",
+   "saluda-e-passa": "Saluda E Passa"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "«Castel San Lorenzo» Rosso: Brief description textual title alcoholic total volume minimum: 11.50% vol; total acidity minimum: 5.5 g/l; extract not reducer minimum: 19.0 g/l. color: ruby more or less intense; smell: vinous, characteristic, sometimes fruity; taste: dry, slightly acidic, rightly tannic, harmonious; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): «Castel San Lorenzo» Rosato: Brief description textual title alcoholic total volume minimum: 11.50% vol; total acidity minimum: 5,0 g/l; extract not reducer minimum: 17.0 g/l. ...",
+   "original": "«Castel San Lorenzo» Rosso: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale minima: 5,5 g/l; estratto non riduttore minimo: 19,0 g/l. colore: rubino più o meno intenso; odore: vinoso, caratteristico, a volte fruttato; sapore: secco, leggermente acidulo, giustamente tannico, armonico; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Castel San Lorenzo» Rosato: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Castel San Lorenzo The historians from the 18th century claim that the rational diffusion of the vine on the hills of the Valley of Calore. This area embraces a series of municipalities whose inhabitants have a centuries-old vocation: the cultivation of the vine. A vocation that must be more and more valued, as they must be exalted and appreciated the laboriousness, culture the historical and rural traditions of a population that has been able to shape their lives by taking the opportunities that historical events have offered over the years. The wines are balanced in all types, both taste and smell where the prevailing aromas typical of mainly native vines are found.",
+   "original": "Castel San Lorenzo Gli storici risalenti al 18° secolo affermano che la diffusione razionale della vite sulle colline della Valle del Calore. Tale zona abbraccia una serie di comuni i cui abitanti hanno una secolare vocazione: la coltivazione della vite. Una vocazione che va sempre più valorizzata, così come vanno esaltate ed apprezzate la laboriosità, la cultura le tradizioni storiche e rurali di una popolazione che ha saputo plasmare la propria vita cogliendo le opportunità che le vicende storiche hanno offerto nel corso degli anni. I vini si presentano equilibrati in tutte le tipologie sia al sapore, all’odore ove si riscontrano aromi prevalenti tipici dei vitigni prevalentemente autoctoni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

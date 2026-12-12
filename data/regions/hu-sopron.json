@@ -1,0 +1,209 @@
+{
+ "id": "hu-sopron",
+ "name": {
+  "local": "Sopron",
+  "alt": [
+   "Soproni"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1504",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "other_register_ids": [
+   "PDO-HU-A1504-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1504 — Sopron / Soproni",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8108"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1504-AM03 — Sopron / Soproni",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 23099"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-sopron.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.58939,
+   47.66034
+  ],
+  "bbox": [
+   16.4169,
+   47.18453,
+   16.95173,
+   47.76037
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "dornfelder",
+   "feteasca-regala",
+   "furmint",
+   "irsai-oliver",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "dornfelder": "Dornfelder",
+   "furmint": "Furmint",
+   "irsai-oliver": "Irsai Oliver",
+   "feteasca-regala": "Királyleányka",
+   "veltliner-fruehrot": "Korai Piros Veltelíni",
+   "blaufraenkisch": "Kékfrankos",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Champagne Short text description Light-coloured, fixed-acid, aromatic structure characteristic of citrus and fruity grape varieties, essentially of a fresh character. Typical fruity aroma champagne. Persistent, high-quality self-preservation. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total of 4,5 tartaric acid (g / l) acidity: Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): wine - white Short description Fresh, dry, light white wines: light white wines: pale, fresh, fresh wines with appropriate cellar echnics, showing extremely beautiful acids; with a simple fragrance and taste world without traces of barrel maturation. Fragrant or floral white wines: light or medium-body, dry, semi-sweet or sweet white wines, showing vivid acids, which are always marked with spicy, flowery or fruity odors. Its main characteristics are pure and definite odors. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total of 4,5 tartaric acid (g / l) acid content: Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): wine-rosé Short text description The rosé is light, fruity and acidic....",
+   "original": "pezsgő Rövid szöveges leírás Halvány színű, határozott savú, citrusos, gyümölcsös szőlőfajtára jellemző aromájú szerkezet, alapvetően üde jelleg. Jellemzően gyümölcsös aromájú pezsgő. Tartós, jó minőségű gyöngyözéssel. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): bor -fehér Rövid szöveges leírás Friss, száraz, könnyű fehérborok: halvány színű, üde fehérborok, megfelelő pincetechnikával, rendkívül szép savakat felmutatva; a hordós érlelés nyomait nélkülöző, egyszerű illat-és ízvilággal. Illatos vagy florális fehér borok: Könnyű vagy közepesen testes, száraz, félédes vagy édes fehérborok, élénk savakat felmutatva, melyek meghatározó jegye mindig a fűszeres, virágos vagy gyümölcsös illat. Főbb jellemzői a tiszta és határozott illatok. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): bor -rozé Rövid szöveges leírás A rozék könnyedek, gyümölcsösek, savhangsúlyosak. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1504",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1504_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The extension of the Alps and the encounter of the Small Plain, the varied terrain and soil conditions, the equalized climate, the large water surface of Lake Infectious Lake provide the ability to produce excellent wines. Due to this, the sufficient acidity and sugar content of the grapes grown here is ensured. Botrytis appears in the pool of Lake Infectious Lake due to the autumn morning mating. Minerality is a dominant mark in wines produced from grapes in stone areas. Wine has been a great part of tourism for a long time, and it is important for wine producers to offer their guests various wines. In addition to the dominant red wines, dry and sweet white wines, rye and sparkling wines also enrich the wine region.",
+   "original": "Az Alpok nyúlványai és a Kisalföld találkozása, a változatos domborzati és talajviszonyok, a kiegyenlített klíma, a Fertő-tó nagy vízfelülete e terület alkalmasságát biztosítja kiváló borok termelésére. Ennek köszönhetően biztosított az itt termő szőlők kellő sav-és cukortartalma. A Fertő-tó medencéjében az őszi reggeli párásodás következtében megjelenik a botrytisz. A köves területeken termett szőlőből készült borokban meghatározó jegy az ásványosság. A bor régóta nagy szerepet kap a turizmusban, fontos, hogy a bortermelők többféle bort tudjanak kínálni vendégeiknek. Így a domináns vörösborok mellett száraz és édes fehérborok, rozék, valamint pezsgők is a borvidék kínálatát gazdagítják.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1504",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1504_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

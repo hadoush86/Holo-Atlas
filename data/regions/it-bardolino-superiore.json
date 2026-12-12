@@ -1,0 +1,257 @@
+{
+ "id": "it-bardolino-superiore",
+ "name": {
+  "local": "Bardolino Superiore"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0437",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0437 — Bardolino Superiore",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4022"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bardolino-superiore.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.7215,
+   45.51427
+  ],
+  "bbox": [
+   10.62297,
+   45.36775,
+   10.9161,
+   45.66179
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "aspiran-bouschet",
+   "barbera-nera",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "corbina",
+   "corvina-veronese",
+   "corvinone-veronese",
+   "croatina",
+   "dindarella",
+   "forsellina",
+   "gamay-noir",
+   "gosen",
+   "iasma-eco-1",
+   "iasma-eco-2",
+   "julius",
+   "lagrein",
+   "lambrusco-a-foglia-frastagliata",
+   "lambrusco-del-casetta",
+   "marselan",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "molinara",
+   "oseleta",
+   "pinot-noir",
+   "prior",
+   "raboso-veronese",
+   "rebo",
+   "regent",
+   "rondinella",
+   "rossignola",
+   "sangiovese",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "sennen",
+   "syrah",
+   "teroldego",
+   "turchetta",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Negrara N",
+    "why": "ambiguous: [8448, 8449, 22682]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "lambrusco-del-casetta": "Casetta",
+   "corbina": "Corbina",
+   "corvina-veronese": "Corvina",
+   "corvinone-veronese": "Corvinone",
+   "croatina": "Croatina",
+   "dindarella": "Dindarella",
+   "forsellina": "Forsellina",
+   "gamay-noir": "Gamay",
+   "gosen": "Gosen",
+   "lagrein": "Lagrein",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "molinara": "Molinara",
+   "oseleta": "Oseleta",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "regent": "Regent",
+   "rondinella": "Rondinella",
+   "rossignola": "Rossignola",
+   "sangiovese": "Sangiovese",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "sennen": "Sennen",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "turchetta": "Turchetta",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "iasma-eco-1": "Iasma Eco 1",
+   "iasma-eco-2": "Iasma Eco 2",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "prior": "Prior",
+   "aspiran-bouschet": "Spigamonti"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bardolino Superiore, Bardolino Superiore Classico Short text description The Bardolino Superiore wine, has an intense ruby red color with garnet reflections with ageing; aromas of small red fruits, flowers and spices, savory taste, with fruity hints, also in relation to the period of aging. Total alcoholic strength minimum 12,00% vol, extract not reduced minimum 22 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Bardolino Superiore, Bardolino Superiore Classico Breve descrizione testuale Il vino Bardolino Superiore, presenta un colore rosso rubino intenso dai riflessi granato con l’invecchiamento; profumi di piccoli frutti rossi, fiori e spezie, gusto sapido, con accenni fruttati, in relazione anche al periodo di affinamento. Titolo alcolometrico volumico totale minimo 12,00% vol, estratto non riduttore minimo 22 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0437",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0437_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Bardolino Superiore The mild climate of Lake Garda, contained summer rains and the happy exposure of the soils determine the excellent maturation of the grapes and wines with good phenolic composition and strong fruity scents of strawberry and raspberry. The structure and composition of the moronic soils give the Bardolino Superiore, good structure and peculiar sapidity. The use by the less vigorous winemakers of clones and the manual thinning of the bunches, allow to obtain already in vineyard, yield/ha lower, more concentrated grape, rich in aromas and, consequently, a wine with particular structure and longevity to aging, testified since 1890, protected by the Consortium from 1926 and DOC of 1968",
+   "original": "Bardolino Superiore Il clima mite del lago di Garda, piogge estive contenute e l’esposizione felice dei terreni determinano l’ottimale maturazione delle uve e vini con buona composizione fenolica e spiccati sentori fruttati di fragola e lampone.La struttura e composizione dei suoli morenici conferiscono al Bardolino Superiore, buona struttura e peculiare sapidità. L’uso da parte dei viticoltori di cloni meno vigorosi e il diradamento manuale dei grappoli, permettono di ottenere già in vigneto, resa/ha più bassa, uva più concentrata, ricca di aromi e, di conseguenza, un vino dotato di particolare struttura e longevità all’invecchiamento, testimoniata dal 1890, tutelata dal Consorzio dal 1926 e da DOC del 1968",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0437",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0437_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

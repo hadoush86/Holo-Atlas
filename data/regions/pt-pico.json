@@ -1,0 +1,177 @@
+{
+ "id": "pt-pico",
+ "name": {
+  "local": "Pico"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1445",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1445 — Pico",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10925"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-pico.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -28.46593,
+   38.50176
+  ],
+  "bbox": [
+   -28.54188,
+   38.40434,
+   -28.0282,
+   38.56127
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "arinto",
+   "boal-branco",
+   "fernao-pires",
+   "galego-dourado",
+   "generosa",
+   "sercial",
+   "terrantez",
+   "terrantez-do-pico",
+   "verdelho-branco"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia B",
+    "why": "ambiguous: [107, 213, 2473, 2742, 5082, 5648, 7256, 7266, 7269, 9927, 12231, 12628, 12989, 13127, 15162, 15674, 15676, 17676, 17689, 22730, 22968, 23555, 40880]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arinto": "Arinto",
+   "boal-branco": "Boal Branco",
+   "fernao-pires": "Fernão Pires",
+   "galego-dourado": "Galego Dourado",
+   "generosa": "Generosa",
+   "sercial": "Sercial",
+   "terrantez": "Terrantez",
+   "terrantez-do-pico": "Terrantez Do Pico",
+   "verdelho-branco": "Verdelho"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine Licoroso with DO Pico Brief textual description Liqueur wine with DO Pico must have a total alcoholic volume of 16% vol or more. Liqueur wine with DO Pico is a generous wine, usually dry or half dry, although it can also be sweet. The liqueur wines with DO Pico, have a complex aroma to spices, are full-bodied and well-structured. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (in % vol): Minimum total acidity: Maximum volatile acid (in milliequivalents per litre): Maximum total sulphur dioxide (in milligrams per litre):",
+   "original": "Vinho Licoroso com DO Pico Descrição textual sucinta O vinho licoroso com DO Pico deve ter um título alccométrico volúmico total igual ou superior a 16% vol. O vinho licoroso com DO Pico, é um vinho generoso, habitualmente seco ou meio seco, embora também possa ser doce. Os vinhos licorosos com DO Pico, apresentam um aroma complexo a especiarias, são encorpados e bem estruturados. Características analíticas gerais Título alcoométrico total máximo (em % vol): Título alcoométrico adquirido mínimo (em % vol): Acidez total mínima: Acidez volátil máxima (em miliequivalentes por litro): Dióxido de enxofre total máximo (em miligramas por litro):",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1445",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1445_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Liqueur wines with DO Pico The planting of the vineyard on the island of Pico was introduced by the Franciscan friars who, by verifying conditions identical to those of Sicily, brought from the Italian island several plants of the best known variety, Verdelho, for the production of liqueur wine. The geographical area of this region covers part of the municipalities of Madalena, São Roque and Lajes, where the climate is characterized by weak thermal amplitudes and high rainfall, regularly distributed during the year. The grape varieties that give rise to liqueur wine with the right to DO Pico are planted in crevices in the basalt, protected by loose volcanic stone walls, few meters from the sea, and up to an altitude of 100 meters. They are a unique landscape, classified in 2004 as World Heritage Site by UNESCO. Liqueur wines with DO Pico have some complexity of spice aromas. When it is a liqueur wine that can sometimes be \"sweet\", it is usually dry or half dry, full-bodied and well-structured. Volcanic region, in the lands where the vineyards are cultivated, lava stones - the \"crosses\" - are removed until land is found, delimiting, with them, plots - the \"curraletas\" - through walls, which gives some singularity to the landscape. In the Azores vineyards must be planted in places where they are naturally sheltered from the sea or are protected by human action. The corrals are stone walls where the vines are planted that are supported by the wind and the “resalga” of the sea. In the coldest period, the rods are lowered, laying heavy stones on them; in the warmer periods, they are raised either by means of the same stones, or by means of canes or rods in Y, by means of beech - the so-called ‘tricks’. In climatic terms, like the other islands of the archipelago, the climate is temperate oceanic rarely exceeding 24oC of average air temperature and rarely descending to 14oC. The climate is, however, slightly drier than in the other islands, a factor that has led, since the beginning of colonization in the 15th century, to the planting of the vineyard in a large extent. The climate conditions of this island of the Azorean archipelago with vineyards implanted in volcanic lands where the most important variety is Verdelho, whose expansion was rapid and abundant. ...",
+   "original": "Vinhos licorosos com DO Pico O plantio da vinha na ilha do Pico terá sido introduzido pelos frades franciscanos que, ao verificarem condições idênticas às da Sicília, trouxeram da ilha italiana várias plantas da casta mais conhecida, o Verdelho, para a produção de vinho licoroso. A área geográfica desta região abrange parte dos concelhos da Madalena, de São Roque e das Lajes, onde o clima se caracteriza por fracas amplitudes térmicas e precipitações elevadas, regularmente distribuídas durante o ano. As castas que dão origem ao vinho licoroso com direito à DO Pico são plantadas em fendas no basalto, protegidas por muros de pedra vulcânica solta, a escassos metros do mar, e até a uma altitude de 100 metros. Constituem uma paisagem única, classificada em 2004 como Património da Humanidade, pela UNESCO. Os vinhos licorosos com DO Pico apresentam alguma complexidade de aromas a especiarias. Tratando-se de um vinho licoroso que por vezes pode ser \"doce\", é habitualmente seco ou meio seco, encorpado e bem estruturado. Região de origem vulcânica, nos terrenos onde se cultivam as vinhas, são retiradas pedras de lava -as \"travessas\" -até se encontrar terra, delimitando-se, com elas, parcelas -as \"curraletas\" -por meio de muros, o que dá alguma singularidade à paisagem. Nos Açores as vinhas têm de ser plantadas em locais onde fiquem naturalmente abrigadas do mar ou então são protegidas por acção do Homem. Os currais, são muros de pedras onde se plantam as vinhas que desta forma ficam amparadas do vento e da “ressalga” do mar. No período mais frio, as varas são rebaixadas, pondo-se-lhes em cima pedras pesadas; nos períodos mais quentes, são levantadas quer por meio das mesmas pedras, quer por intermédio de canas ou de varas em Y, de faia -os chamados «trinchões». Em termos climáticos, tal como as demais ilhas do arquipélago, o clima é temperado oceânico raramente ultrapassando os 24ºC de temperatura média do ar e raramente descendo aos 14ºC. O clima é contudo um pouco mais seco que nas demais ilhas factor que levou, desde o inicio da colonização no séc. XV, à plantação da vinha em larga extensão. As condições edafo-climáticas desta ilha do arquipélago açoriano com vinhas implantadas em terrenos de origem vulcânica onde a casta mais importante é o Verdelho,cuja expansão foi rápida e abundante. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1445",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1445_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

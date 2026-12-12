@@ -1,0 +1,154 @@
+{
+ "id": "be-vin-de-pays-des-jardins-de-wallonie",
+ "name": {
+  "local": "Vin de pays des jardins de Wallonie"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-BE-A0010",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-BE-A0010 — Vin de pays des jardins de Wallonie",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5344"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabertin",
+   "cabernet-jura",
+   "bronner-17129",
+   "auxerrois",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "helios",
+   "chardonnay-blanc",
+   "mueller-thurgau-weiss",
+   "leon-millot",
+   "solaris",
+   "sirius",
+   "saint-laurent",
+   "rondo",
+   "regent",
+   "pinotin",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "phoenix"
+  ],
+  "unresolved": [
+   {
+    "name": "sieger",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-vin-de-pays-des-jardins-de-wallonie.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.401,
+   50.15486
+  ],
+  "bbox": [
+   2.84672,
+   49.49724,
+   6.40503,
+   50.81192
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BE3 Région wallonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics Short text description The minimum natural alcoholic strength by volume is 8 % vol. The residual sugar content must be less than 8 g/l. The total acidity shall be between 4 and 7 g/l expressed in H2SO4. The maximum volatile acidity is 18 mq/l for red wines and 20 mq/l for white and rosé wines. The maximum total sulphur dioxide content is 150 mg/l for red wines and 200 mg/l for white and rosé wines. General analytical characteristics Maximum total alcoholic strength (% volume) Alcoholometric title 9 minimum actual (% volume) Minimum total acidity Maximum volatile acidity 20 (in milliequivalents per litre) Maximum content in 200 total sulphur dioxide (in milligrams per litre) Organoleptic characteristics Short text description The wines are still white, red or rosy. The dress of white wines is little pronounced, that of red wines is well supported. All wines must be clear. The nose is frank and marked enough to recall the grape varieties. In the palate, the wines have a typical acidity that gives them freshness and a lively attack, the finish is mineral for whites, subtly bitter for reds. The wines are dry and fruity, they express the varietal typicality of the grape varieties. ...",
+   "original": "Caractéristiques analytiques Description textuelle concise Le titre alcoométrique volumique naturel minimal est de 8 % vol. La teneur en sucre résiduels doit être inférieure à 8 g/l. L'acidité totale doit être comprise entre 4 et 7 g/l exprimée en H2SO4. L'acidité volatile maximale est de 18 méq/l pour les vins rouge et de 20méq/l pour les vins blancs et rosés. La teneur maximale en anhydride sulfureux totale est de 150 mg/l pour les vins rouges et de 200 mg/l pour les vins blancs et rosés. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique 9 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 20 (en milliéquivalents par litre) Teneur maximale en 200 anhydride sulfureux total (en milligrammes par litre) Caractéristiques organoleptiques Description textuelle concise Les vins sont tranquilles blancs, rouges ou rosés. La robe des vins blancs est peu prononcée, celle des vins rouges est bien soutenue. Tous les vins doivent être limpides. Le nez est franc et assez marqué pour rappeler les cépages. En bouche, les vins présentent une acidité typique qui leur confère de la fraîcheur et une attaque vive, la finale est minérale pour les blancs, subtilement amère pour les rouges. Les vins sont secs et fruités, ils expriment la typicité variétale des cépages . …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BE-A0010",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Country wine of the Gardens of Wallonia The humid temperate climate and rich and diverse soils characterize Wallonia and the wine produced there. The vineyards are made up of varieties adapted to the cold, traditional and interspecific climate. The grapes produced are acidic, with little sugar and tannins. This gives wines with specific acidity, with a low natural alcohol content. The winemaking methods used maintain the fruity notes typical of the grape varieties. These elements, combined with the winegrowers' know-how, make it possible to obtain light, runaway and lively wines specific to Wallonia.",
+   "original": "Vin de pays des Jardins de Wallonie Le climat tempéré humide et les sols riches et diversifiés, caractérisent la Wallonie et le vin qu'on y produit. Le vignobles est composé de variétés adaptées au climat froid, traditionnelles et inter spécifiques. Le raisin produit est acide, et peu chargé en sucres et en tanins. Cela donne des vins à l'acidité spécifique, avec un taux d'alcool naturel faible. Les méthodes de vinification mises en oeuvre permettent de maintenir les notes fruitées typiques des cépages. Ces éléments, associés aux savoir-faire des vignerons permettent d'obtenir des vins légers, fuités et vifs, spécifiques de la Wallonie.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BE-A0010",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

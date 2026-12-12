@@ -1,0 +1,201 @@
+{
+ "id": "it-valle-d-itria",
+ "name": {
+  "local": "Valle d'Itria"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0604",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0604 — Valle d'Itria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4933"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "ragusano",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "zlatarica-vrgorska",
+   "fiano",
+   "impigno",
+   "grillo",
+   "greco-nero",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "riesling-weiss"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0604",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0604_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valle-d-itria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.8681,
+   40.82864
+  ],
+  "bbox": [
+   15.87026,
+   40.29551,
+   18.09745,
+   41.36186
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF44 Brindisi, ITF43 Taranto, ITF42 Bari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0604",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0604_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) IGP “Valle d’Itria”, White also with the specification of the vine Short text description Color: straw yellow more or less intense; Odor: pleasant, delicate; Flavour: fresh, dry to dry; Total volume alcohol content minimum 10.50% vol. Extract not reducer minimum 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Wine of raisins (16) IGP “Valle d’Itria” White also with the specification of the vine Short text description Color: from straw yellow to golden; Odor: characteristic, delicate, persistent; Flavour: from dry to sweet, typical, harmonious; Total volume alcohol content minimum:15,00% vol. Extract not reduced minimum:22,0 g/l. ...",
+   "original": "Vino (1) IGP “Valle d’Itria”, Bianco anche con la specificazione del vitigno Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco ad abboccato; Titolo alcolometrico volumico totale minimo:10,50% vol. Estratto non riduttore minimo:15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino di uve stramature (16) IGP “Valle d’Itria” Bianco anche con la specificazione del vitigno Breve descrizione testuale Colore: dal giallo paglierino al dorato; Odore: caratteristico, delicato, persistente; Sapore: dal secco al dolce, tipico, armonico; Titolo alcolometrico volumico totale minimo:15,00% vol. Estratto non riduttore minimo:22,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0604",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0604_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT wine “Valle d’Itria”: sparkling wine; raisins; novello; Passed. The area “Valle d’Itria” presents features from a historical and naturalistic point of view. of the Murgia so-called “of the Trulli”. From a cartographic point of view the area is oriented south-east of the province of Bari. The soil has the classic red soils derived from the dissolution of the limestone rocks, consisting of oxides and hydroxides of iron and aluminum. The intense activity of rural populations has played a decisive role in the formation of wine characteristics in the area. In Magna Graecia, Apulian wines enjoyed a commercial reputation above what had until a few decades ago.",
+   "original": "Vino IGT “Valle d’Itria”: spumante; frizzante; uve stramature; novello; passito. L’areale “Valle d’Itria”presenta caratteristiche dal un punto di vista storico e naturalistico. della Murgia cosiddetta “dei Trulli”. Dal punto di vista cartografico la zona è orientata a sud-est della provincia di Bari. Il suolo presenta le classiche terre rosse derivate dalla dissoluzione delle rocce calcaree, composti da ossidi e idrossidi di ferro e di alluminio. L’intensa attività delle popolazioni rurali ha interagito in maniera determinante sulla formazione delle caratteristiche vitivinicole della zona. Al Tempo della Magna Grecia i vini pugliesi godevano di una fama commerciale ben al di sopra di quanta ne avesse fino a qualche decennio addietro.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0604",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0604_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

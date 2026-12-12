@@ -1,0 +1,237 @@
+{
+ "id": "hu-balatonmelleki",
+ "name": {
+  "local": "Balatonmelléki"
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1508",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1508 — Balatonmelléki",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5796"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "silvaner-gruen",
+   "pecsi-szagos",
+   "zeusz",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "vulcanus",
+   "viognier",
+   "cabernet-franc",
+   "silvaner-blau",
+   "pinot-precoce-noir",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "bacchus-weiss",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerjo",
+   "ezerfuertue",
+   "dornfelder",
+   "domina",
+   "veltliner-fruehrot",
+   "feteasca-regala",
+   "portugieser-blau",
+   "keknyelue",
+   "blaufraenkisch",
+   "bakator-kek",
+   "karat",
+   "kadarka-kek",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "csomorika",
+   "csoka-szoeloe",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "merlot-noir",
+   "medoc-noir",
+   "koevidinka",
+   "grasa-de-cotnari",
+   "tannat",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "sagrantino",
+   "rubintos",
+   "rozsakoe",
+   "rozala-bianca",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "bequignol-gris",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Zala gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Viktória gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet sauv",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Budai",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alicante boushet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Leányka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Korona",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pölöskei muskotály",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros veltelíni",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros bakator",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-balatonmelleki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.25164,
+   46.71236
+  ],
+  "bbox": [
+   16.37079,
+   45.84784,
+   18.96591,
+   47.57707
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU232 Somogy, HU223 Zala, HU213 Veszprém, HU211 Fejér). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "white short text description from green yellow to golden yellow color white wine. Discreet, medium-scented wine, in which white flowers / bodza, harsh flower, acacia / characteristic fragrances appear, which may in many cases be supplemented by the smell of the rezeda. In the taste of fruity, in addition to your taste, your spirit is characterised by acids and light. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 8 alcoholic strength (% w / w): Acid content in minimum total 4 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): rosé Brief description Rosé wine from salmon to light red colour. The odour intensity is medium to the smell of red meat fruits (blackberries, raspberries). In addition to the acquired acids, the taste is typical of ease. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 8 alcoholic strength (% w / w): Minimum total 4 tartaric acid content (g / l) acid content: Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): red Short description Colour from red to ruby red colour. Red wine with fruity odour, in which red-meshed berries / blackberries, sour cherries, raspberries / smells of medium intensity....",
+   "original": "fehér Rövid szöveges leírás Zöldessárgától az aranysárga színig változó színű fehérbor. Diszkrét, közepes illatintenzitású bor, melyben a fehér virágokra /bodza, hársfavirág, akác/ jellemző illatjegyek jelennek meg, melyek több esetben kiegészülhetnek a rezeda illatával. Ízérzetben a gyümölcsösség mellett a lekerekedet savak, és könnyedség jellemző. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): rozé Rövid szöveges leírás A lazacszíntől a világos piros színig terjedő rozébor. Illatintenzitása közepes a piros húsú gyümölcsök (szeder, málna) illata jellemző rá. Ízében a lekerekedett savak mellett a könnyedség jellemző. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): vörös Rövid szöveges leírás Színe a vöröstől a rubinvörös színig terjed. Gyümölcsös illatú vörösbor, melyben a piros húsú bogyós gyümölcsök /szeder, meggy, málna/ illata közepes intenzitással jelenik meg. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1508",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Thanks to the unique subMediterranean continental climate of Balaton, optimal conditions for the growth of the grapes have been ensured throughout the year, so the wine does not show vegetative and stuffy odors and immature raw acids. The reflection of Lake Balaton's water surface gives more light to the plantations than normal. This fact is particularly important during the long, sunny autumn. So the wines are physical, full of taste, succulent. The constant air movement on the grapes controls the spread of fungal diseases so that the grapes can be harvested healthily. Thus, in the case of the wines of Balatonvesi, the wines are fruity, its acids are ripe, the wines of rosé and red are silky and elegant.",
+   "original": "A Balaton egyedi szubmediterrán-kontinentális klímájának köszönhetően a szőlő növekedéséhez egész évben biztosítottak az optimális feltételek, így a borban a vegetális és fülledt illatok, valamint éretlen, nyers savak nem jelennek meg. A Balaton vízfelületének reflektáló hatására több fény éri az ültetvényeket az átlagosnál. Különösen fontos ez a tény a hosszú, napos ősz folyamán. Így a borok testesek, telt ízérzetűek, zamatosak. Az állandó légmozgás a szőlőn a gombás megbetegedések elterjedését fékezi, így a szőlő egészségesen szüretelhető. Így a Balatonmelléki borok gyümölcsösek, savai lekerekedettek, érettek, rozé-és vörösborok esetében a tanninok selymesek és elegánsak.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1508",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

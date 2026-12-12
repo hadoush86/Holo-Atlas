@@ -1,0 +1,280 @@
+{
+ "id": "it-erice",
+ "name": {
+  "local": "Erice"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0779",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0779 — Erice",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5520"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-erice.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.69787,
+   37.97551
+  ],
+  "bbox": [
+   12.47951,
+   37.83693,
+   12.92199,
+   38.1143
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "albanello",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "carricante",
+   "catanese-nero",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "ciliegiolo",
+   "cot",
+   "fiano",
+   "frappato-di-vittoria",
+   "gaglioppo",
+   "garganega",
+   "glera",
+   "grillo",
+   "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-dubrovacka",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "merlot-noir",
+   "mondeuse-noire",
+   "montepulciano",
+   "montonico-bianco",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "nocera",
+   "perricone",
+   "pinot-blanc",
+   "pinot-noir",
+   "planta-fina",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "trebbiano-toscano",
+   "verdot-petit",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Corinto Nero N",
+    "why": "ambiguous homonym in VIVC: KORINTHIAKI MAVRO (6410); SANGIOVESE SEEDLESS (24403); SANGIOVESE (10680)"
+   },
+   {
+    "name": "Minnella Bianca B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "albanello": "Albanello",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "ciliegiolo": "Ciliegiolo",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "muscat-of-alexandria": "Zibibbo",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Erice” White,Erice Grecanico Short text description Color: straw yellow with green or golden reflections; smell: delicate, fragrant, pleasing more or less fruity, characteristic, aromatic, intense; taste: dry, harmonious, lively, full, typical, fruity, soft, with good persistence Title alcoholic volume minimum 12,00%vol non-reducer extract minimum 16 gr/l Features Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Erice Chardonnay, Muller Thurgau, Sauvignon, Ansonica or Insolia, Grillo, Catarratto Short text description Color: straw yellow with green or golden reflections; smell: delicate, fragrant, pleasant more or less fruity, characteristic, aromatic, intense; taste: dry, harmonious, lively, full, typical, fruity, soft, with good persistence. ...",
+   "original": "“Erice” Bianco,Erice Grecanico Breve descrizione testuale Colore: giallo paglierino con riflessi verdognoli o dorati; odore: delicato, fragrante, gradevole più o meno fruttato, caratteristico, aromatico, intenso; sapore: secco, armonico, vivace, pieno, tipico, fruttato, morbido, con buona persistenza Titolo alcolometrico volumico totale minimo 12,00%vol estratto non riduttore minimo 16 gr/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Erice Chardonnay, Muller Thurgau, Sauvignon, Ansonica o Insolia, Grillo, Catarratto Breve descrizione testuale Colore: giallo paglierino con riflessi verdognoli o dorati; odore: delicato, fragrante, gradevole più o meno fruttato, caratteristico, aromatico, intenso; sapore: secco, armonico, vivace, pieno, tipico, fruttato, morbido, con buona persistenza. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0779",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Erice\" The link with the geographical area delimited by the DOC \"Erice\" is proven by the interaction between the environmental peculiarities ( hilly area, medium-sized soils, Mediterranean climate insular), the historical tradition and human factors (vitamins, breeding forms, plant sets and traditional pruning systems), the practices related to the processing of wines (aging of at least two years for the reserve type, processing for the production of wines",
+   "original": "DOC \"Erice\" Il legame con la zona geografica delimitata della DOC “Erice” è comprovato dall'interazione tra le peculiarità ambientali (zona collinare, terreni di medio impasto, clima mediterraneo insulare), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini (invecchiamento di almeno due anni per la tipologia riserva, elaborazione per la produzione dei vini spumante, vinificazione ed affinamento della tipologia vendemmia tardiva) consolidate in zona, e le tecniche produttive che permettono di ottenere le specifiche qualità delle tipologie dei vini DOC in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0779",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

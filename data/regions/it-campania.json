@@ -1,0 +1,191 @@
+{
+ "id": "it-campania",
+ "name": {
+  "local": "Campania"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0253",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2008-03-12"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0253 — Campania",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10623"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "ginestra",
+   "forastera",
+   "fiano",
+   "fenile",
+   "guarnaccia",
+   "greco-nero",
+   "coda-di-volpe-bianca",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-comune",
+   "catalanesca",
+   "casavecchia",
+   "pepella",
+   "pallagrello-nero",
+   "pallagrello-bianco",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-22968",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "silvaner-gruen",
+   "sangiovese",
+   "san-lunardo",
+   "rovello-bianco",
+   "lagorthi",
+   "veltliner-gruen",
+   "uva-di-troia",
+   "tronto",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "tintore",
+   "ripolo",
+   "welschriesling",
+   "riesling-weiss",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0253",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0253_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-campania.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.92193,
+   40.74141
+  ],
+  "bbox": [
+   13.7608,
+   39.99319,
+   15.80339,
+   41.50461
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF35 Salerno, ITF34 Avellino, ITF33 Napoli, ITF32 Benevento, ITF31 Caserta). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0253",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0253_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White \"Campania\", also in the sparkling and passito types, also with specification of the vine Short text description color: straw yellow more or less intense smell: delicate, floral, fruity, intense, characteristic. taste: dry, soft, intense alcoholic strength minimum volume: from 11.50% vol; minimum total acidity: from 4.5 g/l; minimum non-reducer extract: from 14,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum amount of total sulphur dioxide (in milligrams per liter): \" Campania\" red, also in the sparkling, passito, novello and liqueur types, also with specification of the vine Short text description color: ruby red more or less intense; smell: floral, fruity, vinous; intense, characteristic flavor: dry, balanced, characteristic and balanced, from soft to rightly tannic. minimum total alcohol content: from 11.50% vol; minimum total acidity: from 4.5 g/l; minimum non-reducer extract: from 14.0 g/l. ...",
+   "original": "\"Campania\" bianchi, anche nelle tipologie frizzante e passito, anche con specificazione del vitigno Breve descrizione testuale colore: giallo paglierino piu' o meno intenso odore : delicato, floreale, fruttato, intenso, caratteristico. sapore: secco, morbido, intenso titolo alcolometrico volume totale minimo: da 11,50% vol; acidità totale minima: da 4,5 g/l; estratto non riduttore minimo: da 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \" Campania\" rossi, anche nelle tipologie frizzante, passito, novello e liquoroso, anche con specificazione del vitigno Breve descrizione testuale colore: rosso rubino piu' o meno intenso; odore: floreale, fruttato, vinoso; intenso, caratteristico sapore: secco, equilibrato, caratteristico e equilibrato, da morbido a giustamente tannico. titolo alcolometrico volume totale minimo: da 11,50% vol; acidità totale minima: da 4,5 g/l; estratto non riduttore minimo: da 14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0253",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0253_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Campania\" Campania is one of the first and most important centers of settlement, cultivation, study and diffusion of the vine. The great wines of antiquity, such as Falerno, Greco, Faustiniano, Caleno, were produced in Campania. The Campanian vines must be considered the descendants of the ancient vines such as Vitis Hellinica, Alinea Gemina, Vitis Apiana. The wines of the emperors were produced in Campania, where the culture of wine developed. The archaeological areas of Herculaneum and Pompei are rich in enoic references. The resounding position of the Campania region and the renowned fertility of its lands created the myth of the “Campania Felix”.",
+   "original": "\"Campania\" La Campania è uno dei primi e più rilevanti centri di insediamento, di coltivazione, di studio e di diffusione della vite. I grandi vini dell’antichità, come il Falerno, il Greco, il Faustiniano, il Caleno, erano prodotti in Campania. I vitigni campani devono essere considerati i discendenti degli antichi vitigni come la Vitis Hellinica, Alinea Gemina, Vitis Apiana. I vini degli imperatori venivano prodotti in Campania, dove si sviluppò la cultura del vino. Le zone archeologiche di Ercolano e Pompei sono ricche di riferimenti enoici. La ridente posizione della regione Campania e la rinomata fertilità delle sue terre crearono il mito della “Campania Felix”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0253",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0253_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

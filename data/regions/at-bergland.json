@@ -1,0 +1,157 @@
+{
+ "id": "at-bergland",
+ "name": {
+  "local": "Bergland"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-AT-A0211",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-AT-A0211 — Bergland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10628"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "veltliner-gruen",
+   "zweigeltrebe-blau",
+   "zierfandler-rot",
+   "welschriesling",
+   "pinot-blanc",
+   "bouvier",
+   "blaufraenkisch",
+   "wildbacher-blau",
+   "pinot-noir",
+   "blauburger",
+   "pinot-gris",
+   "goldburger",
+   "furmint",
+   "veltliner-fruehrot",
+   "jubilaeumsrebe",
+   "neuburger",
+   "rotgipfler",
+   "veltliner-rot",
+   "roesler",
+   "rathay"
+  ],
+  "unresolved": [
+   {
+    "name": "Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "St. Laurent",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-AT-A0211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-AT-A0211_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-bergland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.19415,
+   47.57116
+  ],
+  "bbox": [
+   9.53075,
+   46.37245,
+   15.06512,
+   48.7716
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (AT34 Vorarlberg, AT33 Tirol, AT32 Salzburg, AT31 Oberösterreich, AT21 Kärnten). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-AT-A0211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-AT-A0211_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description Wines with the geographical indication \"Bergland\" must be marked with the traditional term \"Landwein\" ag. Austrian wine law on the label. The juice of the grapes must have a minimum must weight of 14° Klosterneuburger Mostwaage (= 8.7%vol). The minimum actual alcoholic strength by volume is 8,5 % vol. and the minimum acidity is 4 g/l. Further analytical characteristics and the analytical characteristics for grape must in fermentation can be found in the product specification The geographical indication Bergland is primarily used for light, dry, fruit and acid wines. General analytical characteristics Maximum total alcoholic strength by volume: Minimum actual alcoholic strength by volume: Minimum total acidity: Maximum volatile acidity (in milliequivalents per litre): Maximum sulphur dioxide content (mg/l):",
+   "original": "Kurze Textbeschreibung Weine mit der geographischen Angabe „Bergland“ müssen mit dem traditionellen Begriff „Landwein“ gem. österreichischem Weingesetz am Etikett bezeichnet werden. Der Saft der Trauben muss ein Mindestmostgewicht von 14° Klosterneuburger Mostwaage (= 8,7%vol) aufweisen. Der vorhandene Mindestalkoholgehalt beträgt 8,5 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale sowie die Analysenmerkmale für teilweise gegorenene Traubenmost können der Produktspezifikation entnommen werden Die geographische Angabe Bergland wird in erster Linie für leichte, trockene, frucht-und säurebetonte Weine verwendet. Allgemeine Analysemerkmale Maximaler Gesamtalkoholgehalt (in % vol): Minimaler vorhandener Alkoholgehalt (in % vol): Mindestgesamtsäure: Maximaler Gehalt an flüchtiger Säure (in Milliäquivalent pro Liter): Höchstgehalt an Schwefeldioxid (mg/l):",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-AT-A0211",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-AT-A0211_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link: http://www.lebensministerium.at/land/produkti on-maerkte/plant production/wine/wine origin.html",
+   "original": "Link: http://www.lebensministerium.at/land/produkti on-maerkte/pflanzliche-produktion/wein/Weinherkunft.html",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-AT-A0211",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-AT-A0211_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

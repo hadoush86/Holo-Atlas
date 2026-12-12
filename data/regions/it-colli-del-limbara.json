@@ -1,0 +1,234 @@
+{
+ "id": "it-colli-del-limbara",
+ "name": {
+  "local": "Colli del Limbara"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0788",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0788 — Colli del Limbara",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4082"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-di-candia",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pascale-di-cagliari",
+   "nuragus",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "monica-nera",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "greco-nero",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "graciano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bovale",
+   "barbera-nera",
+   "arneis",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verduzzo-friulano",
+   "verdicchio-bianco",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "tourbat",
+   "giro-nero",
+   "nieddera",
+   "clairette-blanche",
+   "friulano",
+   "retagliado-bianco",
+   "forastera",
+   "nasco",
+   "arvesiniadu",
+   "biancolella",
+   "malvasia-22968",
+   "barbera-sarda",
+   "semidano",
+   "caddiu",
+   "bombino-nero",
+   "malvasia-dubrovacka",
+   "silvaner-gruen",
+   "cot",
+   "molinera",
+   "nieddu-mannu",
+   "albaranzeuli-bianco",
+   "alicante-henri-bouschet"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CALABRESE O NERO D'AVOLA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bovale Grande",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Caricagiola",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-del-limbara.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   8.92669,
+   40.77552
+  ],
+  "bbox": [
+   8.13824,
+   40.29981,
+   9.74937,
+   41.30815
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG29 Olbia-Tempio, ITG25 Sassari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2016)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White Limbara Hills Analytical characteristics: minimum total volume alcoholic strength: 10 % vol minimum total acidity: 3.5 g/l extract not reducer minimum: 13 g/l organoleptic characteristics: color: white paper to amber yellow smell:characteristic taste: from dry to sweet Red Limbara Hills Analytical characteristics: total volume alcoholic strength minimum: 11 % vol minimum total acidity: 3.5 g/l extract not reducer minimum: 17 g/l organoleptic characteristics: colour: from ruby red to ruby red load tending to garnet with a maturing odor: characteristic taste: from dry to sweet Colli del Limbara rosato Analytical characteristics: alcoholic strength total minimum: 10,5 % vol minimum total acidity: 3.5 g/l non-reducer extract minimum: 14 g/l organoleptic characteristics: colour: from pink to cerasol odor: characteristic taste: from dry to sweet Colli del Limbara novello Analytical characteristics: total volume alcoholic strength minimum: 11 % vol minimum total acidity: 3.5 g/l non-reducer extract minimum: 16 g/l organoleptic characteristics: colour: from red with purple reflections to ruby red smell: characteristic taste: from dry to abrupt Colli del Limbara bianco sparkling Analytical characteristics: alcoholic strength minimum: 10,5 % vol minimum total acidity: 3.5 g/l...",
+   "original": "Colli del Limbara bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 13 g/l Caratteristiche organolettiche: colore: dal bianco carta al giallo ambrato odore:caratteristico sapore:dal secco al dolce Colli del Limbara rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 17 g/l Caratteristiche organolettiche: colore: da rosso rubino tenue a rosso rubino carico tendente al granato con la maturazione odore: caratteristico sapore: dal secco al dolce Colli del Limbara rosato Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,5 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 14 g/l Caratteristiche organolettiche: colore: dal rosa al cerasuolo odore: caratteristico sapore: dal secco al dolce Colli del Limbara novello Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 16 g/l Caratteristiche organolettiche: colore: da rosso con riflessi violacei a rosso rubino odore: caratteristico sapore: dal secco all’abboccato Colli del Limbara bianco frizzante Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,5 % vol acidità totale minima: 3,5 g/l …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0788",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colli del Limbara Information about the geographical area: Natural factors relevant to the bond The production area of the grapes is located at the north-eastern end of Sardinia and coincides largely with the Gallura granitic region. These granite rocks were formed in paleozoic (about 300 million years ago) in a deep magmatic chamber, then they came to light following the dismantling by erosion of the reliefs and testify to the deep bone of the sardo ran sling. The present landscape of the Gallura granites is shaped in sweet heights, but at times alternating and dotted by rocky smoothed by winds and waters, called thor and inselberg; especially near the coasts these are enriched by characteristic and sculptural niches and taphons, sometimes used by man as shelters, which emphasize the harsh appearance of the crest lines of the mountains and the cliffs. Along the main fractures, which decompose in a thick lattice the granitic complex, there are the accumulations of alluvial sediments, generally sandy gravel, often terraced and powerful several dozen meters, while in the basins between the reliefs the sediments have a more fine and richer component of organic substance. On the sides of the valleys you can see, at times, deposits of debris and stems of reddish floods and rich of clays that evoke climates dating back to the interglacial periods. Along some coastal plains there are important dunal fields (Badesi). The vegetation consists mainly of Mediterranean vegetation: cysto, juniper, corbezzolo, lentisk, broom, myrtle, at times degraded, alternating with pastures and, inside, to cork and oak trees. Along the sweetest slopes and on the flanks of the valleys are traditionally the cultivations of the vine, from the sea level to the slopes of the Limbara massif at 500 meters of altitude. The vineyards enjoy different exposures and the influence of the nearby sea. The soils mainly used for viticulture are gradually evolved (entisoils and inceptisools), from little to medium deep, rich in skeleton and mostly with frank sandy texture, permeable and easily eroded. Carbonate loads have a reaction from subacid to acid, poor or medium content of organic substance, partially desaturated and with low Cationic exchange capacity. Where the soils are more evolved and deep they have a horizon enriched with clays and some of the previous shortcomings are mediated and rebalanced. ...",
+   "original": "Colli del Limbara Informazioni sulla zona geografica: Fattori naturali rilevanti per il legame La zona di produzione delle uve si trova all’estremità nord orientale della Sardegna e coincide in larga parte con la regione granitica della Gallura. Queste rocce granitoidi si sono formate nel paleozoico (circa 300 milioni di anni fa) in una profonda camera magmatica, poi sono venute alla luce in seguito allo smantellamento per erosione dei rilievi e testimoniano l’ossatura profonda della zolla sardo corsa. Il paesaggio attuale dei graniti galluresi è modellato in alture nel complesso dolci, ma a tratti alternate e punteggiate da rocciai levigati dai venti e dalle acque, detti thor e inselberg; soprattutto in prossimità delle coste questi sono arricchiti da caratteristiche e scultoree nicchie e tafoni, talvolta utilizzate dall’uomo come ripari, che accentuano l’aspetto aspro delle linee di cresta dei monti e delle scogliere. Lungo le fratture principali, che scompongono in un fitto reticolo il complesso granitico, si trovano gli accumuli di sedimenti alluvionali, generalmente ghiaioso sabbiosi, spesso terrazzati e potenti diverse decine di metri, mentre nelle conche tra i rilievi i sedimenti hanno una componente più fine e più ricca di sostanza organica. Sui fianchi delle valli si possono osservare, a tratti, depositi di detriti e lembi di alluvioni arrossate e ricche di argille che rievocano climi risalenti ai periodi interglaciali. Lungo alcune piane costiere si estendono importanti campi dunali (Badesi). La vegetazione è costituita principalmente da macchia mediterranea: cisto, ginepro, corbezzolo, lentischio, ginestra, mirto, a tratti degradata, alternata a pascoli e, nell’interno, a sugherete e querceti. Lungo i versanti più dolci e sui fianchi delle valli si trovano tradizionalmente le coltivazioni della vite, dal livello del mare fino alle pendici del massiccio del Limbara a 500 metri di quota. Le vigne godono di esposizioni diverse e dell’influenza del vicino mare. I suoli principalmente utilizzati per la viticoltura sono da poco a mediamente evoluti (entisuoli e inceptisuoli), da poco a mediamente profondi, ricchi in scheletro e per lo più con tessitura sabbioso franca, permeabili e facilmente erodibili. Carenti in carbonati, presentano una reazione da subacida ad acida, scarso o medio contenuto di sostanza organica, parzialmente desaturati e con bassa Capacità di Scambio Cationico. Laddove i suoli sono più evoluti e profondi possiedono un orizzonte arricchito di argille e alcune delle precedenti carenze sono mediate e riequilibrate. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0788",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

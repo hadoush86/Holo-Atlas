@@ -1,0 +1,198 @@
+{
+ "id": "it-verona",
+ "name": {
+  "local": "Verona",
+  "alt": [
+   "Veronese",
+   "Provincia di Verona"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0524",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0524 — Verona / Veronese / Provincia di Verona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5448"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bianchetta-trevigiana",
+   "ancellotta",
+   "grapariol",
+   "gosen",
+   "goldtraminer",
+   "garganega",
+   "forsellina",
+   "lambrusco-a-foglia-frastagliata",
+   "durella",
+   "dindarella",
+   "croatina",
+   "corvinone-veronese",
+   "corvina-veronese",
+   "corbina",
+   "chardonnay-blanc",
+   "lambrusco-del-casetta",
+   "carmenere",
+   "oseleta",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "molinara",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-nera-bastarda",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lagrein",
+   "syrah",
+   "silvaner-gruen",
+   "sennen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rossignola",
+   "veltliner-gruen",
+   "turchetta",
+   "cavrara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "sangiovese",
+   "cortese",
+   "barbera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Negrara",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-verona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.97552,
+   45.4422
+  ],
+  "bbox": [
+   10.62334,
+   45.0528,
+   11.4911,
+   45.83276
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD31 Verona). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rosato, Rosato sparkling, also with specification of the vine Short text description They are characterized by a more or less intense pink color; they have fruity aromas, in the whole they have a taste tendingly lovely or dry, wise and with a good balance. Minimum natural volume alcoholic strength 9,00 % vol.; extract not reduced minimum 14,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): White, sparkling white, also with specification of the vine Short text description White wines are characterized by a color that, depending on the vines, can be from straw yellow sometimes with greenish reflections, to intense yellow. The smell has a perfume that can be from delicate to intense, derived from the vine. The taste is dry and harmonic, with a good structure accompanied by a good taste with a fresh and lively finish. Minimum natural volume alcoholic strength 9,00 % vol. ; extract not reduced minimum 13.0 g/l. ...",
+   "original": "Rosato, Rosato frizzante, anche con specificazione del vitigno Breve descrizione testuale Essi si caratterizzano per un colore rosato più o meno intenso; presentano profumi fruttati, nell’insieme hanno un sapore tendenzialmente amabile o asciutto, sapido e con un buon equilibrio. Titolo alcolometrico volumico naturale minimo 9,00 % vol.; estratto non riduttore minimo 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianco, Bianco frizzante, anche con specificazione del vitigno Breve descrizione testuale I vini bianchi sono caratterizzati da un colore che, a seconda dei vitigni, può essere da giallo paglierino talvolta con riflessi verdognoli, a giallo intenso. All’olfatto presentano un profumo che può essere dal delicato all’intenso, derivante dal vitigno. Al sapore risultano asciutti e armonici, presentano una buona struttura accompagnata da una buona sapidità con un finale fresco e vivace. Titolo alcolometrico volumico naturale minimo 9,00 % vol. ; estratto non riduttore minimo 13,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Verona / Veronese / Province of Verona The production area - covering the pedemontana band from Lake Garda to the hilly area of Vicenza, mild climate and not too rainy and calcareous-dolomitic soils, basaltic, morainic and fluvial also of volcanic origin -determinate white wines of good structure accompanied by excellent sapidity and a fresh and lively finish and young red wines, with a subtle and pleasant wine. The link between the wines of the Geographic Indication \"Verona\" or \"Provincia di Verona\" or \"Veronese\" with the territory is given by the name Verona, famous all over the world for the quality of wines and the beauty of the wine areas.",
+   "original": "Verona / Veronese / Provincia di Verona L’area di produzione -che copre la fascia pedemontana dal lago di Garda fino alla zona collinare di Vicenza, dal clima mite e non troppo piovoso e suoli calcareo-dolomitici, basaltici, morenici e fluviali anche di origine vulcanica -determinano vini bianchi di buona struttura accompagnata da eccellente sapidità e un finale fresco e vivace e vini rossi giovani, dal profumo vinoso, sottile, toni fruttati, piacevolmente tannici. Il legame dei vini della Indicazione Geografica «Verona» o «Provincia di Verona» o «Veronese» con il territorio è dato dalla rinomanza del nome Verona, famoso in tutto il mondo per la qualità dei vini e la bellezza delle aree vitivinicole.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

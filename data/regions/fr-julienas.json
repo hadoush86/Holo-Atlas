@@ -1,0 +1,200 @@
+{
+ "id": "fr-julienas",
+ "name": {
+  "local": "Juliénas"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1025",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1025 — Juliénas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2841"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-julienas.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.72273,
+   46.23479
+  ],
+  "bbox": [
+   4.67689,
+   46.2267,
+   4.73679,
+   46.25943
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Melon",
+      "id": "melon"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5184",
+   "title": "Cahier des charges (PDO-FR-A1025, eAmbrosia attachment 5184)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 61.0,
+   "min_planting_density_vines_ha": 6000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5184",
+    "title": "Cahier des charges (PDO-FR-A1025, eAmbrosia attachment 5184)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red dry wines. Wines have a minimum natural alcoholic strength by volume of 10.5%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. At the packaging stage, the wines have a maximum malic acid content of 0.4 grams per litre. Finished wines, ready for consumption, present the following analytical standards: Analytical parameter Content Maximum content of fermentable sugars 3 (glucose and fructose) (grams per litre) Maximum content of volatile acidity 14.17 (milliequivalents per litre) The total acidity and sulphur dioxide levels are those laid down by Community legislation. Organoleptic characteristics The wine presents a dress of a beautiful purple red which darkens and intensifyes with time. On the nose, it frequently has floral and fruity notes enriching, with evolution, spicy notes. In the palate, the wine is nervous, carpentous, fruity, full-bodied, marked by some minerality and sometimes tannic character.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins ont un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation, présentent les normes analytiques suivantes : Paramètre analytique Teneur Teneur maximale en sucres fermentescibles 3 (glucose et fructose) (grammes par litre) Teneur maximale en acidité volatile 14,17 (milliéquivalents par litre) Les teneurs en acidité totale et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin présente une robe d’un beau rouge violacé qui s’assombrit et s’intensifie avec le temps. Au nez, il présente fréquemment des notes florales et fruitées s’enrichissant, à l’évolution, de notes épicées. En bouche, le vin est nerveux, charpenté, fruité, corsé, marqué par une certaine minéralité et parfois un caractère tannique.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1025",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1025_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is located on the eastern flanks of the northern \"Monts du Beaujolais\" and mainly on the face exposed to the south of the \"Mont de Bessay\" (478 metres), 15 kilometres southwest of Mâcon, and 30 kilometres north of Villefranche-sur-Saône. It thus extends over the territory of the municipalities of Julienas, Jullié, Emeringes and Pruzilly. On this territory there are 3 types of substrates: -The common seat of the Beaujolais region is composed of pink granite, well developed in the central part of the geographical area; Once altered on the surface, it generates a sandy arena of variable thickness; -In the east of the village of Julienas, this granitic arena mixes with clay-silicose colluions; -On the top of the slopes are shales of volcanic-sedimentary origin; of greenish colour, linked to the richness of ferro-magnetic minerals, they form accused slopes; soils are more clayy, but remain superficial. Thus, the territory of the geographical area is a transitional zone where there are both granite, volcanic and sedimentary formations and more recent formations rich in collusions, at the origin of deeper and clayy soils. The parcels delimited for the harvest of grapes are situated on all these substrates, at an altitude between 225 meters and 450 meters, on slopes exposed to the east, south and southwest. The climate is oceanic, subject to continental and southern influences. Precipitation is regularly distributed over the year and the average annual temperature is close to 11°C. The \"Monts du Beaujolais\" play an essential role in protecting against winds coming from the west, thus mitigating ocean influence. The effect of foehn that they induce dries wet air, thus increasing brightness and reducing precipitation. The large Saône valley also plays a leading role in the development of the vine, providing great brightness and conveying southern influences, marked in particular by strong summer heats. The vineyard is sheltered from the north and east winds. b) – A description of the human factors contributing to the Jules CESAR link would be at the origin of the names of the villages of Julienas and Jullié, when his legions were stationed nearby, during the conquest of Gaul, in the century before our Common Era. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est établie sur les flancs orientaux du nord des « Monts du Beaujolais » et principalement sur la face exposée au midi du « Mont de Bessay » (478 mètres), à 15 kilomètres au sud-ouest de Mâcon, et à 30 kilomètres, au nord de Villefranche-sur-Saône. Elle s’étend ainsi sur le territoire des communes de Juliénas, Jullié, Emeringes et Pruzilly. Sur ce territoire coexistent 3 types de substrats : -L’assise commune de la région beaujolaise est composée de granite rose, bien développé dans la partie centrale de la zone géographique ; une fois altéré en surface, il engendre une arène sableuse d’épaisseur variable ; -A l’est du village de Juliénas, cette arène granitique se mêle de colluvions argilo-siliceuses ; -Sur le haut des coteaux affleurent des schistes d’origine volcano-sédimentaire ; de couleur verdâtre, liée à la richesse en minéraux ferro-magnésiens, ils forment des pentes accusées ; les sols sont plus argileux, mais restent superficiels. Ainsi, le territoire de la zone géographique est une zone de transition où l’on trouve à la fois, des formations granitiques, volcaniques et sédimentaires et des formations plus récentes riches de colluvions, à l’origine de sols plus profonds et argileux. Les parcelles délimitées pour la récolte des raisins sont situées sur tous ces substrats, à une altitude comprise entre 225 mètres et 450 mètres, sur des coteaux exposés à l’est, au sud et au sud-ouest. Le climat est océanique, soumis à des influences continentales et méridionales. Les précipitations sont régulièrement réparties au cours de l’année et la température moyenne annuelle est proche de 11°C. Les « Monts du Beaujolais » jouent un rôle essentiel de protection vis-à-vis des vents venant de l’ouest, atténuant ainsi l’influence océanique. L'effet de foehn qu'ils induisent assèche l'air humide, augmentant d'autant la luminosité et réduisant les précipitations. La large vallée de la Saône joue également un rôle prépondérant dans le développement de la vigne, offrant une grande luminosité et véhiculant les influences méridionales, marquées en particulier par de fortes chaleurs estivales. Le vignoble est abrité des vents du nord et de l’est. b) – Description des facteurs humains contribuant au lien Jules CESAR serait à l’origine des noms des villages de Juliénas et Jullié, lorsque ses légions stationnaient à proximité, lors de la conquête de la Gaule, au siècle précédant notre ère. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1025",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1025_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

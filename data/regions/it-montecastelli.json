@@ -1,0 +1,137 @@
+{
+ "id": "it-montecastelli",
+ "name": {
+  "local": "Montecastelli"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1438",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2008-03-12"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1438 — Montecastelli",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7041"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ciliegiolo",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1438",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-montecastelli.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.6789,
+   43.46931
+  ],
+  "bbox": [
+   10.25943,
+   43.10855,
+   11.01303,
+   43.83478
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE17 Pisa). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1438",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with the indication of the vines Trebbiano, Malvasia and Vermentino Short text description Color: straw yellow more or less intense; Odor: fruity and delicate; Flavour : dry and savoury Total minimum volume alcohol content (% vol) 11,00; Non-reducer extract (g/l) 15,00 General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine also with the indication Sangiovese, CanaioloCiliegiolo, Merlot, Cabernet Sauvignon and Franc and Red wine Novello Short text description Color: ruby red more or less intense; Odore: intense and typical, more or less fruity; Flavour : dry, savoury, pleasing and typical alcoholic strength of a total volume minimum (% vol) 12,00; maximum volatile acidity (meq/l):20.00 in red wine also varietal 18,00 in red wine Novello; Minimum non-reducer extract (g/l): 20,00...",
+   "original": "Vino Bianco anche con l’indicazione dei vitigni Trebbiano, Malvasia e Vermentino Breve descrizione testuale Colore : giallo paglierino più o meno intenso; Odore : fruttato e delicato; Sapore : secco e sapido Titolo alcolometrico volumico totale minimo (% vol) 11,00; Estratto non riduttore minimo (g/l) 15,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con l’indicazione Sangiovese, CanaioloCiliegiolo, Merlot, Cabernet Sauvignon e Franc e vino Rosso Novello Breve descrizione testuale Colore : rosso rubino più o meno intenso; Odore : intenso e tipico, più o meno fruttato;; Sapore : secco, sapido, gradevole e tipico Titolo alcolometrico volumico totale minimo (% vol) 12,00; Acidità volatile massima (meq/l):20,00 nel vino rosso anche varietale 18,00 nel vino rosso Novello; Estratto non riduttore minimo (g/l): 20,00. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1438",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT Montecastelli The production area is located in a hilly area, with soils represented by medium-sized soils tending to clay. The climate is typical of the inner areas of Tuscany, mitigated by the influence of the Tyrrhenian coast, and with positive thermal excursions. The average annual temperatures are around the 14th, and rainfall is concentrated in spring and late autumn/early winter. The wines derive from the particular environment in which their particular and recognizable chemical-physical and organoleptic characteristics are produced. Enological productions therefore acquire a strong identity and characterization.",
+   "original": "IGT Montecastelli La zona di produzione è collocata in un territorio collinare, con suoli rappresentati da terreni di medio impasto tendenti all’argilloso. Il clima è quello tipico delle zone interne della Toscana, mitigato dall’influsso della costa tirrenica, e con positive escursioni termiche. Le temperature medie annue si assestano intorno ai 14°, e le precipitazioni si concentrano nella primavera e nel tardo autunno/inizio inverno. I vini traggono dal peculiare ambiente nel quale vengono prodotti le loro caratteristiche chimico-fisiche ed organolettiche particolari e riconoscibili. Le produzioni enologiche acquisiscono pertanto una forte identità e caratterizzazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1438",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

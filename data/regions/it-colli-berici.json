@@ -1,0 +1,185 @@
+{
+ "id": "it-colli-berici",
+ "name": {
+  "local": "Colli Berici"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0450",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0450 — Colli Berici",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3565"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-berici.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.52542,
+   45.45122
+  ],
+  "bbox": [
+   11.32706,
+   45.29447,
+   11.70207,
+   45.60885
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "friulano",
+   "garganega",
+   "garnacha-tinta",
+   "manzoni-bianco",
+   "merlot-noir",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "garganega": "Garganega",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Tocai Friulano",
+   "garnacha-tinta": "Tocai Rosso",
+   "carmenere": "Carmenere"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, Spumante also rosato or rosé, Garganego/a, Tai, Sauvignon, Pinot bianco, Pinot Grigio, Chardonnay, Manzoni bianco. Short text description The wines - sometimes also in a sparkling, sparkling or passito version - are characterized by a colour ranging from straw yellow to light golden, to the roséed sparkling version; they have a sometimes fruity scent, a tendentially dry, harmonious taste, with a balanced acidity. Total alcoholic strength min. 10.50%; extract not reduced min. 14.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Tai rosso, Merlot, Cabernet, Cabernet Sauvignon, Cabernet franc, Carmenère, Rosso, Pinot nero, Barbarano. Short text description The red wines, some also in sparkling, novello or reserve version, are characterized by a red colour that goes from light to tending to garnet with ageing; in relation to the period of aging or aging, the smell can pass from vinous to more intense and persistent aromas; the flavor is essentially dry, harmonious and justily tannic. ...",
+   "original": "Bianco, Spumante anche rosato o rosé, Garganego/a, Tai, Sauvignon, Pinot bianco, Pinot grigio, Chardonnay, Manzoni bianco. Breve descrizione testuale I vini -taluni anche in versione frizzante, spumante o passito -sono caratterizzati da un colore che va dal giallo paglierino al dorato chiaro, al rosato nella versione spumante rosato o rosè; presentano un profumo talvolta fruttato, un sapore tendenzialmente asciutto, armonico, con un’acidità equilibrata. Titolo alcolometrico volumico totale min. 10,50%; estratto non riduttore min. 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Tai rosso, Merlot, Cabernet, Cabernet Sauvignon, Cabernet franc, Carmenère, Rosso, Pinot nero, Barbarano. Breve descrizione testuale I vini rossi, taluni anche in versione spumante, novello o riserva, sono caratterizzati da un colore rosso che va dal chiaro al tendente al granato con l’invecchiamento; in relazione al periodo di affinamento o invecchiamento, l’odore può passare da vinoso a profumi più intensi e persistenti; il sapore è essenzialmente asciutto, armonico e giustamente tannico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0450",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0450_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colli Berici (for white wines) The microclimate of the Colli Berici area is characterized by mild temperatures up to late autumn, good thermal hike and limited annual rainfall. The presence of depressions and caves, typical of the karst-calcareous phenomenon, guarantee good drainage and a certain scarcity of water. The soils are characterized by red clays and volcanic rocks that determine basaltic soils rich in mineral salts that give white wines, recognized and protected as DOC since 1973, fruity and mineral aromas. Colli Berici (for red and rosé wines) The grapes of red wines, cultivated on calcareous soils with optimum exposure to light, are characterized by a high concentration of polyphenols and anthocyanins, which allow their “sur-maturation” on the plant and therefore, the concentration of substances and aromas in the grapes; the wines are characterized by hints of berries, ripe fruit and spices, with colors that in the aged types can tend to garnet. The point of diamond is the autochthonous Tai Rosso, which has the same genetic nature of Sardinian Cannonau, which in the Berici Hills found an area suitable for its cultivation and its own identity, recognized by the DOC of 1973.",
+   "original": "Colli Berici (per i vini bianchi) Il microclima della zona dei Colli Berici, è caratterizzato da temperature miti fino all’autunno inoltrato, buona escursione termica e limitate precipitazioni annue. La presenza di depressioni e grotte, tipiche del fenomeno carsico-calcareo, garantiscono buon drenaggio e una certa scarsità d’acqua. I terreni sono caratterizzati da argille rosse e rocce vulcaniche che determinano suoli basaltici ricchi di sali minerali che conferiscono ai vini bianchi, riconosciuti e protetti come DOC dal 1973, aromi fruttati e minerali. Colli Berici (per i vini rossi e rosé) Le uve dei vini rossi, coltivate su terreni calcarei con ottimale esposizione alla luce, sono caratterizzate da un’elevata concentrazione di polifenoli e antociani, che consentono una loro “sur-maturazione” sulla pianta e quindi, la concentrazione di sostanze e aromi negli acini; i vini risultano caratterizzati da sentori di frutti di bosco, frutta matura e spezie, con colori che nelle tipologie invecchiate possono tendere al granato. Punta di diamante è l’autoctono Tai Rosso, che ha la stessa natura genetica del Cannonau sardo, che nei Colli Berici ha trovato un areale adatto alla sua coltivazione e una propria identità, riconosciuta dalla DOC del 1973.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0450",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0450_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

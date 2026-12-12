@@ -1,0 +1,150 @@
+{
+ "id": "gr-moschatos-riou-patras",
+ "name": {
+  "local": "Μοσχάτος Ρίου Πάτρας",
+  "translit": "Moschatos Riou Patras"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1316",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1316 — Μοσχάτος Ρίου Πάτρας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7006"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-moschatos-riou-patras.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   21.83084,
+   38.28489
+  ],
+  "bbox": [
+   21.76939,
+   38.0513,
+   22.26935,
+   38.33856
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Moschato Aspro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Liqueur wines Analytical characteristics: 1. Sweet Natural Wine(Vin doux naturel) - Minimum natural alcoholic strength: — Total alcoholic strength: Minimum 17,5 % vol. 15,0-22,0 % vol. -Total acidity expression in tartaric acid (g/l) : Minimum 3.5 -Flat acidity expression in acetic acid (g/l) : Maximum 1,08 -Content of wines in sulphur dioxide (total): 200 mg/l 2. Sweet wine Natural from select vineyards (Vin doux naturel -Grand Cru) -Minimum natural alcoholic strength: 14,8 % vol. - Total alcoholic strength: Minimum 17,5 % vol. 15,0-22,0 % vol. -Total acidity expression in tartaric acid(g/l) : Minimum 3.5 -Flat acidity expression in acetic acid (g/l) : Max 1.08 -Content of wines in sulphur dioxide (total): 200 mg/l 3. 13,0 % vol. - Total alcoholic strength: Minimum 17.5 % vol. - Acquired alcoholic strength: 15.0 – 22.0 %vol. -Total acidity expression in tartaric acid (g/l) : Minimum 3,5 -Flat acidity expression in acetic acid (g/l) : Maximum 1.08 -Content of wines in sulphur dioxide (total): 200 mg/l Organoleptic characteristics: 1. Sweet Natural Wine(Vin doux naturel) Organoleptic characteristics. View: Color bright, apricot to gold. Smell: citrus fruits, notes of flowers and sweet spices. ...",
+   "original": "Οίνοι Λικέρ Αναλυτικά χαρακτηριστικά: 1. Οίνος Γλυκύς Φυσικός(Vin doux naturel) -Ελάχιστος φυσικός αλκοολικός τίτλος: 14,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15,0-22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 2. Οίνος Γλυκύς Φυσικός από εκλεκτούς αμπελώνες (Vin doux naturel -Grand Cru) -Ελάχιστος φυσικός αλκοολικός τίτλος: 14,8 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15,0-22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l) : Ελάχιστη 3.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 3. Οίνος Γλυκύς (Vin Doux) -Ελάχιστος φυσικός αλκοολικός τίτλος: 13,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17.5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15.0 – 22.0 %vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200mg/l Οργανοληπτικά χαρακτηριστικά: 1. Οίνος Γλυκύς Φυσικός(Vin doux naturel) Οργανοληπτικά χαρακτηριστικά. Όψη: Χρώμα λαμπερό, βερικοκί έως χρυσό. Οσμή: εσπεριδοειδών, νότες λουλουδιών και γλυκών μπαχαρικών. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1316",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1316_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social connection with the geographical area for Wine of Natural Sweet (Vin naturellement doux)-Category 15 and geographical environment Details of the geographical area: a. Quality Patras has marked the history of modern Greek wine with both extensive quantitative wine growing and quality wines with commercial interest. Usha herself a large commercial port to the Ionian Islands and the West had developed commercial reflexes. b. Historical link Its wine tradition dates back to antiquity, continued in the Middle Ages with the famous Danielis and its cellars while wine is an exported product during the second Turkish occupation. Muscat sweet wines in the area of Riou Patras come at least from the 19th century and as a follow-up to the Muscats of Kefalonia where they are referred to as the 16th century and produce a wine that was not \"allowed to be absent from the Venetian bank\". Already in Patras since 1875 Claus has been making sweet white wine called Malvasia (as sweet white wine with a global name) but in which the tone and aroma gives the Muscat, which participates (10%) as derived from Clauss' calendar. The Muscat is traditionally once melted in the sun and sometimes left without fermentation by adding alcohol. c. Cultural, social & economic ties In the modern period, the city is pioneered by Klaus and Achaia Clauss, while its social life is characterized by its many wine shops (crassomers) where the patrons enjoy wine with food cooks, e.g. in 1899 in a population of 35,000, Patra has 212 wine sellers (and 300 more sellers of drinks) against 210 all-grossers with food products. d. Geographical environment and geographical origin The name zone covers a hilly area east of Patras with a northern exhibition. The territorial boundaries of the Riou Patras Muscat zone encompass that graveled areas coastal around the Riou-Antirion Bridge give wines slightly differentiated from the Patras Muscat. ) The soils of the vineyards are medium mechanical composition with neutral pH or mixed calcium carbonate rates. Based on the bioclimatic characteristics of the region, the climate is characterized as marine Mediterranean with an average annual temperature range of 17 to 18 degrees Celsius. The average rainfall height is 600-800mm per year. PDO MOTHER RIOU PATER wines are produced by the Muscat White variety. It is a noble variety of vines, quite widespread throughout the Mediterranean. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός με τη γεωγραφική περιοχή για το Οίνο Φυσικώς Γλυκύ (Vin naturellement doux)-Κατηγορία 15 και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Η Πάτρα έχει σημαδέψει την ιστορία του σύγχρονου ελληνικού κρασιού τόσο με την εκτεταμένη ποσοτικά αμπελοκαλλιέργεια όσο και με ποιοτικά κρασιά με εμπορικό ενδιαφέρον. Ούσα η ίδια μεγάλο εμπορικό λιμάνι προς τα Ιόνια Νησιά και την Δύση είχε αναπτύξει εμπορικά αντανακλαστικά. β. Ιστορικός δεσμός Η οινική της παράδοση χρονολογείται από την αρχαιότητα, συνεχίστηκε το Μεσαίωνα με ξακουστή την Δανιηλίδα και τα κελάρια της ενώ το κρασί αποτελεί εξαγόμενο προϊόν στην διάρκεια της δεύτερης Τουρκοκρατίας. Τα Μοσχάτα γλυκά κρασιά στην περιοχή του Ρίου Πατρών έρχονται τουλάχιστον ο από τον 19 αιώνα και ως συνέχεια των Μοσχάτων Κεφαλονιάς όπου αναφέρονται ο από τον 16 αιώνα και παράγουν ένα κρασί που δεν «επιτρέπετο να λείπει από την Βενετσιάνικη τράπεζαν». Ήδη στην Πάτρα από το 1875 ο Clauss παρασκευάζει γλυκό λευκό κρασί που ονομάζει μεν Μαλβαζία (ως γλυκό λευκό κρασί με παγκόσμιο όνομα) αλλά στο οποίο τον τόνο και το άρωμα δίνει το Μοσχάτο, το οποίο συμμετέχει (10%) όπως προκύπτει από το ημερολόγιο του Clauss. Το Μοσχάτο παραδοσιακά άλλοτε λιάζεται στον ήλιο και άλλοτε μένει χωρίς ζύμωση με την προσθήκη οινοπνεύματος. γ. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Στην νεώτερη περίοδο η πόλη πρωτοπορεί με τον Clauss και την Achaia Clauss, ενώ η κοινωνική της ζωή χαρακτηρίζεται από τα πολλά της οινοπωλεία (κρασοπουλειά) όπου οι θαμώνες απολαμβάνουν κρασί με συνοδεία μαγειρευτών φαγητών π.χ. το 1899 σ’ ένα πληθυσμό 35.000 κατοίκων η Πάτρα έχει 212 οινοπώλες (και άλλους 300 πωλητές ποτών) έναντι σε 210 παντοπώλες με τα είδη διατροφής. δ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση Η ζώνη ονομασίας καλύπτει μια λοφώδη περιοχή ανατολικά της Πάτρας με βορεινή έκθεση. Τα εδαφικά όρια της ζώνης Μοσχάτου Ρίου Πατρών περικλείουν που χαλικώδεις εκτάσεις παράκτιες γύρω από την Γέφυρα Ρίου – Αντιρρίου δίνουν κρασιά ελαφρώς διαφοροποιημένα του Μοσχάτου Πατρών.) Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης με ουδέτερο pH ή μεικτά ποσοστά ανθρακικού ασβεστίου. Με βάση τα βιοκλιματικά χαρακτηριστικά της περιοχής το κλίμα χαρακτηρίζεται θαλάσσιο Μεσογειακό με μέσο ετήσιο θερμοκρασιακό εύρος 17 με 18 βαθμούς Κελσίου. Το μέσο ύψος βροχόπτωσης ανέρχεται σε 600-800mm ετησίως. Οι οίνοι ΠΟΠ ΜΟΣΧΑΤΟΣ ΡΙΟΥ ΠΑΤΡΩΝ παράγονται από την ποικιλία Μοσχάτο Άσπρο. Πρόκειται για μια ευγενή ποικιλία αμπέλου, αρκετά διαδεδομένη σε ολόκληρη τη Mεσόγειο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1316",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1316_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

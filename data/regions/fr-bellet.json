@@ -1,0 +1,272 @@
+{
+ "id": "fr-bellet",
+ "name": {
+  "local": "Bellet",
+  "alt": [
+   "Vin de Bellet"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0663",
+  "status": "registered",
+  "year_created": {
+   "value": 1941,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5658",
+     "title": "Cahier des charges (PDO-FR-A0663, eAmbrosia attachment 5658)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 11 novembre 1941 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1737 of 1er décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5658",
+     "title": "Cahier des charges (PDO-FR-A0663, eAmbrosia attachment 5658)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0663 — Bellet / Vin de Bellet",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 125"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bellet.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.24348,
+   43.70393
+  ],
+  "bbox": [
+   7.18189,
+   43.64554,
+   7.32343,
+   43.76085
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blanqueiro",
+   "bourboulenc",
+   "chardonnay-blanc",
+   "cinsaut",
+   "clairette-blanche",
+   "fuella-nera",
+   "garnacha-tinta",
+   "muscat-a-petits-grains-blancs",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [
+   {
+    "name": "Brachet N",
+    "why": "ambiguous: [1657, 2000, 22650]"
+   },
+   {
+    "name": "Mayorquin B",
+    "why": "ambiguous homonym in VIVC: PLANTA FINA (9542); BOAL DE ALICANTE MOSCATEL (1481)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "chardonnay-blanc": "Chardonnay",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "fuella-nera": "Fuella Nera",
+   "garnacha-tinta": "Grenache",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino",
+   "blanqueiro": "Blanqueiron"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Braquet"
+     },
+     {
+      "name": "Fuella nera",
+      "id": "fuella-nera"
+     },
+     {
+      "name": "Braquet"
+     },
+     {
+      "name": "Fuella nera",
+      "id": "fuella-nera"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Blanqueiron",
+      "id": "blanqueiro"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chardonnay-blanc",
+   "clairette-blanche",
+   "muscat-a-petits-grains-blancs",
+   "trebbiano-toscano"
+  ],
+  "roles_version": "1er décembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. REGLES DE PROPORTION A COULEUR DES VINS L'EXPLOITATION - La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; Vins rouges - La proportion du cépage cinsaut N est inférieure ou égale à 15 % de l'encépagement. - La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement; - La proportion du cépage cinsaut N est inférieure ou égale à 15 % de l'encépagement ; - La proportion de l'ensemble des cépages clairette B et vermentino B est inférieure ou Vins rosés égale à 10 % de l'encépagement ; - La proportion de l'ensemble des cépages blanqueiron B, bourboulenc B, mayorquin B et ugni blanc B (dénommé localement « roussan »), est inférieure ou égale à 5 % de l'encépagement. - La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion de l'ensemble des cépages Vins blancs blanqueiron B, bourboulenc B, mayorquin B muscat à petits grains B et ugni blanc B (dénommé localement « roussan »), est inférieure ou égale à 5 % de l'encépagement",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5658",
+   "title": "Cahier des charges (PDO-FR-A0663, eAmbrosia attachment 5658)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 44.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5658",
+    "title": "Cahier des charges (PDO-FR-A0663, eAmbrosia attachment 5658)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Bellet\" are still wines which are available in red, rosé and white wines. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. After fermentation, the wines have a fermentable sugar content (glucose + fructose) of 3 g/l or less. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. The wines have the following minimum natural alcoholic strength by volume: COLOUR OF THE VINS ALCOOMETERIC TITLE natural minimum natural volume Red and rosé wines 11 % White wines 11.5 % Organoleptic characteristics The red and rosé wines come mainly from the Fuella nera N and Braquet N grape varieties, local grape varieties, possibly associated with the Grenache N and Cinsaut N grape varieties, which are very present in Provence. Red wines offer fruity aromas, with notes reminiscent of cherry, wild roses and spices. These are wines of a beautiful finesse, with a tannic structure well present but melted. The rosé wines are characterized by their finesse and their original aromas reminiscent of wild flowers, old rose, violet, combined with iodized notes on the palate. The white wines are marked by the presence of vermentino B. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Bellet\" sont des vins tranquilles qui se déclinent en vins rouges, rosés et blancs. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à 3 g/l. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins présentent le titre alcoométrique volumique naturel minimum suivant : COULEUR DES VINS TITRE ALCOOMÉTRIQUE volumique naturel minimum Vins rouges et rosés 11 % Vins blancs 11,5 % Caractéristiques organoleptiques Les vins rouges et rosés sont essentiellement issus des cépages fuella nera N et braquet N, cépages locaux, éventuellement associés aux cépages grenache N et cinsaut N, cépages très présents en Provence. Les vins rouges offrent des arômes fruités, agrémentés de notes rappelant la cerise, les roses sauvages et les épices. Ce sont des vins d’une belle finesse, avec une structure tannique bien présente mais fondue. Les vins rosés se caractérisent par leur finesse et leurs arômes originaux rappelant les fleurs sauvages, la rose ancienne, la violette, associés à des notes iodées en bouche. Les vins blancs sont marqués par la présence du cépage vermentino B. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0663",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0663_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The vineyard of \"Belet\" is located on the hills overlooking the left bank of the Var, west of the city of Nice. The geographical area is thus defined in part of the territory of this commune, in the department of Alpes-Maritimes. The \"Pliocene revolution\" which gave birth to the Mediterranean Sea, through a shift to the south of Provence, offered its basement to this geographical area marked by Mediterranean influences. Sedimentary deposits are crowned with large thicknesses of conglomerates known as \"Var Pliocene Delta conglomerates\". In the Quaternary, the new changeover of Provence, towards the west, carries these conglomerates up to 600 meters above sea level and gives birth to the steep hillsides of \"Belet\". Soils from these formations consist of silico-calcary puddings and rolled pebbles from the erosion of neighbouring alpine mountains. The cement of the pudingues is usually sandy, easily altering. The high presence of sandstone is responsible for well drained soils with a particle size of 80% or even 90% coarse or fine sands. The precisely defined parcels for the harvest of grapes are located at an altitude of between 200 meters and 400 meters, on the steep slopes of the \"collets\" (collines), oriented to the rising or setting, rarely on the plateaus. The geographical area enjoys a climate marked by a high annual sunshine of 2820 hours and an average annual rainfall of 830 mm. The Var Valley, perpendicular to the coast, plays a particular regulatory role, channeling, during the night and part of the morning, the mountain breezes that descend from the Alps, then, at the end of the day, the breeze that rises from the sea. The geographical area contemplates, to the south, the Bay of Angels, and to the north, the Massif du Mercantour. Crests, deep ravines, wooded slopes, fresh olive groves, flowered or wine-growing terraces, draw a rural citadel in the heart of the city of Nice. The vine is cultivated on small terraces locally called \"planks\", carefully preserved and maintained, over the generations, by the producers, anxious to maintain the occupation of the land against the galloping urbanization of this important metropolis. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Le vignoble de « Bellet » est situé sur les collines qui surplombent la rive gauche du Var, à l’ouest de la ville de Nice. La zone géographique est ainsi délimitée sur une partie du territoire de cette commune, dans le département des Alpes-Maritimes. La « révolution pliocène » qui a donné naissance à la Mer Méditerranée, par un basculement vers le sud de la Provence, a offert son sous-sol à cette zone géographique marquée par les influences méditerranéennes. Les dépôts sédimentaires sont couronnés d’importantes épaisseurs de conglomérats dits « conglomérats du delta pliocène du Var ». Au Quaternaire, le nouveau basculement de la Provence, vers l’ouest, porte ces conglomérats jusqu’à 600 mètres d’altitude et donne naissance aux coteaux escarpés de « Bellet ». Les sols issus de ces formations sont constitués de poudingues silico-calcaires et de galets roulés issus de l’érosion des massifs alpins voisins. Le ciment des poudingues est généralement sableux, s’altérant facilement. La présence importante de grès est à l’origine de sols bien drainés dont la granulométrie est composée à 80%, voire 90% de sables grossiers ou fins. Les parcelles précisément délimitées pour la récolte des raisins sont implantées à une altitude comprise entre 200 mètres et 400 mètres, sur les pentes escarpées des « collets » (collines), orientés au levant ou au couchant, rarement sur les plateaux. La zone géographique bénéficie d’un climat marqué par un ensoleillement annuel important de 2820 heures et une pluviométrie annuelle moyenne de 830 millimètres. La vallée du Var, perpendiculaire au littoral, joue un rôle régulateur particulier, en canalisant, au cours de la nuit et d’une partie de la matinée, les brises montagnardes qui descendent des Alpes, puis, en fin de journée, la brise qui remonte de la mer. La zone géographique contemple, au sud, la baie des Anges, et au nord, le Massif du Mercantour. Crêtes, ravins profonds, pentes boisées, fraîches oliveraies, terrasses fleuries ou viticoles, dessinent une citadelle campagnarde au coeur de la ville de Nice. La vigne est cultivée sur de petites terrasses dénommées localement « planches », soigneusement préservées et entretenus, au fil des générations, par les producteurs, soucieux de maintenir l’occupation des sols contre l’urbanisation galopante de cette importante métropole. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0663",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0663_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

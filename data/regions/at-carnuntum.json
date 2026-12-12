@@ -1,0 +1,225 @@
+{
+ "id": "at-carnuntum",
+ "name": {
+  "local": "Carnuntum"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0217",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Carnuntum“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010766",
+   "title": "DAC-Verordnung „Carnuntum“, consolidated text (Gesetzesnummer 20010766)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0217 — Carnuntum",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5504"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-carnuntum.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.62681,
+   48.03179
+  ],
+  "bbox": [
+   16.37539,
+   47.88691,
+   17.06884,
+   48.17637
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 67.5,
+   "max_yield_kg_ha": 9000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: \"Carnuntum\" is produced primarily as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Carnuntum\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: The dominant white wine varieties are Grüner Veltliner and Welschriesling, which develop a lot of strength and structure in the Pannonian climate. In the case of red wines, the main variety is Zweigelt. Organoleptics can be described as fruity and elegant.",
+   "original": "Analysemerkmale: \"Carnuntum\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Carnuntum\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Die dominierenden Weißweinsorten sind Grüner Veltliner und Welschriesling, die im pannonischen Klima viel Kraft und Struktur entwickeln. Bei den Rotweinen ist die Hauptsorte Zweigelt. Die Organoleptik kann als fruchtig und elegant beschrieben werden.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0217",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0217_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area Information The Carnuntum wine region extends east from Vienna to the border with Slovakia. The vineyards extend south of the Danube over three hill landscapes: the Leithagbirge, the Arbesthaler Hügelland and the Hainburger Berge. The predominant soils are sand, clay, gravel and loess soils. Carnuntum is strongly influenced by the Pannonian climate, with its dry, hot summers and cold winters. Information on the product: In the Carnuntum wine region, slightly more red wine is produced than white wine. The main variety for white wines is the Grüne Veltliner, for the red wines of the Zweigelt. The white wines are characterized by structure and strength, the red wines can be described as fruity and elegant. Causal connection: The sometimes heavy, rocky sand, clay, loess, gravel soils are very suitable for the production of strong red and white wines. The predominantly family-run winemaking structure also passes on the traditional style of winemaking across generations, which contributes to the distinctive character of Carnuntum wines.",
+   "original": "Angaben zum geografischen Gebiet Das Weinbaugebiet Carnuntum erstreckt sich östlich von Wien bis an die Grenze zur Slowakei. Die Weingärten dehnen sich südlich der Donau über drei Hügellandschaften aus: Das Leithagebirge, das Arbesthaler Hügelland und die Hainburger Berge. Die vorherrschenden Böden sind Sand-, Lehm-, Schotter-und Lößböden. Das Carnuntum wird stark vom pannonischen Klima, mit seinen trockenen, heißen Sommern und kalten Wintern beeinflusst. Angaben zum Erzeugnis: Im Weinbaugebiet Carnuntum wird etwas mehr Rotwein als Weißwein erzeugt. Die Hauptsorte bei den Weißweinen ist der Grüne Veltliner, bei den Rotweinen der Zweigelt. Die Weißweine zeichnen sich durch Struktur und Kraft aus, die Rotweine kann man als fruchtig und elegant bezeichnen. Kausaler Zusammenhang: Die teilweise schweren, steinigen Sand-, Lehm-, Löß-, Schotterböden eignen sich sehr gut für die Produktion von kräftigen Rot-und Weißweinen. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Carnuntum Weine beiträgt.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0217",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0217_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

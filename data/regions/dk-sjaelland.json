@@ -1,0 +1,185 @@
+{
+ "id": "dk-sjaelland",
+ "name": {
+  "local": "Sjælland"
+ },
+ "country": "DK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DK-A1245",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DK-A1245 — Sjælland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8061"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "baco-noir",
+   "cabernet-cantor",
+   "baron",
+   "muscat-bleu",
+   "monarch",
+   "leon-millot",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "pinot-noir",
+   "piroso",
+   "regent",
+   "bolero",
+   "pinot-meunier",
+   "muscaris",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "merzling",
+   "madeleine-sylvaner",
+   "phoenix",
+   "ortega",
+   "orion",
+   "bianca",
+   "riesling-weiss",
+   "souvignier-gris",
+   "villaris",
+   "solaris",
+   "sibera",
+   "siegerrebe",
+   "zala-gyoengye",
+   "rondo"
+  ],
+  "unresolved": [
+   {
+    "name": "Lucie/Lucy Kuhlmann",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Frühburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Spätburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Précoce Noir",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pinot Auxerrois",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Reform",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1245",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1245_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/dk/dk-sjaelland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.69134,
+   55.54403
+  ],
+  "bbox": [
+   10.94793,
+   54.56358,
+   12.61651,
+   56.20145
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DK022 Vest- og Sydsjælland, DK021 Østsjælland, DK013 Nordsjælland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1245",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1245_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Alcohol, acidity and sulphur dioxide content Analytical properties: Organoleptic properties: All wine-growing products of the wine-growing area are characterised by their completeness and a particular complexity compared to the other wine-growing areas of the country. The red wines are medium to powerful type with deep, red colour and appropriate alcohol. Dark and bright berries in the nose. Generally relatively high acid, which they need to reduce in some years. The white (and rosé) wines are full, sometimes fat and with medium alcohol percentage The sparkling wines are full and complex, with high acidity dominated by lactic acid Wine of partially dried grapes is extremely strong with deep red, bordering on black colour and real alcohol at least 15% vol. Dark berries and dried fruit and chocolate in the nose. Acid balanced by residual sugar in the mouth. Very rich and fat wines",
+   "original": "Alkoholindhol, syreindhold og svovldioxidindhold Analytiske egenskaber: Organoleptiske egenskaber: Alle vinområdets vinavlsprodukter er karakteriseret ved deres fyldighed og en særlig kompleksitet, sammenlignet med landets øvrige vinområder. De røde vine er medium til kraftig type med dyb, rød farve og passende alkohol. Mørke og lyse bær i næsen. Almindeligvis forholdsvis høj syre, som de i visse år er nødvendigt at reducere. De hvide (og rosé) vine er fyldige, undertiden fede og med middel alkoholprocent De mousserende vine er fyldige og komplekse, med højt syreindhold domineret af mælkesyre Vin af delvis tørrede druer er særdeles kraftige med dyb rød, grænsende til sort farve og virkelig alkohol på min. 15 % vol. Mørke bær og tørret frugt og chokolade i næsen. Syre, der balanceres af restsukker i munden. Meget fyldige og fede vine",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1245",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1245_sd0.txt. Machine translation (Argos Translate, offline) of the official Danish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Information on the geographical area: Vine area Sjælland is part of the northern wine zones in Europe with a coastal climate characterised by a relatively short growing season, long days in summer and greatly reduced day length during the spring and autumn months. 1.540 sunshine hours - slightly more in the south of the area than to the north, 580 - 610 mm o rainfall, middle temp. 8,0 - 8,1 C, precipitation days 113. The underground consists predominantly of lime and chalk while the soil, by virtue of the ice age, consists predominantly of moraine. Information about the product: Wine, wine from partially dried grapes and sparkling wine from Vineregion Zealand are generally known for their completeness and complexity, which can be attributed to the specific conditions of the area. Causal context: The high number of hours of sunshine in the area, not least during the ripening period August, September and October, leads to a good intake of sugar into the grapes. The average annual temperature in the area is broadly similar to the other regions except Jutland, where it is lower, but during the ripening period the average, day and night temperatures are higher than in the other wine areas except Bornholm. These temperatures combined with the irradiation of the sun and with the moderate rainfall result in rich and complex wines compared to the other wine areas. Nevertheless, high levels of acid are often available, which may need to be reduced. The general price war underground brings clear minerality to wine-growing products in the wine-growing area.",
+   "original": "Oplysninger om det geografiske område: Vinområde Sjælland hører med til de nordlige vinzoner i Europa med kystklima, som er karakteriseret ved en relativ kort vækstsæson, lange dage om sommeren og stærkt reduceret dagslængde i forårs-og efterårsmånederne. 1.540 solskinstimer – lidt flere i den sydlige del af området end mod nord, 580 – 610 mm o nedbør, middeltemp. 8,0 – 8,1 C, nedbørdage 113. Undergrunden består overvejende af kalk og kridt mens jordbunden, i kraft af istiden, overvejende består af moræneler. Oplysninger om produktet: Vin, vin fra delvist tørrede druer og mousserende vin fra Vinområde Sjælland er generelt kendte for deres fyldighed og kompleksitet, som kan henføres til områdets specifikke forhold. Årsagssammenhæng: Det høje antal solskinstimer i området, ikke mindst i modningsperioden august, september og oktober, medfører god indlejring af sukker i druerne. Årsmiddeltemperaturen i området svarer stort set til de øvrige regioner med undtagelse af Jylland, hvor den er lavere, men i modningsperioden er både middel-, dags og nattemperaturerne højere end i de øvrige vinområder, når bortses fra Bornholm. Disse temperaturforhold kombineret med solindstrålingen og med den moderate regnmængde resulterer i fyldige og komplekse vine sammenlignet med de øvrige vinområder. Ikke desto mindre fås ofte høje syreniveauer, som det kan være nødvendigt at reducere. Den generelt kalkrige undergrund tilfører vinområdets vinavlsprodukter tydelig mineralitet.",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1245",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1245_sd0.txt. Machine translation (Argos Translate, offline) of the official Danish text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

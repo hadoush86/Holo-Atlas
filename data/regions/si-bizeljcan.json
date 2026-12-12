@@ -1,0 +1,199 @@
+{
+ "id": "si-bizeljcan",
+ "name": {
+  "local": "Bizeljčan"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A1520",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A1520 — Bizeljčan",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8090"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-bizeljcan.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.43422,
+   46.06614
+  ],
+  "bbox": [
+   15.08781,
+   45.82042,
+   15.73248,
+   46.31186
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "bouvier",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "furmint",
+   "gamay-noir",
+   "gewuerztraminer",
+   "kerner",
+   "kraljevina",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "plavec-zuti",
+   "portugieser-blau",
+   "ranfol-beli",
+   "riesling-weiss",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Zametovka N",
+    "why": "ambiguous homonym in VIVC: KOELNER BLAU (6344); KAVCINA CRNA (6047)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chasselas-blanc": "Bela Zlahtnina",
+   "pinot-blanc": "Beli Pinot",
+   "chardonnay-blanc": "Chardonnay",
+   "gewuerztraminer": "Dišeci Traminec",
+   "gamay-noir": "Gamay",
+   "kerner": "Kerner",
+   "kraljevina": "Kraljevina",
+   "welschriesling": "Laški Rizling",
+   "blaufraenkisch": "Modra Frankinja",
+   "pinot-noir": "Modri Pinot",
+   "portugieser-blau": "Portugalka",
+   "bouvier": "Radgonska Ranina",
+   "ranfol-beli": "Ranfol",
+   "chasselas-rose": "Rdeca Zlahtnina",
+   "riesling-weiss": "Renski Rizling",
+   "mueller-thurgau-weiss": "Rizvanec",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "plavec-zuti": "Rumeni Plavec",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "silvaner-gruen": "Zeleni Silvanec",
+   "zweigeltrebe-blau": "Zweigelt",
+   "saint-laurent": "Šentlovrenka",
+   "furmint": "Šipon",
+   "neuburger": "Neuburger"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: (1) The content of the substance in the wine red Biseljčan PTP is as follows: -actual alcohol: 10,0 to 12,0 % vol., -natural alcohol: minimum 9,0 % vol., -titration acid: 6,0 to 8,0 g/l, -extract sugar free: not less than 20 g/l, -reducing sugar: not more than 3 g/l, -pet: not less than 1,6 g/l, -volatile acid: not more than 0,8 g/l, -SO total: not more than 160 mg/l, 2 (2) The content of the substance in the wine white Bizeljčan PTP is as follows: -actual alcohol: 10,0 to 12,5 % vol., -natural alcohol: not less than 10,0 vol. The characteristics of each variety shall not stand out. The wine grape varieties from which the red Bizeljičan PTP wine is produced are: -Žametovka, -Blue Frankinja, -Blue Pinot, -Laški Riesling, -White Pinot, -Kraljevina, -The Yellow Plavec, -or those varieties which are recommended and allowed varieties in the wine-growing district of Bizeljsko Sremič. ...",
+   "original": "Analitične značilnosti: (1) Vsebnost snovi v vinu rdeči Bizeljčan PTP je naslednja: -dejanski alkohol: 10,0 do 12,0 vol.%, -naravni alkohol: najmanj 9,0 vol.%, -titracijske kisline: 6,0 do 8,0 g/l, -ekstrakt brez sladkorja: najmanj 20 g/l, -reducirajoči sladkor: največ 3 g/l, -pepel: najmanj 1,6 g/l, -hlapne kisline: največ 0,8 g/l, -SO skupni: največ 160 mg/l, 2 (2) Vsebnost snovi v vinu beli Bizeljčan PTP je naslednja: -dejanski alkohol: 10,0 do 12,5 vol%, -naravni alkohol: najmanj 10,0 vol%, -titracijske kisline: 6,0 do 8,0 g/l, -ekstrakt brez sladkorja: najmanj 18 g/l, -reducirajoči sladkor: največ 6 g/l, -pepel: najmanj 1,2 g/l, -hlapne kisline: največ 0,7 g/l, -SO skupni: največ 180 mg/l, 2 -SO prosti: največ 30 mg/l. 2 Organoleptične značilnosti: (1) Rdeči Bizeljčan PTP je suho mirno rdečkasto vino svetlorubinaste rdeče barve, lahko tudi z vijoličnimi odtenki, sadnega vonja, svežega okusa, tanini so opazni v blagi obliki. Značilnosti posamezne sorte ne smejo izstopati. Sorte vinske trte, iz katerih se prideluje vino rdeči Bizeljčan PTP, so: -Žametovka, -Modra frankinja, -Modri pinot, -Laški rizling, -Beli pinot, -Kraljevina, -Rumeni plavec, -oziroma tiste sorte, ki so priporočene in dovoljene sorte v vinorodnem okolišu Bizeljsko Sremič. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A1520",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A1520_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area of the floor characteristics of the wine-growing district Bizeljsko-Sremič a) Surface geomorphology On the diverse, hilly relief of the Bizeljsko-Sremiška wine-growing district, the vineyards usually occupy the southern, south-eastern and south-western areas. Usually vineyards are planted in the middle of slopes or even higher, depending on the boundary of the phenomenon of thermal inversion. Over this border, frosty salt is rare. The geomorphological image of the area is mainly due to the erosion of the past, although we must not ignore tectonics. A number of ravines and valleys surrounded by low hills have been carved into the slight tertiary sediments (lapse area). The recent erosion phenomena are reflected in the brazen erosion and the crawling of slopes. In particular, grooves appear very quickly on barely prerigated surfaces. Braid erosion is also visible in the deep roads. Technical measures (transitional drainage ditches, protective crops, grass growing vineyards, terraces, etc.) can almost completely limit brawn erosion. In some cases erosion also occurs in the form of landslides. As a rule, they appear in a cultivated world, and they are particularly dangerous on artificially made, younger terraces. According to the location, the landslides are defined mainly in the wet areas of the north, north-east and north-west, which do not belong to the absolute vineyard area. b) The mother base In the Bizeljsko-Sremič wine-growing district, the stratigraphic distribution of the stone base is often carried out by the formation of the younger stone funds over the elderly, resulting from geogenesis and litological succesy (the area of Bizeljsko and the surroundings of Senovo). In this diverse and litologically very heterogeneous area, vineyards occur mainly in the area of tertiary rocks where we encounter quartz sands in the stratigraphic lowest positions, above them are sandstones with limestone binders, followed by lapors and finally litava limestone. In some places vineyards also stretch in the area of older triad limestones and dolomites. It is a special feature that limestone contains a relatively large proportion of corneas. This phenomenon is found to a lesser extent and is similar to the litological conditions in the area of Karst. The remains of such limestone are more abundant, the resulting soil is usually deeper, and the presence of corneas also distinguishes them from post-carbonate soils from pure limestones and dolomites. Despite the heterogeneity of the parent base, the largest share of vineyards is planted on the ground on a marl base. ...",
+   "original": "Podrobnosti o geografskem območju Talne značilnosti vinorodnega okoliša Bizeljsko-Sremič a) Površinska geomorfologija Na razgibanem, gričevnatem reliefu Bizeljsko-Sremiškega vinorodnega okoliša, zasedajo vinogradi navadno južne, jugovzhodne in jugozahodne lege. Običajno so vinogradi posajeni na sredini pobočij ali celo višje, odvisno od meje pojava toplotne inverzije. Nad to mejo so pozebne slane redke. Geomorfološka podoba okoliša je v glavnem posledica erozijskega delovanja v preteklosti, čeprav tudi tektonike ne smemo prezreti. V rahle terciarne sedimente (področje laporjev) je erozijsko delovanje potokov vrezalo številne grape in doline, ki jih obdaja nizko gričevje. Recentni erozijski pojavi se izražajo v brazdasti eroziji in plazenju pobočij. Posebno hitro se pojavljajo brazde na komaj prerigolanih površinah. Brazdasta erozija je vidna tudi v poglobljenih poteh. S tehničnimi ukrepi (prečni odtočni jarki, zaščitni posevki, zatravljanje vinogradov, terasiranje itn.), je mogoče brazdasto erozijo skoraj povsem omejiti. V nekaterih primerih se pojavlja erozija tudi v obliki zemeljskih plazov. Praviloma se ti pojavljajo na obdelanem svetu, še posebno pa so nevarni na umetno narejenih, mlajših terasah. Glede na lego so plazovi opredeljeni predvsem na vlažnejša severna, severovzhodna in severozahodna območja, ki pa ne sodijo med absolutne vinogradniške površine. b) Matična podlaga V Bizeljsko-Sremiškem vinorodnem okolišu poteka stratigrafska porazdelitev kameninske osnove večkrat tako, da ležijo po nastanku mlajši kameninski skladi nad starejšimi, kar je posledica geogeneze in litološke sukcesije (območje Bizeljskega in okolica Senovega). V tem razgibanem in litološko zelo heterogenem območju, se vinogradi pojavljajo predvsem na območju terciarnih kamenin kjer srečujemo kremenove peske na stratigrafsko najnižjih pozicijah, nad njimi leže peščenjaki z apnenčastim vezivom, sledijo jim laporji in končno litavski apnenec. Ponekod se raztezajo vinogradi tudi na območju starejših triadnih apnencev in dolomitov. Pri tem gre za posebnost, da apnenci vsebujejo relativno velik delež rožencev. Omenjeni pojav zasledimo sicer v manjšem obsegu in je podoben litološkim razmeram na območju Krasa. Ostanki preperevanja takih apnencev so obilnejši, nastala tla so navadno globlja, pa tudi značilnosti teh tal se zaradi prisotnosti rožencev razlikujejo od pokarbonatnih tal, ki nastajajo iz čistih apnencev in dolomitov. Največji delež vinogradov je, kljub heterogenosti matične podlage, posajen na tleh nastalih na lapornati matični osnovi. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A1520",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A1520_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "rieslaner",
+ "prime_name": "RIESLANER",
+ "display_name": "Rieslaner",
+ "vivc": 10073,
+ "wikidata": "Q356995",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "MAINRIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "N I 11-17",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WUE N I 11-17",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WUERZBURG N  I-11-17",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "GERMANY",
+  "parents": [
+   "SILVANER GRUEN",
+   "RIESLING WEISS"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "SILVANER X RIESLING",
+  "breeder": "Ziegler, August",
+  "year_crossed": 1921,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10073",
+    "title": "VIVC passport 10073 — RIESLANER",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10073",
+   "title": "VIVC passport 10073 — RIESLANER",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q356995",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "de-bayerischer-bodensee-landwein",
+  "de-brandenburger-landwein",
+  "de-burgstadter-berg",
+  "de-franken",
+  "de-hessische-bergstrasse",
+  "de-landwein-der-mosel",
+  "de-landwein-der-ruwer",
+  "de-landwein-der-saar",
+  "de-landwein-main",
+  "de-landwein-rhein",
+  "de-mitteldeutscher-landwein",
+  "de-mittelrhein",
+  "de-mosel",
+  "de-nahe",
+  "de-nahegauer-landwein",
+  "de-pfalz",
+  "de-pfalzer-landwein",
+  "de-regensburger-landwein",
+  "de-rheinburgen-landwein",
+  "de-rheingau",
+  "de-rheingauer-landwein",
+  "de-rheinhessen",
+  "de-rheinischer-landwein",
+  "de-saale-unstrut",
+  "de-saarlandischer-landwein",
+  "de-sachsen",
+  "de-sachsischer-landwein",
+  "de-starkenburger-landwein",
+  "de-wurttemberg"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

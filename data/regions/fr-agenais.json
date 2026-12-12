@@ -1,0 +1,165 @@
+{
+ "id": "fr-agenais",
+ "name": {
+  "local": "Agenais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1207",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1207 — Agenais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8125"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "perdea",
+   "bouchales",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "manseng-gros-blanc",
+   "arriloba",
+   "segalin",
+   "jurancon-noir",
+   "gamay-noir",
+   "fer",
+   "abouriou",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "semebat",
+   "egiodola",
+   "mauzac-blanc",
+   "tannat",
+   "prunelard",
+   "liliorila"
+  ],
+  "unresolved": [
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-agenais.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.45396,
+   44.37069
+  ],
+  "bbox": [
+   -0.14069,
+   43.97435,
+   1.07821,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR614 Lot-et-Garonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Agenais\" is reserved for still red, rosé and white wines, rosé and white sparkling wines and white wines of overripe grapes. The quiet and sparkling wines benefiting from the protected geographical indication \"Agenais\" have the following characteristics: -A minimum actual alcoholic strength of 9.5% for still white and rosé wines and for sparkling rosé and white wines and 10% for red wines, -A maximum volatile acidity of 16.36 milliequivalents per litre for still red wines, 12.27 milliequivalents per litre for still white and rosé wines and 8.18 milliequivalents per litre for sparkling rosé and white wines, -A total SO content of less than 125 milligrams per litre for 2 sparkling rosé and white wines. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Agenais » est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux rosés et blancs et aux vins blancs de raisins surmûris. Les vins tranquilles et mousseux bénéficiant de l’indication géographique protégée « Agenais » présentent les caractéristiques suivantes : -Titre alcoométrique volumique acquis minimal de 9,5% pour les vins tranquilles blancs et rosés et pour les vins mousseux rosés et blancs et 10% pour les vins rouges, -Teneur en acidité volatile maximale de 16,36 milliéquivalents par litre pour les vins tranquilles rouges, de 12,27 milliéquivalents par litre pour les vins tranquilles blancs et rosés et de 8,18 milliéquivalents par litre pour les vins mousseux rosés et blancs, -Teneur en SO total inférieure à 125 milligrammes par litre pour les vins 2 mousseux rosés et blancs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The vineyard of the \"Agenais\" PGI, which refers to a former French region of South-West France which depended on Guyenne, extends over the Lot-et-Garonne department. In the heart of Aquitaine, upstream of Bordeaux, it is located on the terroirs that border the two banks of the Garonne. The terroirs are varied, delimited by the Garonne, wide and situated in the middle of a vast alluvial plain. On either side, stretch hills whose orientation depends on the shore: south-southwest for the right and north-northeast for the left bank. In the west and south of the Garonne, the sands of the Landes cover the tip of the Land plateau to form the softwood forest of the Gascogne moors. To the south, the Neracese is the continuation of the Molasic hillsides of Gers and carries a cereal and wine farming. To the north of the Garonne, it is generally an area of limestone hills with rolling forms. To the northeast the Duraquois is the continuity of the girondin plateaus and carries the vine and plum tree. To the north-west, Lemance is the continuity of the Black Perigord with large hardwoods. Finally, between Lot and Garonne spreads the land of Serres, a vast, very cut plateau with cereal crops, meadows and plum orchards. The western tip of the cadurcian causse which enters the canton of Tournon-d-Agenais is excluded from the production area of the \"Agenais\" PGI. Beyond these varied terroirs, the common feature remains the balanced climate of the Middle Garonne, halfway between oceanic trends and the more continental climate of the Toulouse region. Winters are mild and humid and summers are conducive to heavy heat with sometimes devastating hailstorms. The rainfall maxima are in autumn and spring. Fogs are common in the valleys much of the year. Ultimately, the department is subjected to a mosaic of microclimates according to topography, location, geology, vegetation cover and wind dominance. Man knows how to adapt his wine-growing practices (picks, ways of driving) to get the most out of this diversity. Detailed product information: As in many vineyards, the vine was probably introduced by the Romans before being developed by the monastic orders along the way of St.Jacques de Compostela. ...",
+   "original": "Informations détaillées sur la zone géographique: Le vignoble de l’IGP « Agenais », qui fait référence à une ancienne contrée française du Sud-Ouest de la France qui dépendait de la Guyenne, s’étend sur le département du Lot-et-Garonne. Au cœur de l’Aquitaine, en amont de Bordeaux, il est implanté sur les terroirs qui bordent les deux rives de la Garonne. Les terroirs sont variés, délimités par la Garonne, large et située au milieu d’une vaste plaine alluviale. De chaque côté, s’étendent des collines dont l’orientation dépend de la rive : sud -sud-ouest pour la rive droite et nord -nord-est pour la rive gauche. A l’ouest et au sud de la Garonne, les sables des Landes recouvrent la pointe du plateau landais pour former la forêt de résineux des landes de Gascogne. Au sud, le Néracais est la continuité des coteaux molassiques du Gers et porte une agriculture céréalière et viticole. Au nord de la Garonne, c’est globalement une zone de collines calcaires aux formes vallonnées. Au nord-est le Duraquois est la continuité des plateaux girondins et porte la vigne et le prunier. Au nord-ouest, la Lémance est la continuité du Périgord noir avec d’importants boisements de feuillus. Enfin entre Lot et Garonne s’étend le pays de Serres, vaste plateau très découpé qui porte des cultures céréalières, des prairies et des vergers de pruniers. La pointe occidentale du causse cadurcien qui pénètre dans le canton de Tournon-d’Agenais est exclue de la zone de production de l’IGP « Agenais ». Au-delà de ces terroirs variés, le trait commun reste le climat équilibré de la Moyenne Garonne, à mi-chemin entre les tendances océaniques et le climat plus continental de la région toulousaine. Les hivers sont doux et humides et les étés propices à de lourdes chaleurs avec des orages de grêle parfois dévastateurs. Les maxima de pluviométrie se situent à l’automne et au printemps. Les brouillards sont fréquents dans les vallées une bonne partie de l’année. En définitive, le département est soumis à une mosaïque de microclimats selon la topographie, la situation, la géologie, le couvert végétal et la dominance des vents. L’homme sait adapter ses pratiques viticoles (cépages, modes de conduites) pour tirer la meilleure partie de cette diversité. Informations détaillées sur le produit: Comme dans de nombreux vignobles, la vigne a été probablement introduite par les romains avant d’être développée par les ordres monastiques le long du chemin de Saint Jacques de Compostelle. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

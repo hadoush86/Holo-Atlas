@@ -1,0 +1,145 @@
+{
+ "id": "it-ronchi-di-brescia",
+ "name": {
+  "local": "Ronchi di Brescia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1265",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1265 — Ronchi di Brescia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5081"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "invernenga",
+   "terzi-1",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "marzemino",
+   "sangiovese",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "SCHIAVA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-ronchi-di-brescia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.42488,
+   45.77489
+  ],
+  "bbox": [
+   9.83936,
+   45.20472,
+   10.84018,
+   46.3534
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC47 Brescia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Ronchi di Brescia Rosso Ronchi di Brescia Rosso Novello Quick description Ronchi di Brescia Rosso Color: ruby red with garnet reflections; Odore: vinous, intense; flavor: dry, savoury, juicy tannic. Ronchi di Brescia Rosso Novello Color: brilliant ruby red with any purple nuances; smell: fruity, pleasing, characteristic; taste: pleasant, harmonious, fresh. Minimum total volume alcoholic strength: 10.5% vol; Extract not reduced minimum: 17 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Ronchi di Brescia Bianco e Ronchi di Brescia Bianco Frizzante Short text description Color: straw yellow more or less loaded; smell: characteristic, fruity; taste: fresh, savory, harmonious; Minimum total volume alcoholic strength: 10% vol; Minimum non-reducer extract: 15 g/l. ...",
+   "original": "Ronchi di Brescia Rosso Ronchi di Brescia Rosso Novello Breve descrizione testuale Ronchi di Brescia Rosso Colore: rosso rubino con riflessi granata; Odore: vinoso, intenso; sapore: asciutto, sapido, corposo giustamente tannico. Ronchi di Brescia Rosso Novello Colore: rosso rubino brillante con eventuali sfumature violacee; odore: fruttato, gradevole, caratteristico; sapore: piacevole, armonico, fresco. Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 17 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Ronchi di Brescia Bianco e Ronchi di Brescia Bianco Frizzante Breve descrizione testuale Colore: giallo paglierino più o meno carico; odore: caratteristico, fruttato; sapore: fresco, sapido, armonico; Titolo alcolometrico volumico totale minimo: 10% vol; Estratto non riduttore minimo: 15 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT Ronchi di Brescia All wines have characteristics related to the peculiarities of the microclimate and the territory, while the flavor and smell are found prevalent aromas typical of the basic vines. All types of Ronchi di Brescia Igt present, from analytical and organoleptic point of view, very evident and peculiar characteristics, which allow a clear identification and typicalization linked to the geographical environment.",
+   "original": "IGT Ronchi di Brescia Tutti i vini presentano caratteristiche legate alle peculiarità del microclima e del territorio, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni di base. Tutte le tipologie del Ronchi di Brescia Igt presentano, dal punto di vista analitico ed organolettico, caratteristiche molto evidenti e peculiari, che ne permettono una chiara individuazione e tipicizzazione legata all’ambiente geografico.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

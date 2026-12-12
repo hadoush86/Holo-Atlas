@@ -1,0 +1,244 @@
+{
+ "id": "fr-puligny-montrachet",
+ "name": {
+  "local": "Puligny-Montrachet"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-puligny-montrachet-ou-puligny-montrachet-cote-de-beaune",
+  "fr-puligny-montrachet-premier-cru",
+  "fr-puligny-montrachet-premier-cru-champ-canet",
+  "fr-puligny-montrachet-premier-cru-champ-gain",
+  "fr-puligny-montrachet-premier-cru-clavaillon",
+  "fr-puligny-montrachet-premier-cru-clos-de-la-garenne",
+  "fr-puligny-montrachet-premier-cru-clos-de-la-mouchere",
+  "fr-puligny-montrachet-premier-cru-hameau-de-blagny",
+  "fr-puligny-montrachet-premier-cru-la-garenne",
+  "fr-puligny-montrachet-premier-cru-la-truffiere",
+  "fr-puligny-montrachet-premier-cru-le-cailleret",
+  "fr-puligny-montrachet-premier-cru-les-chalumaux",
+  "fr-puligny-montrachet-premier-cru-les-combettes",
+  "fr-puligny-montrachet-premier-cru-les-demoiselles",
+  "fr-puligny-montrachet-premier-cru-les-folatieres",
+  "fr-puligny-montrachet-premier-cru-les-perrieres",
+  "fr-puligny-montrachet-premier-cru-les-pucelles",
+  "fr-puligny-montrachet-premier-cru-les-referts",
+  "fr-puligny-montrachet-premier-cru-sous-le-puits"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0308",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+     "title": "Cahier des charges (PDO-FR-A0308, eAmbrosia attachment 4419)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1298 of 12 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+     "title": "Cahier des charges (PDO-FR-A0308, eAmbrosia attachment 4419)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0308 — Puligny-Montrachet",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1603"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-puligny-montrachet.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.74786,
+   46.94102
+  ],
+  "bbox": [
+   4.73226,
+   46.93939,
+   4.76042,
+   46.96095
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_version": "12 octobre 2011",
+  "proportion_rules": {
+   "text": "Pour les vins rouges, les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+   "title": "Cahier des charges (PDO-FR-A0308, eAmbrosia attachment 4419)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+    "title": "Cahier des charges (PDO-FR-A0308, eAmbrosia attachment 4419)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white or red dry wines. White wines have a minimum natural alcoholic strength by volume of 11%. Red wines have a minimum natural alcoholic strength by volume of 10.5%. The wines do not exceed, after enrichment, the total alcoholic strength by volume of 13.5%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The finished wines, ready for consumption, have a maximum content of fermentable sugars (glucose + fructose) of : maximum colour sugar content of fermentable wines (glucose + fructose) -3 grams per litre; -or 4 grams per litre, if total acidity is greater than or equal to 55.10 Milliequivalent white wines per litre, i.e. 4.13 grams per litre, expressed as tartaric acid (or 2.7 grams per litre, expressed as H SO). 2 4 Red wine 2 grams per litre. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The white wine is usually characterized in its youth by its bright, pale yellow colour with green reflections. It offers subtle aromas on the nose, often with accents of lemonella, fern, spices, on a honeyed background. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 11%. Les vins rouges ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : teneur maximale en sucres couleur des vins fermentescibles (glucose + fructose) -3 grammes par litre ; -ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 Vins blancs milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H SO ). 2 4 Vins rouges 2 grammes par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin blanc se caractérise généralement dans sa jeunesse par sa robe lumineuse, de couleur jaune pâle à reflets verts. Il offre au nez des arômes subtils où se retrouvent souvent des accents de citronnelle, de fougère, d’épices, sur un fond miellé. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0308",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0308_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area lies in the vineyard of the \"Cote de Beaune\", a straight relief of tectonic origin extending in a general direction north-east/south-west. This relief separates the limestone plateaux from the \"High Coasts\", to the west, with an altitude of between 400 meters and 500 meters and the plain of Bresse, to the east, a tertiary collapse ditch whose altitude, at the right of the \"Coast\", is close to 200 meters. It is thus limited to the territory of the only commune of Puligny-Montrachet, 15 kilometers south of the city of Beaune, in the department of Côte-d-Or, in Burgundy. In Puligny-Montrachet, the front of the \"Côte\", about 200 meters of elevation, shows a rather complex topography, a combination of varied lithology and intense fracturing. The substrate consists of an alternation of limestone and marnes (claystones) from the middle and upper Jurassic (Bathonian to Oxfordian). The most resistant calcareous levels make up, in the landscape, uncultivated cornices occupied by brownfields or dry lawns. The \"Mont Rachet\", which gave its name to a reputable \"cru\", was the source of one of these ressalts. The substrate of the slopes is often masked by collusions mixing scabs with clays and silts, resulting from subsoil alteration and overlying reliefs. These applications spread widely along the plain where they form a pedestal with moderately fertile filter soils. Soils are poorly developed, generally carbonated and thin, well draining, especially on limestone substrate. They are organized in topo-sequences, ranging from very calcareous lean soils, at the top of the slope, enriched with clay, going down, to relatively deep soils (0.50 meters) and decarbonated on the surface, on the piedmont application. The demarcated parcels for grape harvest are located on all types of substrate, except for the toughest limestones, without soil cover. They largely occupy the piedmont, on clay and gravel application, well drained. The climate is dominated by a cool oceanic trend, disturbed by continental or southern influences led by the Rhône-Saône axis. The regional oceanic character is manifested by a moderate and regular rainfall regime (about 750 mm per year), without an asserted summer drought. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe dans le vignoble de la « Côte de Beaune », relief rectiligne d'origine tectonique s'allongeant selon une direction générale nord-est/sud-ouest. Ce relief sépare les plateaux calcaires des « Hautes Côtes », à l'ouest, d’une altitude comprise entre 400 mètres et 500 mètres et la plaine de Bresse, à l'est, fossé d'effondrement tertiaire dont l'altitude, au droit de la « Côte », est proche de 200 mètres. Elle est ainsi limitée au territoire de la seule commune de Puligny-Montrachet, à 15 kilomètres au sud de la ville de Beaune, dans le département de la Côte-d’Or, en Bourgogne. A Puligny-Montrachet, le front de la « Côte », d'environ 200 mètres de dénivelé, montre une topographie assez complexe, combinaison d'une lithologie variée et d'une intense fracturation. Le substrat est composé d'une alternance de calcaires et marnes (calcaires argileux) du Jurassique moyen et supérieur (Bathonien à Oxfordien). Les niveaux calcaires les plus résistants composent, dans le paysage, des corniches incultes, occupées par des friches ou des pelouses sèches. Le « Mont Rachet », qui a donné son nom à un « cru » réputé, est à l’origine de l’un de ces ressauts. Le substrat des versants est souvent masqué par des colluvions mêlant des éboulis à des argiles et limons, issus de l'altération du sous-sol et des reliefs sus-jacents. Ces épandages s’étalent largement en bordure de plaine où ils constituent un piémont aux sols filtrants, modérément fertiles. Les sols sont peu évolués, généralement carbonatés et peu épais, bien drainants, en particulier sur le substrat calcaire. Ils s'organisent en topo-séquences, allant de sols maigres très calcaires, en haut de versant, s'enrichissant en argile, en allant vers le bas, jusqu'à des sols relativement profonds (0,50 mètre) et décarbonatés en surface, sur les épandages de piémont. Les parcelles délimitées pour la récolte des raisins sont situées indifféremment sur tous les types de substrat, à l'exception des calcaires les plus durs, dépourvus de couverture pédologique. Elles occupent largement le piémont, sur les épandages argileux et graveleux, bien drainés. Le climat est dominé par une tendance océanique fraîche, perturbée par des influences continentales ou méridionales conduites par l'axe Rhône-Saône. Le caractère océanique régional se manifeste par un régime pluviométrique modéré et régulier (environ 750 millimètres par an), sans sécheresse estivale affirmée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0308",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0308_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

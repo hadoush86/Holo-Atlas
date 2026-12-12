@@ -1,0 +1,246 @@
+{
+ "id": "fr-beaujolais",
+ "name": {
+  "local": "Beaujolais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-beaujolais-beaujeu",
+  "fr-beaujolais-blace",
+  "fr-beaujolais-cercie",
+  "fr-beaujolais-charentay",
+  "fr-beaujolais-denice",
+  "fr-beaujolais-emeringes",
+  "fr-beaujolais-jullie",
+  "fr-beaujolais-la-chapelle-de-guinchay",
+  "fr-beaujolais-lancie",
+  "fr-beaujolais-lantignie",
+  "fr-beaujolais-le-perreon",
+  "fr-beaujolais-les-ardillats",
+  "fr-beaujolais-leynes",
+  "fr-beaujolais-marchampt",
+  "fr-beaujolais-montmelas-saint-sorlin",
+  "fr-beaujolais-odenas",
+  "fr-beaujolais-pruzilly",
+  "fr-beaujolais-quincie-en-beaujolais",
+  "fr-beaujolais-rivolet",
+  "fr-beaujolais-romaneche-thorins",
+  "fr-beaujolais-saint-didier-sur-beaujeu",
+  "fr-beaujolais-saint-etienne-des-oullieres",
+  "fr-beaujolais-saint-etienne-la-varenne",
+  "fr-beaujolais-saint-julien",
+  "fr-beaujolais-saint-lager",
+  "fr-beaujolais-salles-arbuissonnas-en-beaujolais",
+  "fr-beaujolais-vaux-en-beaujolais",
+  "fr-beaujolais-vauxrenard",
+  "fr-beaujolais-villages"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0934",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0934 — Beaujolais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2924"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-beaujolais.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.68815,
+   46.12256
+  ],
+  "bbox": [
+   4.43353,
+   45.83624,
+   4.78254,
+   46.28248
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "gamay-teinturier-de-bouze",
+   "gamay-teinturier-de-chaudenay",
+   "melon",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-teinturier-de-bouze": "Gamay De Bouze",
+   "gamay-teinturier-de-chaudenay": "Gamay De Chaudenay",
+   "gamay-noir": "Gamay",
+   "melon": "Melon",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Gamay de Bouze",
+      "id": "gamay-teinturier-de-bouze"
+     },
+     {
+      "name": "Gamay de Chaudenay",
+      "id": "gamay-teinturier-de-chaudenay"
+     },
+     {
+      "name": "Melon",
+      "id": "melon"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion des cépages accessoires gamay de Bouze N et gamay de Chaudenay N, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement ; c) - Les autres cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes, et leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6323",
+   "title": "Cahier des charges (PDO-FR-A0934, eAmbrosia attachment 6323)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red, rosé or white dry wines. Red and rosé wines have a minimum natural alcoholic strength by volume of 10%. White wines have a minimum natural alcoholic strength by volume of 10.5%. Red and rosé wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.5%. White wines do not exceed, after enrichment, the total alcoholic strength by volume of 13%. PARAMETER White wine Red or rosé wine ANALYSIS -Other than 3 grams per litre; -or less than or equal to 4 Sugar content grams per litre if less than or equal to 3 fermentable and total acidity stage, expressed in grams per litre. to which the value H SO applies, is greater or (finished wines ready to be set at 2 4 (Glucose + Fructose) equal to 2.7 grams per consumption) liter. (finished wine ready for consumption) Less than or equal to 14.17 Less than or equal to 14.17 Volatile acidity content and milliequivalents per litre. milliequivalents per litre. stage at which the (finished wine ready to be put to (finished wine ready to be valued for consumption) consumption applies) Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges, rosés, ou blancs. Les vins rouges et rosés ont un titre alcoométrique volumique naturel minimum de 10%. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins rouges et rosés ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5%. Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. PARAMETRE Vins blancs Vins rouges ou rosés ANALYTIQUE -Inférieure ou égale à 3 grammes par litre ; -ou inférieure ou égale à 4 Teneur en sucres grammes par litre si Inférieure ou égale à 3 fermentescibles et stade l’acidité totale, exprimée engrammes par litre. auquel s’applique la valeur H SO , est supérieure ou (vins finis prêts à être mis à 2 4 (Glucose + Fructose) égale à 2,7 grammes par la consommation) litre. (vins finis prêts à être mis à la consommation) Inférieure ou égale à 14,17 Inférieure ou égale à 14,17 Teneur en acidité volatile et milliéquivalents par litre. milliéquivalents par litre. stade auquel s’applique la (vins finis prêts à être mis à(vins finis prêts à être mis à valeur la consommation) la consommation) Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0934",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area extends along the eastern edge of the Massif Central, above the Saône Valley, in the heart of the region that gave it its name. The vineyard extends between the cities of Lyon and Mâcon, for 55 kilometers, from north to south, and 15 kilometers to 20 kilometers, from east to west, between the plain of the Saône, tributary of the Rhône, and the \"Monts du Beaujolais\", at an altitude between 180 meters and 550 meters. The geographical area covers the territory of 85 communes in the Rhône department and 11 communes in the Saône-et-Loire department. The production area defined as \"Villages\" is located in the northern half of the geographical area on the territory of 30 communes in the Rhône department and 8 communes in the Saône-et-Loire department. In the landscape of the wine Beaujolais, two large families of geological formations are distinguished. To the north, ancient Paleozoic formations forming reliefs in rounded rumps. They are rocks formed during hercynian uplift, granites, porphyras, shales and volcano-sedimentary rocks often metamorphosed. By alteration, these rocks give sandy or clay soils with acid reaction. In the south, there are more recent sedimentary formations (Trias and Jurassic, from the Secondary Age). They are mainly limestone rocks, forming stronger reliefs than in the north, organized in elongated coastlines. Soils are generally clayier and deeper. At the foot of the hills, formations of the Quaternary, represented by ancient fluvial terraces, collusions and cones of dejections, mask the ancient substrate. Whatever the formations of the basement, the slopes are mainly oriented to the east and south. The region is bathed in a degraded oceanic climate with continental influences (summer storms, winter fogs) and southern (summer heat, maximum rainfall in autumn and spring). The \"Monts du Beaujolais\" play an essential role in protecting the west winds, thus mitigating ocean influence. The foehn effect they generate dries ocean air, reducing nebulosity and rainfall. The large Saône valley also plays a leading role in the local climate by channelling southern air masses, increasing brightness and mitigating temperature differences. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique s’étend sur la bordure orientale du Massif Central, au-dessus de la vallée de la Saône, au cœur de la région qui lui a donné son nom. Le vignoble s’étend entre les villes de Lyon et de Mâcon, sur 55 kilomètres, du nord au sud, et 15 kilomètres à 20 kilomètres, d’est en ouest, entre la plaine de la Saône, affluent du Rhône, et les « Monts du Beaujolais », à une altitude comprise entre 180 mètres et 550 mètres. La zone géographique couvre ainsi le territoire de 85 communes du département du Rhône, et 11 communes du département de Saône-et-Loire. La zone de production définie pour la mention « Villages », est localisée dans la moitié nord de la zone géographique sur le territoire de 30 communes du département du Rhône et 8 communes du département de Saône-et-Loire. On distingue dans le paysage du Beaujolais viticole, deux grandes familles de formations géologiques. Au nord, des formations anciennes d'âge paléozoïque formant des reliefs en croupes arrondies. Ce sont des roches formées lors du soulèvement hercynien, granites, porphyres, schistes et roches volcano-sédimentaires souvent métamorphisées. Par altération, ces roches donnent des sols sableux ou argileux à réaction acide. Au sud, affleurent des formations sédimentaires plus récentes (Trias et Jurassique, de l’ère Secondaire). Ce sont principalement des roches calcaires, formant des reliefs plus vigoureux que dans le nord, organisés en côtes allongées. Les sols sont en général plus argileux et plus profonds. Aux pieds des coteaux, des formations du Quaternaire, représentées par des terrasses fluviatiles anciennes, des colluvions et des cônes de déjections, masquent le substrat ancien. Quelles que soient les formations du sous-sol, les coteaux sont principalement orientés à l'est et au sud. La région baigne dans un climat océanique dégradé subissant des influences continentales (orages l’été, brouillards givrants l’hiver) et méridionales (chaleur estivale, maximum pluviométrique à l’automne et au printemps). Les « Monts du Beaujolais » jouent un rôle essentiel de protection des vents d’ouest, atténuant ainsi l’influence océanique. L'effet de foehn qu'ils génèrent assèche l'air océanique, réduisant la nébulosité et la pluviométrie. La large vallée de la Saône joue également un rôle prépondérant dans le climat local en canalisant les masses d’air méridional, augmentant la luminosité et atténuant les écarts de températures. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0934",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

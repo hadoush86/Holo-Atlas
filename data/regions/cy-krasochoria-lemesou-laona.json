@@ -1,0 +1,194 @@
+{
+ "id": "cy-krasochoria-lemesou-laona",
+ "name": {
+  "local": "Κρασοχώρια Λεμεσού - Λαόνα",
+  "translit": "Krasochoria Lemesou - Laona"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CY-A1624",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CY-A1624 — Κρασοχώρια Λεμεσού - Λαόνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6741"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-krasochoria-lemesou-laona.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   32.79666,
+   34.85318
+  ],
+  "bbox": [
+   32.74532,
+   34.81634,
+   32.83524,
+   34.89026
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "flouriko",
+   "kanella",
+   "maratheftico",
+   "merlot-noir",
+   "morocanella",
+   "ophtalmo",
+   "promara",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "vertzami",
+   "welschriesling",
+   "xynisteri",
+   "yiannoudhi"
+  ],
+  "unresolved": [
+   {
+    "name": "Mataro N",
+    "why": "ambiguous: [2098, 7915]"
+   },
+   {
+    "name": "Mavro N",
+    "why": "ambiguous homonym in VIVC: MAURO (27628); AGIORGITIKO (102); MAVRUD (7539); VERTZAMI (13011); KYPREIKO (24974); XYNOMAVRO (13284)"
+   },
+   {
+    "name": "Shiraz N",
+    "why": "ambiguous: [3738, 11748]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kanella": "Canella",
+   "chardonnay-blanc": "Chardonnay",
+   "yiannoudhi": "Giannoudhi",
+   "maratheftico": "Maratheftiko",
+   "merlot-noir": "Merlot",
+   "morocanella": "Morocanella",
+   "ophtalmo": "Ofthalmo",
+   "promara": "Promara",
+   "welschriesling": "Riesling Italian",
+   "riesling-weiss": "Riesling Rhine",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "vertzami": "Vertzami",
+   "flouriko": "Vlouriko",
+   "xynisteri": "Xinisteri"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 2200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: 1. In red wines of the variety Marathetiko: Average 13.5%vol -anagent sugars: Average 2,0g/l -total sulphuric acid: Average 40 mg/l -ptetic acidity: Average 8.0meq/l -total acidity: Average 80meq/l 2. Average 14%vol -anagent sugars: Average 2,0g/l -total sulphuric acid: Average 75 mg/l -ptetic acidity: Average 6,0meq/l -total acidity: Average 60meq/l 3. Average 12.0%vol -anagent sugars: Average 2,2g/l-total sulphuric acid: Average 157 mg/l -ptetic acidity: Average 5,0meq/l -total acidity: Average 68meq/l Organisational characteristics: 1. White wines are characterized by: -scents of exotic fruits and citrus fruits, -typicality, -full body, -wonderful delicious balance, - lemony acidity, -characteristic long and intense aftertaste 2. -Red wines are characterized by: -strong bouquet, -rich condensation, -excellent structure, -rich body, -long tasty and aromatic duration, -important aging dynamics, -weight tannins",
+   "original": "Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους της ποικιλίας Μαραθεύτικο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,5%vol -ανάγοντα σάκχαρα: Μέσος όρος 2,0g/l -ολικό θειώδες οξύ: Μέσος όρος 40mg/l -πτητική οξύτητα: Μέσος όρος 8,0meq/l -ολική οξύτητα: Μέσος όρος 80meq/l 2. Σε ερυθρούς οίνους της ποικιλίας Ντόπιο Μαύρο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 14%vol -ανάγοντα σάκχαρα: Μέσος όρος 2,0g/l -ολικό θειώδες οξύ: Μέσος όρος 75mg/l -πτητική οξύτητα: Μέσος όρος 6,0meq/l -ολική οξύτητα: Μέσος όρος 60meq/l 3.Σε λευκούς οίνους της ποικιλίας Ξυνιστέρι: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 12,0%vol -ανάγοντα σάκχαρα: Μέσος όρος 2,2g/l -ολικό θειώδες οξύ: Μέσος όρος 157mg/l -πτητική οξύτητα: Μέσος όρος 5,0meq/l -ολική οξύτητα: Μέσος όρος 68meq/l Οργανοληπτικά χαρακτηριστικά: 1. Οι λευκοί οίνοι χαρακτηρίζονται από: -αρώματα εξωτικών φρούτων και εσπεριδοειδών, -τυπικότητα, -γεμάτο σώμα, -θαυμάσια γευστική ισορροπία, -λεμονάτη οξύτητα, -χαρακτηριστική μακριά και έντονη επίγευση 2. Οι ερυθροί οίνοι χαρακτηρίζονται από: -έντονο μπουκέτο, -πλούσια συμπύκνωση, -εξαιρετική δομή, -πλούσιο σώμα, -μεγάλη γευστική και αρωματική διάρκεια, -σημαντική δυναμική παλαίωσης, -στιβαρές τανίνες",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1624",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1624_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: 1. Natural factors: The sub-region \"Laona\" of the area \"Krasochoria Limassol\" is located between the communities of Arsos, Vasa and Omodos with vineyards with an altitude of between 750 meters and 1100 meters. Relief/ soil characteristics: mountain terrain relief, moderate the intense natural slope with an average slope from 20 to 35 and with poor limestone soils. The soil is usually formed into terraces in order to enable the establishment of vineyards. Climatic characteristics: Summer is mild while winter from mild to cold. The average daily temperature is estimated to be 15 degrees Celsius. The temperature during the day in summer ranges between 22 and 25 degrees Celsius, while in winter ranges between 6 and 8 degrees Celsius. The average daily sunshine duration is around 7.5 hours a day. It is estimated that the average annual rainfall is 700 mm. The months of December, January, February and March present the highest rainfall while the remaining months show minimal rainfall. 2. Anthropogenic agents: The majority of the wine varieties are native varieties found in the area since ancient times, traditionally forming the chosen varieties by producers of semi-mountain and mountain settlements. The maximum yields were determined by their own producers (vine growers and winemakers) on the basis of empirical data collected over time and established in 2004 through national decrees. The permitted oenological practices are laid down in Community legislation, but traditional practices concerning acidification, addition of sulphite and clarification and stabilization of wines are mainly applied. Producers based on empirical evidence found that better maturation of grapes with higher sugar content was achieved, therefore a minimum limit of natural alcoholic strengths was established and subsequently established. The way of planting varies depending on the soil of each vineyard. In this area there are various ways of planting starting with irregular (usually in old-age vineyards) but also shaped in formations, resulting from the different planting distances between the premnes (for vines involved in restructuring plans). Premnas are mainly formed in a cup. But there are several vineyards that are shaped in linear shape. ...",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η υποπεριοχή «Λαόνα» της περιοχής «Κρασοχώρια Λεμεσού» βρίσκεται μεταξύ των κοινοτήτων Άρσος , Βάσα και Όμοδος με αμπελώνες με υψόμετρο μεταξύ 750 μέτρων και 1100 μέτρων. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, μέτριας-ο ο έντονης φυσικής κλίσης με μέση κλίση από 20 έως 35 και με φτωχά ασβεστολιθικά εδάφη. Το έδαφος συνήθως διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Κλιματολογικά χαρακτηριστικά: Το καλοκαίρι είναι ήπιο ενώ το χειμώνα από ήπιο μέχρι ψυχρό. Η μέση ημερήσια θερμοκρασία εκτιμάται ότι κυμαίνεται στους 15 βαθμούς Κελσίου. Η θερμοκρασία κατά τη διάρκεια της μέρας το καλοκαίρι κυμαίνεται μεταξύ 22 και 25 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 6 και 8 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται περίπου στις 7,5 ώρες την ημέρα. Εκτιμάται ότι η μέση ετήσια βροχόπτωση κυμαίνεται στα 700 mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Η πλειονότητα των οινοποιήσημων ποικιλιών αποτελούν γηγενείς ποικιλίες τις οποίες βρίσκομε στη περιοχή από αρχαιοτάτων χρόνων, και αποτελούν παραδοσιακά τις επιλεχθείσες ποικιλίες από τους παραγωγούς των ημιορεινών και ορεινών οικισμών. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. Οι παραγωγοί βάση εμπειρικών στοιχείων, διαπίστωσαν ότι επιτυγχάνεται καλύτερη ωρίμανση των σταφυλιών με μεγαλύτερη σακχαροπεριεκτικότητα, συνεπώς καθιερώθηκαν και ακολούθως θεσμοθετήθηκαν ελάχιστα όρια φυσικών κατ’ όγκο αλκοολικών τίτλων. Ο τρόπος φύτευσης ποικίλει, ανάλογα με το έδαφος που βρίσκεται ο κάθε αμπελώνας. Σε αυτή την περιοχή συναντιούνται διάφοροι τρόποι φύτευσης ξεκινώντας από ακανόνιστους (συνήθως σε αμπελώνες μεγάλης ηλικίας) αλλά και διαμορφωμένους σε σχηματισμούς, που προκύπτουν από τις διαφορετικές αποστάσεις φύτευσης μεταξύ των πρεμνών (αφορούν αμπελώνες που συμμετείχαν σε σχέδια αναδιάρθρωσης). Τα πρέμνα διαμορφώνονται κυρίως σε κύπελλο. Υπάρχουν όμως και αρκετοί αμπελώνες που διαμορφώνονται σε γραμμικό σχήμα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1624",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1624_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

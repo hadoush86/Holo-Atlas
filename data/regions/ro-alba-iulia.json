@@ -1,0 +1,168 @@
+{
+ "id": "ro-alba-iulia",
+ "name": {
+  "local": "Alba Iulia"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0368",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0368 — Alba Iulia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6147"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-alba-iulia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.57757,
+   46.13513
+  ],
+  "bbox": [
+   23.3355,
+   45.99567,
+   23.79783,
+   46.27572
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-alba",
+   "feteasca-regala",
+   "furmint",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "furmint": "Furmint",
+   "muscat-ottonel": "Muscat Ottonel",
+   "neuburger": "Neuburger",
+   "pinot-gris": "Pinot Gris",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 92.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: -alcoholic strength obtained: minimum 11% by volume -total acidity (tartaric acid): minimum 4.5 g / l -volatile acidity (acetic acid): maximum 18 milliequivalents per litre -non-reducing dry extract: minimum 17 g / l -total sugars expressed as fructose and glucose, depending on the type of wine: -sec: maximum 4 g / l or 9 g / l, provided that the difference between the residual sugar content and the total acidity expressed in grams of tartartaric acid per litre is less than two; -demissec: maximum 12 g / l or 18 g / l, provided that the difference between the sugar and the total acidity expressed as a minimum: 45 g / l; -total sulphur dioxide: maximum 200 mg / l -total sulphur dioxide for wines whose sugar content, expressed as glucose and fructose, is equal to or greater than 5 g / l: maximum 250 mg / l -free sulphur dioxide: maximum 50 mg / l. Organoleptic characteristics: -Royal girl, defines the oenological potential of ALBA vineyard, the wine being appreciated for its fruity, vigour and freshness. It is imposed by balance and harmony. Thanks to the climate, wines are characterized by higher acidity which gives them freshness, vioicion....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobandită : minim 11 % in volume -aciditate totală (acid tartric ): minim 4.5 g/l -aciditate volatilă (acid acetic ): maxim 18 miliechivalenţi pe litru -extract sec nereducător: minim 17 g/l -zaharuri totale, exprimate ca fructoză şi glucoză, in funcţie de tipul vinului: -sec: maxim 4 g/l sau 9 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decat doi; -demisec: maxim 12 g/l sau 18 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decat doi; -demidulce: maxim 45 g/l; -dulce: minim 45 g/l. -dioxid de sulf total : maxim 200 mg/l -dioxid de sulf total, pentru vinurile al căror conţinut de zaharuri, exprimat ca glucoză şi fructoză, este egal cu sau mai mare de 5 g/l : maxim 250 mg/l -dioxid de sulf liber: maxim 50 mg/l. Caracteristici organoleptice: -Fetească regală, defineşte potenţialul oenologic al podgoriei ALBA, vinul fiind apreciat pentru fructuozitate, vinozitate şi prospeţime. Se impune prin echilibrul si armonie. Datorită climatului, vinurile se caracterizează printr-o aciditate mai ridicată care îi conferă prospeţime, vioiciune. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0368",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0368_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with area delimited Geographical detail: The vineyard is situated on the slopes, terraces and ice hills and hills on one side and on the other of Mureş, under the bio- pedoclimatic conditions of the high favored hinterland of Alba Iulia. The mathematical-geographical coordinates between which these plantations are located are parallel to 46 ° 00 '(Vintu de Jos) and 46 ° 14' (Stremt) north latitude, with Alba Iulia situated at the intersection of the parallel of 46 ° 04 'lat. N with the meridian of 23 ° 35' long. E. II.1 Relief. The religion is predominantly hilly, mainly represented by the West Shoe Hills and the East Rye Hills, separated by the Mures Corridor. The Trac hills are mountain extensions to the Mureş Corridor, delusive extensions that go from 600 to 500 m to 400- 300m where they take a collinear appearance, with relatively wide valleys, with lean slopes and moderate to weak denominational processes (3 ° -8 °). The vineyards are located on the terraces of the Mureş valley, where there are very favourable pedoclimatic conditions for the vine, against the winds, late spring baits and early autumn baits. Hydrography - the flowing waters are completely directed towards Mures, streams descending from the Trackside Mites, the valleys (Tarnava and Sebeş) from the northern and southern limit of the Deals of the Ceasts. The ground waters mounted on the sides, the base of terraces, piemonts or glacii, as well as those in the eastern podish formations, are spatial discontinuations and volume variable over time, but, like the flowing waters, provide sufficient quantities and appreciable quality for agri-industrial needs. The overall climate is moderately continental, with cold winters and relatively warm and wet summers, but continued with warm, long autumn until October inclusive, favorable to the maturation of grapes. II.2 Heat regime. The air temperature is the main factor that limits the vine culture, triggering and passing the vegetation phases, quantity and quality of production. The average multi-annual (1995- 2006) air temperature in the wine centre Alba Iulia is 9.5 ° C and in the wine centre Ighiu 9.3 ° C, higher by 0.5 - 0.3 ° C than that recorded at Târnavi vineyard level....",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: Podgoria este situată pe versanţii, terasele şi glacisurile dealurilor şi colinelor de o parte şi de alta a Mureşului, în condiţiile bio–pedo-climatice de mare favorabilitate ale hinterlandului municipiului Alba Iulia. Coordonatele matematic-geografice între care se plasează aceste plantaţii sunt paralele de 46°00' (Vinţu de Jos) şi 46°14' (Stremţ) latitudine nordică, Alba Iulia fiind situată la intersecţia paralelei de 46°04' lat. N cu meridianul de 23°35' long. E. II.1 Relieful. Relieful este predominant deluros, reprezentat în principal prin Dealurile Trascăului la vest şi Dealurile Secaşelor la est, separate de Culoarul Mureşului. Dealurile Trascăului sunt prelungiri ale muntelui spre Culoarul Mureşului, prelungiri deluroase ce coboară de la 600 – 500 m la 400-300m unde capătă aspect colinar, cu văi relativ largi, cu pante domoale şi procese denudaţionale moderate până la slabe (3°-8°). Plantaţiile viticole sunt situate pe terasele văii Mureşului, unde sunt condiţii pedoclimatice foarte favorabile pentru viţa de vie, împotriva vânturilor, brumelor târzii de primăvară şi a brumelor timpurii de toamnă. Hidrografia – apele curgatoare se dirijează în totalitate spre Mureş, pâraie ce descind din M-ţii Trascăului, văile (Târnava şi Sebeş) de la limita nordică şi sudică a Dealurilor Secaşelor. Apele freatice cantonate în lunci, baza teraselor, piemonturi sau glacisuri, ca şi cele din formaţiunile podişului de la est sunt discontinui spaţial şi cu volum variabil în timp, dar, ca şi apele curgătoare, oferă cantităţi suficiente şi de apreciabilă calitate pentru necesităţi agroindustriale. Climatul general este moderat continental, cu ierni reci şi veri relativ calde şi umede, dar continuate cu toamne calde, lungi până în octombrie inclusiv, favorabile maturării strugurilor. II.2 Regimul termic. Temperatura aerului este factorul principal care limitează cultura viţei de vie, declanşarea şi parcurgerea fazelor de vegetaţie, cantitatea şi calitatea producţiei. Valoarea medie multianuală (1995-2006) a temperaturii aerului în centrul viticol Alba Iulia este de 9,5°C, iar în centrul viticol Ighiu 9,3°C, mai crescută cu 0,5 – 0,3°C decât cea înregistrată la nivelul podgoriei Târnave. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0368",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0368_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

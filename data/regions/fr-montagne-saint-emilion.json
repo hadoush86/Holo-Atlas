@@ -1,0 +1,244 @@
+{
+ "id": "fr-montagne-saint-emilion",
+ "name": {
+  "local": "Montagne-Saint-Emilion"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0990",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6106",
+     "title": "Cahier des charges (PDO-FR-A0990, eAmbrosia attachment 6106)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1805 of 6 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6106",
+     "title": "Cahier des charges (PDO-FR-A0990, eAmbrosia attachment 6106)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0990 — Montagne-Saint-Emilion",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1883"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-montagne-saint-emilion.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.11569,
+   44.93244
+  ],
+  "bbox": [
+   -0.18612,
+   44.9002,
+   -0.07516,
+   44.96468
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "6 décembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6106",
+   "title": "Cahier des charges (PDO-FR-A0990, eAmbrosia attachment 6106)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6106",
+    "title": "Cahier des charges (PDO-FR-A0990, eAmbrosia attachment 6106)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 6 décembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red wines. The wines have a minimum natural alcoholic strength by volume of 11% and after enrichment do not exceed the total alcoholic strength by volume of 13.5%. Each lot of wine marketed (in bulk) or packaged has a malic acid content of 0.3 grams or less per litre. Each lot of wine marketed (in bulk) or packaged has a fermentable sugar content (glucose and fructose) of 3 grams per litre or less. Each batch of wine marketed (in bulk) has a volatile acidity content of less than or equal to 13.26 milliequivalents per litre, i.e. 0.79 grams per litre expressed as acetic acid (0.65 grams per litre expressed as H SO ) until 31 2 4 July of the year following harvest, and 16,33 milliequivalents per litre, i.e. 0.98 grams per litre expressed as acetic acid (0.80 grams per litre expressed as H SO ) after that date. 2 4 Total acidity and total sulphur dioxide levels are those laid down in Community regulations Organoleptic characteristics This vineyard produces only still red wines, from the type merlot N, largely because it is well suited to the argilo-calcar hills where it reaches a great maturity. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit la récolte, et à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Les teneurs en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire Caractéristiques organoleptiques Ce vignoble ne produit que des vins rouges tranquilles, à partir du cépage merlot N, largement majoritaire car bien adapté aux coteaux argilo-calcaires où il atteint une grande maturité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0990",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0990_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"Montagne-Saint-Emilion\", whose name reflects the very hilly relief, is limited to the territory of the commune of Montagne in the department of Gironde. This town is located 45 kilometres from Bordeaux, in the country of Libournais, 10 kilometres northeast of Libourne. The villages, overlooking the valley of the Barbanne, a narrow river separating the commune from the jurisdiction of Saint-Emilion, to the south, are perched on a hill at 86 meters altitude. The geological base of the controlled label of origin \"Montagne-Saint-Emilion\" consists of a tertiary base consisting of limestone deposits during marine transgressions of theoligocene. These friable limestone rocks were covered by streams such as the Barbanne River, separating the plateau of Saint-Emilion from that of Montagne. The villages of Montagne, Saint-Georges and Parsac were built on the limestone plateau. In the western part of the commune, during the Quaternary, the Isle River is the source of alluvial deposits of sandlo-gravelous terraces, while in the northeast and southeast, at the foot of the hillside, there are soils of sandlo-clay or sandlo-limonous texture with a few gravels. Most of the landscapes of the controlled label of origin \"Montagne-Saint-Emilion\" are thus characterized by hillsides of clay-calcareous soils on limestone with asteria, benefiting from beautiful exhibitions. These hills are usually covered with vineyards, punctuated with some groves and wine estates. On the hillside of Calon, the highest point of the Libournais at 114th meters of altitude, remain five windmills of the XVI and XVII centuries. The villages, mostly made up of an ancient local limestone habitat, covered with tiles, are typical of the region of Liechtenstein. The climate, like the whole Gironde, bordering the Atlantic Ocean under the influence of the Gulf Stream current, is oceanic temperate, with moderate temperature differences favouring vine cultivation. Its position in the northeast of the Gironde gives it continental nuances perceptible by higher temperatures in summer and autumn, favoring the ripening of the grapes. The local flora bears witness to the sporadic presence of Mediterranean species such as green oaks and fig trees. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Montagne-Saint-Emilion », dont le nom traduit le relief très vallonné, est limitée au territoire de la commune de Montagne dans le département de la Gironde. Cette commune se situe à 45 kilomètres de Bordeaux, en pays libournais, à 10 kilomètres au nord-est de Libourne. Les villages, surplombant la vallée de la Barbanne, étroite rivière séparant la commune de la juridiction de Saint-Emilion, au sud, sont perchés sur une colline à 86 mètres d’altitude. Le socle géologique de l’appellation d’origine contrôlée « Montagne-Saint-Emilion » est constitué d’un soubassement tertiaire constitué de dépôts calcaires lors de transgressions marines de l’oligocène. Ces roches calcaires friables ont été entaillées par les ruisseaux tels que la Barbanne, séparant le plateau de Saint-Emilion de celui de Montagne. C’est sur le plateau calcaire que se sont construits les villages de Montagne, Saint-Georges et Parsac. Dans la partie ouest de la commune, durant le Quaternaire, la rivière l’Isle est à l’origine de dépôts alluviaux constituant des terrasses sablo-graveleuses, tandis qu’au nord-est et au sud-est, en pied de coteau, on trouve des sols, issus de la roche-mère détritique, de texture sablo-argileuse ou sablo-limoneuse et présentant quelques graviers. La majeure partie des paysages de l’appellation d’origine contrôlée « Montagne-Saint-Emilion » est ainsi caractérisée par des coteaux de sols argilo-calcaire sur calcaire à astéries, bénéficiant de belles expositions. Ces coteaux sont généralement couverts de vignobles, ponctués de quelques bosquets et de domaines viticoles. Sur la butte de Calon, le point culminant du Libournais à 114 ème ème mètres d’altitude, subsistent cinq moulins à vent des XVI et XVII siècles. Les villages, constitués en majorité d’un habitat ancien en pierre calcaire locale, couverts de tuiles, sont typiques de la région libournaise. Le climat, comme l’ensemble de la Gironde, en bordure de l’Océan Atlantique sous l’influence du courant du Gulf Stream, est tempéré océanique, avec des écarts de températures modérés favorisant la culture de la vigne. Sa situation au nord-est de la Gironde lui confère des nuances continentales perceptibles par des températures plus élevées en été et en automne, favorisant la maturation des raisins. La flore locale en témoigne par la présence sporadique d’espèces méditerranéennes telles que chênes verts et figuiers. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0990",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0990_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

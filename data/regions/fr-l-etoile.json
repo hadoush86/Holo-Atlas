@@ -1,0 +1,234 @@
+{
+ "id": "fr-l-etoile",
+ "name": {
+  "local": "L'Etoile"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0598",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+     "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de paille, Vin jaune, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1096 of 9 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+     "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0598 — L'Etoile",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1502"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-l-etoile.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.53105,
+   46.71111
+  ],
+  "bbox": [
+   5.52047,
+   46.70353,
+   5.5565,
+   46.73863
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "poulsard-noir",
+   "savagnin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "poulsard-noir": "Poulsard",
+   "savagnin-blanc": "Savagnin Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Savagnin"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Poulsard",
+      "id": "poulsard-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "savagnin-blanc"
+  ],
+  "roles_version": "9 septembre 2011",
+  "proportion_rules": {
+   "text": "La proportion de l'ensemble des cépages principaux est supérieure ou égale à 80 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+   "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    },
+    {
+     "wine": "susceptibles de bénéficier de la mention « vin de paille »",
+     "wine_en": "wines labelled \"vin de paille\"",
+     "base_hl_ha": 20.0,
+     "ceiling_hl_ha": 20.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+    "title": "Cahier des charges (PDO-FR-A0598, eAmbrosia attachment 2083)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 9 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines. With the exception of wines with the traditional term \"grill wine\" (wine from pasteurized grapes), they are dried. The wines have a minimum natural alcoholic strength by volume of 10.5%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 14%. At the stage of packaging and placing on the market to the consumer, wines (with the exception of those eligible for the traditional term \" straw wine\") have a fermentable sugar content (glucose + fructose) of not more than 3 grams per litre. The levels of total acidity, volatile acidity, total sulphur dioxide are those laid down by Community legislation. Wines benefiting from the traditional term \" straw wine\" have a minimum actual alcoholic strength by volume of 14 % and a total alcoholic strength by volume of 19 % or more. Wines which benefit from the traditional term \" straw wine\" have at the stage of packaging and marketing to the consumer a volatile acid content of less than 25 milliequivalents per litre. The total acidity and sulphur dioxide levels shall be those laid down by Community legislation. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles. A l'exception des vins bénéficiant de la mention traditionnelle \"vin de paille\" (vins issus de raisins passerillés), ils sont secs. Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %. Au stade du conditionnement et de la mise en marché à destination du consommateur les vins (à l’exception de ceux susceptibles de bénéficier de la mention traditionnelle « vin de paille ») présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total, sont celles fixées par la réglementation communautaire. Les vins bénéficiant de la mention traditionnelle « vin de paille » présentent un titre alcoométrique volumique acquis minimum de 14 % et un titre alcoométrique volumique total supérieur ou égal à 19 %. Les vins qui bénéficient de la mention traditionnelle « vin de paille » présentent au stade du conditionnement et de la mise en marché à destination du consommateur une teneur en acidité volatile inférieure à 25 milliéquivalents par litre. Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0598",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0598_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"L It is included in the natural area of the Revermont, limited: -to the east, by the first limestone plateau of the Jura, with an average altitude of 550 meters, largely wooded; -to the west, by the plain, eastern border of the Bressan ditch. The landscape is composed of a set of limestone-reinforced hills, most of which elongated parallel to the edge of the first plateau, and with often tormented relief. The Star village is located in the centre of 5 hills, arranged like the branches of a star. These hills peak at altitudes between 320 meters and 420 meters and dominate the intermediate depressions by a hundred meters. The basement consists of marnes and marnous limestone from the Trias and Lias (Jurassique). The marnous substrate of the hillsides is covered with many pebbles from the fragmentation of the overhanging hard banks. The soils are particularly rich in small \"stars\", scattered elements of fossil organisms, crinoids, related to sea urchins and stars. One of the possible explanations for the name of the municipality and the controlled designation of origin is the form of these fossils so numerous in this place. The region enjoys a cool and heavily watered ocean climate, marked by continental influences: high amplitude of annual temperatures, around an average of 10.5°C, and warm and humid. Annual precipitation exceeds 1000 mm and is well distributed over the year. Autumns, however, appear relatively dry and windy. The geographical area extends over the territory of the communes of L-Etoile, Plainoiseau, Quintigny and Saint-Didier, within a radius of about 4 kilometers around the municipality of L-Etoile. These 4 communes of the Jura department are located a few kilometers northeast of the city of Lons-le-Saunier. b) - Description of Human Factors Contributing to the Link The Jura vineyard, of which the controlled designation of origin \"L The existence of the wine of \"The Star\" is attested by 13th century writings. The vineyard, like all its neighbours, reached its peak in the 19th century, before the phylloxeric crisis. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « L’Etoile » est implantée sur la bordure occidentale du massif du Jura. Elle est incluse dans la région naturelle du Revermont, limitée : -à l’est, par le premier plateau calcaire du Jura, d’une altitude moyenne de 550 mètres, en grande partie boisé ; -à l’ouest, par la plaine, bordure orientale du fossé bressan. Le paysage est composé d’un ensemble de collines à armature calcaire, la plupart allongées parallèlement à la bordure du premier plateau, et au relief souvent tourmenté. Le village de l’Etoile est situé au centre de 5 collines, disposées comme les branches d’une étoile. Ces collines culminent à des altitudes comprises entre 320 mètres et 420 mètres et dominent d’une centaine de mètres les dépressions intermédiaires. Le sous-sol est constitué de marnes et de calcaires marneux du Trias et du Lias (Jurassique). Le substrat marneux des coteaux est recouvert de nombreux cailloux provenant de la fragmentation des bancs durs surplombants. Les sols sont particulièrement riches en petites « étoiles », éléments épars d’organismes fossiles, les crinoïdes, apparentés aux oursins et étoiles de mer. Une des explications possibles pour le nom de la commune et de l’appellation d’origine contrôlée est la forme de ces fossiles si nombreux en cet endroit. La région bénéficie d’un climat océanique frais et fortement arrosé, marqué par des influences continentales : forte amplitude des températures annuelles, autour d'une moyenne de 10,5°C, et été chaud et humide. Les précipitations annuelles dépassent 1000 millimètres, et sont bien réparties sur l'année. Les automnes apparaissent cependant relativement secs et venteux. La zone géographique s’étend sur le territoire des communes de L’Etoile, Plainoiseau, Quintigny et Saint-Didier, dans un rayon d’environ 4 kilomètres autour de la commune de L’Etoile. Ces 4 communes du département du Jura se situent à quelques kilomètres au nord-est de la ville de Lons-le-Saunier. b) -Description des facteurs humains contribuant au lien Le vignoble du Jura, dont l’appellation d’origine contrôlée « L’Etoile » est une composante, existe déjà à l’époque celte. L’existence du vin de « L’Etoile » est attestée par des écrits du XIIIème siècle. Le vignoble, à l’instar de tous ses voisins, a connu son apogée au XIXème siècle, avant la crise phylloxérique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0598",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0598_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

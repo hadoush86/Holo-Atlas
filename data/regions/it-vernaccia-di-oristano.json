@@ -1,0 +1,158 @@
+{
+ "id": "it-vernaccia-di-oristano",
+ "name": {
+  "local": "Vernaccia di Oristano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1170",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1170 — Vernaccia di Oristano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4936"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vernaccia-di-oristano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.57319,
+   39.9363
+  ],
+  "bbox": [
+   8.37641,
+   39.79824,
+   8.79792,
+   40.0742
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-di-oristano"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "vernaccia-di-oristano": "Vernaccia Di Oristano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 8000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vernaccia di Oristano -category wine Short description textual color golden yellow, amber. Delicate, alcoholic smell, with shades of almond blossom. Fine taste, thin, warm, with light and pleasant aftertaste of bitter almonds. Minimum actual alcoholic strength of 15.0 % vol. 15.50 % vol. according to the types Extract does not reduce minimum from 17 g/l to 18 g/l according to the types. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Vernaccia di Oristano – category liqueur wine Short text description Colour golden yellow, amber. Intense smell, complex, alcohol. Dry to sweet taste. Minimum actual alcoholic strength: 16.5% vol. Minimum non-reducer extract: 18 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Vernaccia di Oristano -categoria vino Breve descrizione testuale Colore giallo dorato, ambrato. Odore delicato, alcolico, con sfumature di fior di mandorlo. Sapore fine, sottile, caldo, con leggero e gradevole retrogusto di mandorle amare. Titolo alcolometrico volumico effettivo minimo da 15,0 % vol. a 15,50 % vol. secondo le tipologie Estratto non riduttore minimo da 17 g/l a 18 g/l secondo le tipologie. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vernaccia di Oristano – categoria vino liquoroso Breve descrizione testuale Colore giallo dorato, ambrato. Odore intenso, complesso, alcolico. Sapore dal secco al dolce. Titolo alcolometrico volumico effettivo minimo: 16,5% vol. Estratto non riduttore minimo: 18 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1170",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1170_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vernaccia di Oristano Sub-plane zone west of Sardinia. Substrates mainly alluvial sandy lemons, often mixed pebbles with clay. The presence of viticulture dating back to the nuragic era. Mediterranean climate, rainy winters, dry summers. Common breeding forms: guyot and tree. Soleization, thermal excursions and solar radiation allow the regular maturation of the grapes and the exaltation of the aromas in the wine Typical wines with analytical and organoleptic characteristics, influenced by the geographical environment, the soils of origin and the human factor in the forms of breeding, techniques of processing grapes and processing wines.",
+   "original": "Vernaccia di Oristano Zona sub-pianeggiante centro occidentale della Sardegna. Substrati prevalentemente alluvionali limo sabbiosi, spesso ciottolosi misti ad argilla. La presenza della viticoltura risalente all’epoca nuragica. Clima mediterraneo, inverni piovosi, estati asciutte. Forme di allevamento più diffuse: guyot e alberello. Soleggiamento, escursioni termiche e radiazione solare consentono la maturazione regolare delle uve e l’esaltazione degli aromi nel vino Vini tipici con caratteristiche analitiche ed organolettiche proprie, influenzate dall’ambiente geografico, dai suoli di origine e dal fattore umano nelle forme di allevamento, tecniche di lavorazione uve ed elaborazione vini.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1170",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1170_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "id": "pt-duriense",
+ "name": {
+  "local": "Duriense"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A0124",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A0124 — Duriense",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4926"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "encruzado",
+   "barca",
+   "patorra",
+   "borracal",
+   "pedral",
+   "boal-espinho",
+   "boal-branco",
+   "viosinho",
+   "vital",
+   "pinot-gris",
+   "corbeau",
+   "verdot-petit",
+   "pinot-blanc",
+   "sercial",
+   "sercealinho",
+   "piquepoul-noir",
+   "bical",
+   "pilongo",
+   "beba",
+   "nevoeira",
+   "siria",
+   "barreto",
+   "pinot-noir",
+   "semillon",
+   "batoca",
+   "viognier",
+   "rayada-melonera",
+   "cornifesto",
+   "branco-guimaraes",
+   "branco-gouvaes",
+   "madeleine-royale",
+   "padeiro",
+   "vinhao",
+   "marquinhas",
+   "malvasia-parda",
+   "malvasia-preta",
+   "tamarez",
+   "caino-blanco",
+   "manteudo",
+   "cabinda",
+   "manteudo-preto",
+   "malvasia-fina",
+   "malvasia-candida",
+   "arnsburger",
+   "ratinho",
+   "marufo",
+   "syrah",
+   "cabernet-franc",
+   "melra",
+   "ramisco",
+   "verdelho-branco",
+   "luzidio",
+   "teinturier",
+   "folgasao",
+   "luglienga-bianca",
+   "caracol",
+   "malandra",
+   "seara-nova",
+   "tannat",
+   "malvasia-fina-roxa",
+   "arinto-do-interior",
+   "cabernet-sauvignon",
+   "malvasia-22968",
+   "campanario",
+   "camarate-tinto",
+   "malvasia-bianca",
+   "malvasia-branca-de-sao-jorge",
+   "arinto",
+   "rabigato-moreno",
+   "rabigato",
+   "merlot-noir",
+   "assaraka",
+   "rabo-de-ovelha",
+   "verdelho-tinto",
+   "alva-verdial",
+   "rabo-de-anho",
+   "lameiro",
+   "trincadeira",
+   "cayetana-blanca",
+   "gamay-noir",
+   "amaral",
+   "carrega-branco",
+   "terrantez-do-pico",
+   "folha-de-figueira",
+   "carignan-noir",
+   "cascal",
+   "trajadura",
+   "agua-santa",
+   "fonte-cal",
+   "lilas",
+   "alvarinho",
+   "cerceal-branco",
+   "fernao-pires",
+   "carrega-tinto",
+   "sauvignon-blanc",
+   "varejoa",
+   "cercial",
+   "castelao",
+   "etraire-de-la-dui",
+   "antao-vaz",
+   "triunfo",
+   "lariao",
+   "generosa",
+   "aramon-noir",
+   "castela",
+   "trincadeira-das-pratas",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "samarrinho",
+   "amostrinha",
+   "fernao-pires-rosado",
+   "labrusco",
+   "trincadeira-branca",
+   "galego-dourado",
+   "casculho",
+   "terrantez",
+   "tinto-sem-nome",
+   "chenin-blanc",
+   "grangeal",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "tinta-mesquita",
+   "planta-fina",
+   "tinta-martins",
+   "codega-do-larinho",
+   "gouveio-real",
+   "gouveio-estimado",
+   "garnacha-tinta",
+   "tintinha",
+   "alfrocheiro",
+   "uva-cao",
+   "caladoc",
+   "loureiro-blanco",
+   "tinto-cao",
+   "cidadelhe",
+   "peloursin-noir",
+   "tinta-de-tabuaco",
+   "tinta-pomar",
+   "primitivo",
+   "roupeiro-branco",
+   "tinta-pereira",
+   "chasselas-blanc",
+   "cinsaut",
+   "concieira",
+   "cidreiro",
+   "sabro",
+   "alvadurao",
+   "gouveio",
+   "jampal",
+   "gewuerztraminer",
+   "valveirinho",
+   "touriga-femea",
+   "alvarelhao-ceitao",
+   "touriga-franca",
+   "touriga-nacional",
+   "rio-grande",
+   "tinta-aguiar",
+   "colombard",
+   "alvarelhao",
+   "tinta-francisca",
+   "tinta-fontes",
+   "valbom",
+   "tinta-carvalha",
+   "parraleta",
+   "rufete",
+   "valdosa",
+   "mouraton",
+   "complexa",
+   "chardonnay-blanc",
+   "heunisch-weiss",
+   "almafra",
+   "tinta-barroca",
+   "jacquere",
+   "jaen-tinto",
+   "roseira",
+   "goncalo-pires",
+   "azal-branco",
+   "mourisco-de-trevoes",
+   "lourela",
+   "malvasia-di-sardegna-rosada",
+   "graciano",
+   "portugieser-blau",
+   "mueller-thurgau-weiss",
+   "donzelinho-tinto",
+   "donzelinho-branco",
+   "avesso",
+   "baga",
+   "doce",
+   "docal-tinto",
+   "deliciosa",
+   "branco-escola",
+   "estreito-macio",
+   "espadeiro-tinto",
+   "manseng-noir",
+   "esganoso",
+   "esganinho",
+   "durif",
+   "engomada",
+   "mourisco-de-semente",
+   "monvedro",
+   "moreto",
+   "preto-martinho",
+   "preto-cardana",
+   "meslier-saint-francois",
+   "moscatel-galego-branco",
+   "muscat-a-petits-grains-rouges",
+   "muscat-of-alexandria",
+   "praca",
+   "barcelo"
+  ],
+  "unresolved": [
+   {
+    "name": "Perrum",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bonvedro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pau Ferro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Boal Barreiro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Petit Bouschet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pexem",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pinheira Roxa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pinheira Branca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Perigo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Crato Espanhol",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Corvo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Corval",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branda",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branco Desconhecido",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branco Joao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branca de Anadia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Verdelho Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Romana",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Melhorio",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ramisco Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvarisco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lusitano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vencedor",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Arinto Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Arjunçao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Calrao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Branca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Cabral",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Budelho",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rabo de Ovelha Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mindelo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rabigato Franco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Xara",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rabo de Lobo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Fepiro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Galego Rosado",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Amor-Nao-Me-Deixes",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Transancora",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Galego",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Agronomica",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Listrao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Farinheira",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Carrega Burros",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Folgasao Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Leira",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Zé do Telheiro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Castelo Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Castelao Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Castelino",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Terrantez da Terceira",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ricoca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Trigueira",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Santoal",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Castalia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Carrasquenho",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Casteloa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ferral",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chasselas Sabor",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Uva Salsa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Granho",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chasselas Salsa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gouveio Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chasselas Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Lisboa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Lameira",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gouveio Preto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Graciosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tintem",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roxo Flor",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roxo Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Uva Cavaco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Negra",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Porto Santo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alcoa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinto Pegoes",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alvarelhao Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gigante",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Saborinho",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Aurelio",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Coraçao de Galo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alvar",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alvar Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cornichon",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rodo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Bastardinha",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roal",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Almenhaca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dona Joaquina",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Babosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mulata",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dorinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negra Mole",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dona Branca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sousao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Semilao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dedo de Dama",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Naia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Donzelinho Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Primavera",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branjo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Molar",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Molinha",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Promissao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscargo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Galego Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Nunes",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A0124",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A0124_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-duriense.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -7.30673,
+   41.1155
+  ],
+  "bbox": [
+   -7.91942,
+   40.81261,
+   -6.68979,
+   41.42153
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT117 Douro). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A0124",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A0124_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine Analytical characteristics: Wines with geographical indication Durijense shall comply with the rules of the IVDP, I.P., after hearing the interbranch council (see Annex II to this specification and shall provide: An actual alcoholic strength by volume of at least 10% vol. for white, pink and red wines; An actual alcoholic strength of at least 10.5% vol. for white, pink and red wines. Organoleptic characteristics: From an organoleptic point of view, wines with geographical indication Durijense must meet the appropriate requirements for clarity, colour, aroma and taste, as recognised by the tasters' chambers of IVDP, I. P.; a) for white, pink and red wines, minimum (sensory) grade compatible for quality wine; b) for white, pink and red wines, with minimum (sensory) note compatible for very good quality wine. Sparkling wine Analytical characteristics: The base wine used in the preparation of sparkling wine with the right to the geographical indication Duriense must be a wine suitable for recognition as a wine with a geographical indication Duriense in all its characteristics. It shall bear an actual alcoholic strength by volume of at least 11 % vol. before the addition of the dispatch liquor. The second alcoholic fermentation is required in bottle. ...",
+   "original": "Vinho Características analíticas: Os vinhos com indicação geográfica Duriense devem obedecer à regulamentação do IVDP, I. P., ouvido o conselho interprofissional (vide anexo II ao presente caderno de especificações e apresentar: a) Um título alcoométrico volúmico adquirido mínimo de 10% vol. para os vinhos brancos, rosados e tintos; b) Um título alcoométrico volúmico adquirido mínimo de 10,5% vol. para os vinhos brancos, rosados e tintos. Características organolépticas: Do ponto de vista organoléptico, vinhos com indicação geográfica Duriense devem satisfazer os requisitos apropriados quanto à limpidez, cor, aroma e sabor, tal como reconhecidos pelas câmaras de provadores do IVDP, I. P.; a) para os vinhos brancos, rosados e tintos, nota de prova (sensorial) mínima compatível para vinho de qualidade; b) para os vinhos brancos, rosados e tintos, com nota de prova (sensorial) mínima compatível para vinho de muito boa qualidade. Vinho Espumante Características analíticas: O vinho base utilizado na elaboração de espumante com direito à indicação geográfica Duriense deve ser um vinho apto a ser reconhecido como um vinho de indicação geográfica Duriense em todas as suas características. Deve apresentar um título alcoométrico volúmico adquirido mínimo de 11 % vol. antes da adição do licor de expedição. A segunda fermentação alcoólica é obrigatoriamente realizada em garrafa. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A0124",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A0124_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Located in the north-east of Portugal, in the Douro River basin, surrounded by mountains that give it particular mesological and climatic characteristics, the region extends over a total area of 250 000 ha, being divided into three naturally distinct sub-regions. These characteristics in the Douro region are conditioning the economic use of natural resources and the activities carried out there. For soils, vines intended for the production of wine with a geographical indication Durijense should be or should be installed on soils of predominantly shale origin, without excluding soil spots of granitic origin, known to be suitable for the production of quality wines. Two types of soils are distinguished: a) soils where the influence of man's action is very marked, during the burping and terrace work preceding the planting of the vineyard, namely through deep mobilizations with forced rock breakdown and consequent deepening of the profile and changes in the original morphology, plus the incorporation of fertilizers. (b) Another group consisting of soil units where the action of man was smoother, where the soil retained its original profile, with modifications only in the surface layer. Regarding the climate, the individuality of the region is due to its location, and the influence of the mountains of Marão and Montemuro is great, serving as a barrier to the penetration of wet west winds. Located in deep valleys, protected by mountains, the region is characterized by very cold winters and very hot and dry summers. Rainfall, assimulated, varies regularly throughout the year, with higher values in December and January (in some places in March), and with lower values in July or August. Exposure to the sun, a physiographic factor of great importance in the climatic characterization of any region, is of increased interest in the Douro, since it allows a better understanding of the behavior of the vineyard in different situations. The north bank of the river is under the influence of dry south winds, with the south bank exposed to the winds of the north, colder and wetter, and a smaller sunstroke. The air temperature is higher in places exposed to the south than in places exposed to the north. Average annual temperatures range from 11.8 to 16.5°C. The maximum annual average temperatures are distributed along the Douro River and the valleys of its tributaries, especially those on the right bank. ...",
+   "original": "Elementos relativos à área geográfica: Situada no nordeste de Portugal, na bacia hidrográfica do Douro, rodeada de montanhas que lhe dão características mesológicas e climáticas particulares, a região estende-se por uma área total de 250 000 ha, estando dividida em três sub-regiões naturalmente distintas. Essas características existentes na região do Douro são condicionadoras do aproveitamento económico dos recursos naturais e das actividades aí desenvolvidas. Relativamente aos solos, as vinhas destinadas à produção de vinho com indicação geográfica Duriense deverão estar ou ser instaladas em solos predominantemente de origem xistosa, sem exclusão de manchas de solos de origem granítica, reconhecidamente aptos à produção de vinhos de qualidade. Distinguem-se dois tipos de solos: a) Solos onde a influência da acção do Homem é muito marcada, durante os trabalhos de arroteamento e terraceamento que antecede a plantação da vinha, nomeadamente através de mobilizações profundas com desagregação forçada da rocha e consequente aprofundamento do perfil e modificações na morfologia original, acrescida da incorporação de fertilizantes. b) Um outro grupo constituído por unidades -solo onde a acção do Homem foi mais suave, onde o solo conservou o seu perfil original, com modificações apenas na camada superficial. Já no que concerne ao clima, a individualidade da regiãodeve-se à sua localização, sendo grande a influência que exercem as serras do Marão e de Montemuro, servindo como barreira à penetração dos ventos húmidos de oeste. Situada em vales profundos, protegidos por montanhas, a região caracteriza-se por ter invernos muito frios e verões muito quentes e secos. A precipitação, distribuída assimetricamente, varia com regularidade ao longo do ano, com valores maiores em Dezembro e Janeiro (em alguns locais em Março), e com valores menores em Julho ou Agosto. A exposição ao sol, factor fisiográfico de grande importância na caracterização climática de qualquer região, reveste-se no Douro de redobrado interesse já que permite uma melhor compreensão do comportamento da vinha nas diferentes situações. A margem norte do rio está sob a influência de ventos secos do sul, estando a margem sul exposta aos ventos do norte, mais frios e húmidos, e a uma menor insolação. A temperatura do ar é mais alta nos locais expostos a sul do que nos locais expostos a norte. As temperaturas médias anuais variam entre 11,8 e 16,5°C. Os valores máximos das temperaturas médias anuais distribuem-se ao longo do rio Douro e dos vales dos seus afluentes, em especial os da margem direita. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A0124",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A0124_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

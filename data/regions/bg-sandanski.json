@@ -1,0 +1,148 @@
+{
+ "id": "bg-sandanski",
+ "name": {
+  "local": "Сандански",
+  "translit": "Sandanski"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1006",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1006 — Сандански",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8346"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-sandanski.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.38832,
+   41.55477
+  ],
+  "bbox": [
+   23.14772,
+   41.37569,
+   23.65925,
+   41.73306
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cabernet Sauvignon Analytical characteristics: • actual alcoholic strength of less than 11,5 volume; • total sugar content of up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • total acidity such as tartaric acid  Organoleptic characteristics: • Bistrota-clear liquid with shine. Minor sediment of colorant material resulting from continuous ageing in bottles is allowed; • Color: intense ruby red colour; • Fragrance and taste: Cassis, blackberry, blackberry, blackberry, tobacco and spices are found in the fragrance. The taste is full-bodied and juicy, very fruity, with elegant tones of vanilla and chocolate. Attractive spicy finish, mature sweetness, and long aftertaste of blueberry and dried plum. Rose Analytical characteristics: • actual alcoholic strength: minimum 10,5 vol. ...",
+   "original": "Каберне совиньон Аналитични характеристики: • действително алкохолно съдържание -минимум 11,5 об. %; • общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; • обща киселинност, като винена киселина – минимум 4 g/l; • летлива киселинност, като оцетна киселина -не повече от 15 meq; • общ серен диоксид– не повече от 150 mg/l; • беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: • Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; • Цвят: интензивен рубинено червен цвят; • Аромат и вкус: в аромата се откриват касис, черна боровинка, къпина, тютюн и подправки. Вкусът е плътен и сочен, много плодов, с елегантни тонове на ванилия и шоколад. Атрактивен пикантен финал, зряла сладост, и дълъг послевкус на боровинка и сушена слива. Розе Аналитични характеристики: • действително алкохолно съдържание: минимум 10,5 об. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1006",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1006_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Vineyards in the village of Lechovo, Mitino, Hersovo, Levunovo and Sandanski fall into the southernmost part of Struma Valley. The area is surrounded by the high mountains of Pirin, Belasitsa and Ograzhden. The climate is transitional Mediterranean. The average annual temperature is 14.0 oC and the average relative humidity is the lowest in the country -66%. The average number of days with precipitation above 1 mm is only 69-70. The duration of the sun is one of the largest in the country - 2506 hours. In connection with significant sunburn and during the winter months, the snow cover in the region is kept only for a few days and the winter itself is soft. The area is characterized by a relatively small number of days with fog - only 5 days a year, and only during the winter months. The temperature of the growing period is 4385 °C. The average temperature of the warmest month is 24.9 oC. The altitude of the terrain is 200 m on average. The soils in the area are mainly highly erosed clay-smelling. Product data The red wine is highly decorated and extractive, with a pronounced aroma of mature black berries and spices, full-bodied and juicy, very fruity taste with elegant tones of vanilla and chocolate, attractive spicy finish with mature sweetness and long aftertaste of blueberry and dried plum. The rose is delicate, fine, rich and attractive flavor, a symphony of scents of ripe strawberry, black cherry, with notes of raspberry and violets very fruity, tender, caressing, strawberry-malin taste, with attractive light sweetness of ripe fruit and mysterious freshness and extremely long finish with soft and gentle fruit aftertaste. Causal relationship The transitional-Mediterranean climate with the clear influence of the Mediterranean Sea, the protection of the region of the Pirin Mountains, Belasitsa and Ograjden Mountains, together with the highly erotic clay-sixy soils and the restrictions imposed by the human factor, contribute to the production of red wine to be highly coated and extractive, with a pronounced aroma of mature black berries and spices, full-bodied and juicy, very fruity taste with elegant tones of vanilla and chocolate, attractive spicy finish with ripe sweetness and long aftertaste of blueberry and dried plum, and the rosette to be with tender, fine, rich and attractive flavor, simphonia from scents of ripe strawberry, black cherry, with notes of raspberry and violets very fruity, tender, gal, strawberry-mal taste, with attractive light sweetness of ripe fruit and mysterious freshness, black cherry, with extremely long finish with soft fruity aftertaste.",
+   "original": "Данни за географския район Лозовите насаждения в землището на с. Лехово, с. Митино, с. Хърсово, с. Левуново и гр, Сандански, попадат в най-южната част от Долината на Струма. Районът е обкръжен от високите планини Пирин, Беласица и Огражден. Климатът е преходно-средиземноморски. Средната годишна температура е 14,0 ºС, а средната относителна влажност на въздуха е най-ниската за страната -66%. Средният брой на дните с валежи над 1 мм е само 69-70. Продължителността на слънчевото греенее едно от най-големите за страната -2506 часа. Във връзка със значителното слънцегреене и през зимните месеци снежната покривка в района се задържа само за няколко дни, а самата зима е мека. Районът се характеризира със сравнително малък брой дни с мъгли-само 5 дни годишно, и то само през зимните месеци. Температурната сума на вегетационния период е 4385°С. Средно-дневната температура на най-топлия месец е 24.9 ºC. Надморската височина на терена е средно 200 м. Почвите в района са главно силно ерозирали глинесто-песъчливи. Данни за продукта Червеното вино е силно обагрено и екстрактивно, с изразен аромат на зрели черни горски плодове и подправки, плътен и сочен, много плодов вкус с елегантни тонове на ванилия и шоколад,атрактивен пикантен финал със зряла сладост и дълъг послевкус на боровинка и сушена слива. Розето е с нежен, фин, богат и атрактивен аромат, симфония от ухания на зряла ягода, черна череша, с нотки на малина и теменужки много плодов, нежен, галещ, ягодово-малинов вкус, с атрактивна лека сладост на зрял плод и загадъчна свежест и изключително дълъг финал с мек и нежен плодов послевкус. Причинна взаимовръзка Преходно-средиземноморският климат с ясно изразеното влияние на Средиземно море, защитеността на района от планините Пирин, Беласица и Огражден, заедно със силно ерозиралите глинесто-песъчливи почви и ограниченията наложени от човешкия фактор допринасят произведеното червено вино да е силно обагрено и екстрактивно, с изразен аромат на зрели черни горски плодове и подправки, плътен и сочен, много плодов вкус с елегантни тонове на ванилия и шоколад, атрактивен пикантен финал със зряла сладост и дълъг послевкус на боровинка и сушена слива, а розето да е с нежен, фин, богат и атрактивен аромат, симфония от ухания на зряла ягода, черна череша, с нотки на малина и теменужки много плодов, нежен, галещ, ягодово-малинов вкус, с атрактивна лека сладост на зрял плод и загадъчна свежест и изключително дълъг финал с мек и нежен плодов послевкус.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1006",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1006_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

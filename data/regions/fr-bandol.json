@@ -1,0 +1,327 @@
+{
+ "id": "fr-bandol",
+ "name": {
+  "local": "Bandol"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0485",
+  "status": "registered",
+  "year_created": {
+   "value": 1941,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4658",
+     "title": "Cahier des charges (PDO-FR-A0485, eAmbrosia attachment 4658)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 11 novembre 1941 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1154 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4658",
+     "title": "Cahier des charges (PDO-FR-A0485, eAmbrosia attachment 4658)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0485 — Bandol",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 101"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bandol.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.70458,
+   43.15122
+  ],
+  "bbox": [
+   5.67391,
+   43.11975,
+   5.84835,
+   43.25816
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ]
+   }
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins rouges : - La proportion du cépage mourvèdre N est comprise entre 50 % et 95 % de l'encépagement ; - La proportion de chacun des cépages accessoires est inférieure ou égale à 10 % de l'encépagement ; b) - Vins rosés : - La proportion du cépage mourvèdre N est comprise entre 20 % et 95 % de l'encépagement ; - La proportion de chacun des cépages accessoires est inférieure ou égale à 10 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement. c) - Vins blancs : - La proportion du cépage clairette B est comprise entre 50 % et 95 % de l'encépagement ; - La proportion de chacun des cépages accessoires est inférieure ou égale à 10 % de l'encépagement ; - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement. d) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement pour la couleur considérée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4658",
+   "title": "Cahier des charges (PDO-FR-A0485, eAmbrosia attachment 4658)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 40.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4658",
+    "title": "Cahier des charges (PDO-FR-A0485, eAmbrosia attachment 4658)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation « Bandol» are still wines which are available in red, rosé or white wines. White and rosé wines have a minimum natural alcoholic strength by volume of 11.5%. Red wines have a minimum natural alcoholic strength by volume of 12 %. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The wines have, after fermentation, a fermentable sugar content (glucose + fructose) equal to or less than the following: White and rosé wines 3 g/l Red wine with a natural alcoholic strength by volume not exceeding 14 % 3 g/l Red wine with a natural alcoholic strength by volume exceeding 14 % 4 g/l The levels of total acidity, volatile acidity and sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines are farmed wines, produced in low yield (40 hectolitres per hectare maximum) by vines over 7 years old, and which begin their development for 18 months under wood, most often in lightning. Mourvèdre N, which must be present at least 50% in the assembly, gives them their characteristics: they are powerful, carpentous, tannic and long-lasting wines. ...",
+   "original": "Caractéristiques analytiques Les vins de l’appellation « Bandol» sont des vins tranquilles qui se déclinent en vins rouges, rosés ou blancs. Les vins blancs et rosés présentent un titre alcoométrique volumique naturel minimum de 11.5 %. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à, suivantes : Vins blancs et rosés 3 g/l Vins rouges avec titre alcoométrique volumique naturel inférieur ou égal à 14 % 3 g/l Vins rouges avec titre alcoométrique volumique naturel supérieur à 14 % 4 g/l Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont des vins d’élevage, produits à faible rendement (40 hectolitres par hectare maximum) par des vignes âgées de plus de 7 ans, et qui commencent leur développement pendant 18 mois sous bois, le plus souvent en foudre. Le cépage mourvèdre N, qui doit être présent à 50 % minimum dans l’assemblage, leur donne leurs caractéristiques : ce sont des vins puissants, charpentés, tanniques et de longue conservation. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0485",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0485_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of natural factors contributing to the link The geographical area is defined in eight communes in the Var department. It is part of a vast amphitheatre made up of a set of reliefs due to erosion and tectonic phenomena which have affected the sedimentary formations, carbonated, reefs thus surfaced, amphitheatre creating a landscape of hillsides, closed to the north and opened on the Mediterranean Sea by the Gulf of Bandol. This topography induces a particular Mediterranean climate, protected from the Mistral, cold wind coming from the north and dominant in Provence, and creates situations of hillsides and foothills benefiting from an average sunshine of 3000 hours and an annual rainfall of 650 mm. Adds to this already favourable climate context, the moderating effect of opening up on the Mediterranean which tempers the summer solar ardours and maintains a light night humidity thus creating conditions of maturity of the optimal grapes, especially for the grape variety morvèdre N, allowing both the development of long-guard red wines supporting the cultivation under wood, as well as characteristic rosé wines, but also for the grape variety clairtte B allowing the development of fine and structured white wines. The most characteristic soils are shallow, whitish, organically poor soils, sometimes rich in siliceous elements, always with high pierrosity, well drained, thus ensuring optimal water circulation. The landscape shaped especially by the cultivation of vines and olive trees is the result of the persistence of generations of farmers who have, over the centuries, optimized the occupation of hillsides and foothills while preserving a protective plant cover on the reliefs. To hold the ground and spy on the land, they built countless dry stone walls, creating the \"restancs\" characteristic of this landscape. Description of the Human Factors Contributing to the Link ème In the fourth century B.C.E., the Phocaeans landed on the shores protected from what would become their colony of \"Terroeis\", bringing in their amphoras the civilization of vine and wine. Under the Roman Empire \"Terroeis\" became \"Torrentum\" (between the municipalities of St. Cyr and Bandol). ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique est délimitée sur huit communes du département du Var. Elle s’inscrit au cœur d’un vaste amphithéâtre constitué par un ensemble de reliefs dus à l’érosion et aux phénomènes tectoniques ayant affecté les formations sédimentaires, carbonatées, récifales ainsi mises à la surface, amphithéâtre créant un paysage de coteaux, fermé au nord et ouvert sur la mer Méditerranée par le golfe de Bandol. Cette topographie induit un climat méditerranéen particulier, protégé du Mistral, vent froid venu du nord et dominant en Provence, et crée des situations de coteaux et de piedmonts bénéficiant d’un ensoleillement moyen de 3000 heures et d’une pluviométrie annuelle de 650 millimètres. S’ajoute à ce contexte climatique déjà favorable, l’effet modérateur de l’ouverture sur la Méditerranée qui vient tempérer les ardeurs solaires estivales et maintenir une légère humidité nocturne créant ainsi des conditions de maturité des raisins optimales, notamment pour le cépage mourvèdre N, permettant aussi bien l’élaboration de vins rouges de longue garde supportant l’élevage sous bois, que de vins rosés caractéristiques, mais aussi pour le cépage clairette B permettant l’élaboration de vins blancs fins et structurés. Les sols les plus caractéristiques sont des sols peu épais, blanchâtres, pauvres en matière organique, parfois riches en éléments siliceux, toujours à forte pierrosité, bien drainés, assurant ainsi une circulation hydrique optimale. Le paysage façonné notamment par la culture de la vigne et des oliviers résulte de la persévérance de générations d’agriculteurs qui ont su, au fil des siècles, optimiser l’occupation des coteaux et des piedmonts tout en préservant une couverture végétale protectrice sur les reliefs. Pour retenir le sol et épierrer les terrains, ils ont édifié d’innombrables murets de pierres sèches, créant ainsi les « restanques» caractéristiques de ce paysage. Description des facteurs humains contribuant au lien ème Au IV siècle avant notre ère, les Phocéens débarquent sur les rivages protégés de ce qui deviendra leur colonie de « Terroeis », apportant dans leurs amphores la civilisation de la vigne et du vin. Sous l’Empire romain « Terroeis » devient « Torrentum » (entre les communes de Saint-Cyr et de Bandol). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0485",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0485_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "id": "be-cotes-de-sambre-et-meuse",
+ "name": {
+  "local": "Côtes de Sambre et Meuse"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A0009",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A0009 — Côtes de Sambre et Meuse",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5343"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-cotes-de-sambre-et-meuse.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   5.39934,
+   50.15481
+  ],
+  "bbox": [
+   4.02726,
+   49.49724,
+   6.40787,
+   50.81212
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "cabernet-blanc",
+   "cabernet-dorsa",
+   "cabernet-jura",
+   "cabertin",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chenin-blanc",
+   "dornfelder",
+   "gamaret",
+   "gamay-noir",
+   "garanoir",
+   "gewuerztraminer",
+   "helios",
+   "johanniter",
+   "madeleine-angevine",
+   "merlot-noir",
+   "merzling",
+   "mueller-thurgau-weiss",
+   "muscat-noir",
+   "optima",
+   "ortega",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pinotin",
+   "regent",
+   "riesling-weiss",
+   "rondo",
+   "saint-laurent",
+   "savagnin-blanc",
+   "solaris"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "chenin-blanc": "Chenin",
+   "dornfelder": "Dornfelder",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "johanniter": "Johanniter",
+   "madeleine-angevine": "Madeleine Angevine",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "muscat-noir": "Muscat",
+   "optima": "Optima",
+   "ortega": "Ortega",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "regent": "Regent",
+   "riesling-weiss": "Riesling",
+   "mueller-thurgau-weiss": "Rivaner",
+   "savagnin-blanc": "Traminer",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-jura": "Cabernet Jura",
+   "cabertin": "Cabertin",
+   "gamaret": "Gamaret",
+   "garanoir": "Garanoir",
+   "helios": "Hélios",
+   "phoenix": "Phoenix",
+   "pinotin": "Pinotin",
+   "rondo": "Rondo",
+   "saint-laurent": "Saint-Laurent",
+   "solaris": "Solaris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics Short text description The minimum natural alcoholic strength by volume is 8 % vol. The residual sugar content must be less than 8g/l. The total acidity shall be between 4 and 7 g/l expressed in H2SO4. The maximum volatile acidity is 18 mq/l for red wines and 20 mq/l for white and rosé wines. The maximum total sulphur dioxide content is 150 mg/l for red wines and 200 mg/l for white and rosé wines. General analytical characteristics Maximum total alcoholic strength (% volume) Alcoholometric title 9 minimum actual (% volume) Minimum total acidity Maximum volatile acidity 20 (in milliequivalents per litre) Maximum content in 200 total sulphur dioxide (in milligrams per litre) Organoleptic characteristics Short text description The wines are still white, red or rosy. The dress of white wines is little pronounced, that of red wines is well supported. All wines must be clear. The nose is frank and marked enough to recall the grape varieties. In the palate, the wines have a typical acidity that gives them freshness and a lively attack, the finish is mineral for whites, subtly bitter for reds. The wines are dry and fruity, they express the varietal typicality of the grape varieties. ...",
+   "original": "Caractéristiques analytiques Description textuelle concise Le titre alcoométrique volumique naturel minimal est de 8 % vol La teneur en sucre résiduels doit être inférieure à 8g/l. L'acidité totale doit être comprise entre 4 et 7 g/l exprimée en H2SO4. L'acidité volatile maximale est de 18 méq/l pour les vins rouge et de 20 méq/l pour les vins blancs et rosés. La teneur maximale en anhydride sulfureux totale est de 150 mg/l pour les vins rouges et de 200 mg/l pour les vins blancs et rosés. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique 9 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 20 (en milliéquivalents par litre) Teneur maximale en 200 anhydride sulfureux total (en milligrammes par litre) Caractéristiques organoleptiques Description textuelle concise Les vins sont tranquilles blancs, rouges ou rosés. La robe des vins blancs est peu prononcée, celle des vins rouges est bien soutenue. Tous les vins doivent être limpides. Le nez est franc et assez marqué pour rappeler les cépages. En bouche, les vins présentent une acidité typique qui leur confère de la fraîcheur et une attaque vive, la finale est minérale pour les blancs, subtilement amère pour les rouges. Les vins sont secs et fruités, ils expriment la typicité variétale des cépages . …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Côtes de Sambre and Meuse The humid temperate climate and rich and diverse soils characterize the area and the wine produced there. The grapes produced are acidic, with little sugar and tannins. This allows to obtain wines with specific acidity, with a low natural alcohol content. The winemaking methods used maintain the fruity notes typical of the grape varieties. These elements, combined with the winemakers' know-how, produce light, fruity and lively wines specific to the defined area.",
+   "original": "Côtes de Sambre et Meuse Le climat tempéré humide et les sols riches et diversifiés, caractérisent la zone et le vin qu'on y produit. Le raisin produit est acide, et peu chargé en sucres et en tanins. Cela permet d'obtenir des vins à l'acidité spécifique, avec un taux d'alcool naturel faible. Les méthodes de vinification mises en oeuvre permettent de maintenir les notes fruitées typiques des cépages. Ces éléments, associés aux savoir-faire des vignerons permettent d'obtenir des vins légers, fruités et vifs, spécifiques de la zone délimitée.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

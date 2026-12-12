@@ -1,0 +1,249 @@
+{
+ "id": "pt-beira-interior",
+ "name": {
+  "local": "Beira Interior"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1546",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1546 — Beira Interior",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5482"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-beira-interior.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.38912,
+   40.08615
+  ],
+  "bbox": [
+   -7.99043,
+   39.62272,
+   -6.80033,
+   41.11071
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "arinto",
+   "arinto-do-interior",
+   "baga",
+   "bical",
+   "cabernet-sauvignon",
+   "caladoc",
+   "camarate-tinto",
+   "chardonnay-blanc",
+   "encruzado",
+   "fernao-pires",
+   "folgasao",
+   "folha-de-figueira",
+   "fonte-cal",
+   "gouveio",
+   "grand-noir",
+   "jaen-tinto",
+   "malvasia-fina",
+   "marufo",
+   "merlot-noir",
+   "pinot-noir",
+   "planta-fina",
+   "riesling-weiss",
+   "rufete",
+   "sauvignon-blanc",
+   "siria",
+   "syrah",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "tinta-carvalha",
+   "tinto-cao",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   },
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   },
+   {
+    "name": "Mourisco N",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   },
+   {
+    "name": "Petit Bouschet N",
+    "why": "ambiguous: [304, 1619, 1929]"
+   },
+   {
+    "name": "Rabo De Ovelha Tinto N",
+    "why": "ambiguous: [12460, 15678, 15685]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alfrocheiro": "Alfrocheiro",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "arinto-do-interior": "Arinto Do Interior",
+   "baga": "Baga",
+   "bical": "Bical",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caladoc": "Caladoc",
+   "camarate-tinto": "Camarate",
+   "chardonnay-blanc": "Chardonnay",
+   "encruzado": "Encruzado",
+   "fernao-pires": "Fernão Pires",
+   "folgasao": "Folgasão",
+   "folha-de-figueira": "Folha De Figueira",
+   "fonte-cal": "Fonte Cal",
+   "gouveio": "Gouveio",
+   "grand-noir": "Grand Noir",
+   "jaen-tinto": "Jaen",
+   "malvasia-fina": "Malvasia Fina",
+   "marufo": "Marufo",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "rufete": "Rufete",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "siria": "Síria",
+   "tinta-barroca": "Tinta Barocca",
+   "tinta-carvalha": "Tinta Carvalha",
+   "tinto-cao": "Tinto Cao",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 55.0,
+   "max_yield_kg_ha": 8500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines and sparkling wines DO Beira Interior Analytical characteristics: DO Beira Interior wines other than claret must have an actual alcoholic strength of at least: Red wine — 12% vol.; (c) white and pink wine — 11% vol.; The wine DO Beira Interior red with the designation clarete must have an actual alcoholic strength of not more than 11.5% vol. Organoleptic characteristics: The wines entitled to DO Beira Interior have organoleptic characteristics that manifest themselves in white wines as wines of great aromatic exuberance and much freshness, while the red wines are more complex with aromas to spices and red fruits having great freshness that is given essentially due to the altitude at which these wines are produced. The sparkling wines reflect much freshness and have great aromatic exubrerance .",
+   "original": "Vinhos e vinhos espumantes DO Beira Interior Características analíticas: Os vinhos DO Beira Interior, com excepção do clarete, devem apresentar um título alcoométrico volúmico adquirido mínimo de: a) Vinho tinto — 12% vol.; b) Vinho tinto com o designativo palhete ou palheto — 11,5% vol.; c) Vinho branco e rosado — 11% vol.; d) Vinho tinto com direito à menção «Selecção» — 13% vol.; e) Vinho branco com direito à menção «Selecção» — 12% vol.; f) Vinho espumante — 11% vol. O vinho DO Beira Interior tinto com o designativo clarete deve apresentar um título alcoométrico volúmico adquirido máximo de 11,5% vol. Características organolépticas: Os vinhos com direito à DO Beira Interior apresentam caracteristicas organolepticas que se manifestam, nos vinhos brancos como vinhos de grande exuberância aromática e muita frescura, enquanto que, os vinhos tintos são mais complexos com aromas a especiarias e frutos vermelhos tendo grande frescura que lhe é dada essencialmente devido à altitude a que estes vinhos são produzidos. Os vinhos espumantes reflectem muita frescura e apresentam grande exubrerancia arómatica .",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1546",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1546_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Beira Interior sparkling wines and wines Details of the geographical area: The wine production zone with right to DO Beira Interior comprises the sub-regions of Castelo Rodrigo Cova da Beira and Pinhel. The average altitude of the vineyards for the production of DO Beira Interior wines varies between 300 and 700 meters of altitude. The climate of the region has an average rainfall of around 800 to 1000 mm/year, but is concentrated in the winter and spring months, usually giving rise to an excess of water in the soil during this period. In the summer in turn it hardly rains, presenting the months of July and August as the driest of the year in which the average amount of precipitation is 2 less than 10 mm/m . The vineyards intended for the production of DO Beira Interior wines shall be, or shall be installed, on soils with the following characteristics and with the recommended exposure for the production of quality wines: brown or red Mediterranean soils of metamorphised and gneissian schist; Mediterranean soils mixed with shale or pre-chamber grade; Nonhumic litholic soils of granites and migmatites. Product data: The wine region with the right to DO Beira Interior is characterized by an irregular annual distribution of precipitation with a very dry summer. The climate associated with the characteristics of the soils are fundamental elements for obtaining white wines of great aromatic exuberance emuita freshness and more complex red wines with aromas to spices and red fruits and have great freshness. Cause: The wine production in that region goes back to the time of the Romans making it taste the various mills carved into granitic rocks where at the time the wine was produced. The wine was for centuries a product of great importance dating back to the Roman era, but it was on the threshold of the 12th century at the hands of the Cister Monks that the vineyard had a great increase and protection measures were taken for wines in this geographical area given its quality and social and economic importance for that region. The Mediterranean climate that characterizes the region associated with the soils, grape varieties and system of installation of vineyards are fundamental elements that contribute to the characteristics of wines in that geographical area mainly due to the altitude at which these wines are produced.",
+   "original": "Vinhos e vinhos espumantes DO Beira Interior Elementos relativos à área geográfica: A zona de produção dos vinhos com direiro à DO Beira Interior compreendem as Sub -regiões de Castelo Rodrigo Cova da Beira e Pinhel. A altitude média das vinhas para a produção de vinhos DO Beira Interior varia entre os 300 e os 700 metros de altitude. O clima da região apresenta uma precipitação média é da ordem dos 800 a 1000 mm/ano encontrando-se contudo concentrada nos meses de Inverno e primavera, dando normalmente origem a um excesso de água no solo neste período. No verão por sua vez quase não chove, apresentando-se os meses de Julho e Agosto como os mais secos do ano em que o valor médio de precipitação é 2 inferior a 10 mm/m . As vinhas destinadas à produção dos vinhos DO Beira Interior devem estar, ou ser instaladas, em solos com as características a seguir indicadas e com a exposição aconselhável para a produção de vinhos de qualidade: Solos mediterrânicos pardos ou vermelhos de xistos metamorfizados e gneisses; Solos mediterrânicos pardos de xistos ou grauvaquesdo pré-câmbrico; Solos litólicos não húmicos de granitos e migmatitos. Dados sobre o produto: A região dos vinhos com direito à DO Beira Interior caracteriza-se por uma irregular distribuição anual de precipitação com um Verão muito seco. O clima associado às características dos solos são elementos fundamentais para se obterem vinhos brancos de grande exuberância aromática emuita frescura e vinhos tintos mais complexos com aromas a especiarias e frutos vermelhos e apresentam grande frescura. Nexo causal: A produção vinho naquela região remonta ao tempo dos romanos fazendo disso prova os diversos lagares talhados nas rochas graníticas onde na época o vinho era produzido. O vinho foi durante séculos um produto de grande importância remontando à época romana, mas foi no limiar do século XII pelas mãos dos Monges de Cister que a vinha teve um grande incremento e foram tomadas medidas de protecção para os vinhos desta área geográfica dada a sua qualidade e importância social e económica para aquela região. O clima mediterrâneo que caracteriza a região associado aos solos, castas utilizadas e sistema de instalação das vinhas são elementos fundamentais que contribuem para as características dos vinhos naquela área geográfica essencialmente devido à altitude a que estes vinhos são produzidos.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1546",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1546_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

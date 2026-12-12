@@ -1,0 +1,246 @@
+{
+ "id": "fr-cotes-de-montravel",
+ "name": {
+  "local": "Côtes de Montravel"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0188",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2685",
+     "title": "Cahier des charges (PDO-FR-A0188, eAmbrosia attachment 2685)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1181 of 23 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2685",
+     "title": "Cahier des charges (PDO-FR-A0188, eAmbrosia attachment 2685)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0188 — Côtes de Montravel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1021"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-montravel.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.1918,
+   44.87706
+  ],
+  "bbox": [
+   -0.00067,
+   44.83551,
+   0.23703,
+   44.92763
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "ondenc",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscadelle": "Muscadelle",
+   "ondenc": "Ondenc",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 septembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion du cépage ondenc B est inférieure ou égale à 10 % de l'encépagement. - La proportion de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2685",
+   "title": "Cahier des charges (PDO-FR-A0188, eAmbrosia attachment 2685)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2685",
+    "title": "Cahier des charges (PDO-FR-A0188, eAmbrosia attachment 2685)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 septembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2685",
+    "title": "Cahier des charges (PDO-FR-A0188, eAmbrosia attachment 2685)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines. After fermentation, the wines have a fermentable sugar content (glucose and fructose) between 25 grams per litre and 51 grams per litre. The wines have a minimum alcoholic strength by volume of 10, 5%. The wines shall not exceed, after enrichment, a total alcoholic strength by volume of 14.5%. The levels of volatile acidity and total sulphur dioxide are those laid down in Community regulations. Wines have a minimum natural alcoholic strength by volume of 12.5%. Organoleptic characteristics The wines are white wines of soft type, elegant and fine, suaves, in which the presence of fermentable sugars never masks a beautiful tonicity. The grapes are harvested in overmaturity after a slight concentration on strain.",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles. Les vins présentent après fermentation une teneur en sucres fermentescibles (glucose et fructose) comprise entre 25 grammes par litre et 51 grammes par litre. Les vins présentent un titre alcoométrique volumique acquis minimum de 10, 5 %. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5 %. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. Caractéristiques organoleptiques Les vins sont des vins blancs de type moelleux, élégants et fins, suaves, dans lesquels la présence de sucres fermentescibles ne masque jamais une belle tonicité. Les raisins sont récoltés en surmaturité après une légère concentration sur souche.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0188",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0188_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) Description of the natural factors contributing to the link The geographical area is included in the production area of the controlled designation of origin Montravel and is bounded to the south by the Dordogne valley and to the north by the Landais forest. It is located in the western part of the Dordogne department, surrounded to the west by the geographical area of the controlled appellation of origin \"Côtes de Castillon\", to the south by the area of \"Intre-deux-Mers\" and to the east by that of \"Sainte-Foy-Bordeaux\". This area covers the territory of 7 communes in total and 2 communes in part and corresponds almost to the Lidoire-Estop interfluve. At the geological level, the area of the controlled designation of origin \"Côtes de Montravel\" corresponds to the extension of the stampian sea. The limestone at Asterias was deposited on the western part of the area while the eastern part has a more clayy facies. At the Eocene is the river-lake formation of the Molasses of the Agenas which covers the whole sector. At that time the dismantling of the granitic arenas of the Central Massif led to the deposit of sands and clays and gravels from the Périgord further north. Finally, the resumption of erosion in the quaternary allowed the deposit of gravelous terraces in the Dordogne valley. The parcels for the collection of grapes in the geographical area of the \"Côtes de Montravel\" are integrated into the parcellar area, which consists of four main types of soil differentiated by their substratum: - the molasses giving soils generally argilo-silicose, slightly flat with clear acidity and a lack of marked potash, - the limestone in Asteria gives typical argilo-calcar soils with a strong chlorosing power, - the sands and gravel clays of the Périgord give argilo-limono-sable soils swinging, - the soils of the valley are sandy clay, leached and sometimes hydromorphic with severe outcroppings in certain areas. Geomorphologically, the area of the coasts of Montravel constitutes a unique territory in Bergerac with a rather narrow tabular relief framed by the valleys of the Lidoire and the Estrop. In terms of climate, the area, which is about 100 kilometres away from the Atlantic Ocean, has a full ocean climate. The mild temperatures in the spring and autumn allow an optimal run of the vegetative cycle of the vine with an early budding and a late fall of the leaves. ...",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien La zone géographique est incluse dans la zone de production de l’appellation d’origine contrôlée Montravel et est limitée au sud par la vallée de la Dordogne et au nord par la forêt du Landais. Elle se situe dans la partie occidentale du département de la Dordogne, cernée à l’ouest par l’aire géographique de l’appellation d’origine contrôlée « Côtes de Castillon », au sud par celle de « l’Entre-deux-Mers » et à l’est par celle de « Sainte-Foy-Bordeaux ». Cette aire recouvre le territoire de 7 communes en totalité et de 2 communes en partie et correspond pratiquement à l’interfluve Lidoire – Estrop. Au niveau géologique, la zone de l’appellation d’origine contrôlée « Côtes de Montravel » correspond à l’extension de la mer stampienne. Le calcaire à Astéries s’est déposé sur la partie ouest de la zone alors que la partie est présente un faciès plus argileux. A l’Eocène c’est la formation fluvio-lacustre des Molasses de l’Agenais qui recouvre l’ensemble du secteur. A cette époque-là le démantèlement des arènes granitiques du Massif central entraîne le dépôt des sables et argiles et graviers du Périgord plus au nord. Enfin la reprise de l’érosion au quaternaire a permis le dépôt de terrasses graveleuses dans la vallée de la Dordogne. Les parcelles destinées à la récolte des raisins dans la zone géographique des « Côtes de Montravel » sont intégrées dans l’aire parcellaire qui est constituée par quatre grands types de sols se différenciant par leur substratum : -les molasses donnant des sols généralement argilo-siliceux, légèrement battants avec une acidité nette et une carence en potasse marquée, -le calcaire à Astéries donne des sols argilo-calcaires typiques avec un fort pouvoir chlorosant, -les sables et argiles à graviers du Périgord donnent des sols acides argilo-limono-sableux battants, -les sols de la vallée sont sablo-argileux, lessivés et parfois hydromorphes avec des affleurements de graves dans certains secteurs. Géomorphologiquement, la zone des côtes de Montravel constitue un territoire unique en Bergeracois avec un relief tabulaire assez étroit encadré par les vallées de la Lidoire et de l’Estrop. Sur le plan climatique, la zone qui se situe à une centaine de kilomètres à vol d’oiseau de l’océan atlantique bénéficie pleinement d’un climat océanique. La douceur des températures au printemps et en automne permet un déroulement optimal du cycle végétatif de la vigne avec un débourrement précoce et une chute tardive des feuilles. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0188",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0188_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

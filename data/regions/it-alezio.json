@@ -1,0 +1,163 @@
+{
+ "id": "it-alezio",
+ "name": {
+  "local": "Alezio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0541",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0541 — Alezio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8130"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-alezio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.03975,
+   40.04616
+  ],
+  "bbox": [
+   17.97223,
+   39.9706,
+   18.11634,
+   40.12175
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-nera-di-brindisi",
+   "montepulciano",
+   "negro-amaro",
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Lecce",
+   "montepulciano": "Montepulciano",
+   "negro-amaro": "Negro Amaro",
+   "sangiovese": "Sangiovese"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) DOC “Alezio”, Rosso Short description of textual color: ruby red, with light orange reflections if aged; smell: vinous if young, ethereal and rich in bouquets when aged; taste: dry, warm, with pleasant bitter aftertaste, rightly tannic and wise. Minimum total volume alcoholic strength: 12,00% vol (12.50% vol for the reserve). Extract not reduced minimum:22,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in milliequivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Wine (1) DOC “Alezio” Rosato Short description of textual color: intense coral rose; smell: vinous, persistent; taste: dry, harmonious, velvety with light bitter aftertaste. Minimum total volume alcoholic strength: 12,00% vol. Extract not reducer minimum:18,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Vino (1) DOC “Alezio”, Rosso Breve descrizione testuale colore: rosso rubino, con leggeri riflessi arancioni se invecchiato; odore: vinoso se giovane, etereo e ricco di bouquet se invecchiato; sapore: asciutto, caldo, con gradevole retrogusto amarognolo, giustamente tannico e sapido. Titolo alcolometrico volumico totale minimo: 12,00% vol (12,50% vol per il riserva). Estratto non riduttore minimo:22,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino (1) DOC “Alezio” Rosato Breve descrizione testuale colore: rosa corallo intenso; odore: vinoso, persistente; sapore: asciutto, armonico, vellutato con leggero retrogusto amarognolo. Titolo alcolometrico volumico totale minimo: 12,00% vol. Estratto non riduttore minimo:18,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0541",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0541_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOP Wine “Alezio” The origin of the DOC denomination of Alezio is to be attributed to the historical producers present on the territory, who already from the 50s produced red and pink wines based on Negroamaro and Malvasia Nera. The name of this wine comes from the homonymous town located south west of Lecce, a zone derived from the homonymous town located south west of Lecce, area of vineyards and olive groves, where there are scattered farms and ancient towers of view. The ancient tradition of winemaking of this territory led local producers to gather in 1976 gave impetus to the viticulture of this municipality distinguishing the wine productions that until then had the fame of \"cutting wine this territory could and had to orientate itself on quality.",
+   "original": "Vino DOP “Alezio” L'origine della denominazione DOC del Alezio è da attribuirsi ai produttori storici presenti sul territorio, i quali già a partire dagli anni 50 producevano vini rossi e rosati a base di Negroamaro e Malvasia Nera. Il nome di questo vino deriva dalla omonima cittadina situata a sud ovest di Lecce, zona di deriva dalla omonima cittadina situata a sud ovest di Lecce, zona di vigneti e uliveti, in cui sono sparse masserie e antiche torri di vedetta. L’antica tradizione di vinificazione di questo territorio ha portato i produttori locali a riunirsi nel 1976 diede slancio alla viticoltura di questo comune distinguendo le produzioni vinicole che fino ad allora avevano la fama di “vini da taglio questo territorio poteva e doveva orientarsi sulla qualità.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0541",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0541_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

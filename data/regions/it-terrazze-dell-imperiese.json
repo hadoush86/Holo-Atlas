@@ -1,0 +1,135 @@
+{
+ "id": "it-terrazze-dell-imperiese",
+ "name": {
+  "local": "Terrazze dell'Imperiese"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0364",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-09"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0364 — Terrazze dell'Imperiese",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5349"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "tibouren"
+  ],
+  "unresolved": [
+   {
+    "name": "Ormeasco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0364",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0364_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terrazze-dell-imperiese.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.8621,
+   43.96001
+  ],
+  "bbox": [
+   7.49842,
+   43.77805,
+   8.13535,
+   44.13769
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC31 Imperia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0364",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0364_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Terraces of the White Imperiese Short text description Color: Yellow more or less intense. Perfume: Delicate. Flavour:Fresco and balanced total volume alcoholic strength: minimum 10.50% vol extract not minimum reducer: 13.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Terraces of Passed White Imperiese Short text description Color:Golded Ball Bouquet:Intense and Persistent Flavour:Equilibrate and Persistent total volume alcoholic strength: minimum 10.50% vol extract not minimum reducer: 13.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength 11.5 (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Terraces of the sparkling white Imperiese Short text description Color: Yellow more or less intense. Perfume: Delicate. ...",
+   "original": "Terrazze dell'Imperiese bianco Breve descrizione testuale Colore: Giallo più o meno intenso. Profumo : Delicato. Sapore:Fresco ed equilibrato titolo alcolometrico volumico totale: minimo 10,50% vol estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terrazze dell'Imperiese bianco passito Breve descrizione testuale Colore:Giallo dorato Profumo:Intenso e Persistente Sapore:Equilibrato e Persistente titolo alcolometrico volumico totale: minimo 10,50% vol estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 11,5 effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terrazze dell'Imperiese bianco frizzante Breve descrizione testuale Colore: Giallo più o meno intenso. Profumo : Delicato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0364",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0364_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Lands of the Imperiese Pedoological aspects: peat to composition brown calcareous sandstone Topics: altitude of soils cultivated with vine between 0 and 2200 m a.s.l. Climate aspects:average temperature 13°C. There is significant rainfall in July, with about 110 mm in December. Human factors relevant to the bond: in the second half of the thirteenth century vineyards, consociati a ficheti, constitute a predominant element in the intemelie valleys traced by Roia,Nervia and Verbone. Between the end of the 19th century and the beginning of the 20th century, the meritorious action of public authorities and cooperative agrarian consortia determines a competent approach to the enology and tabling of the best indigenous vines",
+   "original": "Terrazze dell'Imperiese Aspetti pedologici:torbiditi a composizione arenacea calcareo marnosa Aspetti topografici:altitudine terreni coltivati a vite compresa tra lo 0 e i 2200 m s.l.m. Aspetti climatici:temperatura media 13°C.Max piovosità a dicembre con circa 110 mm, min piovosità a luglio con 16 mm medi. Fattori umani rilevanti per il legame: nella seconda metà del XIII secolo vigneti, consociati a ficheti, costituiscono elemento predominante nelle valli intemelie tracciate dal Roia,Nervia e Verbone.Tra fine Ottocento e inizio Novecento, l’azione meritoria degli enti pubblici e dei Consorzi agrari cooperativi determina un competente approccio all’enologia e la schedatura dei vitigni autoctoni migliori",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0364",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0364_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

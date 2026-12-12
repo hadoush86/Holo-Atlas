@@ -1,0 +1,168 @@
+{
+ "id": "fr-coteaux-de-peyriac",
+ "name": {
+  "local": "Coteaux de Peyriac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1371",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1371 — Coteaux de Peyriac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3032"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "monastrell",
+   "viognier",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "chasan",
+   "garnacha-tinta",
+   "chenanson",
+   "chenin-blanc",
+   "terret-blanc",
+   "terret-noir",
+   "sauvignon-blanc",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "verdot-petit",
+   "mauzac-blanc",
+   "mollard",
+   "caladoc",
+   "carignan-blanc",
+   "viura",
+   "garnacha-peluda",
+   "carignan-noir",
+   "portan"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1371",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1371_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-de-peyriac.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.63413,
+   43.30851
+  ],
+  "bbox": [
+   1.68842,
+   42.6489,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault, FR811 Aude). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1371",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1371_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Coteaux de Peyriac\" is reserved for still red, rosé and white wines. Wines benefiting from the protected geographical indication \"Coteaux de Peyriac\" have an actual alcoholic strength by volume of at least 11% vol. The contents (minimum or maximum) of total alcoholic strength by volume, total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines produced are appreciated in their youth by intense fruity aromas, whose nature varies according to the grape varieties and the winemaking techniques used. The red wines are generally round and sweet, with a soft and suave tannic structure. White and rosé wines are very aromatic, fresh and lively, usually vinified to be eaten young",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux de Peyriac » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins bénéficiant de l’indication géographique protégée « Coteaux de Peyriac » présentent un titre alcoométrique volumique acquis minimum de 11 % vol. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydrique sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont appréciés dans leur jeunesse par des arômes fruités intenses, dont la nature varie selon les cépages et les techniques de vinification utilisées. Les vins rouges sont généralement ronds et friands, avec une structure tannique douce et suave. Les vins blancs et rosés sont très aromatiques, frais et vifs, généralement vinifiés pour être consommés jeunes",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1371",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1371_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area of the PGI \"Coteaux de Peyriac\" covers 24 communes in the departments of Aude (22 communes) and Hérault (2 communes) in southern France in the Languedoc-Roussillon region. It is located in the heart of the Minervois, of which it composes the central part, crossed by the Clamoux and Argent Double rivers, tributaries of the Aude. The most characteristic soils are developed on plains, stony quaternary terraces (north and west), eroded sandstones and sandstones (central zone) and limestone sandstones (west). The terrace area is relatively flat and is at an average altitude of 100 meters, the relatively flat areas and is at an average altitude of 100 meters, the sandstone areas have mainly south and south/west exposures at an average altitude of 150 meters. The climate is Mediterranean, characterized by great mildness, relative drought, an average annual rainfall of 600 mm and an average annual temperature above 14°C, with an annual sunshine of more than 2400 hours. The geographic area is subject to the effects of the northwestern wind (Cers), which is often violent and generally dry but which, in contact with the Black Mountain, is at the origin, mainly in autumn and spring, of ocean precipitation. The landscape is made up of wide plains around the quaternary terraces and the main streams of Clamoux and Silver Double, more hilly on sandstone areas or morels (sort of rolling hills), which alternate with the hills dotted with garrigue, Aleppo pines and green oaks. Detailed product information: Due to its very open geographical location, the area of the PGI \"Coteaux de Peyriac\" has always been a privileged traffic area, favouring the establishment of vineyards and an important trade. History shows that the cultivation of vines and wine has always been present since the Roman period and will reach its peak in the late nineteenth and early twentieth centuries. The economic boom of the late 19th century also corresponds to the tremendous impact that the Canal du Midi (completed at the end of the 17th century) had on this area in terms of transportation, since it crosses part by part over more than 40 kilometers. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de l’IGP « Coteaux de Peyriac » s’étend sur 24 communes des départements de l’Aude (22 communes) et de l’Hérault (2 communes) situés dans le sud de la France dans la région Languedoc-Roussillon. Elle s’inscrit au cœur du Minervois, dont elle compose la partie centrale, traversée par les rivières Clamoux et Argent Double, affluents de l’Aude. Les sols les plus caractéristiques sont développés sur des plaines, des terrasses quaternaires caillouteuses (au nord et à l’ouest), des grès et marnes gréseuses érodées (zone centrale) et des grès calcaires (à l’ouest). La zone de terrasses est relativement plane et se situe à une altitude moyenne de 100 mètres, les zones de relativement plane et se situe à une altitude moyenne de 100 mètres, les zones de grès présentent essentiellement des expositions sud et sud / ouest à une altitude moyenne de l’ordre de 150 mètres. Le climat est méditerranéen, caractérisé par une grande douceur, une relative sécheresse, une pluviométrie annuelle moyenne de 600 millimètres et une température moyenne annuelle supérieure à 14°C, avec un ensoleillement annuel supérieur à 2400 heures. La zone géographique est soumise aux effets du vent de nord-ouest (Cers), souvent violent et généralement sec mais qui, au contact de la Montagne Noire, est à l’origine, principalement à l’automne et au printemps, de précipitations océaniques. Le paysage est composé de larges plaines autour des terrasses quaternaires et des principaux cours d’eau Clamoux et Argent Double, plus vallonnés sur les zones de grès ou les mourels (sorte de collines de grés érodés), qui alternent avec les coteaux parsemés de garrigues, pins d’Alep et chênes verts. Informations détaillées sur le produit: Par sa situation géographique très ouverte, l’aire de l’IGP « Coteaux de Peyriac » a été de tous temps une zone de circulation privilégiée, favorisant l’implantation de vignobles et un commerce important. L’histoire montre que la culture de la vigne et du vin est ainsi toujours présente depuis la période romaine et atteindra son apogée à la fin du XIXème et au début du XXème siècle. L’essor économique de la fin du XIXème siècle correspond également au formidable impact que le Canal du Midi (achevé à la fin du XVIIème siècle) a eu sur cette zone en termes de voie de transport, puisqu’il traverse de part en part l’aire sur plus de 40 kilomètres. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1371",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1371_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

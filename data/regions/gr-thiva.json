@@ -1,0 +1,148 @@
+{
+ "id": "gr-thiva",
+ "name": {
+  "local": "Θήβα",
+  "translit": "Thiva"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1195",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1195 — Θήβα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7101"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "moschofilero",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Mouchtaro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1195",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-thiva.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.13692,
+   38.36329
+  ],
+  "bbox": [
+   22.48745,
+   38.13584,
+   23.69042,
+   38.5905
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR241 Voiotia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1195",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine, semi-dry, semi-sweet and sweet analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum of 11,0 % vol. - Minimum natural alcoholic strength: 10,5% Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 -Content of wines in sulphur dioxide (total): 200 mg/L 2. White semi-dry wine - Minimum alcohol strength obtained: 11.0 % Vol. - Minimum natural alcoholic strength: 10,5 % Vol. - Total sugar content (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3.5-Maximum 7.5-Phtetic acidity expressed in acetic acid (g/l):maximum 1.08 -Content of wines in sulphur dioxide (total): 250 mg/L** 3. White semi-glucose wine - Minimum alcohol strength obtained: 11.0 % Vol - Minimum natural alcoholic strength: 10,5 % Vol. - Content in total sugars (g/l): Minimum 12,5 -Max. 45 -Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Phtetic acidity expressed in acetic acid (g/l): Maximum 1.08 -Content of wines in sulphur dioxide (total): 250 mg/L 4. ...",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5-Μέγιστη7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ):Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. According to a version of mythology, the God of Dionysos wine was born in the region of Central Greece and specifically in Thebes, so the focus of wine production in Greece has its roots in Thebes. The ancient historian Hesiod who lived in the valley of Muses carries us a method of wine production, the one we today say of sunny grapes and gives high-ranking sweet wines, famous and sought after in the ancient world, because besides tasty, they were able to achieve greater wine, they were perfectly preserved and transported without the risk of being \"broken\". \"And when Orion and Sirius come in the midst of heaven And Arcturus looks at the rose-treed Oo, O Persian, then harvest and bring home all the grapes show them to the Sun ten days and ten nights five shade them and the sixth empty in the vessels the gifts of the polygeethous Dionysus\" -OURG AND DAY (609) Today the quality of the produced wines is quite high and the wines of the region have been distinguished in both domestic and international wine competitions. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The wine zone within which the PGI Thebes can be produced is located at the administrative boundaries of Thebes Prefecture (see Map surrounded by the red line), at an altitude of more than 10 meters. It is a large area with diversity of terrain and topography. The soils vary from sandy, clay, clay, sand clay, to clay. The cultivated vineyards start at 10m. altitude and the most mountainous are at 700m. in the mountain volume of the mountain of Helicon, in the Valley of Muses. Traditionally most vineyards were planted in the most fertile areas, but now several are cultivated on slopes with a slope to favor drainage and best sun exposure. Vineyard soils are medium mechanical composition (SL, SCL) mainly with neutral pH. The region's climate is characterized as Mediterranean. The average annual temperature during the year is 17.16 °C with an average minimum temperature of 10.94°C and an average of 23.41 °C. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Σύμφωνα με μια εκδοχή της μυθολογίας, ο Θεός του κρασιού Διόνυσος, γεννήθηκε στην περιοχή της Στερεάς Ελλάδας και συγκεκριμένα στη Θήβα, συνεπώς το επίκεντρο της οινοπαραγωγής στον ελλαδικό χώρο έχει τις ρίζες του στη Θήβα. Ο αρχαίος ιστορικός Ησίοδος που κατοικούσε στην κοιλάδα των Μουσών μας μεταφέρει μια μέθοδο παραγωγής οίνου, αυτή που σήμερα λέμε από λιαστά σταφύλια και δίνει υψηλόβαθμους γλυκείς οίνους, ονομαστούς και περιζήτητους στον αρχαίο κόσμο, διότι εκτός από γευστικοί, επιδέχονταν μεγαλύτερη κράση, συντηρούνταν άριστα και μεταφέρονταν δίχως τον κίνδυνο να «χαλάσουν». «Κι όταν ο Ωρίων και ο Σείριος έλθουν στη μέση τ΄ ουρανού Και τον Αρκτούρο κοιτά η ροδοδάκτυλη Ηώ, ω Πέρση, τότε τρύγα και φέρε σπίτι όλα τα σταφύλια δείξτα στον Ήλιο δέκα ημέρες και δέκα νύχτες πέντε σκίασέ τα και την έκτη άδειασε στα αγγεία τα δώρα του πολυγηθέος Διονύσου» -ΕΡΓΑ ΚΑΙ ΗΜΕΡΑΙ (609) Σήμερα η ποιότητα των παραγώμενων οίνων είναι αρκετά υψηλή με αποτέλεσμα τα κρασιά της περιοχής να έχουν διακριθεί τόσο σε εγχώριους όσο και σε διεθνής διαγωνισμούς κρασιών. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ Θήβα βρίσκεται στα διοικητικά όρια του Νομού Θήβας (βλέπε Χάρτη περικλυκλωμένο απο την ερυθρή γραμμή), σε υψόμετρο μεγαλύτερο από 10 μέτρα. Πρόκειται για μια μεγάλη έκταση με ποικιλομορφία εδαφών και τοπογραφίας. Τα εδάφη ποικίλουν από αμμώδη, πηλοαμμώδη, πηλώδη, αμμοαργιλώδη, έως και αργιλώδη. Οι καλλιεργούμενοι αμπελώνες ξεκινούν στα 10m. υψόμετρο και οι πιο ορεινοί είναι στα 700m. στον ορεινό όγκο του βουνού του Ελικωνα, στην Κοιλάδα των Μουσών. Παραδοσιακά τα περισσότερα αμπέλια ήταν φυτεμένα στις πιο εύφορες περιοχές, αλλά πλέον αρκετά καλλιεργούνται σε πλαγιές με κλίση ώστε να ευνοείται η αποστράγγιση και η καλύτερη έκθεση στον ήλιο. Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης (SL, SCL) κυρίως με ουδέτερο pH. Το κλίμα της περιοχής χαρακτηρίζεται ως Μεσογειακό. Η μέση ετήσια θερμοκρασία κατά την διάρκεια του έτους είναι 17,16 °C με μέσο όρο ελάχιστη θερμοκρασία 10,94°C και μέση υψηλότερη 23,41 °C . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

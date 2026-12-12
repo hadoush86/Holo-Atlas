@@ -1,0 +1,209 @@
+{
+ "id": "pt-minho",
+ "name": {
+  "local": "Minho"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1536",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1536 — Minho",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8210"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "borracal",
+   "pedral",
+   "viosinho",
+   "pinot-blanc",
+   "sercial",
+   "piquepoul-noir",
+   "pinot-noir",
+   "batoca",
+   "padeiro",
+   "vinhao",
+   "caino-blanco",
+   "malvasia-fina",
+   "syrah",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "rabo-de-ovelha",
+   "verdelho-tinto",
+   "rabo-de-anho",
+   "lameiro",
+   "folgasao",
+   "trincadeira",
+   "amaral",
+   "cascal",
+   "trajadura",
+   "alvarinho",
+   "fernao-pires",
+   "castelao",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "labrusco",
+   "chenin-blanc",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "alfrocheiro",
+   "loureiro-blanco",
+   "touriga-nacional",
+   "colombard",
+   "alvarelhao",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "jaen-tinto",
+   "gouveio",
+   "azal-branco",
+   "mueller-thurgau-weiss",
+   "avesso",
+   "baga",
+   "doce",
+   "docal-tinto",
+   "branco-escola",
+   "verdial-tinto",
+   "espadeiro-tinto",
+   "manseng-noir",
+   "esganoso",
+   "esganinho"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sousao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Semilao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1536",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-minho.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.47845,
+   41.69499
+  ],
+  "bbox": [
+   -8.88088,
+   41.23914,
+   -7.98177,
+   42.15442
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT113 Ave, PT112 Cávado, PT111 Minho-Lima). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1536",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "IG Minho Wines Analytical characteristics: The white, red and pink wines IG Minho must have: Natural alcoholic strength by volume of 7 % vol or more. Total alcoholic strength by volume not exceeding 20% vol. An actual alcoholic strength by volume of not less than 8,5 % vol. fixed acidity expressed as tartaric acid of 4.5 g/l or more; Maximum carbon dioxide pressure of 1 bar or concentration less than or equal to 3 g/l. Organoleptic characteristics: With regard to red wines, it generally covers from ruby-colored wines, with aroma revealing youth and fresh flavor, to garnet-red wines with intense aroma to ripe red fruits, with full-bodied and long flavor. In the regional wine Minho red can be distinguished by having a characteristic color close to the light ruby. White wines range from greenish yellow, delicate aroma and fresh taste, to more loaded yellow, with intense fruity or floral aroma, and with complex and persistent flavor. The pink wines have color with pink variants, fruity aroma and fresh taste.",
+   "original": "Vinhos IG Minho Características analíticas: Os vinhos brancos, tinto e rosados IG Minho devem ter: Título alcoométrico volúmico natural, igual ou superior a 7 % vol. Título alcoométrico volúmico total máximo igual ou inferior a 20% vol. Título alcoométrico volúmico adquirido mínimo de 8,5 % vol. Acidez fixa, expressa em ácido tartárico, igual ou superior a 4,5 g/l; Sobrepressão em dióxido de carbono máxima de 1 bar ou concentração inferior ou igual a 3 g/l. Características organolépticas: Relativamente aos vinhos tintos, genericamente abrange desde os vinhos de cor rubi, com aroma revelando juventude e sabor fresco, aos vinhos de cor vermelho granada, de aroma intenso a frutos vermelhos maduros, com sabor encorpado e longo. No vinho Regional Minho tinto pode distinguir-se o palhete por apresentar uma cor característica próxima do rubi claro. Os vinhos brancos vão desde o amarelo esverdeado, de aroma delicado e sabor fresco, ao amarelo mais carregado, de aroma frutado ou floral intenso, e de sabor complexo e persistente. Os vinhos rosados apresentam cor com variantes rosadas, aroma frutado e sabor fresco.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1536",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IG Minho wine Details of the geographical area: The geographical area of production of GI Minho extends throughout northwestern Portugal, at an altitude below 700 metres. Its geographical boundaries are naturally defined: -North the river Minho; -South the river Douro and the mountains of Freita, Arada and Montemuro; -East the mountains of Peneda, Gerês, Cabreira and Marão; -West the Atlantic Ocean. The mountainous areas east and south constitute the natural separation with the innermost areas of the country with the most Mediterranean characteristics. The production of white, red and pink wines in the region is strongly conditioned by the climate, orographic characteristics and the organization of the river network. The most striking aspect is the annual rainfall regime, which is characterized by fairly high annual totals (on average 1200 mm) and irregular distribution throughout the year, concentrated in winter and spring. For its part, temperature evolves in symmetry with precipitation, that is, the highest temperatures coincide with the lowest precipitations and the lowest temperatures with the highest precipitations. In relation to the average annual temperature and averages of the maximum and averages of the minimums, it can be said that these are not excessive, which means a mild climate. As for the relief, the region has a fairly irregular topography, being cut by a dense network of valleys associated with the river network, aspect that accentuates from the coast to the interior. The soil is characterized, as a general rule, by low depth and heterogeneity, which requires the choice of soils that have greater viticulture capacity for the production of white, red and pink wines, such as medium-deep soils, with good internal drainage. Product data: The white, red and pink wine Regional Minho is characterized by having a set of very specific factors that define its typicality. Indeed, the 'needle', freshness, and intense aromas in white wines, such as the youth of particular flavours in red wines, have given these wines skills worthy of recognition of this Geographical Indication. These white, red and pink wines also aim to achieve high quality levels, with the possibility of presenting different physicochemical and sensory characteristics or of being prepared with other varieties. It should be noted that the production area of the Regional Wine Minho coincides geographically with the production area of the Demarcated Region of the Green Wines. ...",
+   "original": "Vinho IG Minho Elementos relativos à área geográfica: A área geográfica de produção da IG Minho estende-se por todo o noroeste de Portugal, numa altitude inferior aos 700 metros. Os seus limites geográficos estão naturalmente definidos: -A Norte o rio Minho; -A Sul o rio Douro e as serras da Freita, Arada e Montemuro; -A Este as serras da Peneda, Gerês, Cabreira e Marão; -A Oeste o Oceano Atlântico. As zonas montanhosas a Este e a Sul constituem a separação natural com as zonas do país mais interiores de características mais mediterrânicas. A produção de vinhos brancos, tintos e rosados da região é fortemente condicionada pelo clima, características orográficas e pela organização da rede fluvial. O aspecto mais marcante é o regime anual de chuvas, que se caracteriza por totais anuais bastante elevados (em média 1200 mm) e por uma distribuição irregular ao longo do ano, concentrada no Inverno e na Primavera. Por seu lado, a temperatura evolui em simetria com a precipitação, isto é, as temperaturas mais altas coincidem com as precipitações mais baixas e as temperaturas mais baixas com as precipitações mais altas. Relativamente à temperatura média anual e às médias das máximas e médias das mínimas, pode dizer-se não serem estas excessivas, o que se traduz num clima ameno. Quanto ao relevo, a região apresenta com uma topografia bastante irregular, sendo recortada por uma densa rede de vales associada à rede fluvial, aspecto que se acentua do litoral para o interior. O solo caracteriza-se, regra geral, por baixa profundidade e heterogeneidade, o que obriga à escolha dos solos que possuem maior aptidão vitícola para a produção de vinhos brancos, tintos e rosados, como sejam os solos medianamente profundos, com boa drenagem interna. Dados sobre o produto: O vinho branco, tinto e rosado Regional Minho caracteriza-se por possuir um conjunto de factores muito específicos que definem a sua tipicidade. Efectivamente a «agulha», a frescura, e os aromas intensos nos vinhos brancos, tal como a juventude de sabores particulares nos vinhos tintos, conferiram a estes vinhos capacidades dignas do reconhecimento desta Indicação Geográfica. Estes vinhos brancos, tintos e rosados pretendem também alcançar grandes níveis de qualidade, tendo a possibilidade de apresentar características físico-químicas e sensoriais diferentes ou de serem elaborados com outras castas. Interessa referir que a área de produção do Vinho Regional Minho coincide geograficamente com a área de produção da Região Demarcada dos Vinhos Verdes. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1536",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

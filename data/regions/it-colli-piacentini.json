@@ -1,0 +1,350 @@
+{
+ "id": "it-colli-piacentini",
+ "name": {
+  "local": "Colli Piacentini"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0312",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0312 — Colli Piacentini",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4402"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-piacentini.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   9.81117,
+   44.83566
+  ],
+  "bbox": [
+   9.65078,
+   44.70984,
+   10.01237,
+   44.96184
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "alicante-42205",
+   "alionza",
+   "ancellotta",
+   "barbera-bianca",
+   "barbera-nera",
+   "bombino-bianco",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canina-nera",
+   "carmenere",
+   "centesimino",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "croatina",
+   "dolcetto",
+   "durella",
+   "ervi",
+   "famoso",
+   "fiano",
+   "fogarina",
+   "fortana-nera",
+   "friulano",
+   "gamay-noir",
+   "garganega",
+   "granadera",
+   "groppello-gentile",
+   "lambrusco-a-foglia-frastagliata",
+   "lambrusco-barghi",
+   "lambrusco-benetti",
+   "lambrusco-di-sorbara",
+   "lambrusco-grasparossa",
+   "lambrusco-maestri",
+   "lambrusco-marani",
+   "lambrusco-montericco",
+   "lambrusco-oliva",
+   "lambrusco-salamino",
+   "lambrusco-viadanese",
+   "malbo-gentile",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "marsanne",
+   "marzemino",
+   "melara",
+   "merlese",
+   "merlot-noir",
+   "montepulciano",
+   "montu",
+   "mostosa",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "negretto",
+   "ortrugo",
+   "perla-dei-vivi",
+   "pignoletto",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "raboso-veronese",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "ruggine",
+   "sangiovese",
+   "santa-maria",
+   "sauvignon-blanc",
+   "semillon",
+   "sgavetta",
+   "syrah",
+   "termarina",
+   "terrano",
+   "trebbianina",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "uva-longanesi",
+   "uva-tosca",
+   "verdea",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vernaccia-di-san-gimignano",
+   "vernaccina",
+   "veruccese",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   },
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   },
+   {
+    "name": "Spergola B",
+    "why": "ambiguous: [8075, 10790, 12997]"
+   },
+   {
+    "name": "Uva Del Tunde' N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alicante-42205": "Alicante",
+   "alionza": "Alionza",
+   "ancellotta": "Ancellotta",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "vernaccia-di-san-gimignano": "Bervedino",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canina-nera": "Canina Nera",
+   "centesimino": "Centesimino",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "durella": "Durella",
+   "ervi": "Ervi",
+   "fiano": "Fiano",
+   "fogarina": "Fogarina",
+   "fortana-nera": "Fortana",
+   "gamay-noir": "Gamay",
+   "garganega": "Garganega",
+   "groppello-gentile": "Groppello Gentile",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "lambrusco-barghi": "Lambrusco Barghi",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-montericco": "Lambrusco Montericco",
+   "lambrusco-oliva": "Lambrusco Oliva",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "marzemino": "Marzemino",
+   "melara": "Melara",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "negretto": "Negretto",
+   "ortrugo": "Ortrugo",
+   "perla-dei-vivi": "Perla Dei Vivi",
+   "verdot-petit": "Petit Verdot",
+   "pignoletto": "Pignoletto",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "ruggine": "Ruggine",
+   "sangiovese": "Sangiovese",
+   "santa-maria": "Santa Maria",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "sgavetta": "Sgavetta",
+   "syrah": "Syrah",
+   "termarina": "Termarina",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbianina": "Trebbianina",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "granadera": "Uva Del Fantini",
+   "uva-longanesi": "Uva Longanesi",
+   "uva-tosca": "Uva Tosca",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vernaccina": "Vernaccina",
+   "veruccese": "Veruccese",
+   "carmenere": "Carmenere",
+   "famoso": "Famoso",
+   "lambrusco-benetti": "Lambrusco Benetti",
+   "montu": "Montu'",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“COLLI PIACENTINI” Short text description The wines of controlled denomination “Colli Piacentini” are produced with traditional wine practices, loyal and constant, and also with wine making practices that take into account the technological adjustments and the research to give the wines derived the peculiar characteristics. The organoleptic characteristics required for consumption are: ruby red color, but also from straw yellow to golden yellow; fine smell, characteristic, vinous; flavor sapidium, tannic, fruity, fine, thin, delicate, fresh, and also aromatio. Total alcoholic strength minimum 10,50% vol non-reducer minimum 15,0 g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “COLLI PIACENTINI” sparkling Short text description The sparkling “Colli Piacentini” wines are produced with traditional wine making practices, loyal and constant, and also with wine making practices that take into account technological adjustments and research to give the wines derived the peculiar characteristics. ...",
+   "original": "“COLLI PIACENTINI” Breve descrizione testuale I vini a denominazione di origine controllata “Colli Piacentini” sono prodotti con pratiche enologiche tradizionali, leali e costanti, ed anche con pratiche enologiche che tengono conto degli adeguamenti tecnologici e della ricerca atte a conferire ai vini derivati le peculiari caratteristiche. Le caratteristiche organolettiche richieste al consumo sono: colore rosso rubino a ramato ma anche da giallo paglierino a giallo dorato; odore fine, caratteristico, vinoso; sapore sapidio, tannico, fruttato, fine, sottile, delicato, fresco, ed anche aromatio. titolo alcolometrico volumico totale minimo 10,50% vol estratto non riduttore minimo 15,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “COLLI PIACENTINI” frizzante Breve descrizione testuale I vini “Colli Piacentini” frizzante sono prodotti con pratiche enologiche tradizionali, leali e costanti, ed anche con pratiche enologiche che tengono conto degli adeguamenti tecnologici e della ricerca atte a conferire ai vini derivati le peculiari caratteristiche. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0312",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0312_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Colli Piacentini\" In Piacenza vitiviniculture has a very important socio-economic value and is linked to the production of wine with a denomination of controlled origin \"Colli Piacentini\". Although in their hilly variability of agronomic environments and interventions, the pleasant agrarian soils are to be considered of good fertility and possess the specific characteristics of quality viticulture. The local wine tradition, interpreted by all the wineries of the production area, constitutes a permanent fragrance and the aromas of wines with a controlled denomination “Colli Piacentini”. “Colli Piacentini” sparkling Wine growing in Piacenza has a very important socio-economic value and is linked to the production of wine with a controlled denomination “Colli Piacentini” sparkling. Although in their hilly variability of agronomic environments and interventions, the pleasant agrarian soils are to be considered of good fertility and possess the specific characteristics of quality viticulture. The local wine tradition, interpreted by all the wineries of the production area, constitutes a permanent fragrance and the aromas of wines with a controlled denomination “Colli Piacentini” sparkling. “Colli Piacentini” sparkling wine In Piacenza vitiviniculture has a very important socio-economic value and is linked to the production of wine with a denomination of controlled origin “Colli Piacentini” sparkling wine. Although in their hilly variability of agronomic environments and interventions, the pleasant agrarian soils are to be considered of good fertility and possess the specific characteristics of quality viticulture. The local wine tradition, interpreted by all the wineries of the production area, constitutes a permanent fragrance and the aromas of wines with a controlled denomination “Colli Piacentini” sparkling wine. “Colli Piacentini” mention “passito” In Piacenza viticulture has a very important socio-economic value and is linked to the production of wine with a denomination of controlled origin “Colli Piacentini” passito mention. Although in their hilly variability of agronomic environments and interventions, the pleasant agrarian soils are to be considered of good fertility and possess the specific characteristics of quality viticulture. ...",
+   "original": "\"Colli Piacentini\" A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino a denominazione di origine controllata “Colli Piacentini”. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei vini a denominazione di origine controllata “Colli Piacentini”. “Colli Piacentini” frizzante A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino a denominazione di origine controllata “Colli Piacentini” frizzante. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei vini a denominazione di origine controllata “Colli Piacentini” frizzante. “Colli Piacentini” spumante A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino a denominazione di origine controllata “Colli Piacentini” spumante. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei vini a denominazione di origine controllata “Colli Piacentini” spumante. “Colli Piacentini” menzione “passito” A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino a denominazione di origine controllata “Colli Piacentini” menzione passito. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0312",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0312_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

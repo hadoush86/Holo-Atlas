@@ -1,0 +1,242 @@
+{
+ "id": "cz-novosedelske-slamove-vino",
+ "name": {
+  "local": "Novosedelské Slámové víno"
+ },
+ "country": "CZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CZ-A1321",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CZ-A1321 — Novosedelské Slámové víno",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10463"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cz/cz-novosedelske-slamove-vino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.50711,
+   48.83313
+  ],
+  "bbox": [
+   16.46893,
+   48.80931,
+   16.54237,
+   48.8594
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "agni",
+   "andre",
+   "ariana",
+   "aurelius",
+   "auxerrois",
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-dorsa",
+   "cabernet-moravia",
+   "cabernet-sauvignon",
+   "cerason",
+   "chardonnay-blanc",
+   "devin",
+   "domina",
+   "dornfelder",
+   "erilon",
+   "florianka",
+   "fratava",
+   "hibernal",
+   "irsai-oliver",
+   "kerner",
+   "kofranka",
+   "laurot",
+   "lena",
+   "merlot-noir",
+   "mopr",
+   "mueller-thurgau-weiss",
+   "muscat-ottonel",
+   "nativa",
+   "neronet",
+   "neuburger",
+   "odesskii-chernyi",
+   "palava",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "rinot",
+   "rubinet",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savilon",
+   "sevar",
+   "silvaner-gruen",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veritas",
+   "vrboska",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Malverina Gr",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Tramín Červený Rs",
+    "why": "ambiguous: [10797, 12609]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "agni": "Agni",
+   "odesskii-chernyi": "Alibernet",
+   "andre": "André",
+   "ariana": "Ariana",
+   "aurelius": "Aurelius",
+   "auxerrois": "Auxerrois",
+   "blauburger": "Blauburger",
+   "cabernet-moravia": "Cabernet Moravia",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cerason": "Cerason",
+   "chardonnay-blanc": "Chardonnay",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "devin": "Dĕvín",
+   "erilon": "Erilon",
+   "florianka": "Florianka",
+   "blaufraenkisch": "Frankovka",
+   "fratava": "Fratava",
+   "hibernal": "Hibernal",
+   "irsai-oliver": "Irsai Oliver",
+   "kerner": "Kerner",
+   "kofranka": "Kofranka",
+   "laurot": "Laurot",
+   "lena": "Lena",
+   "merlot-noir": "Merlot",
+   "portugieser-blau": "Modrý Portugal",
+   "mopr": "Muškát Moravský",
+   "muscat-ottonel": "Muškát Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nativa": "Nativa",
+   "neronet": "Neronet",
+   "neuburger": "Neuburské",
+   "palava": "Pálava",
+   "rinot": "Rinot",
+   "rubinet": "Rubinet",
+   "pinot-blanc": "Rulandské Bílé",
+   "pinot-noir": "Rulandské Modré",
+   "pinot-gris": "Rulandské Šedé",
+   "riesling-weiss": "Ryzlink Rýnský",
+   "welschriesling": "Ryzlink Vlašský",
+   "sauvignon-blanc": "Sauvignon",
+   "savilon": "Savilon",
+   "sevar": "Sevar",
+   "saint-laurent": "Svatovavřinecké",
+   "silvaner-gruen": "Sylvánské Zelené",
+   "veltliner-gruen": "Veltlínské Zelené",
+   "veltliner-fruehrot": "Veltlínské Červené Rané",
+   "veritas": "Veritas",
+   "vrboska": "Vrboska",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "acolon": "Acolon",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "pinot-precoce-noir": "Jakubské"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 7000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "red New Zealand straw wine A brief text description of the Red Novosedel straw wines is characteristic of the colour of red gold with copper reflections. The fragrance is widely structured, at first the fruity tones of mead, ripe red fruit, (cherries, cherries, forest strawberries) appear in other layers with a spicy bouquet of cinnamon and cloves. The taste is massive, full-bodied, robust, but very elegant with an extremely balanced aftertaste of honey sweets, tannins and spicy acids. General analytical characteristics Maximum total alcoholic strength by volume: Minimum actual alcoholic strength by volume of 6 alcohol (% by volume): Minimum total 6 expressed in grams of tartaric acid per litre acidity: Maximum content of 35 volatile acids (in milliequivalents per litre): Maximum total content of 400 sulphur dioxide (in milligrams per litre): White Novosedel straw wine Brief text description White Novosedel straw wines are characteristic of widely structured fragrance. At first fruit or floral honey tones prevail, which in other layers pass into bouquets well matured to overripe tones of fruit, candied fruit, overripe tropical fruit or dried fruit. The taste is massive, full-bodied, robust, but very elegant with an extremely balanced aftertaste of honey sweetness, spice, fruity and spicy acidity....",
+   "original": "červené Novosedelské slámové víno Stručný textový popis Červená Novosedelská slámová vína jsou charakteristická barvou červeného zlata s odlesky mědi. Vůně je široce strukturovaná, zpočátku převládají ovocné tóny medovice, zralých červených plodů, (višně, třešně, lesní jahody) v dalších vrstvách vystupuje kořenitý buket skořice a hřebíčku. V chuti jsou mohutná, plné, robustní, avšak velice elegantní s mimořádně vyváženou dochutí medové sladkosti, tříslovin a pikantní kyselinky. Všeobecné analytické vlastnosti Maximální celkový obsah 35 alkoholu (v % objemových): Minimální skutečný obsah 6 alkoholu (v % objemových): Minimální celková 6 vyjádřená v gramech kyseliny vinné na litr kyselost: Maximální obsah 35 těkavých kyselin (v miliekvivalentech na litr): Maximální celkový obsah 400 oxidu siřičitého (v miligramech na litr): bílé Novosedelské slámové víno Stručný textový popis Bílá Novosedelská slámová vína jsou charakteristická široce strukturovanou vůní. Z počátku převládají ovocné a nebo květinovo-medové tóny, které v dalších vrstvách přechází do buketu dobře vyzrálých až přezrálých tonů ovoce, kandovaného ovoce, přezrálých tropických plodů nebo sušeného ovoce. V chuti je mohutné, plné, robustní, avšak velice elegantní s mimořádně vyváženou dochutí medové sladkosti, kořenitosti, ovocnosti a pikantní kyselinky. …",
+   "lang": "cs",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CZ-A1321",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A1321_sd0.txt. Machine translation (Argos Translate, offline) of the official Czech text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "it-locorotondo",
+ "name": {
+  "local": "Locorotondo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0552",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0552 — Locorotondo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5547"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-locorotondo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.40097,
+   40.80279
+  ],
+  "bbox": [
+   17.28059,
+   40.71357,
+   17.51502,
+   40.89215
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "antinello",
+   "bianco-d-alessano",
+   "bombino-bianco",
+   "bratkovina-bijela",
+   "cococciola",
+   "fiano",
+   "garganega",
+   "greco",
+   "grillo",
+   "lagorthi",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "manzoni-bianco",
+   "marchione",
+   "minutolo",
+   "montonico-bianco",
+   "moscatello-selvatico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "ragusano",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "vermentino",
+   "welschriesling",
+   "zlatarica-vrgorska"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "antinello": "Antinello",
+   "ragusano": "Asprinio Bianco",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "bombino-bianco": "Bombino Bianco",
+   "cococciola": "Cococciola",
+   "fiano": "Fiano",
+   "zlatarica-vrgorska": "Francavidda",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "grillo": "Grillo",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marchione": "Marchione",
+   "bratkovina-bijela": "Maresco",
+   "minutolo": "Minutolo",
+   "montonico-bianco": "Montonico Bianco",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "lagorthi": "Pampanuto",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) DOP “LOCOROTONDO” Short text description Color: pale straw yellow sometimes tending to greenish; Odor: delicate, characteristic; Taste: dry, harmonious with slightly bitter aftertaste; Total volume alcohol content minimum:11% vol. Extract not reducer minimum 14.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Sparkling wine (4) PDO “Locorotondo” Sparkling Short text description Spuma: fine and persistent; Color: straw yellow more or less intense with green reflections; Odor: delicate and fine; Flavour: sapid, fresh, fine and harmonious, from extrabrut to sweet; Total volume alcohol content minimum:11% vol. Extract not reducer minimum 14.0 g/l. ...",
+   "original": "Vino (1) DOP “LOCOROTONDO” Breve descrizione testuale Colore: giallo paglierino tenue talvolta tendente al verdolino; Odore: delicato, caratteristico; Sapore: asciutto, armonico con retrogusto leggermente amarognolo; Titolo alcolometrico volumico totale minimo:11% vol. Estratto non riduttore minimo:14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino spumante (4) DOP“Locorotondo” Spumante Breve descrizione testuale Spuma: fine e persistente; Colore: giallo paglierino piu' o meno intenso con riflessi verdolini; Odore: delicato e fine; Sapore: sapido, fresco, fine e armonico, da extrabrut a dolce; Titolo alcolometrico volumico totale minimo:11% vol. Estratto non riduttore minimo:14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0552",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0552_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "PDO \"Locorotondo\", Riserva, Passito , Superiore, Verdeca, Bianco di Alessano, Fiano, Spumante The geographical area delimited by the disciplinary of production is called Valle d'Itria, so-called dei Trulli. The rural landscape is characterized by typical dry walls that border and support the land on which man planted the vineyards. Determining elements to impress the peculiarities of a wine are the vine and the hilly environment with warm-arid climate. In the vineyards, the two predominant vines are cultivated for the most part: the green and white of Alexandria: the first gives the wine the perfume and the taste, the second the cloth and the body, together constitute the formula to produce the “Locorotondo”.",
+   "original": "DOP \"Locorotondo\", Riserva, Passito , Superiore, Verdeca, Bianco di Alessano, Fiano, Spumante La zona geografica delimitata dal disciplinare di produzione è denominata Valle d’Itria, cosiddetta dei Trulli.Il paesaggio rurale è caratterizzato da tipici muretti a secco che delimitano e sostengono il terreno sul quale l’uomo ha impiantato i vigneti. Elementi determinanti per imprimere le peculiarità di un vino sono il vitigno e l’ambiente di tipo collinare con clima caldo-arido.Nei vigneti, per la maggior parte di piccole dimensioni vengono coltivati i due vitigni predominanti: il verdeca e Bianco d’Alessano: il primo fornisce al vino il profumo e il sapore, il secondo la stoffa e il corpo, insieme costituiscono la formula per produrre il “Locorotondo”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0552",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0552_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

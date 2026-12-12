@@ -1,0 +1,271 @@
+{
+ "id": "de-mittelrhein",
+ "name": {
+  "local": "Mittelrhein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1269",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1269 — Mittelrhein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4647"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-mittelrhein.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.1999,
+   50.67905
+  ],
+  "bbox": [
+   7.02349,
+   49.98179,
+   7.87345,
+   50.77444
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "bacchus-weiss",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-dorsa",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "freisamer",
+   "helfensteiner",
+   "helios",
+   "heroldrebe",
+   "huxelrebe",
+   "johanniter",
+   "kanzler",
+   "kerner",
+   "malingre-precoce",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "nobling",
+   "optima",
+   "ortega",
+   "osteiner",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "regent",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-weiss",
+   "rotberger",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schoenburger",
+   "siegerrebe",
+   "silvaner-gruen",
+   "solaris",
+   "veltliner-gruen",
+   "wuerzer"
+  ],
+  "unresolved": [
+   {
+    "name": "Früher Roter Malvasier N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Roter Gutedel Rs",
+    "why": "ambiguous: [2493, 17272]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "freisamer": "Freisamer",
+   "malingre-precoce": "Früher Malingre",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "silvaner-gruen": "Grüner Silvaner",
+   "veltliner-gruen": "Grüner Veltliner",
+   "helfensteiner": "Helfensteiner",
+   "helios": "Helios",
+   "heroldrebe": "Heroldrebe",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nobling": "Nobling",
+   "ortega": "Ortega",
+   "osteiner": "Osteiner",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "regent": "Regent",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rotberger": "Rotberger",
+   "elbling-rot": "Roter Elbling",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "solaris": "Solaris",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer",
+   "optima": "Optima"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The following analytical values to be determined by physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009 are mandatory minimum values to be achieved for the wine varieties declared or maximum values not to be exceeded in order to be able to use the designation: • Actual alcoholic strength of at least 5,5 % vol. for Beerenauslese, Trockenbeerenauslese and Eiswein and 7,0 % vol. for quality wine. • The total alcohol content is at max. 15 % vol. • In accordance with the total sugar content, the following flavours may be used: flavour indication sugar content in dry still wine If the sugar content does not exceed the following values: -4 g/l or -9 g/l, provided that the total acidity expressed in g/l tartaric acid is not more than 2 g/l lower than the residual sugar content. Semi-arid If the sugar content exceeds the abovementioned maximum but does not exceed: -12 g/l or -18 g/l, provided that the total acidity expressed in g per litre of tartaric acid is not more than 10 g/l lower than the residual sugar content. If its sugar content exceeds the abovementioned maximum but does not exceed 45 g/l. sweet If its sugar content is at least 45 g/l. ...",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der Verordnung (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, bzw. Maximalwerte, die nicht überschritten werden dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5 % vol bei Beerenauslese, Trockenbeerenauslese und Eiswein bzw. 7,0 % vol bei Qualitätswein. •· Der Gesamtalkoholgehalt ist im Falle einer Anreicherung auf max. 15 % vol begrenzt. •· Entsprechend dem Gesamtzuckergehalt dürfen folgende Geschmacksangaben verwendet werden: Geschmacksangabe Zuckergehalt bei Stillwein trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt. halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. süß Wenn sein Zuckergehalt mindestens 45 g/l beträgt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1269",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1269_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology The Middle Rhine cultivation area is located between Bingen and Bonn with the adjacent Siebengebirge on a length of over 110 km. The valley floor is narrow, only at 200 to 220 meters above NN the narrow Kerbtal widens to the plateau valley with its older flooring. Wine-producing areas can be found in the Middle Rhine Valley at altitudes of about 55 to 350 meters above NN, on average the vineyards are at an altitude of 170 meters above NN. The vineyards of the Upper Middle Rhine Valley are mainly exposed southeast to southwest, viticulture in the Lower Middle Rhine Valley dominates on areas with an exposure from south to southwest. In relation to the entire Middle Rhine Valley, the vineyards show an average exposure of 168° (SSE). 8.1.2. Geology In the Middle Rhine Valley area, Devonian rocks dominate. Quarcitic sandstones and slate are widely used, iron and silica bile slate as well as quartzites are subordinate. Tertiary rocks can only be found in the area around Königswinter. These are trachytes, trachyttuffe, basalts and latites (volcanic rocks), which testify to a former volcanic activity. In the valleys of the Rhine are usually several meters of mighty sands and clay, which are often calcareous. The vines in the Middle Rhine Valley are predominantly rooted in a soil whose initial rocks are formed by Devonian slates. Brown soils and regosole are the dominant soil types here. Parabrowning earths are spread on the fertile loess or loess loam. But also in the floodplain and low terrace areas is sometimes viticulture practiced. Typologically, these areas are characterised by Vegen and brown earths. On the tertiary volcanites you can find brown earths, regosoles and rankers. 8.2 Natural influences The weather data are with an annual average temperature of 9.7 °C, the average temperature in the growing season is 14.2 °C. The annual average in precipitation is an average of 665 mm, of which about 60 % fall in the vegetation. On average, the vines on the central Rhine receive a direct 2 solar irradiation of about 615,000 Wh/m during the growing season. ...",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Anbaugebiet Mittelrhein befindet sich zwischen Bingen und Bonn mit dem angrenzenden Siebengebirge auf einer Länge von über ca. 110 km. Der Talboden ist schmal, erst bei 200 bis 220 Metern über NN weitet sich das enge Kerbtal zum Plateautal mit seinen älter angelegten Verebnungen. Weinbaulich genutzte Flächen findet man im Mittelrheintal in Höhen von etwa 55 bis 350 Metern über NN, durchschnittlich befinden sich die Rebflächen in einer Höhe von 170 Metern über NN. Die Weinberge des Oberen Mittelrheintals sind hauptsächlich Südost bis Südwest exponiert, der Weinbau im Unteren Mittelrheintal dominiert auf Flächen mit einer Exposition von Süd bis Südwest. Bezogen auf das gesamte Mittelrheintal zeigen die Rebflächen eine durchschnittliche Exposition von 168° (SSE). 8.1.2. Geologie Im Bereich des Mittelrheintals dominieren Gesteine des Devons. Weite Verbreitung besitzen quarzitische Sandsteine und Tonschiefer, untergeordnet treten Eisen-und Kieselgallenschiefer sowie Quarzite auf. Gesteine aus dem Tertiär findet man nur in der Gegend um Königswinter. Hierbei handelt es sich um Trachyte, Trachyttuffe, Basalte und Latite (vulkanische Ergussgesteine), die von einer ehemaligen vulkanischen Aktivität zeugen. In den Talauen des Rheins liegen meist mehrere Meter mächtige Sande und Lehme, die häufig kalkhaltig sind. Die Reben im Mittelrheintal wurzeln überwiegend in einem Boden, dessen Ausgangsgestein von devonischen Schiefern gebildet wird. Braunerden und Regosole sind hier die dominierenden Bodentypen. Auf dem fruchtbaren Löss-bzw. Lösslehm sind Parabraunerden verbreitet. Aber auch in den Auen-und Niederterrassenbereichen wird stellenweise Weinbau betrieben. Bodentypologisch werden diese Bereiche durch Vegen und Braunerden charakterisiert. Auf den tertiären Vulkaniten findet man Braunerden, Regosole und Ranker. 8.2. Natürliche Einflüsse Die Wetterdaten stellen sich mit einer Jahresdurchschnittstemperatur von 9,7 °C dar, die Durchschnittstemperatur in der Vegetationsperiode liegt bei 14,2 °C. Der Jahresdurchschnitt im Niederschlag liegt durchschnittlich bei 665 mm, davon fallen ca. 60 % in der Vegetation. Im Schnitt erhalten die Reben am Mittelrhein während der Vegetationsperiode eine direkte 2 solare Einstrahlung von ca. 615.000 Wh/m . …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1269",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1269_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "gr-siteia",
+ "name": {
+  "local": "Σητεία",
+  "translit": "Siteia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1613",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1613 — Σητεία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7445"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-siteia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.13033,
+   35.11624
+  ],
+  "bbox": [
+   25.92597,
+   34.99538,
+   26.24517,
+   35.38413
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "liatiko",
+   "mandilaria",
+   "vilana"
+  ],
+  "unresolved": [
+   {
+    "name": "Thrapsathiri B",
+    "why": "ambiguous homonym in VIVC: ATHIRI LEFKO (KOTINIS) (744); ATHIRI (THRAPSATHIRI) (12428)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "liatiko": "Liatiko",
+   "mandilaria": "Mandilaria",
+   "vilana": "Vilana"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 95.0,
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White and red dry wine of Category 1 Analytical characteristics: Wine White Dry - Minimum natural alcoholic strength: 11,0 % vol. - Total alcoholic strength: Minimum 11,5 %vol. 11,5 %vol. - Total sugar content: 0-4 gr/l - Total acidity expression in tartaric acid(g/l): Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,08 - Maximum content of sulphur dioxide wines (total): 150 mg/l Red Wine Dry - Minimum natural alcoholic strength: — Total alcoholic strength: Minimum 11,5 % vol. 11,5 % vol. - Total sugar content: 0-4 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,2-Maximum sulphur dioxide (total): 150 mg/l Wine White Dry View: Wine with slightly yellowish color, with green highlights at the beginning of its life, pure medium density. Smell: Notes of intense minerality, discreet light fruit presence (sweet and grass), small white flowers as well as lemon notes. Taste: There is great minerality, simple, refreshing with pleasant balance. It is a wine not particularly aromatic, minerality, strict with aging potential. General gastronomy wine. ...",
+   "original": "Λευκός και ερυθρός ξηρός οίνος της Κατηγορίας 1 Αναλυτικά χαρακτηριστικά: Οίνος Λευκός Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 %vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 %vol. -Περιεκτικότητα σε ολικά σάκχαρα : 0-4 gr/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l): Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/l Οίνος Ερυθρός Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : 0-4 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/l Οργανοληπτικά χαρακτηριστικά: Οίνος Λευκός Ξηρός Όψη: Οίνος με ελαφρά υποκίτρινο χρώμα, με πράσινο ανταύγειες στην αρχή της ζωής του, καθαρός μέτριας πυκνότητας. Οσμή: Νότες έντονης ορυκτότητας, διακριτική ελαφρά παρουσία του φρούτου (αχλάδι και χόρτο), μικρών λευκών ανθέων καθώς και νότες λεμονιού. Γεύση: Κυριαρχεί μεγάλη ορυκτότητα, λιτός, δροσιστικός με ευχάριστη ισσοροπία. Είναι ένας οίνος όχι ιδιαίτερα αρωματικό, ορυκτότητας, αυστηρός με δυνατότητα παλαίωσης. Γενικά οίνος γαστρονομίας. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1613",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1613_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social bond of the wines of Category 1 and geographical environment Details of the geographical area: a. Quality The wines of the PDO Sitia region are among the first to be classified as of superior quality in Greece and this is justified by their specific character. With the dry thermal climate of the region, without rains from April to October, grapes of excellent quality are produced without fungal infestations due to the drought while at the same time they do not lack acidity due to the island's sea breeze combined with the high altitude where the vineyards of the area are cultivated. d. Historical, cultural, social & economic link The vine is known to be cultivated from the Minoan era in Crete. In Hellenistic and Roman times there are many historical references to wines and many finds of ancient winery facilities. Luculus was carrying sealed amphores with Site wines for his sausage meals. During Byzantine times as well as during the Venetian years we have many historical and commercial reports of wine purchases to Venice \"Serenissima Repubblica di Venezia\". In the area of Sitia, the main agricultural production during the Middle Ages is the vineyards where there are scattered villas with wine production with references to old contracts in the Venice archive. In general the area is filled with historical signs of vine cultivation. Sitia's upgrades state her wine tradition. In the years of the Ottoman period the economy of wine shrinks to productions of family type, local range and olive oil production develops but various travelers praise its wine products. After the first war production is organized in cooperative wineries and small private crafts are created. Today the production of PDO Sitia is mainly made by two modern wineries a cooperative and a private and many small crafts with wine and spirits production. The cultivation of the vineyards of Sitia in the old vineyards is in cuplike formation, it is self-rooted, old-age prophylactic. Their production is well below 8000 kg / HA for white varieties and 6000 kg / HA for red varieties. In general the vineyards of Sitia are not irrigated except for exceptional cases of prolonged drought, and pruning is particularly short for Liatiko. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός των οίνων της Κατηγορίας 1 και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Οι οίνοι της περιοχής ΠΟΠ Σητεία, είναι από τους πρώτους που χαρακτηρίστηκαν ως ανώτερης ποιότητας στην Ελλάδα και αυτό δικαιολογείται από τον ιδιαίτερο χαρακτήρα τους. Με το ξηροθερμικό κλιμα της περιοχής, χωρίς βροχές από τον Απρίλιο έως τον Οκτώβριο, παράγονται σταφύλια άριστης ποιότητας χωρίς προσβολές από μύκητες λόγω της ξηρασίας ενώ παράλληλα δεν στερούνται οξύτητας λόγω της θαλασσινής αύρας του νησιού σε συνδυασμό με το υψηλό υψόμετρο όπου καλλιεργούνται τα αμπέλια της περιοχής. δ. Ιστορικός, πολιτιστικός, κοινωνικός & οικονομικός δεσμός Το αμπέλι ως γνωστόν καλλιεργείται από την Μινωική εποχή στην Κρήτη. Στους ελληνιστικούς και ρωμαικούς χρόνους υπάρχουν πολλές ιστορικές αναφορές για κρασιά και πολλά ευρήματα αρχαίων οινοποιητικών εγκαταστάσεων. Ο Λούκουλος δε, μετέφερε σφραγισμένους αμφορείς με Σητειακά κρασιά για τα λουκούλεια γεύματα του. Κατά τους βυζαντινούς χρόνους όπως και κατά την περίοδο των ενετικών χρόνων έχουμε πολλές ιστορικές και εμπορικές αναφορές αγοραπωλησιών κρασιού προς την Βενετία \"Serenissima Repubblica di Venezia\". Στην περιοχή της Σητείας η κύρια αγροτική παραγωγή κατά την περίοδο του μεσαίωνα είναι η αμπελοκαλλιέργεια όπου υπάρχουν διάσπαρτες επαύλεις με οινική παραγωγή με αναφορές σε παλιά συμβόλαια στο αρχείο της Βενετίας. Γενικά η περιοχή είναι γεμάτη με ιστορικά σημάδια καλλιέργειας αμπέλου. Οι αναβαθμίδες της Σητείας δηλώνουν την οινική της παράδοση. Στα χρόνια της Οθωμανικής περιόδου η οικονομία του οίνου συρρικνώνεται σε παραγωγές οικογενειακού τύπου, τοπικής εμβέλειας και αναπτύσσεται η ελαιοκομία αλλά διάφοροι περιηγητές εξυμνούν τα οινικά προιόντα της. Μετά τον πρώτο πόλεμο η παραγωγή οργανώνεται σε συνεταιριστικά οινοποιεία και δημιουργούνται μικρές ιδιωτικές βιοτεχνίες. Σήμερα η παραγωγή του ΠΟΠ Σητεία γίνεται κυρίως από δύο σύγχρονα οινοποιεία ένα συνεταιριστικό και ένα ιδιωτικό και πολλές μικρές οικοτεχνίες με παραγωγή κρασιών και αποσταγμάτων. Η καλλιέργεια των αμπελιών της Σητείας στα παλιά αμπέλια είναι σε κυπελλοειδή σχηματισμό, είναι αυτόριζα, προφυλλοξιρικά μεγάλης ηλικίας. Η δε παραγωγή τους υπολείπεται κατά πολύ τα 8000 κιλά / HA για τις λευκές ποικιλίες και τα 6000 κιλά / ΗΑ για τις ερυθρές ποικιλίες. Γενικά τα αμπέλια της Σητείας δεν αρδεύονται εκτός εξαιρετικών περιπτώσεων παρατεταμένης ξηρασίας, το δε κλάδεμα είναι ιδιαίτερα βραχύ για το Λιάτικο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1613",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1613_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

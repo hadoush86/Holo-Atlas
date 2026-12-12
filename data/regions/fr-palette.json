@@ -1,0 +1,370 @@
+{
+ "id": "fr-palette",
+ "name": {
+  "local": "Palette"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0185",
+  "status": "registered",
+  "year_created": {
+   "value": 1948,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+     "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 avril 1948 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1368 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+     "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0185 — Palette",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 322"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-palette.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.49726,
+   43.50081
+  ],
+  "bbox": [
+   5.42442,
+   43.47239,
+   5.53427,
+   43.52196
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-fourca",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "castets",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "colombaud",
+   "durif",
+   "furmint",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges",
+   "muscat-hamburg",
+   "muscat-of-alexandria",
+   "pascal-blanc",
+   "piquepoul-blanc",
+   "syrah",
+   "teoulier-noir",
+   "terret-gris",
+   "tibouren",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Picardan B",
+    "why": "ambiguous: [527, 1612]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-fourca": "Brun Fourca",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "castets": "Castets",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "colombaud": "Colombaud",
+   "durif": "Durif",
+   "furmint": "Furmint",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "muscat-of-alexandria": "Muscat D'Alexandrie",
+   "muscat-hamburg": "Muscat De Hambourg",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "muscat-a-petits-grains-rouges": "Muscat À Petits Grains Rouges",
+   "pascal-blanc": "Pascal",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "syrah": "Syrah",
+   "terret-gris": "Terret Gris",
+   "tibouren": "Tibouren",
+   "teoulier-noir": "Téoulier",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Araignan"
+     },
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aragnan"
+     },
+     {
+      "name": "Colombaud",
+      "id": "colombaud"
+     },
+     {
+      "name": "Furmint",
+      "id": "furmint"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Muscat à petits grains"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Brun fourca",
+      "id": "brun-fourca"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Castet"
+     },
+     {
+      "name": "Durif",
+      "id": "durif"
+     },
+     {
+      "name": "Muscat à petits grains Rg"
+     },
+     {
+      "name": "Muscat de Hambourg",
+      "id": "muscat-hamburg"
+     },
+     {
+      "name": "Petit brun"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Téoulier",
+      "id": "teoulier-noir"
+     },
+     {
+      "name": "Terret gris",
+      "id": "terret-gris"
+     },
+     {
+      "name": "Tibouren",
+      "id": "tibouren"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "castets",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges",
+   "muscat-of-alexandria",
+   "pascal-blanc",
+   "piquepoul-blanc",
+   "trebbiano-toscano"
+  ],
+  "roles_version": "24 octobre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs - La proportion des cépages principaux est supérieure ou égale à 55 % de l'encépagement ; - La proportion du cépage terret gris G est inférieure ou égale à 20 % de l'encépagement. b) - Vins rouges et rosés - La proportion des cépages principaux est supérieure ou égale à 50 % de l'encépagement ; - La proportion de chacun des cépages principaux est inférieure ou égale à 80 % de l'encépagement ; - La proportion du cépage mourvèdre N est supérieure ou égale à 10 % de l'encépagement ; - L'encépagement destiné à la production de vins rosés peut, en outre, comporter les cépages énumérés pour la production des vins blancs, dans une proportion inférieure ou égale à 15 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+   "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 45.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed/prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2002",
+    "title": "Cahier des charges (PDO-FR-A0185, eAmbrosia attachment 2002)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The appellation of origin \"Palette\" is reserved for still white, red and rosé wines. -The wines have a minimum natural alcoholic strength by volume of 11.5 %. -At the packaging stage, red wines have a malic acid content of less than or equal to 0.4 grams per litre. -White and rosé wines have, after fermentation, a fermentable sugar content of 4 grams or less per litre. -The red wines have, after fermentation, a fermentable sugar content of 3 grams or less per litre. -The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines are wines with a dark dress, fine and elegant aromas of red fruits, frequently leather, cocoa and wide and round tannins. Wines of long conservation, they require long wood farming to refine. The rosé wines are balanced and fine wines, which have floral and fruity aromas and have a good structure on the palate, guaranteeing good conservation. The white wines are complex and well balanced, usually have floral, balsamic and pine nuts aromas, an elegant vivacity, a good length on the palate, and an amazing guarding potential.",
+   "original": "Caractéristiques analytiques L’appellation d’origine « Palette » est réservée aux vins tranquilles blancs, rouges et rosés. -Les vins présentent un titre alcoométrique volumique naturel minimum de 11,5 %. -Au stade du conditionnement, les vins rouges présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. -Les vins blancs et rosés présentent, après fermentation, une teneur en sucres fermentescibles inférieure ou égale à 4 grammes par litre. -Les vins rouges présentent, après fermentation, une teneur en sucres fermentescibles inférieure ou égale à 3 grammes par litre. -Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont des vins à la robe foncée, aux arômes fins et élégants de fruits rouges, fréquemment de cuir, de cacao et aux tanins amples et ronds. Vins de longue conservation, ils nécessitent un élevage sous bois long pour s’affiner. Les vins rosés sont des vins équilibrés et fins, qui présentent des arômes floraux et fruités et possèdent une bonne structure en bouche, gage d’une bonne conservation. Les vins blancs sont complexes et bien équilibrés, présentent généralement des arômes floraux, balsamiques et de pignons de pins, une élégante vivacité, une bonne longueur en bouche, et un potentiel de garde étonnant.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0185",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0185_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area, located at the gates of Aix-en-Provence, inserts into a circus surrounded by wood, drained by the small river of l'Arc and protected from winds by the heights of the Barres de Langesse and the Grand Cabri, and the Cengle mountain, at the foot of the imposing rock mass of the Montagne Saint-Victoire. The name of the controlled label of origin is linked to the hamlet of \"Palette\" located on the commune of Tholonet. The parcels intended for the harvest of grapes are precisely defined on the formations of the tertiary limestones of the Lutecian, corresponding, in this area, to the formations of lake limestones of the Montaiguet and Langesse which outcrop part of the communes of Meyreuil, Tholonet and Aix-en-Provence, on which the geographical area is based. To designate these formations, geologists also evoke the horizon of \"Palette\". The argilo-calcar, stony, well-drained soils are mainly developed on the lake limestones of Langesse and Montaiguet and on their border collusions. The topography induces a particular Mediterranean climate, protected from cold winds from the North, and creates situations of hillsides and foothills benefiting from an average annual sunshine of 3000 hours and an average annual rainfall of 650 mm. Adds to this already favorable climate context, the moderating effect of the opening, by the Arc Valley, on the Pond of Berre whose sea breezes temper summer solar ardour and maintain a slight night humidity, thus creating conditions of maturity of the optimal grapes. The vineyard is in the heart of a beautiful countryside whose black spindles of cypress trees, vines, olive groves, pine trees, emerging from the red land, inspired the painter Cézanne. Description of Human Factors Contributing to Linkage The vine, which was very anciently cultivated in the land of Aix, was the object of a more methodical cultivation in the days of King René, king winemaker, Duke of Anjou and Count of Provence. King René introduced in Provence the grape varieties \"Panse\" and the grapes \"muscats\" that still exist in the territory of \"Palette\". At that time, the wines of the hills bordering the Arc Valley enjoy a very special reputation and the very favor of the King. In 1455 he owned the castle and the Gardanne estate located on the southern edge of Meyreuil territory. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique, située aux portes d’Aix-en-Provence, s’insère dans un cirque entouré de bois, drainé par la petite rivière de l’Arc et protégé des vents par les hauteurs des Barres de Langesse et du Grand Cabri, et de la montagne du Cengle, au pied de l’imposante masse rocailleuse de la montagne Saint-Victoire. Le nom de l’appellation d’origine contrôlée est lié au hameau de « Palette » situé sur la commune du Tholonet. Les parcelles destinées à la récolte des raisins sont précisément délimitées sur les formations des calcaires tertiaires du Lutécien, correspondant, dans ce secteur, aux formations de calcaires lacustres du Montaiguet et de Langesse qui affleurent sur une partie des communes de Meyreuil, du Tholonet et d’Aix-en-Provence, communes sur lesquelles repose la zone géographique. Pour désigner ces formations, les géologues évoquent également l’horizon de « Palette ». Les sols argilo-calcaires, caillouteux, bien drainés sont essentiellement développés sur les calcaires lacustres de Langesse et du Montaiguet et sur leurs colluvions de bordure. La topographie induit un climat méditerranéen particulier, protégé des vents froids venus du Nord, et crée des situations de coteaux et de piedmonts bénéficiant d’un ensoleillement annuel moyen de 3000 heures et d’une pluviométrie annuelle moyenne de 650 millimètres. S’ajoute à ce contexte climatique déjà favorable, l’effet modérateur de l’ouverture, par la vallée de l’Arc, sur l’Etang de Berre dont les brises marines viennent tempérer les ardeurs solaires estivales et maintenir une légère humidité nocturne, créant ainsi des conditions de maturité des raisins optimales. Le vignoble s’insère au cœur d’une magnifique campagne dont les fuseaux noirs des cyprès, les vignes, les oliveraies, les pins, émergeant de la terre rouge, ont inspiré le peintre Cézanne. Description des facteurs humains contribuant au lien La vigne, très anciennement cultivée dans le pays d’Aix, a été l’objet d’une culture plus méthodique à l’époque du Roi René, roi vigneron, Duc d’Anjou et Comte de Provence. Le Roi René introduit en Provence les cépages « Panse » et les raisins « muscats » qui existent toujours sur le territoire de « Palette ». A cette époque, les vins des coteaux qui bordent la vallée de l’Arc jouissent d’une réputation toute spéciale et de la faveur même du Roi. En 1455, il se rend propriétaire du château et du domaine de Gardanne situés sur la bordure méridionale du territoire de Meyreuil. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0185",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0185_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

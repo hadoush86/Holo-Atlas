@@ -1,0 +1,96 @@
+{
+ "id": "md-ciumai",
+ "name": {
+  "local": "Ciumai",
+  "alt": [
+   "Чумай"
+  ]
+ },
+ "country": "MD",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Republic of Moldova: national register of appellations of origin (DOP) (Law 66/2008 on the protection of geographical indications, appellations of origin and traditional specialities)",
+  "level": "DOP (denumire de origine protejată)",
+  "eu_type": null,
+  "register_id": "AGEPI DO-7",
+  "status": "registered",
+  "year_created": {
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=7",
+     "title": "AGEPI national register of appellations of origin: CIUMAI (DO-7)",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_7.txt."
+    }
+   ],
+   "note": "Year of national registration (13.10.1999)."
+  },
+  "governing_body": "AGEPI (register); National Office of Vine and Wine (ONVV)",
+  "status_note": "Registered 13.10.1999 (filed 15.10.1998). Product: 33 vin de desert dulce roşu, vin natural sec roşu. Also protected in the UK (see second source)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=7",
+   "title": "AGEPI national register of appellations of origin: CIUMAI (DO-7)",
+   "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_7.txt."
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/ciumai-slash-chumai",
+   "title": "UK GI register: Ciumai / Чумай",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/md/md-ciumai.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   28.56332,
+   45.78003
+  ],
+  "bbox": [
+   28.51342,
+   45.72193,
+   28.59737,
+   45.82905
+  ],
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=7",
+    "title": "AGEPI national register of appellations of origin: CIUMAI (DO-7)",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_7.txt."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/MD.zip",
+    "title": "GeoNames gazetteer, Moldova (MD.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: hull of the 4 localities the register lists, widened by 1.5 km. Approximate, not the legal limit (the register describes the area in words)."
+ }
+}

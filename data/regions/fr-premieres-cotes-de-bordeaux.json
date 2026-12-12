@@ -1,0 +1,153 @@
+{
+ "id": "fr-premieres-cotes-de-bordeaux",
+ "name": {
+  "local": "Premières Côtes de Bordeaux"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0274",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0274 — Premières Côtes de Bordeaux",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1607"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-premieres-cotes-de-bordeaux.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.28148,
+   44.65043
+  ],
+  "bbox": [
+   -0.51629,
+   44.56551,
+   -0.19601,
+   44.92242
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 55.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Concise text description of these still white wines with fermentable sugars (overmaturation of grapes linked to the development of Botrytis cinerea) whose dress is adorned with yellow golden hues, frequently develop floral notes, fresh fruit when they are young and evolve towards vanilla notes and candied fruit as they age. Fermentable sugar content >or = 34g/l TAVNM 13.5%. General analytical characteristics Total alcoholic strength 18 maximum (% of volume) Alcoholometric Title 11.5 minimum actual (% volume) Minimum total acidity Maximum volatile acidity (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre)",
+   "original": "Description textuelle concise ces vins tranquilles blancs avec sucres fermentescibles(surmaturation des raisins liée au développement du Botrytis cinerea) dont la robe se pare de teintes jaune d’or,développent fréquemment des notes fleuries,de fruits frais lorsqu’ils sont jeunes et évoluent vers des notes vanillées et de fruits confits en vieillissant. Teneur en sucres fermentescibles >ou = 34g/l TAVNM 13,5%. Caractéristiques analytiques générales Titre alcoométrique total 18 maximal (en % du volume) Titre alcoométrique 11,5 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre)",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0274",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0274_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Benefiting from a temperate climate and the influence of the Garonne Valley and the Atlantic Ocean on spring frost, the vine is located on well drained plots. Production conditions at low yields favouring good maturation and a period of over-maturation linked to the development of Botrytis cinerea in the form of noble rot allow for harvests with good sugar concentrations in musts. These berries give the wines their mellowness, roundness and aromatic expression.",
+   "original": "Bénéficiant d’un climat tempéré et des influences de la vallée de la Garonne et de l’Océan Atlantique modératrices sur le gel de printemps, la vigne se situe sur des parcelles bien drainées. Les conditions de production à des faibles rendements favorisant une bonne maturation ainsi qu’une période de surmaturation liée au développement du Botrytis cinerea sous forme de pourriture noble permettent d’obtenir des vendanges dont les moûts présentent une bonne concentration de sucres. Ces baies confèrent aux vins leur moelleux, leur rondeur et leur expression aromatique.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0274",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0274_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

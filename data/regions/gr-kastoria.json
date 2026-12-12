@@ -1,0 +1,138 @@
+{
+ "id": "gr-kastoria",
+ "name": {
+  "local": "Καστοριά",
+  "translit": "Kastoria"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1013",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1013 — Καστοριά",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6862"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "syrah",
+   "cinsaut"
+  ],
+  "unresolved": [
+   {
+    "name": "Sefka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1013",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1013_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kastoria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.13815,
+   40.44663
+  ],
+  "bbox": [
+   20.77675,
+   40.14601,
+   21.51745,
+   40.75164
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR132 Kastoria). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1013",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1013_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: Analytical characteristics: - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11.0% Vol. - Minimum natural alcoholic strength: 10,0 % Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 -Content of sulphur dioxide wines (total): 200 mg/L *when the sugar content exceeds 4g/l the conditions laid down in Annex XIV to Regulation (EC) No 607/2009 apply **when the sugar content exceeds 12g/l the conditions laid down in Annex XIV to Regulation (EC) No 607/2009 to the Commission Organisational characteristics: Color yellow with bright green highlights. Developed and complex perfume with complexity. Harmonically balanced taste, with soft and rich body and aromatic aftertaste. Red dry wine Analytical characteristics: - Minimum alcoholic strength: 12.0 % Vol - Total alcoholic strength: Minimum natural alcoholic strength: 11,5 % Vol. ...",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής **όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 12g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα υποκίτρινο με έντονες πρασινωπές ανταύγειες . Αναπτυγμένο και σύνθετο άρωμα με πολυπλοκότητα. Αρμονικά ισορροπημένη γεύση, με μαλακό και πλούσιο σώμα και αρωματική επίγευση. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12.0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1013",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1013_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social, economic and geographical environment Details of the geographical area: A. Historical link. The vineyard was developed in the region of Kastoria from the mid-15th century. Sources say that of the three laws imposing a capital tax on the sultan (1529-1530) the second law involved a tax on vines and cereals. The taxes on vines made up 24.2% of the total tax income, which shows that the vines represented one of the city's main annual income funds. The main products in the region were wine and fish (Alexander 1985) Sources say that during the Byzantine and Post-Byzantine period Kastoria was known for its wines – Known travelers (Mary Walker etc.) who visited Western Macedonia praised the wines of Kozani, Naoussa and Kastoria for their quality. Traditionally, every rural family in the Prefecture also kept the “vine” staff which cultivated for personal use both for the production of wine and spirits.In the last decade wine plants have developed in the area, focusing on the professional cultivation of the vine and the high level of winemaking. The winemaking results have been rewarded by the consumer public and also by international wine contest judges at various points on the map. There is therefore an important wine tradition in the county which is linked to the lives of the inhabitants of the county and which has developed strongly over the last decade. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The wine-growing area of PGI Kastoria includes the entire prefecture of Kastoria as it is geographically located in the northwestern corner of Greece in areas suitable for vine farming. It is a wine-growing area where it was traditionally cultivated by vineyards, but today the cultivation is located in specific areas such as Metamorphosis and Koromilia starting from an altitude of 450 meters and reaching 650 meters. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός, οικονομικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ου Η αμπελοκαλλιέργεια ήταν ανεπτυγμένη στην περιοχή της Καστοριάς από τα μέσα του 15 αιώνα. Πηγές αναφέρουν ότι από τους τρεις νόμους επιβολής κεφαλικού φόρου στο σουλτάνο (1529-1530) ο δεύτερος νόμος αφορούσε επιβολή φόρου στα αμπέλια και στα δημητριακά. Οι φόροι στα αμπέλια αποτελούσαν το 24,2% της συνολικής φορολογικής προσόδου, γεγονός που καταδεικνύει ότι τα αμπέλια αντιπροσώπευαν ένα από τα κύρια κονδύλια του ετήσιου εισοδήματος της πόλης. ο ο Με βάση τα ποσά των επιβαλλόμενων φόρων τα κυριότερα προϊόντα της περιοχής τον 15 και 16 αιώνα ήταν το κρασί και τα ψάρια (Alexander 1985) Πηγές αναφέρουν ότι κατά τη Βυζαντινή και Μεταβυζαντινή Περίοδο η Καστοριά ήταν γνωστή για τα κρασιά της – Γνωστή περιηγητές (Mary Walker κ.α) που επισκέφτηκαν τη Δυτική Μακεδονία επαινούσαν τα κρασιά της Κοζάνης, της Νάουσας και της Καστοριάς για την ποιότητά τους. Παραδοσιακά κάθε αγροτική οικογένεια στον Νομό διατηρούσε και το προσωπικό ’αμπελάκι’ το οποίο καλλιεργούσε για προσωπική χρήση τόσο για την παραγωγή οίνου όσο και αποστάγματος .Την τελευταία δεκαετία στην περιοχή αναπτύχθηκαν οινοποιητικές μονάδες οι οποίες εστιάστηκαν στην επαγγελματική καλλιέργεια του αμπελιού καθώς και στην υψηλού επιπέδου οινοποίηση αυτού. Τα οινοποιητικά αποτελέσματα έχουν επιβραβευθεί από το καταναλωτικό κοινό αλλά και από διεθνείς κριτές οινικών διαγωνισμών σε διάφορα σημεία του χάρτη. Υπάρχει επομένως μια σημαντική αμπελοοινική παράδοση στον νομό η οποία είναι συνδεδεμένη με την ζωή των κατοίκων του Νομού και η οποία εξελίχθηκε έντονα την τελευταία κυρίως δεκαετία. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική περιοχή του ΠΓΕ Καστοριάς περιλαμβάνει το σύνολο του νομού Καστοριάς όπως αυτός γεωγραφικά τοποθετείται στην βορειοδυτική γωνιά της Ελλάδας σε περιοχές κατάλληλες για αμπελοκαλλιέργεια. Είναι αμπελουργική περιοχή όπου παραδοσιακά καλλιεργούνταν από αμπελώνες , σήμερα όμως η καλλιέργεια εντοπίζεται σε συγκεκριμένες περιοχές όπως η Μεταμόρφωση και η Κορομηλιά αρχίζοντας από υψόμετρο 450 μέτρων και φθάνοντας μέχρι τα 650 μέτρα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1013",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1013_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

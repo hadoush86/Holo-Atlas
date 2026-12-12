@@ -1,0 +1,78 @@
+{
+ "id": "ar-canota-valle-de-canota",
+ "name": {
+  "local": "Canota - Valle de Canota"
+ },
+ "country": "AR",
+ "parent": "ar-las-heras",
+ "children": [],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV RESOL-2020-19-APN-INV#MAGYP",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: Las Heras, Mendoza. Norm: RESOL-2020-19-APN-INV#MAGYP Parent set from the INV list's location column (geographic containment); Argentine law has two categories, I.G. and D.O.C., not nested legal tiers."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary (INV resolutions describe limits in text)",
+   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -69.20686,
+   -32.51993
+  ],
+  "bbox": [
+   -70.1723,
+   -33.04097,
+   -68.50107,
+   -31.99938
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Locality inside the department of Las Heras (Mendoza). Not found in the IGN/BAHRA gazetteer, so the department frames it; no outline: the INV resolution's legal limit was not transcribed."
+ }
+}

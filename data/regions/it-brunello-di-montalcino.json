@@ -1,0 +1,159 @@
+{
+ "id": "it-brunello-di-montalcino",
+ "name": {
+  "local": "Brunello di Montalcino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1199",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1199 — Brunello di Montalcino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4343"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-brunello-di-montalcino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.46208,
+   43.06839
+  ],
+  "bbox": [
+   11.35042,
+   42.95733,
+   11.68696,
+   43.17753
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "sangiovese": "Sangiovese"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 54.4,
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "DOCG Brunello di Montalcino Short description of the text Limpido, brilliant, of intense ruby color tending to the garnet with ageing, with intense, persistent, wide, ethereal scents; undergrowth scents, small fruits, light vanilla and composite jam. Taste: elegant and harmonious body, dry and with long aromatic persistence. For the characteristics it bears long ageing improving over time from 10 to 30 years. Matching with red meat, game, cheese. It is served in large-size glasses to optimize its characteristics. It is served at a temperature of about 18°C-20°C. Minimum total acometric title: 12.50% vol; extract not reducer minimum: 24.00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,0 (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "DOCG Brunello di Montalcino Breve descrizione testuale Limpido, brillante, di colore rubino intenso tendente al granato con l’invecchiamento, dal profumo intenso, persistente, ampio, etereo; sentori di sottobosco, piccoli frutti, leggera vaniglia e confettura composita. Gusto: corpo elegante ed armonico, asciutto e con lunga persistenza aromatica. Per le caratteristiche sopporta lunghi invecchiamenti migliorando nel tempo dai 10 ai 30 anni. Abbinamento con carni rosse, selvaggina, formaggi.Va servito in bicchieri dalla forma ampia per ottimizzarne le caratteristiche. Va servito ad una temperatura di circa 18°C-20°C. Titolo alcometrico volimico totale minimo: 12,50% vol; estratto non riduttore minimo: 24,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,0 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1199",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1199_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Brunello di Montalcino The Brunello was born at the end of the 1800s thanks to the passion, expertise and intuition of Ferruccio Biondi Santi who in 1866 dedicated himself to agriculture working on the Sangiovese vine: the oldest bottle is dated 1888. The extension of vineyards in 1929 reaches 925 hectares in specialized culture and 1243 hectares in promiscuous culture. In the 1930s, the philhexera rade to the ground all the vineyards just when the first legislative primacy (1932) comes, according to which can be called Brunello only the wine produced and bottled in the municipality of Montalcino.",
+   "original": "Brunello di Montalcino Il Brunello nasce alla fine dell’800 grazie alla passione, alla perizia e all’intuizione di Ferruccio Biondi Santi che nel 1866 si dedicò all’agricoltura lavorando sul vitigno Sangiovese: la più antica bottiglia è datata 1888. L’estensione delle vigne nel 1929 raggiunge i 925 ettari in coltura specializzata ed i 1243 ettari in coltura promiscua. Negli anni Trenta la filossera rade al suolo tutte le vigne proprio quando arriva il primo primato legislativo (1932) secondo il quale può chiamarsi Brunello solo il vino prodotto ed imbottigliato nel comune di Montalcino.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1199",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1199_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "id": "at-traisental",
+ "name": {
+  "local": "Traisental"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0210",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Traisental“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010004",
+   "title": "DAC-Verordnung „Traisental“, consolidated text (Gesetzesnummer 20010004)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0210 — Traisental",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4223"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-traisental.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.75212,
+   48.13866
+  ],
+  "bbox": [
+   15.2642,
+   47.88879,
+   16.20884,
+   48.38856
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "riesling-weiss",
+   "veltliner-gruen"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "veltliner-gruen": "Grüner Veltliner",
+   "riesling-weiss": "Weißer Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). The actual alcoholic strength must be indicated on the label with 12.0% vol. or 12.5% vol. (in exceptional years and by decision of the Regional Committee with 13% vol.). The minimum acidity is 4 g/l. Further analytical characteristics can be found in the product specification Organoleptic properties: The designation of origin Traisental may only be used for wines of the variety Grüner Veltliner or Riesling. The dominant organoleptics of wines can be described as fruitful and mineral. Further organoleptic properties can be found in the product specification.",
+   "original": "Analysemerkmale: Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit 12,0%vol. oder 12,5%vol am Etikett anzugeben (in Ausnahmejahren und mit Beschluss des regionalen Komitees mit 13%vol.). Der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden Organoleptische Eigenschaften: Die Ursprungsbezeichung Traisental darf nur für Weine der Sorte Grüner Veltliner oder Riesling verwendet werden. Die vorherrschende Organoleptik der Weine kann man als fruchtbetont und mineralisch bezeichnen werden. Weitere organoleptische Eigenschaften finden sich in der Produktspezifikation.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0210",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0210_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Bohemian Mass with its granite and Gneiß soils forms the underground in the Traisental. The Pannonian influence and the continental climate are weather-determining. The Danube has a heat regulating effect in the northern part of the wine region. The production structure in the Traisental winegrowing region is characterised by family-run winegrowers, most of whom process grapes from their own production and often sell them ex farm in direct marketing. Almost a third of the Traisental harvest is taken over by the regional wine cooperative. There is a strong link between tourism and the wine industry. Information on the product: The wine has the following typical characteristics: Grüner Veltliner: fruity, fine wort Riesling: fragrant, elegant, mineral. Sometimes these wines also have delicate botrytis and wood tones. Causal connection: The dry granite and genits soils produce wines with an independent profile, strong body and fine minerals. The minerals provide an invigorated acid structure and longevity of the wines. The warm influence from the Pannonian climate and the cold air from the Alpine forelands make for hot days and cool nights, giving the wines a spicy finesse. The predominantly family-run winegrowing structure also passes on the traditional style of winemaking across generations, which contributes to the distinctive character of Traisental wines.",
+   "original": "Angaben zum geografischen Gebiet Die Böhmische Masse mit seinen Granit-und Gneißböden bildet den Untergrund im Traisental. Der pannonische Einfluss und das kontinentale Klima sind wetterbestimmend. Die Donau wirkt im nördlichen Teil des Weinbaugebiets wärmeregulierend. Die Produktionsstruktur im Weinbaugebiet Traisental ist geprägt von familienbetrieblich organisierten Winzern, die zum überwiegenden Teil Trauben aus eigener Produktion verarbeiten und vielfach auch in der Direktvermarktung ab Hof verkaufen. Fast ein Drittel der Ernte des Traisental wird von der regionalen Winzergenossenschaft übernommen. Es besteht ein starker Zusammenhang zwischen dem ausgeprägten Tourismus und der Weinwirtschaft. Angaben zum Erzeugnis: Der Wein weist folgende typischen Eigenschaften auf: Grüner Veltliner: fruchtbetont, feine Würze Riesling: duftig, elegant, mineralisch Beim Reserve Ausbau der Weine haben diese eine kräftige Stilistik und eine ausgeprägte Sortenaromatik. Manchmal haben diese Weine auch zarte Botrytis-und Holztöne. Kausaler Zusammenhang: Die trockenen Granit-und Gneißböden bringen Weine mit eigenständigem Profil, kräftigem Körper und feiner Mineralik hervor. Die Mineralik sorgt für eine belebte Säurestruktur und Langlebigkeit der Weine. Der warme Einfluss aus dem pannonischen Klima und die Kaltluft aus dem Alpenvorland sorgen für heiße Tage und kühle Nächte, was den Weinen eine würzige Finesse verleiht. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Traisental Weine beiträgt.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0210",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0210_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "fr-medoc",
+ "name": {
+  "local": "Médoc"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0730",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5700",
+     "title": "Cahier des charges (PDO-FR-A0730, eAmbrosia attachment 5700)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1742 of 1er décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5700",
+     "title": "Cahier des charges (PDO-FR-A0730, eAmbrosia attachment 5700)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0730 — Médoc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1617"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-medoc.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.73702,
+   45.11463
+  ],
+  "bbox": [
+   -1.06041,
+   44.90028,
+   -0.5891,
+   45.45666
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5700",
+    "title": "Cahier des charges (PDO-FR-A0730, eAmbrosia attachment 5700)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 1er décembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red wines. The wines have a minimum natural alcoholic strength by volume of 11% and do not exceed, after enrichment, the total alcoholic strength by volume of 13%. Each batch of wine marketed (in bulk) or packaged has a malic acid content of 0.20 grams or less per litre. Each lot of wine marketed (in bulk) or packaged has a fermentable sugar content (glucose + fructose) of 3 grams or less per litre. Any batch of wine marketed (in bulk) or packaged before 1 October of the year following the harvest has a volatile acidity content of less than or equal to 12.25 milliequivalents per litre (0.60 grams per litre expressed as H SO ). After that date, the maximum volatile acidity content shall be 2 4 16.33 milliequivalents per litre (0.80 grams per litre expressed as H SO ). 2 4 Each lot of wine marketed (in bulk) has a total sulphur dioxide content of less than or equal to 140 milligrams per litre. Total acidity levels shall be those laid down in Community regulations. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouge. Les vins présentent un titre alcoométrique volumique naturel minimum de 11% et ne dépassent, pas après enrichissement, le titre alcoométrique volumique total de 13% Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,20 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. er Tout lot de vin commercialisé (en vrac) ou conditionné avant le 1 octobre de l’année qui suit celle de la récolte présente une teneur en acidité volatile inférieure ou égale à 12,25 milliéquivalents par litre (0,60 gramme par litre exprimé en H SO ). Au-delà de cette date, la teneur maximale en acidité volatile est fixée à 2 4 16,33 milliéquivalents par litre (0,80 gramme par litre exprimé en H SO ). 2 4 Tout lot de vin commercialisé (en vrac) présente une teneur une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre. Les teneurs en acidité totale sont celles fixées par la règlementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0730",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0730_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link Following the marine evolutions of the Tertiary era, a succession of argilo-calcar layers is formed, in massive banks (like the so-called \"Listrac\") or in the form of outcrops (couquèques anticlinal). During the Quaternary, with alternations of temperate ice periods and interstades, river inputs consist of moraines, gravels, sands and silts. After a phenomenon of erosion-induced relief reversal, the remains of these sedimentary applications became mounds of severe garonnaises, or glacials, the size of which may range from the \"small dredge\" to the large scab. The other determining factor in the Medoc region is topographical. It consists in the cutting of croupes called \"cos\", fruit of erosion but also of the digging of the beds of the Garonne and its tributaries (\"esteys\" and \"jelles\") during the glacial periods. Thus, the soils of the Médoc region are divided between slicks of severe sands and clays carried by the Garonne and Dordogne at the Quaternary and tertiary argilo-calcary soils subjected to an anticlinal thrust. The geographical area of the controlled label of origin \"Medoc\" is located in the department of the Gironde on the left bank of the Garonne, then of the Gironde to the north of Bordeaux. This wine-growing part of the Medocan peninsula stretches over almost 80 kilometres from north to south and barely more than ten kilometres from east to west and extends over 52 communes. The river façade of the Medoc region is characterized by moderate seasonal fluctuations and a very measured rainfall for an Atlantic climate. Although the northern position of the geographic area makes the climate less warm than south of the peninsula, the rainfall it receives is lower. These climatic factors for viticulture are due to the regulatory thermal effect of the Atlantic Ocean to the west and the Gironde estuary to the east. The oceanic climate, accompanied by some years of rainy autumn depressions or, on the contrary, warm and very sunny back-seasons, is at the origin of a marked vintage effect. The resulting wine-growing landscapes are characterized by a slight relief (between 3 meters and 50 meters above sea level), limited to the west by the forest, to the east by the Gironde estuary. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Au gré des évolutions marines de l’ère Tertiaire se forme une succession de couches argilo-calcaires, en bancs massifs (comme celui dit de « Listrac ») ou sous forme d’affleurements (anticlinal de Couquèques). Durant le Quaternaire, avec les alternances de périodes glaciaires et d’interstades tempérés, les apports des fleuves sont constitués de moraines, graviers, sables et limons. Après un phénomène d’inversion de relief dû à l’érosion, les vestiges de ces épandages sédimentaires sont devenus des buttes témoins de graves garonnaises, ou graves glaciaires, dont la taille peut aller de la « petite dragée » au gros galet. L’autre facteur déterminant dans la région du Médoc est topographique. Il consiste dans le découpage en croupes appelées « cos », fruit de l’érosion mais aussi du creusement des lits de la Garonne et de ses affluents (« esteys » et « jalles ») durant les périodes glaciaires. Ainsi les sols de la région du Médoc se répartissent entre des nappes de graves sableuses et argileuses charriées par la Garonne et la Dordogne au Quaternaire et des sols argilo-calcaires tertiaires soumis à une poussée anticlinale. La zone géographique de l’appellation d’origine contrôlée « Médoc » est située dans le département de la Gironde sur la rive gauche de la Garonne, puis de la Gironde au nord de Bordeaux. Cette partie viticole de la presqu’île médocaine s’étire sur près de 80 kilomètres du nord au sud et à peine plus d’une dizaine de kilomètres d’est en ouest et s’étend sur 52 communes. La façade fluviale de la région du Médoc se singularise par une modération des fluctuations saisonnières et par une pluviosité très mesurée pour un climat atlantique. Bien que la position septentrionale de la zone géographique rende le climat moins chaud qu’au sud de la presqu’île, les précipitations qu’elle reçoit sont moindres. Ces facteurs climatiques favorables à la viticulture sont dus à l’effet thermique régulateur engendré par la présence de l’Océan Atlantique à l’ouest, et l’estuaire de la Gironde à l’est. Le climat océanique, accompagné certaines années de quelques dépressions automnales pluvieuses ou, au contraire d’arrière-saisons chaudes et très ensoleillées, est à l’origine d’un effet millésime marqué. Les paysages viticoles qui en découlent sont caractérisés par un relief peu marqué (entre 3 mètres et 50 mètres d’altitude), limité à l’ouest par la forêt, à l’est par l’estuaire de la Gironde. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0730",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0730_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

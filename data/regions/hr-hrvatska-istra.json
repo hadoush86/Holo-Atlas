@@ -1,0 +1,229 @@
+{
+ "id": "hr-hrvatska-istra",
+ "name": {
+  "local": "Hrvatska Istra"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1652",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1652 — Hrvatska Istra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 15253"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-hrvatska-istra.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.91226,
+   45.14336
+  ],
+  "bbox": [
+   13.48972,
+   44.76613,
+   14.22846,
+   45.52006
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "barbera-nera",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "hrvatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "merlot-noir",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "muscat-ottonel",
+   "nebbiolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "semillon",
+   "syrah",
+   "tamjanika-crna",
+   "tempranillo-tinto",
+   "terrano",
+   "trebbiano-toscano",
+   "verdot-petit",
+   "verduzzo-friulano",
+   "viognier",
+   "zlahtina"
+  ],
+  "unresolved": [
+   {
+    "name": "Gamay Teinturier N",
+    "why": "ambiguous: [4380, 4382]"
+   },
+   {
+    "name": "Refosco N",
+    "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
+   },
+   {
+    "name": "Croatina Crna",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Sauvignon",
+    "why": "ambiguous: [1929, 10790]"
+   },
+   {
+    "name": "Sauvignonasse",
+    "why": "ambiguous: [10790, 12543]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "blaufraenkisch": "Blaufrankisch",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "hrvatica": "Hrvatica",
+   "malvasia-istriana": "Malvazija Istarska",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "tamjanika-crna": "Muškat Ruža Crni",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "terrano": "Teran",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "viognier": "Viognier",
+   "zlahtina": "Žlahtina",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1652",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1652_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "Utjecaji zapadne zračne cirkulacije i okruženosti morem s tri strane na sjevernom rubu Jadranskog mora čine klimatske uvjete u Istri različitim od ostalih područja u svijetu. Takvi okolišni uvjeti uzrokuju uglavnom blage i vlažne zime, topla i suha ljeta (mediteranska i submediteranska klima), bez ekstremno visokih i niskih temperatura koje mogu biti nepovoljne za rast i razvoj vinove loze. U Istri se razlikuju područja mediteranskog podneblja (zapadni i južni dio gdje je smještena većina vinograda), te submediteranska područja pod određenim utjecajem kontinentalne klime (srednji i sjeveroistočni dio), što omogućuje veliku raznolikost proizvoda od grožđa i vina. Klima područja ZOI Hrvatska Istra karakterizirana je nešto višom prosječnom količinom oborina Stvoreno dana 28-03-2017 09:45:00 Postojeći nazivi vina – Tehnička dokumentacija 5 /10 (godišnje 907 mm, u vegetaciji 421 mm) u odnosu na južnije krajeve. Isto tako, prosječne temperature (godišnja 13,9 °C, u vegetaciji 19,5 °C) nešto su niže su u odnosu na južnija primorska područja, a više u odnosu na kontinentalna područja. Izražene razlike u temperaturi između dana i noći pogoduju očuvanju kiselina, tvari sortne arome (terpeni, tioli, itd.), te tvari boje kod crnog grožđa (antocijani). Uz specifičnosti tla i reljefa, navedene karakteristike klime značajno su utjecale i na karakteristični sortiment ZOI Hrvatska Istra u odnosu na ostala područja ZOI u Hrvatskoj. U području ZOI Hrvatska Istra uspješno se uzgajaju i pravovremeno dozrijevaju sorte II i III epohe, ali se uspješno uzgajaju i sorte IV epohe, koje su karakterizirane nešto kasnijim dozrijevanjem. Dvije vrlo značajne domaće sorte, Malvazija Istarska i Teran, uzgajaju se u svega nekoliko prekograničnih vinogradarskih regija te se u zanemarivo maloj mjeri uzgajaju u ostatku Hrvatske. Agroekološki uvjeti u ZOI Hrvatska Istra omogućuju proizvodnju svježih i srednje alkoholnih vina s ugodnom kiselošću i svježinom, ali se uspješno proizvode i alkoholnija, ekstraktnija te aromatski i okusno kompleksnija vina, pogodna i za dulje dozrijevanje. Većina sorti u uzgoju nema problema s postizanjem relativno visokih udjela alkohola uz zadržavanje kiselosti i svježine. Vino: Zbog navedenih specifičnosti klime i tla područja ZOI Hrvatska Istra, uz ljudske čimbenike, proizvode se vina specifičnih karakteristika, različitih u odnosu na ostale vinogradarske regije u svijetu, a sortiment koji se u Istri uzgaja također čini značajnu razliku. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1652",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1652_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ }
+}

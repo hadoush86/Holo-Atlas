@@ -1,0 +1,240 @@
+{
+ "id": "it-montello-rosso",
+ "name": {
+  "local": "Montello Rosso",
+  "alt": [
+   "Montello"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0461",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-12",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0461 — Montello Rosso / Montello",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4732"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-montello-rosso.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.00077,
+   45.81563
+  ],
+  "bbox": [
+   11.7427,
+   45.72341,
+   12.27971,
+   45.9081
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "blaufraenkisch",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "corbina",
+   "cot",
+   "fertilia",
+   "garnacha-tinta",
+   "julius",
+   "lambrusco-di-sorbara",
+   "manzoni-2-15",
+   "manzoni-moscato",
+   "marselan",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "nigra",
+   "pinot-noir",
+   "prior",
+   "prodest",
+   "raboso-piave",
+   "raboso-veronese",
+   "rebo",
+   "recantina",
+   "refosco-dal-peduncolo-rosso",
+   "regent",
+   "syrah",
+   "turchetta",
+   "verdot-petit",
+   "wildbacher-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Incrocio Manzoni 2-14 N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "corbina": "Corbina",
+   "fertilia": "Fertilia",
+   "blaufraenkisch": "Franconia",
+   "manzoni-2-15": "Incrocio Manzoni 2. 15",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "cot": "Malbech",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "nigra": "Nigra",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "prodest": "Prodest",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "recantina": "Recantina",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "syrah": "Syrah",
+   "garnacha-tinta": "Tocai Rosso",
+   "turchetta": "Turchetta",
+   "wildbacher-blau": "Wildbacher",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "prior": "Prior"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Montello Rosso” or “Montello”, also in the Upper typology Short text description Red wine of ruby red colour tending to garnet with ageing. It has intense, pleasant smell, tending to the ether if aged. The taste is dry wise, robust, slightly spicy harmonic. In relation to the preservation in wooden containers, the taste and smell of wines can have hints of wood. Total alcoholic strength minimum 12.50% vol, extract not reducer minimum 24,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "“Montello Rosso” o “Montello”, anche nella tipologia Superiore Breve descrizione testuale Vino rosso di colore rosso rubino tendente al granato con l'invecchiamento. Presenta odore intenso, gradevole, tendente all'etereo se invecchiato. Il sapore è secco sapido, robusto, lievemente speziato armonico. In relazione alla conservazione in recipienti di legno, il sapore e l'odore dei vini possono avere sentore di legno. Titolo alcolometrico volumico totale minimo 12,50% vol, estratto non riduttore minimo 24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0461",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0461_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Montello Rosso / Montello The rainfall, the hilly deposit of the soils and the loose nature of the soils, allow the vine a balanced vigory and a regular water supply, indispensable for vines from which you want to obtain freshness, acidity and aromatic intensity. The soils tendingly acidic lead the plant to favor the absorption of a greater proportion of microelements; the slopes in the sun allow to have prolonged maturation over time. The soils, especially where they consist of leaner marl, favour the rich phenolic composition, a diversified aromatic composition and a well calibrated sugar/acid ratio.",
+   "original": "Montello Rosso / Montello La piovosità, la giacitura collinare dei suoli e la natura sciolta dei terreni, permettono al vitigno una vigoria equilibrata e un rifornimento idrico regolare, indispensabile per vitigni dai quali si vuole ottenere freschezza, acidità e intensità aromatica. I suoli tendenzialmente acidi portano la pianta a privilegiare l’assorbimento di una maggior quota di microelementi; i versanti al sole permettono di avere maturazioni prolungate nel tempo. I terreni, soprattutto ove costituiti da marne più magre, favoriscono la ricca composizione fenolica, una diversificata composizione aromatica e un rapporto zuccheri/acidi ben calibrato.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0461",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0461_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

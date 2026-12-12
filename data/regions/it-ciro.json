@@ -1,0 +1,220 @@
+{
+ "id": "it-ciro",
+ "name": {
+  "local": "Cirò"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0610",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0610 — Cirò",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4658"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-ciro.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.05877,
+   39.37609
+  ],
+  "bbox": [
+   16.95311,
+   39.2677,
+   17.15784,
+   39.48358
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "alicante-42205",
+   "ansonica",
+   "calabrese",
+   "castiglione",
+   "gaglioppo",
+   "guardavalle",
+   "guarnaccia",
+   "magliocco-canino",
+   "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-nera-di-brindisi",
+   "manzoni-bianco",
+   "marsigliana-nera",
+   "montepulciano",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "nocera",
+   "pecorello",
+   "pinot-blanc",
+   "prunesta",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "alicante-42205": "Alicante",
+   "ansonica": "Ansonica",
+   "calabrese": "Calabrese",
+   "castiglione": "Castiglione",
+   "gaglioppo": "Gaglioppo",
+   "guardavalle": "Guardavalle",
+   "guarnaccia": "Guarnaccia",
+   "magliocco-canino": "Magliocco Canino",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsigliana-nera": "Marsigliana Nera",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "prunesta": "Prunesta",
+   "welschriesling": "Riesling Italico",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "pecorello": "Pecorello",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cirò rosso e Cirò rosso classico Short text description Color: ruby red, more or less intense, with violet reflections, with tendency to garnet in reserves; Odor: pleasant, delicate, intensely vinous; Taste: dry, full-bodied, warm, harmonious, velvety with aging. minimum total volume alcoholic strength: 12.5% vol; extract not reducer minimum 20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Cirò rosato Short text description Color: rosè more or less intense; Odore: delicate and vinous; Taste: from dry to crisp, fresh, harmonious and pleasing. minimum total volume alcoholic strength: 12.5% vol; extract not reducer minimum 17 g/l. ...",
+   "original": "Cirò rosso e Cirò rosso classico Breve descrizione testuale Colore: rosso rubino, più o meno intenso, con riflessi violacei, con tendenza al granato nelle riserve; Odore: gradevole, delicato, intensamente vinoso; Sapore: secco, corposo, caldo, armonico, vellutato con l'invecchiamento. titolo alcolometrico volumico totale minimo: 12,5% vol; estratto non riduttore minimo 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Cirò rosato Breve descrizione testuale Colore: rosè più o meno intenso; Odore: delicato e vinoso; Sapore: da secco ad abboccato, fresco, armonico e gradevole. titolo alcolometrico volumico totale minimo: 12,5% vol; estratto non riduttore minimo 17 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0610",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0610_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Cirò The geographical area delimited includes in all the territories of the municipalities of Cirò and Cirò Marina and in part the territories of the municipalities of Melissa and Crucoli. The area is entirely occupied by pliocene sediments that adagiano on paleozoic crystal base. On the hilly reliefs that represent much of the territory, they dominate the sandy or conglomeratic formations. The current Cirò wine comes from a wine that was once called “Krimisa”. The name probably comes from that of a Greek colony, Cremissa precisely, located where now rises Cirò Marina. Krimisa was the wine offered as a gift to the winners of the Olympics.",
+   "original": "DOC Cirò La zona geografica delimitata comprende in tutto i territori dei comuni di Cirò e Cirò Marina e in parte i territori dei comuni di Melissa e Crucoli. L’area è interamente occupata da sedimenti pliocenici che si adagiano sul basamento cristallino paleozoico. Sui rilievi collinari che rappresentano gran parte del territorio, dominano le formazioni sabbiose o conglomeratiche. L’attuale vino Cirò, deriva da un vino che anticamente era chiamato “Krimisa”. Il nome probabilmente deriva da quello di una colonia greca, Cremissa appunto, situata dove ora sorge Cirò Marina. Krimisa era il vino offerto in dono agli atleti vincitori delle Olimpiadi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0610",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0610_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

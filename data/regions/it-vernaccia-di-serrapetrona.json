@@ -1,0 +1,210 @@
+{
+ "id": "it-vernaccia-di-serrapetrona",
+ "name": {
+  "local": "Vernaccia di Serrapetrona"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0445",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0445 — Vernaccia di Serrapetrona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4835"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vernaccia-di-serrapetrona.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.1855,
+   43.24591
+  ],
+  "bbox": [
+   13.06536,
+   43.14014,
+   13.2843,
+   43.35164
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "carignan-noir",
+   "ciliegiolo",
+   "foglia-tonda",
+   "gaglioppo",
+   "lacrima",
+   "maiolica",
+   "malbo-gentile",
+   "merlot-noir",
+   "montepulciano",
+   "pinot-noir",
+   "prugnolino-medio",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "sagrantino",
+   "sangiovese",
+   "syrah",
+   "teroldego",
+   "terrano",
+   "verdot-petit",
+   "vernaccia-nera"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "foglia-tonda": "Foglia Tonda",
+   "gaglioppo": "Gaglioppo",
+   "lacrima": "Lacrima",
+   "maiolica": "Maiolica",
+   "malbo-gentile": "Malbo Gentile",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "terrano": "Terrano",
+   "prugnolino-medio": "Vernaccia Nera Grossa",
+   "vernaccia-nera": "Vernaccia Nera"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vernaccia di Serrapetrona Short text description The wines DOP Vernaccia di Serrapetrona have a ruby red colour not too intense that tends to turn to the garnet, bright red foam, with thin and persistent perlage. The smell is aromatic, vinous with hints of ripe red fruit, jam, dried flowers. The taste is soft and balanced, with a characteristic bitter aftertaste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Vernaccia di Serrapetrona Breve descrizione testuale I vini DOP Vernaccia di Serrapetrona presentano colore rosso rubino non troppo intenso che tende a volgere al granato, spuma rossa viva, con perlage sottile e persistente. All'odore sono aromatici, vinosi con sentori di frutta rossa matura, di marmellata, di fiori appassiti. Al sapore sono morbidi ed equilibrati, presentano un caratteristico retrogusto amarognolo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0445",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0445_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vernaccia di Serrapetrona The cultivation of the vine and the production of wine are a centuries-old presence in the production territory of the wines DOP Vernaccia di Serrapetrona, where the techniques of cultivation and winemaking of the native vine Vernaccia were influenced by man. The interaction of the above-mentioned human factors with environmental factors and the centuries-old vinification procedure that includes three fermentations, give the wines DOP Vernaccia di Serrapetrona unique and unique organoleptic characteristics.",
+   "original": "Vernaccia di Serrapetrona La coltivazione della vite e la produzione di vino sono una presenza secolare nel territorio di produzione dei vini DOP Vernaccia di Serrapetrona, dove le tecniche di coltivazione e di vinificazione del vitigno autoctono Vernaccia sono stati influenzati dall'uomo. L'interazione dei suddetti fattori umani con i fattori ambientali e con la secolare procedura di vinificazione che prevede tre fermentazioni, conferiscono a i vini DOP Vernaccia di Serrapetrona caratteristiche organolettiche singolari e uniche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0445",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0445_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

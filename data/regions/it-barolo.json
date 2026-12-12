@@ -1,0 +1,358 @@
+{
+ "id": "it-barolo",
+ "name": {
+  "local": "Barolo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1389",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "other_register_ids": [
+   "PDO-IT-A1389-AM03"
+  ],
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1389 — Barolo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4441"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1389-AM03 — Barolo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22955"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": true,
+  "missing": [
+   "climate reference values (none in the disciplinare)",
+   "official text after 2015 (2025 proposal; reported 2026 consolidation not read)",
+   "service and pairings",
+   "vintage chart",
+   "blind-tasting markers",
+   "MGA boundaries as child regions"
+  ],
+  "reviewed_on": "2026-12-11"
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-barolo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.90211,
+   44.62533
+  ],
+  "bbox": [
+   7.74933,
+   44.5563,
+   8.08104,
+   44.69454
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "nebbiolo"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "nebbiolo": "Nebbiolo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56,
+   "max_yield_kg_ha": 8000,
+   "min_planting_density_vines_ha": 3500.0,
+   "min_alcohol_pct": 13.0,
+   "must_weight": [
+    {
+     "term": "Barolo and Barolo riserva: minimum natural alcohol of grapes",
+     "value": 12.5,
+     "unit": "% potential alcohol"
+    },
+    {
+     "term": "With MGA + 'vigna': minimum natural alcohol of grapes",
+     "value": 13.0,
+     "unit": "% potential alcohol"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Barolo",
+     "rule": "At least 38 months, of which 18 in wood, counted from 1 November of the harvest year; release from 1 January of the fourth year after the harvest"
+    },
+    {
+     "term": "Barolo riserva",
+     "rule": "At least 62 months, of which 18 in wood; release from 1 January of the sixth year after the harvest"
+    },
+    {
+     "term": "MGA + vigna",
+     "rule": "Grape yield at most 7.2 t/ha (lower for vines under seven years old). The vigna name must be on the regional list; the wine must be vinified and stored separately, and the producer must have vinified and bottled it."
+    }
+   ],
+   "harvest": "Nebbiolo only. Grape yield at most 8 t/ha; wine yield 70 % (56 hl/ha), and 68 % after ageing (54.4 hl/ha).",
+   "note": "Total alcohol at release at least 13 % vol; total acidity at least 4.5 g/L; non-reducing extract at least 22 g/L. Winemaking and compulsory ageing must take place in the delimited area, with listed exceptions. Vineyards: espalier with Guyot pruning, at least 3,500 vines/ha for new or replanted vineyards, forcing banned. Albeisa-type or traditional dark glass bottles, from 37.5 cl (200 cl excluded). Descriptors such as extra, fine, scelto, selezionato and vecchio are banned on labels.",
+   "vineyard_practice": "Altitude 170-540 m; hillside only; no north-facing new plantings (−45° to +45°)."
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/32340",
+    "title": "Single document PDO-IT-A1389 'Barolo' (Ares(2015)4798346)",
+    "publisher": "European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Calcareous marl and layered sands (Tortonian)",
+    "lithology": "marne e sabbie straterellate (terreno tortoniano)",
+    "geological_age": "Tortonian (Miocene)",
+    "origin": "Sediments of the Tertiary Piedmont basin. The grey-bluish marls are not very hard and weather into low, rounded, whitish hills."
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "White tufaceous marl with limestone layers, locally with gypsum",
+    "lithology": "marna tufacea bianca; calcare e tufo con gessi",
+    "geological_age": "Tortonian and Messinian, about 7 million years ago",
+    "origin": "Dome-shaped hills left as the Po-basin sea retreated"
+   }
+  ],
+  "note": "Permitted soils: clayey, calcareous and combinations of them (art. 4). The disciplinare names Tortonian and Messinian formations only. The often-taught west/east split (Tortonian La Morra and Barolo versus older formations under Serralunga and Monforte) is not in the official text.",
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "topography": {
+  "alt_min_m": 170,
+  "alt_max_m": 540,
+  "aspect_note": "Hillside sites only. Valley floors and damp, flat or insufficiently sunny land are excluded. New plantings may not face north (between −45° and +45° of north).",
+  "units": [
+   "Whole communes: Barolo, Castiglione Falletto, Serralunga d'Alba",
+   "Parts of: Monforte d'Alba, Novello, La Morra, Verduno, Grinzane Cavour, Diano d'Alba, Cherasco, Roddi (province of Cuneo)"
+  ],
+  "named_slopes": [
+   "Menzioni geografiche aggiuntive (MGA): officially delimited named areas listed in art. 8 (for example Cannubi, Brunate, Cerequio, Rocche dell'Annunziata, Bussia, Vignarionda, Monprivato, Villero, Lazzarito, Ravera), plus one MGA per commune ('del comune di …')"
+  ],
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "The area was delimited by ministerial decree on 31 August 1933. Barolo became a DOC by DPR of 23 April 1966 and a DOCG by DPR of 1 July 1980. The disciplinare credits Camillo Benso, Count of Cavour, and Giulia Colbert Falletti, the last Marchesa di Barolo, with starting production of a rich, harmonious wine in the mid-19th century. It calls the wine the ambassador of Savoy Piedmont at the courts of Europe.",
+  "key_dates": [
+   {
+    "year": 1933,
+    "event": "Production area delimited (D.M. 31 August 1933)"
+   },
+   {
+    "year": 1966,
+    "event": "DOC (DPR 23 April 1966)"
+   },
+   {
+    "year": 1980,
+    "event": "DOCG (DPR 1 July 1980)"
+   },
+   {
+    "year": 2010,
+    "event": "Disciplinare amended (D.M. 30 September 2010)"
+   }
+  ],
+  "expert_note": "The Cavour and Falletti story is part of the official link section; it should be read as the denomination's own historical narrative.",
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "sommelier": {
+  "tasting": {
+   "appearance": {
+    "colour": "garnet (rosso granato)"
+   },
+   "nose": {
+    "intensity": "pronounced",
+    "primary": [
+     "intense and characteristic (official)"
+    ]
+   },
+   "palate": {
+    "sweetness": "dry",
+    "body": "full"
+   },
+   "quality_readiness": "Official description: garnet; intense, characteristic nose; dry, full and harmonious. The link section describes a structured, long-lived wine whose complex bouquet develops with time."
+  },
+  "label_terms": [
+   {
+    "term": "Riserva",
+    "lang": "it",
+    "en": "reserve",
+    "meaning": "At least 62 months of ageing (18 in wood); claimed at certification after the ageing period."
+   },
+   {
+    "term": "Menzione geografica aggiuntiva (MGA)",
+    "lang": "it",
+    "en": "additional geographical mention",
+    "meaning": "An officially delimited named area (for example Cannubi or Brunate), printed directly under 'Barolo' and no larger than it."
+   },
+   {
+    "term": "Vigna",
+    "lang": "it",
+    "en": "vineyard",
+    "meaning": "A named vineyard within an MGA, from the regional list. Lower yields; printed at most half the size of 'Barolo'."
+   },
+   {
+    "term": "Albeisa",
+    "lang": "it",
+    "en": "Alba bottle",
+    "meaning": "The traditional bottle shape of the Alba area, required or an equivalent traditional shape."
+   }
+  ],
+  "winemaking": [
+   {
+    "method": "wood ageing",
+    "tradition": "both",
+    "note": "At least 18 months in wood. The disciplinare does not prescribe barrel size or origin, so large casks (botti) and barriques are both permitted; the choice is a stylistic one."
+   }
+  ],
+  "note": {
+   "beginner": "Barolo is a red wine made only from Nebbiolo on the hills south-west of Alba in Piedmont. It must age at least 38 months (62 for riserva) before release, and it is known for being structured and long-lived.",
+   "expert": "Rules to know: 8 t/ha and 70 % extraction (56 hl/ha), 38 or 62 months of ageing counted from 1 November, 18 months in wood, 170-540 m, no north-facing new plantings. MGAs (single named areas) and 'vigna' (lower yield, estate-bottled) make up a Burgundy-style site hierarchy, but no MGA is ranked above another. Soils in the text are Tortonian and Messinian marls and sands; the popular east/west geology split is not in the official text."
+  },
+  "sources": [
+   {
+    "url": "https://www.regione.piemonte.it/web/media/6424/download",
+    "title": "Disciplinare di produzione DOCG «Barolo» (consolidated text, last amended by D.M. 17.04.2015)",
+    "publisher": "Regione Piemonte (text as published by the Ministry of Agriculture, Mipaaf)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Barolo also reserves and with additional geographical mention and/or vineyard Wine Barolo Dop is a red wine obtained from the wine making of Nebbiolo grapes. Very popular vine in southern Piedmont where it finds its natural habitat and expresses its characteristics. Color: garnet red; Odore: intense and characteristic; Flavour: dry, full harmonic alcoholic strength minimum total volume: 13,00 % vol; Date of creation 03-11-2015 14:15:03 Question of a new modification 1 /3 extract not reducer minimum: 22 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Barolo anche riserva e con menzione geografica aggiuntiva e/o vigna Il Vino Barolo Dop è un vino rosso ottenuto dalla vinificazione delle uve Nebbiolo. Vitigno molto diffuso nel Sud del Piemonte dove trova il suo habitat naturale ed esprime al meglio le sue caratteristiche. Colore: rosso granato; Odore: intenso e caratteristico; Sapore: asciutto, pieno armonico titolo alcolometrico volumico totale minimo: 13,00 % vol; Data di creazione 03-11-2015 14:15:03 Domanda di una nuova modifica 1 /3 estratto non riduttore minimo: 22 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1389",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1389_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Barolo The Nebbiolo is cultivated in the area of Barolo for a long time immemorial, but it is thanks to the stubbornness of Camillo Benso Count of Cavour and Giulia Colbert Falletti, the last marquis of Barolo, which began to produce wine with the name Barolo, destined to become the ambassador of Piedmont of Savoy in the courts of Europe. The particular composition of the Langa soils, characterized Date of creation 03-11-2015 14:15:03 Question of a new modification 2 /3 from the alternation of marl and tuff, is due to their particular formation about 7 million years ago thanks to the progressive retreat of the Padano sea. This geological structure is ideal for the cultivation of Nebbiolo that can be expressed at best, giving structured, full-bodied and longevous wines.",
+   "original": "Barolo Il Nebbiolo viene coltivato nella zona del Barolo da tempo immemorabile, ma è grazie alla caparbietà di Camillo Benso conte di Cavour e di Giulia Colbert Falletti, ultima marchesa di Barolo, che si cominciò a produrre il vino con il nome Barolo, destinato a diventare l’ambasciatore del Piemonte dei Savoia nelle corti d’Europa. La particolare composizione dei suoli di Langa, caratterizzati Data di creazione 03-11-2015 14:15:03 Domanda di una nuova modifica 2 /3 dall’alternanza di marne e tufo, è dovuta alla loro particolare formazione avvenuta circa 7 milioni di anni fa grazie al progressivo ritirarsi del mare Padano. Questa struttura geologica è ideale per la coltura del Nebbiolo che si può esprimere al meglio, donando vini strutturati, corposi e longevi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1389",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1389_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

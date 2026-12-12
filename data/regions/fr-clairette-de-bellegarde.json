@@ -1,0 +1,196 @@
+{
+ "id": "fr-clairette-de-bellegarde",
+ "name": {
+  "local": "Clairette de Bellegarde"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0160",
+  "status": "registered",
+  "year_created": {
+   "value": 1949,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2682",
+     "title": "Cahier des charges (PDO-FR-A0160, eAmbrosia attachment 2682)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 juin 1949 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1364 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2682",
+     "title": "Cahier des charges (PDO-FR-A0160, eAmbrosia attachment 2682)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0160 — Clairette de Bellegarde",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 163"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-clairette-de-bellegarde.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.49006,
+   43.75182
+  ],
+  "bbox": [
+   4.4415,
+   43.71236,
+   4.53646,
+   43.7878
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "clairette-blanche"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "clairette-blanche": "Clairette"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 68.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2682",
+    "title": "Cahier des charges (PDO-FR-A0160, eAmbrosia attachment 2682)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2682",
+    "title": "Cahier des charges (PDO-FR-A0160, eAmbrosia attachment 2682)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Clairette de Bellegarde\" are still white wines. They have a minimum natural alcoholic strength by volume of 11%. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. After fermentation, the wines have a fermentable sugar content (glucose + fructose) of 4 g/l or less. The wines of label of origin controlled \"Clairette de Bellegarde\" come exclusively from the grape variety clairette B. These quiet, dry white wines are characterized by intense floral aromas and notes of honey or lime. Sometimes a slight bitterness is felt at the end of the mouth.",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Clairette de Bellegarde\" sont des vins tranquilles blancs. Ils possèdent un titre alcoométrique volumique naturel minimum de 11%. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à 4 g/l Caractéristiques organoleptiques Les vins d’appellation d’origine contrôlée « Clairette de Bellegarde » sont issus exclusivement du cépage clairette B. Ces vins blancs tranquilles, secs, sont caractérisés par des arômes floraux intenses et des notes de miel ou de tilleul. Parfois une légère amertume se fait ressentir en fin de bouche.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0160",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0160_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Characterizing the vineyard of the most southern of the Rhône Valley, the geographical area of the controlled designation of origin \"Clairette de Bellegarde\" is inscribed to the southeast of the \"costière\" on which the geographical area of the controlled designation of origin \"Costières de Nîmes\" is based. It is therefore part of this rocky plateau covered by the alpine diluvium, sometimes corrugated, which is located between the Vitrenque (Nîmes depression followed by the Vistre), to the north-west, the plains of Gardon and the Rhône, to the east, and the plain of the Camargue, to the south. This vineyard is located at the gates of the Camargue, halfway between Beaucaire and Saint-Gilles, 17 kilometers from Nîmes and 15 kilometers from Arles. The grapes are harvested on carefully defined plots in the territory of the only municipality of Bellegarde in the department of Gard. At the end of the Tertiary era and at the beginning of the Quaternary, the Rhodanian basin is traversed by powerful rivers, carrying a considerable volume of materials which are found in the form of pebbles mixed with a red sandy clay. This highest level and therefore the oldest form the essential of the \"costier\" and offers it its \"uniqueness\" despite its dimension which earned it the title of the largest \" villafranchian terrace\" of Europe. The soil is more or less deep, very stony, more or less red depending on the depth migration of clay with runoff water. It has a good water reserve, but without excess, and warms up quickly. The vine plots capable of producing this controlled designation of origin are thus characterized by a stony fersiallitic soil in the upper horizon and very clayy in depth. It has a good water reserve and warms quickly, thanks to the numerous rollers on the surface. It is commonly referred to as \"gress\". The Mediterranean climate has a strong annual sunshine, with an average of 2700 hours, as well as a period of summer sub-dryness. This climate is under the influence of the Mistral (wind of the North, cold, dry, often violent) blowing from the Rhône Valley, but benefits from fresh sea breezes from the nearby Camargue and which are driven on the \"costier\" by the convection effect due to the rise of the air overheated by the stony soil. The tempering effect of these breezes strengthens the thermal amplitude between day and night. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Caractérisant le vignoble de la plus méridional de la Vallée du Rhône, la zone géographique de l’appellation d’origine contrôlée « Clairette de Bellegarde » s’inscrit au sud-est de la « costière » sur laquelle se fonde la zone géographique de l’appellation d’origine contrôlée « Costières de Nîmes ». Elle fait donc partie de ce plateau caillouteux couvert par le diluvium alpin, parfois ondulé, qui s’inscrit entre la Vistrenque (dépression de Nîmes suivie par le Vistre), au nord-ouest, les plaines du Gardon et du Rhône, à l’est, et la plaine de la Camargue, au sud. Ce vignoble est situé aux portes de la Camargue, à mi-chemin entre Beaucaire et Saint-Gilles, à 17 kilomètres de Nîmes et 15 kilomètres d’Arles. Les raisins sont récoltés sur des parcelles soigneusement délimitées sur le territoire de la seule commune de Bellegarde dans le département du Gard. A la fin de l’ère Tertiaire et au début du Quaternaire, le bassin rhodanien est parcouru par des rivières puissantes, charriant un volume considérable de matériaux que l’on retrouve sous forme de nappes de galets mêlés à une argile sableuse rouge. Ce niveau le plus élevé et donc le plus ancien forme l’essentiel de la « costière » et lui offre son « unicité » malgré sa dimension qui lui vaut le titre de plus vaste « terrasse villafranchienne » d’Europe. Le sol est plus ou moins profond, très caillouteux, plus ou moins rouge selon la migration en profondeur de l’argile avec les eaux de ruissellement. Il présente une bonne réserve hydrique, mais sans excès, et se réchauffe rapidement. Les parcelles de vigne aptes à produire cette appellation d’origine contrôlée sont ainsi caractérisées par un sol fersiallitique caillouteux dans l’horizon supérieur et très argileux en profondeur. Il présente une bonne réserve hydrique et se réchauffe rapidement, grâce aux nombreux galets roulés présents en surface. Il est communément appelé « gress ». Le climat méditerranéen, présente un fort ensoleillement annuel, avec une moyenne de 2700 heures, ainsi qu’une période de sub-sécheresse estivale. Ce climat est sous l’influence du Mistral (vent du Nord, froid, sec, souvent violent) soufflant de la Vallée du Rhône, mais bénéficie de brises marines fraîches en provenance de la Camargue toute proche et qui sont entraînées sur la « costière » par l’effet de convection lié à l’élévation de l’air surchauffée par le sol caillouteux. L’effet tempérant de ces brises renforce l’amplitude thermique entre le jour et la nuit. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0160",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0160_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

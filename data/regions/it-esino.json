@@ -1,0 +1,266 @@
+{
+ "id": "it-esino",
+ "name": {
+  "local": "Esino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0434",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0434 — Esino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8105"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-esino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.92619,
+   43.41293
+  ],
+  "bbox": [
+   12.74621,
+   43.07622,
+   13.65838,
+   43.75035
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "albana-bianca",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "bombino-bianco",
+   "bruni-54",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "carignan-noir",
+   "ciliegiolo",
+   "famoso",
+   "fiano",
+   "foglia-tonda",
+   "friulano",
+   "gaglioppo",
+   "garganega",
+   "garofanata",
+   "grechetto-bianco",
+   "lacrima",
+   "maceratino",
+   "maiolica",
+   "malbo-gentile",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "manzoni-bianco",
+   "merlot-noir",
+   "montepulciano",
+   "montonico-bianco",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "passerina",
+   "pecorino",
+   "pinot-blanc",
+   "pinot-noir",
+   "prugnolino-medio",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "sagrantino",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "teroldego",
+   "terrano",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "vernaccia-nera",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gaglioppo": "Gaglioppo",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "lacrima": "Lacrima",
+   "maceratino": "Maceratino",
+   "maiolica": "Maiolica",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "prugnolino-medio": "Vernaccia Nera Grossa",
+   "vernaccia-nera": "Vernaccia Nera",
+   "famoso": "Famoso",
+   "garofanata": "Garofanata"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 2200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines Esino bianco DOP have a soft straw yellow color, an intense characteristic smell and a dry taste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): The wines Esino Rosso DOP have a ruby red colour, an intense characteristic smell and a dry taste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): The wines Esino sparkling DOP have a soft straw yellow color, a fruity smell and a fresh taste. ...",
+   "original": "Esino bianco Breve descrizione testuale I vini Esino bianco DOP presentano colore giallo paglierino tenue, un odore caratteristico intenso e un sapore asciutto. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Esino rosso Breve descrizione testuale I vini Esino rosso DOP presentano colore rosso rubino, un odore caratteristico intenso e un sapore asciutto. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Esino frizzante Breve descrizione testuale I vini Esino frizzante DOP presentano colore giallo paglierino tenue, un odore fruttato e un sapore fresco. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0434",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0434_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Esino The territory of the production area of the DOP Esino wine saw the spread of the cultivation of the vine already in Roman times. The consumption of sparkling wines and the sparkling tradition of the area have ancient origins widely documented. The influence of human factors over the centuries has been essential in the evolution of the techniques of cultivation of the vine and vinification of the grapes, object of continuous improvement, drawing on the new knowledge deriving from scientific and technological progress, the interaction with the particular and peculiar natural factors of the area lead to the production of the renowned and unique DOP wines “Esino”.",
+   "original": "Esino Il territorio della zona di produzione del vino DOP Esino vide il diffondersi della coltivazione della vite già in epoca romana. Il consumo dei vini frizzanti e la tradizione spumantistica della zona hanno origini antiche ampiamente documentate. L’influenza dei fattori umani nel corso dei secoli, è stata essenziale nell’evoluzione delle tecniche di coltivazione della vite e di vinificazione delle uve, oggetto di continuo miglioramento, attingendo alle nuove conoscenze derivanti dal progresso scientifico e tecnologico, l' interazione con i particolari e peculiari fattori naturali della zona portano alla produzione dei rinomati ed unici vini DOP “Esino”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0434",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0434_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

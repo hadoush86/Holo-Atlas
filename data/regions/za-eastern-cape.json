@@ -1,0 +1,87 @@
+{
+ "id": "za-eastern-cape",
+ "name": {
+  "local": "Eastern Cape",
+  "alt": [
+   "Oos-Kaap"
+  ]
+ },
+ "country": "ZA",
+ "parent": "za-greater-cape",
+ "children": [
+  "za-st-francis-bay"
+ ],
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO geographical unit",
+  "eu_type": null,
+  "register_id": "UK eastern-cape",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Also protected in the UK (UK registration 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/eastern-cape",
+   "title": "UK GI register: Eastern Cape",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  },
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/za/za-eastern-cape.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.57707,
+   -32.09174
+  ],
+  "bbox": [
+   22.73663,
+   -34.20566,
+   30.19597,
+   -29.97859
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+    "title": "Natural Earth 1:10m admin-1 states and provinces",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Outline: the province of Eastern Cape (Natural Earth admin-1, generalised). A WO geographical unit is the province."
+ }
+}

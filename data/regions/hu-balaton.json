@@ -1,0 +1,163 @@
+{
+ "id": "hu-balaton",
+ "name": {
+  "local": "Balaton",
+  "alt": [
+   "Balatoni"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1507",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1507 — Balaton / Balatoni",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5792"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-balaton.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.71264,
+   46.84455
+  ],
+  "bbox": [
+   16.50097,
+   46.20824,
+   18.26188,
+   47.281
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area. Dataset lists this area as PDO-HU-A1507; the current register entry is PGI-HU-A1507."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cserszegi-fueszeres",
+   "ezerjo",
+   "furmint",
+   "harslevelue",
+   "kadarka-kek",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "riesling-weiss",
+   "veltliner-gruen",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "wine - white Short text description Gold yellow color toned wine, with green colors also displayed. Discreet wine with a moderate odour intensity, in which the fragrances of white flowers (bodza, hyacine, narcissis, harsh flower, organ, acacia) appear. In addition to the fruity, there is a palate of acid, and the strength of the wines, with a slight calcification of the Balaton wines and a taste of almonds. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): acidity expressed as minimum total 4 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): wine-rosé Short text description The colour range from salmon to light red shade is characteristic of rosé wine. In rosé wines with a moderate odour, the smell of red-fleshed fruits (blackberries, raspberries, blueberries, sour cherries) often shows the odour, acacia flowers and violets. In its taste, the body is characterised by a slightly scaly closure in addition to the developed acids....",
+   "original": "bor -fehér Rövid szöveges leírás Aranysárga színtónusú bor, melyben a zöldes színjegyek is megjelennek. Diszkrét, közepes illatintenzitású bor, melyben a fehér virágokra (bodza, jácint, nárcisz, hársfavirág, orgona, akác) jellemző illatjegyek jelennek meg. Ízérzetben a gyümölcsösség mellett a lekerekedett savak, és a borok testessége jellemző, a Balatoni borokra enyhe kesernyés, mandulára emlékeztető íz világgal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): bor -rozé Rövid szöveges leírás A lazacszíntől a világos piros árnyalatig terjedő színvilág jellemző a rozéborra. Közepes illatintenzitású rozéborokban a piros húsú gyümölcsök (szeder, málna, áfonya, meggy) illata mellett gyakran a vadrózsa, akácvirág és viola édeskés illatjegyek jelennek meg. Ízében a lekerekedett savak mellett a testesség jellemző enyhén kesernyés lezárással. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1507",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1507_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The reflection of Lake Balaton's water surface gives more light to the Balaton plantations on the hillsides and mountains than would come from the average number of sunlit hours. This fact is particularly important in the long, sunny autumn of Mediterranean anticyclons. The medium and late-ripe varieties grown by the Balaton producers for centuries can also be harvested with high levels of sugar, so the Balaton wines are large, full-tasting, succulent. In the Roman era, the developed grape culture of Balaton, called Pelso, refers to the tools found during the excavation in the western pool of the lake, linked to wine and wine tasting. Champagne Due to the diverse Balatonese variety structure, the consistency of the marriage of the cushions made here is the basis of the discrete, elegant smell of the Balaton sparkling wines and the fruity taste. The most important professional recognition of the reputation and quality of the Balaton sparkling wines indicates that the most prestigious Hungarian wine award, the \"Wine producer of the Year\" award, will be published every year from 1991, was received by the Garamvári Vencel from the wine region of Balaton in 2006.",
+   "original": "bor A Balaton vízfelületének reflektáló hatására több fény éri a Balatoni ültetvényeket a domb-és hegyoldalakon, mint ami az átlagos napsütötte órák számából következne. Különösen fontos ez a tény a mediterrán anticiklonok biztosította hosszú, napos ősz folyamán. A Balatoni termelők által évszázadok óta termesztett közepes és késői érésű fajták is magas cukorfokkal szüretelhetők, így a Balatoni borok testesek, telt ízérzetűek, zamatosak. A római korban Pelso-nak nevezett Balaton fejlett szőlőkultúrájára utal a tó nyugati medencéjében végzett ásatások során fellelt, a bortermesztéshez és borkóstoláshoz köthető eszközök. pezsgő A sokszínű Balatoni fajtaszerkezetből adódóan az itt készült küvék házasításának összhangja jelenti a Balatoni pezsgők diszkrét, ugyanakkor elegáns illatának és a gyümölcsös ízérzet alapját. A Balatoni pezsgők hírnevének és minőségének legjelentősebb szakmai elismerését jelzi, hogy a legrangosabb magyar borászati díjat, az 1991-től évente kihirdetésre kerülő „Év bortermelője” kitüntetést, első alakalommal a pezsgőkészítők közül, a Balatoni borrégióban dolgozó Garamvári Vencel vehette át 2006-ban.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1507",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1507_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

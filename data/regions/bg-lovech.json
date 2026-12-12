@@ -1,0 +1,152 @@
+{
+ "id": "bg-lovech",
+ "name": {
+  "local": "Ловеч",
+  "translit": "Lovech"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0956",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0956 — Ловеч",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6270"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-lovech.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   24.7548,
+   43.14958
+  ],
+  "bbox": [
+   24.51732,
+   42.98046,
+   25.01583,
+   43.3185
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cabernet Sauvignon Analytical characteristics: •Actual alcoholic strength of less than 11,5 vol.; •total sugar content of up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; •total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. Minor sediment of colorant material resulting from continuous aging in bottles is allowed; •Colour: saturated, dark red with violet shades; •Scent and taste: Blackberry flavor, cashew, cherry taste is soft, harmonious, well-structured, balanced with oak notes in wines aged in barrels. Rose Analytical characteristics: •actual alcoholic strength: a minimum of 10,5 vol.; •total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; •total acidity such as tartaric acid  ...",
+   "original": "Каберне совиньон Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: наситен, тъмночервен с виолетови оттенъци; •Аромат и вкус: аромат на черна боровинка, касис, череша, вкусът е мек, хармоничен, добре структуриран, балансиран с дъбови нотки при вината отлежавали в бъчви. Розе Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0956",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0956_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Vineyards in the village of Bahovitsa, Slatina, Skobelovo, Yogev village, Slavyani village, Vladnya village, Doyrentsi village are situated on the border of the Danube hilly plain and the Balkan Mountain. The climate is moderately continental with hot dry summer and cold winter. The microclimate of the hunting surroundings is softer than in the plain around Pleven due to the presence of a protective rock wreath that stops cold northern winds. Crossing the Osam River creates a famous coolness in the summer heat. The altitude is 170 to 370 m. The total temperature amount for the period with average daily temperatures above 10 oC (April-October) is 3700 oC. The average temperature of the warmest month is 22.8 oC. The average annual precipitation amount is 620 mm. The soil types are grey forest soils lowly eroded medium and heavy sandy clays, alluvial-fluid soils, heavy sandy clays, highly served blacks, weak and medium-heroded, heavy sandy clays. Product data The wines are saturated red color, intertwined in the aroma red and black fruits -berry, currant, cherry, plum, which are preserved in the flavor. Causal relationship The moderate-continental dry climate affected by the northern slopes of the Balkan Mountains, the presence of natural protection from the cold northern winds, combined with the favorable soil conditions in the area for the development of the vine culture and the restrictive conditions of the human factor, prejudge the production of red wines with intense color, intertwining red and black fruits in the fragrance, which are preserved in the flavor.",
+   "original": "Данни за географския район Лозовите насаждения в землището на с. Баховица, с. Слатина, с. Скобелево, с. Йоглав, с. Славяни, с. Владиня, с. Дойренци, са разположени на границата на Дунавската хълмиста равнина и предпланината на Стара планина. Климатът е умерено-континентален с горещо сухо лято и студена зима. Микроклиматът на ловешките околности е по-мек, отколкото в равнината около Плевен, поради наличието на предпазен скален венец, който спира студените северни ветрове. Преминаващата река Осъм създава през летните горещини известна прохлада. Надморската височина е от 170 до 370 m. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври) е 3700 ºC. Средно-дневната температура на най-топлия месец е 22.8 ºC. Средната годишна сума на валежите е 620 mm. Почвените типове са сиви горски почви слабо еродирани средно и тежко песъчливо-глинести, алувиално-ливадни почви, тежко песъчливо-глинести, силно излужени черноземи, слабо и средно еродирани, тежко песъчливо-глинести. Данни за продукта Вината са с наситен червен цвят, преплитащи се в аромата червени и черни плодове -боровинка, касис, череша, слива, които се запазват и във вкусовия аромат. Причинна взаимовръзка Умерено-континенталният сух климат, повлиян от северните склонове на Стара планина, наличието на естествена защита от студените северни ветрове, в съчетание с благоприятните почвените условия в района за развитието на лозовата култура и ограничителните условия на човешкия фактор, предопределят производството на червени вина с наситен цвят, преплитащи се червени и черни плодове в аромата, които се запазват и във вкусовия аромат.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0956",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0956_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

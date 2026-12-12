@@ -1,0 +1,256 @@
+{
+ "id": "it-orvieto",
+ "name": {
+  "local": "Orvieto"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0846",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0846 — Orvieto",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5484"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-orvieto.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.15672,
+   42.73693
+  ],
+  "bbox": [
+   11.89191,
+   42.53096,
+   12.41112,
+   42.94307
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "bellone",
+   "bombino-bianco",
+   "bruni-54",
+   "capolongo",
+   "fiano",
+   "friulano",
+   "garganega",
+   "grechetto-bianco",
+   "greco",
+   "maceratino",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "maturano-bianco",
+   "montonico-bianco",
+   "moscato-di-terracina",
+   "moscato-giallo",
+   "mostosa",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "pampanaro",
+   "passerina",
+   "pecorino",
+   "pinot-blanc",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "trebbiano-giallo",
+   "trebbiano-spoletino",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   },
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "bellone": "Bellone",
+   "bombino-bianco": "Bombino Bianco",
+   "capolongo": "Capolongo",
+   "fiano": "Fiano",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "bruni-54": "Incrocio Bruni 54",
+   "maceratino": "Maceratino",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "manzoni-bianco": "Manzoni Bianco",
+   "maturano-bianco": "Maturano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-terracina": "Moscato Di Terracina",
+   "moscato-giallo": "Moscato Giallo",
+   "mostosa": "Mostosa",
+   "pampanaro": "Pampanaro",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-spoletino": "Trebbiano Spoletino",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "DOC \"Orvieto\" White wine, also Superior, Muffa Nobile and Vendemmia Tardiva Short text description Color: straw yellow more or less intense for wine and wine with superior mention, until golden and tending to amber with ageing for the Noble Muffa. Odor: pleasant and delicate, perfumed and elengant for noble mildew and late harvest. Flavour: from dry with a slight bitter aftertaste for wine and wine with superior mention, sweet for late Vendemmia and Muffa Nobile. From the grapes of the two predominant vines the ampelographic base is obtained straw yellow wines with delicate fruity aromas and moderate acidity, sufficiently alcoholic. Tit. tot. min.: from 11.50% vol Extract: from 14 g/l of wine 20 g/l of the noble mould and late harvest General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "DOC \"Orvieto\" Vino bianco, anche Superiore, Muffa Nobile e Vendemmia Tardiva Breve descrizione testuale Colore: giallo paglierino più o meno intenso per vino e vino con menzione Superiore, fino al dorato e tendente all’ambra con l’invecchiamento per la Muffa Nobile. Odore: gradevole e delicato, profumato ed elengante per Muffa nobile e Vendemmia tardiva. Sapore: da secco con leggero retrogusto amarognolo a dolce per vino e vino con menzione Superiore, dolce per Vendemmia tardiva e Muffa Nobile. Dalle uve dei due vitigni predominanti la base ampelografica si ottengono vini di colore giallo paglierino con delicati aromi fruttati e di moderata acidità, sufficientemente alcolici. Tit. alc. vol. tot. min.: da 11,50% vol Estratto:da 14 g/l del vino 20 g/l della muffa nobile e vendemmia tardiva Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0846",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0846_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Orvieto\" White wine, also Superior, Muffa Nobile and Vendemmia Tardiva The area is situated in a hilly environment south west of Umbria, up to the high Lazio; the area \"Orvieto Classico\" represents the area around the Rupe. It is believed that the Etruscan civilization has understood that the particular constitution of the tufa stone was favorable to the processing and preservation of wine. Predominates the dry version, but continues the tradition of the production of bent, sweet and sweet wine; wines are also processed from over ripe grapes attacked by Botrytis cinerea that gives unique characters of concentration and elegance. The techniques of cultivation, and the high professionalism of the operators, contributed to increase the image of the wines of Orvieto in the world.",
+   "original": "DOC \"Orvieto\" Vino bianco, anche Superiore, Muffa Nobile e Vendemmia Tardiva La zona è situata in ambiente collinare a sud ovest dell’Umbria, fino all’alto Lazio; l’area “Orvieto Classico” rappresenta la zona intorno alla Rupe. Si ritiene che la civiltà etrusca abbia intuito che la particolare costituzione del masso tufaceo era favorevole alla lavorazione ed alla conservazione del vino. Predomina la versione secca, ma continua la tradizione della produzione di vino abboccato, amabile e dolce; si elaborano anche vini da uve sovra mature attaccate da Botrytis cinerea che conferisce caratteri unici di concentrazione ed eleganza. Le tecniche di coltivazione, e l’alta professionalità degli operatori, ha contributo ad accrescere l’immagine dei vini di Orvieto nel mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0846",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0846_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

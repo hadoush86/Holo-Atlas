@@ -1,0 +1,152 @@
+{
+ "id": "gr-dafnes",
+ "name": {
+  "local": "Δαφνές",
+  "translit": "Dafnes"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1390",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1390 — Δαφνές",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7162"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-dafnes.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   24.99289,
+   35.15986
+  ],
+  "bbox": [
+   24.90278,
+   34.95168,
+   25.18093,
+   35.26308
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "liatiko",
+   "mandilaria"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "liatiko": "Liatiko",
+   "mandilaria": "Mandilaria"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 95.37,
+   "max_yield_kg_ha": 11000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Category 1 dry red wine Analytical characteristics: - Minimum natural alcoholic strength: 11.0 % vol. - Total alcoholic strength: Minimum 11,0 % vol. 11,0 % vol. - Total sugar content: 0-4 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 3,5 -Flat acidity expression in acetic acid (g/l) : Maximum 1,0 - Maximum sulphur dioxide content (total): 150 mg/l View: vibrant red Smell: intense, with rich, ripe red fruits and sweet spices. Taste: mouth full, with high alcohol levels and low, very soft tannins. Class 3 liqueur wines Analytical characteristics: 1. Sweet Wine (Vin Doux) - Minimum natural alcoholic strength: 13,0 % vol. - Total alcoholic strength: Minimum 17,5 % vol. Minimum 15,0 – 22,0 % vol. - Total acidity expression in tartaric acid (g/l) : Minimum 4.5 - Volatile acidity expression in acetic acid (g/l) : Maximum 1.8 - Maximum content of wines in sulphur dioxide (total): 200 mg/l 2. — Total alcoholic strength: Minimum 17,5 % vol. Minimum 15,0 – 22,0 % vol. ...",
+   "original": "Οίνος ερυθρός ξηρός της Κατηγορίας 1 Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : 0-4 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,0 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/l Οργανοληπτικά χαρακτηριστικά: Όψη: ζωηρό κόκκινο Οσμή: έντονη, με πλούσια, ώριμα κόκκινα φρούτα και γλυκά μπαχαρικά. Γεύση: στόμα γεμάτο, με υψηλά επίπεδα αλκοόλης και χαμηλές, πολύ μαλακές ταννίνες. Οίνοι Λικέρ της Κατηγορίας 3 Αναλυτικά χαρακτηριστικά: 1. Οίνος Γλυκύς (Vin Doux) -Ελάχιστος φυσικός αλκοολικός τίτλος: 13,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: Ελάχιστος 15,0 – 22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1.8 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 2. Οίνος Γλυκύς Φυσικός (Vin Doux Naturel) -Ελάχιστος φυσικός αλκοολικός τίτλος: 14,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: Ελάχιστος 15,0 – 22,0 % vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1390",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1390_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social link of category 1 product (wine) and geographical environment Details of the geographical area: a. Quality Since ancient times to date, Dafnes are considered one of the most important areas of wine growing in Crete. P.O.P. wines that respond to their physical and organoleptic characteristics (point 2. above) easily highlight their quality characteristics, which is the recommended physical and technical factors of the region. b. Historical link Winemaking continued to exist in Crete during all historical periods. Especially during the Roman period the viticulture flourished as shown by the Cretan amphorae production workshops and the export of these amphorae across the Mediterranean (from Paphos to Carthage and Lyon and Strasbourg to the ports of the Black Sea). Also the hundreds of carved or built plagues are irrefutable witnesses to this truth. In the Byzantine era that followed due to the symbols of wine for Christianity, winemaking was preserved. It is characteristic that the mention of the \"Cretan Athenian\" was made by the winemaking during the Venetian period. The merchants of the Nations (Seven) found profitable trade in Cretan wines and spread them throughout the well-known world. The \"malvasia\" becomes the most famous wine of the Middle Ages. A recent report states that in the city of Lviv (Leontopolis) of today's Ukraine the Cretan wine merchant Constantine Korniacos settled in 1554 establishing a Greek community c. Cultural, social & economic bond According to legend, the village was named after a laurel that grew in the church of the Holy Zone, in the center of today's settlement. Dafnes are known for the famous variety \"graniano\", wine known and sought after since the 13th century. The present settlement is partly preserved. It is 18 km from the city of Heraklion. Today the daily life of the inhabitants of the wider region remains linked to its winemaking, wine and culture. The wine is not missing from the daily table of the residents, the area and visitors of the island have the opportunity to visit vineyards, modern wineries and restaurants by testing the wines from Dafnes which marry wonderfully with Cretan cuisine. d. Geographical environment and geographical origin Most vineyards in the area extend to slopes. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός του προϊόντος κατηγορίας 1 (Οίνος) και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Από την αρχαιότητα έως σήμερα, οι Δαφνές θεωρούνται μία από τις σημαντικότερες περιοχές αμπελοκαλλιέργειας της Κρήτης. Οι οίνοι Π.Ο.Π. Δαφνές που ανταποκρίνονται στα φυσικοχημικά και οργανοληπτικά χαρακτηριστικά ταυτότητάς τους (σημείο 2. ανωτέρω) αναδεικνύουν εύκολα τα ποιοτικά τους χαρακτηριστικά, που είναι η συνισταμένη των φυσικών και τεχνικών συντελεστών της περιοχής. β. Ιστορικός δεσμός Η αμπελουργία συνέχισε να υπάρχει στην Κρήτη σε όλες τις ιστορικές περιόδους. Ιδιαίτερα την Ρωμαϊκή περίοδο η αμπελουργία άνθισε όπως αυτό φαίνεται από τα εργαστήρια παραγωγής Κρητικών αμφορέων αλλά και την εξαγωγή των αμφορέων αυτών σε όλη τη Μεσόγειο (από την Πάφο ως τη Καρχηδόνα και από την Λυών και το Στρασβούργο ως τα λιμάνια του Εύξεινου πόντου). Επίσης οι εκατοντάδες λαξευτοί ή κτιστοί ληνοί είναι αδιάψευστοι μάρτυρες αυτής της αλήθειας. Στη Βυζαντινή εποχή που ακολούθησε λόγω και των συμβολισμών του οίνου για τον Χριστιανισμό η αμπελουργία διατηρήθηκε. Είναι χαρακτηριστική η αναφορά του Πτωχοπρόδρομου για τον «Κρητικό αθήριν» . Μεγάλη άνθιση γνώρισε η αμπελουργία την περίοδο της Βενετεκρατίας. Οι έμποροι των Εθνών (Ενετοί) βρήκαν επικερδές εμπόριο στα Κρητικά κρασιά και τα διέδωσαν σε όλο το γνωστό τότε κόσμο. Το «μαλβαζία» γίνεται το γνωστότερο κρασί του Μεσαίωνα. Χαρακτηριστικό πρόσφατο δημοσίευμα αναφέρει πως στην πόλη Λβιβ (Λεοντόπολη) της σημερινής Ουκρανίας εγκαταστάθηκε ο Κρητικός έμπορος κρασιών Κωνσταντίνος Κορνιακτός στα 1554 ιδρύοντας Ελληνική παροικία γ. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Κατά τον μύθο, το χωριό πήρε το όνομά του από μία δάφνη που φύτρωσε στον ναό της Αγίας Ζώνης, στο κέντρο του σημερινού οικισμού. Οι Δαφνές είναι γνωστές για την περίφημη ποικιλία \"δαφνιανό\", κρασί που ήταν γνωστό και περιζήτητο από τον 13ο αιώνα. Ο σημερινός οικισμός είναι εν μέρει διατηρημένος. Απέχει 18 χλμ. απο την πόλη του Ηρακλείου. Σήμερα η καθημερινότητα των κατοίκων της ευρύτερης περιοχής εξακολουθεί να παραμένει συνδεμένη με την αμπελουργία, τον οίνο και την κουλτούρα του. Το κρασί δεν λείπει από το καθημερινό τραπέζι των κατοίκων τα περιοχής και οι επισκέπτες του νησιού έχουν την ευκαιρία να επισκεφτούν αμπελώνες, σύγχρονα οινοποιεία και εστιατόρια δοκιμάζοντας τα κρασιά από τις Δαφνές τα οποία παντρεύονται θαυμάσια με την κρητική κουζίνα. δ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση Οι περισσότεροι αμπελώνες της περιοχής εκτείνονται σε πλαγιές. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1390",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1390_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

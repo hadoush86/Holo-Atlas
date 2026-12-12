@@ -1,0 +1,335 @@
+{
+ "id": "fr-pierrevert",
+ "name": {
+  "local": "Pierrevert"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0918",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1093 of 9 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2952",
+     "title": "Cahier des charges (PDO-FR-A0918, eAmbrosia attachment 2952)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0918 — Pierrevert",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 403"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pierrevert.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.01717,
+   43.72459
+  ],
+  "bbox": [
+   5.6655,
+   43.69668,
+   6.07102,
+   43.91565
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "piquepoul-blanc",
+   "roussanne",
+   "syrah",
+   "teoulier-noir",
+   "trebbiano-toscano",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "teoulier-noir": "Téoulier",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Piquepoul"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Téoulier",
+      "id": "teoulier-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Piquepoul"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Téoulier",
+      "id": "teoulier-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "piquepoul-blanc"
+  ],
+  "roles_version": "9 septembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2952",
+   "title": "Cahier des charges (PDO-FR-A0918, eAmbrosia attachment 2952)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2952",
+    "title": "Cahier des charges (PDO-FR-A0918, eAmbrosia attachment 2952)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation of origin \"Pierrevert\" are still red, rosé or white wines. The wines have a minimum natural alcoholic strength by volume of: -11,5% for white and rosé wines; -12% for red wines. Wines ready to be marketed in bulk or packaged shall have a fermentable sugar content (glucose and fructose) of less than or equal to: -4 grams per litre for white and rosé wines and for red wines having a natural alcoholic strength by volume exceeding 14 %; -3 grams per litre for red wines with a natural alcoholic strength by volume of less than or equal to 14%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The wines have a minimum natural alcoholic strength by volume of: -11,5% for white and rosé wines; -12% for red wines. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13% for white and rosé wines and 13.5% for red wines. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red and rosé wines are fruity and nervous. ...",
+   "original": "Caractéristiques analytiques Les vins de l’appellation d'origine « Pierrevert » sont des vins tranquilles rouges, rosés ou blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de : -11,5 % pour les vins blancs et rosés ; -12 % pour les vins rouges. Les vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à : -4 grammes par litre pour les vins blancs et rosés et pour les vins rouges dont le titre alcoométrique volumique naturel est supérieur à 14 % ; -3 grammes par litre pour les vins rouges dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent un titre alcoométrique volumique naturel minimum de : -11,5 % pour les vins blancs et rosés ; -12 % pour les vins rouges. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins blancs et rosés et 13,5 % pour les vins rouges. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges et rosés sont fruités et nerveux. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0918",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0918_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of natural factors contributing to the link The geographical area is limited to the west by the slopes of the Durance, to the north by the forest of Pelissier where the slopes of the Durance end, to the east by the plateau of Valensole which forms by itself a sufficiently homogeneous entity for its border to be considered as a boundary, and finally to the south by the valley of Verdon. In fact, it extends on the warmest part of the department, on the hillsides of the right bank of the Durance and on the southern slope of Valensole's rocky plateau open to the Verdon valley. It is bounded on 11 communes of the Alpes-de-Haute-Provence department at an average altitude of 450 meters This Provençal hinterland enjoys a climate at the confluence of Mediterranean and Alpine influences, characterized by its thermal amplitude, intense insolation (more than 2250 hours/year) associated with low nebulosity, scarcity of showers (less than 110 days/year), frequency of sometimes violent thunderstorms (from 25 days to 30 days/year), summer drought. The geographical area is one of the least windy of Provence, protected, to the north, from cold and violent winds by the alpine massif, and benefiting, by foehn effect, from the warm winds of the South that lose their humidity by crossing the Alps. The most characteristic soils are located on limestone and stony slopes of Valensole pudding-control mounds. For the collection of grapes, the parcels are selected and precisely defined. In this landscape, so well evoked by Jean Giono, the vineyard borders olive trees, truffle oaks, lavender and lavender fields, herds of goats and lambs. Description of Human Factors Contributing to Linkage In the Roman era, Manosque, located in the heart of the vineyard, was a ligure city where the coopers who wined black wine from Lambrusques (Strabon, Geography) lived. In the Middle Ages, the cultivation of the vine developed under the impulse of the Templars and the Hospitallers of Saint-Jean-de-Jérusalem until the revolution. The wine tradition lasted until the 1950s, period from which the producers undertake an approach of recognition in label of origin delimited wine of higher quality, process which culminates in 1959 by the publication of the decree of recognition for the label of origin delimited wines of higher quality \"Coteaux de Pierrevert\". ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique est limitée à l’ouest par les coteaux de la Durance, au nord par la forêt de Pélissier où les coteaux de la Durance se terminent, à l’est par le plateau de Valensole qui forme à lui seul une entité suffisamment homogène pour que sa bordure soit considérée comme limite, et enfin au sud par la vallée du Verdon. De fait, elle s’étend sur la partie la plus chaude du département, sur les coteaux de la rive droite de la Durance et sur le versant sud du plateau caillouteux de Valensole ouvert sur la vallée du Verdon. Elle est délimitée sur 11 communes du département des Alpes-de-Haute-Provence à une altitude moyenne de 450 mètres Cet arrière-pays provençal bénéficie d’un climat au confluent des influences méditerranéennes et alpines, caractérisé par son amplitude thermique, une insolation intense (plus de 2250 heures/an) associée à une faible nébulosité, la rareté des averses (moins de 110 jours/an), la fréquence des orages parfois violents (de 25 jours à 30 jours/an), la sécheresse de l’été. La zone géographique est une des moins venté de Provence, protégée, au nord, des vents froids et violents par le massif alpin, et bénéficiant, par effet de foehn, des vents chauds du Sud qui perdent leur humidité en franchissant les Alpes. Les sols les plus caractéristiques sont situés sur des pentes calcaires et caillouteuses de buttes témoins de poudingue de Valensole. Pour la récolte des raisins, les parcelles sont sélectionnées et délimitées précisément. Dans ce paysage, si bien évoqué par Jean Giono, la vigne côtoie l’olivier, les chênes truffiers, les champs de lavande et de lavandin, les troupeaux de chèvres et d’agneaux. Description des facteurs humains contribuant au lien A l’époque romaine, Manosque située au cœur du vignoble était une citée ligure où vivaient des artisans tonneliers qui vinifiaient du vin noir à partir de Lambrusques (Strabon, Géographie). Au Moyen Âge, la culture de la vigne s’est développée sous l’impulsion des Templiers puis des Hospitaliers de Saint-Jean-de-Jérusalem et ce jusqu’à la révolution. La tradition viticole a perduré jusque dans les années 1950, période à partir de laquelle les producteurs entreprennent une démarche de reconnaissance en appellation d’origine vin délimité de qualité supérieure, démarche qui aboutit en 1959 par la parution de l’arrêté de reconnaissance pour l’appellation d’origine vins délimités de qualité supérieure « Coteaux de Pierrevert ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0918",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0918_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

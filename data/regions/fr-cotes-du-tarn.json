@@ -1,0 +1,167 @@
+{
+ "id": "fr-cotes-du-tarn",
+ "name": {
+  "local": "Côtes du Tarn"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1161",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1161 — Côtes du Tarn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7986"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "negrette",
+   "ondenc",
+   "duras",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "manseng-gros-blanc",
+   "len-de-l-el",
+   "jurancon-noir",
+   "gamay-noir",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "alicante-henri-bouschet",
+   "cinsaut",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "merille",
+   "semillon",
+   "cabernet-franc",
+   "marselan",
+   "egiodola",
+   "mauzac-blanc",
+   "tannat",
+   "mauzac-rose",
+   "prunelard",
+   "carignan-noir",
+   "portugieser-blau",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1161",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1161_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-tarn.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.13165,
+   43.79177
+  ],
+  "bbox": [
+   1.53526,
+   43.38261,
+   2.93546,
+   44.20096
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR627 Tarn). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1161",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1161_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines benefiting from the protected geographical indication \"Côtes du Tarn\" are still red, rosé and white wines and white overripe grape wines. Wines benefiting from the protected geographical indication \"Côtes du Tarn\" have a minimum actual alcoholic strength by volume of 9.5% vol for white wines and 10% vol. for red and rosé wines. At the packaging stage, wines with the protected geographical indication \"Côtes du Tarn\" have: • a maximum volatile acidity content of: -12.24 mq/l (0.60 g/l sulphuric acid) for white and rosé wines containing less than 20 g/l residual sugars (Glucose + Fructose), -15.30 meq/l (0.75 g/l sulphuric acid) for red wines and for white and rosé wines containing more than 20 g/l residual sugars (Glucose + Fructose). • a maximum sulphur dioxide content of: -150 mg/l for red wines, with a sugar content of more than 5g/l (Glucose + Fructose), -175 mg/l for white and rosé wines with a sugar content of less than 5g/l (Glucose + Fructose), -200 mg/l for white and rosé wines with a sugar content of more than 5g/l (Glucose + Fructose). ...",
+   "original": "Caractéristiques analytiques Les vins bénéficiant de l'indication géographique protégée « Côtes du Tarn » sont des vins tranquilles rouges, rosés et blancs et des vins de raisins surmûris blancs. Les vins bénéficiant de l’indication géographique protégée « Côtes du Tarn » présentent un titre alcoométrique volumique acquis minimum de 9,5 % vol pour les vins blancs et de 10 % vol. pour les vins rouges et rosés. Au stade du conditionnement, les vins bénéficiant de l’indication géographique protégée « Côtes du Tarn » présentent : • une teneur en acidité volatile maximale de : -12.24 meq/l (0,60 g/l en acide sulfurique) pour les vins blancs et rosés contenant moins de 20g/l de sucres résiduels (Glucose + Fructose), -15.30 meq/l (0,75 g/l en acide sulfurique) pour les vins rouges et pour les vins blancs et rosés contenant plus de 20g/l de sucres résiduels (Glucose + Fructose). • une teneur en anhydride sulfureux maximale de : -150 mg/l pour les vins rouges, ayant une teneur en sucre supérieure à 5g/l (Glucose + Fructose), -175 mg/l pour les vins blancs et rosés ayant une teneur en sucre inférieure à 5g/l (Glucose + Fructose), -200 mg/l pour les vins blancs et rosés, ayant une teneur en sucre supérieure à 5g/l (Glucose + Fructose). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1161",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1161_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area of the protected geographical indication \"Côtes du Tarn\" covers 115 communes in the western half of the department of Tarn, in southwestern France. Geologically, the area is located in the northern part of the \"Gulf of the Albigeois\", a country of tertiary land deposited at the end of the Eocene and during the Oligocene. This old gulf filled with relatively soft sediments (including tertiary limestones and molasses) was eroded by the Tarn and its tributaries, the Agout and the Dadou, which deposited their alluvials during successive glaciations of the quaternary. The climate of the geographical area is mainly subject to the two major oceanic and Mediterranean influences. Ocean influence is felt in winter and spring by frequent precipitation associated with relatively mild temperatures. Spring marks a marked rise in temperatures with, as early as April, average temperatures passing the threshold of 10°C. Mediterranean influence is felt in summer and autumn. Summer temperatures are high while precipitation is low, especially in July. Annual rainfall averages between 700 and 800 mm. The prevailing winds are the west winds. Oceanic, they bring cloud formations and precipitation. A little less frequent, the Autan wind is a warm, dry wind coming from the southeast. Detailed product information: The establishment of the vineyard in the territory of the Tarn department dates back to the Roman era. Montans, a village located on the left bank of the Tarn, is in the 2nd century, an important centre for the manufacture of pottery and in particular of wine vases. Clearly, the presence of the Tarn favours the transport of wines, via the Garonne, to Burdigala and the Atlantic Ocean. Nevertheless, it is in the Middle Ages that the cultivation of the vine will really develop, and in particular thanks to the Benedictines who built Saint-Michel Abbey in 972 on the edge of Tarn, in the city of Gaillac. In 1221 the consuls of Gaillac and Rabastens established a charter of respect for good wine practices, ranging from the selection of grape varieties and sites of settlement, to the choice of woods of the barrels, to the ban on vintages, the ban on smoking the vine and the ban on the introduction of \"foreign\" wines. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de l’indication géographique protégée « Côtes du Tarn » s’étend sur 115 communes de la moitié ouest du département du Tarn, dans le Sud-Ouest de la France. Sur le plan géologique, l’aire est située sur la partie Nord du « golfe de l'Albigeois », pays de terrains tertiaires déposés à la fin de l'Eocène et durant l’Oligocène. Cet ancien golfe rempli de sédiments relativement tendres (molasses et calcaires tertiaires notamment) a été très érodé par le Tarn et ses affluents, l’Agout et le Dadou, qui ont déposé leurs alluvions au cours des glaciations successives du quaternaire. Le climat de la zone géographique est soumis principalement aux deux grandes influences océanique et méditerranéenne. L’influence océanique se fait ressentir en hiver et au printemps, par des précipitations fréquentes associées à des températures relativement douces. Le printemps marque une nette élévation des températures avec, dès le mois d’avril, des températures moyennes passant le seuil de 10°C. L’influence méditerranéenne se fait ressentir en été et à l’automne. Les températures estivales sont élevées alors que les précipitations sont faibles, notamment au mois de juillet. La pluviométrie annuelle oscille en moyenne entre 700 et 800 millimètres. Les vents dominants sont les vents d'ouest. De type océanique, ils amènent les formations nuageuses et les précipitations. Un peu moins fréquent, le vent d'Autan est un vent chaud et sec venant du sud-est. Informations détaillées sur le produit: L’implantation de la vigne sur le territoire du département du Tarn remonte à l’époque romaine. Montans, village situé sur la rive gauche du Tarn, est au IIème siècle, un important centre de fabrication de poteries et notamment d’amphores et de vases vinaires. A l'évidence, la présence du Tarn favorise le transport des vins, via la Garonne, vers Burdigala et l'océan Atlantique. Néanmoins, c’est au moyen-âge que la culture de la vigne va véritablement se développer, et notamment grâce aux bénédictins qui construisent l’abbaye Saint-Michel en 972 en bordure de Tarn, dans la ville de Gaillac. Les consuls de Gaillac et de Rabastens établissent en 1221 une charte de respect des bonnes pratiques viticoles allant de la sélection des cépages et des sites d’implantation, au choix des bois des barriques, en passant par le ban des vendanges, l’interdiction de fumer la vigne et l’interdiction d’introduire des vins « étrangers ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1161",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1161_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "bg-veliki-preslav",
+ "name": {
+  "local": "Велики Преслав",
+  "translit": "Veliki Preslav"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0885",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0885 — Велики Преслав",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8344"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-veliki-preslav.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.88794,
+   43.28425
+  ],
+  "bbox": [
+   26.71798,
+   43.05875,
+   27.3472,
+   43.5095
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dimyat",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "riesling-weiss",
+   "rkatsiteli",
+   "sauvignon-blanc",
+   "savagnin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dimyat": "Dimiat",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "riesling-weiss": "Riesling",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "savagnin-blanc": "Traminer",
+   "muscat-a-petits-grains-rouges": "Muscat Red",
+   "rkatsiteli": "Rkaziteli"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Chardonnay Analytical characteristics: • actual alcoholic strength: a minimum of 10.5 vol.; • total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • total acidity, such as tartaric acid  Organoleptic characteristics: • Bistrota-clear liquid with shine. Minor sediment of colorant material resulting from continuous ageing in bottles is permitted; • Colour: light straw with greenish tinge to straw yellow; • Fragrant and taste: pear aroma, vanilla and tropical citrus. The taste is citrus with soft tones of nuts, butter and roasted oak. Sauvignon blan Analytical characteristics: • actual alcoholic strength: a minimum of 10,5 vol.; • total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • total acidity such as tartaric acid  ...",
+   "original": "Шардоне Аналитични характеристики: • действително алкохолно съдържание: минимум 10,5 об. %; • общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; • обща киселинност, като винена киселина – минимум 4 g/l; • летлива киселинност, като оцетна киселина: не повече от 13.3 meq; • общ серен диоксид: не повече от 200 mg/l; • беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: • Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; • Цвят: светло сламен със зеленикав оттенък до сламено жълт; • Аромат и вкус:аромат на круша, ванилия и тропически цитрус. Вкусът е цитрусов с меки тонове на ядки, масло и печен дъб. Совиньон блан Аналитични характеристики: • действително алкохолно съдържание: минимум 10,5 об. %; • общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; • обща киселинност, като винена киселина – минимум 4 g/l; • летлива киселинност, като оцетна киселина: не повече от 13.3 meq; • общ серен диоксид: не повече от 200 mg/l; • беззахарен екстракт: минимум 16 g/l. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0885",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0885_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area Vineyards in the land of Veliki Preslav, village of Imrenchevo, Dragoevo, Stan, Osmar, Trinity, Marash, Voyvoda, Kochovo, Divdapavo village, Shumen fall into the southeastern part of the Danube hilly plain with a characteristic medium-continental climate. The amount of annual precipitation is an average of 600-650 mm. The total temperature amount for the period with average daily temperatures above 10 oC (April-October) is 3500 oC. The average daily temperature of the warmest month is about 21 oC. The soils in the area are mostly grey forest, sandy clays, as well as carbonated blacks, weak and medium powerful. Product data White wines are voluminous and at the same time fresh and flexible, with developed bouquets of flavors of ripe tropical fruits with colorful shades. The red wines have living colors, a pronounced aroma of red berries, a light and elegant body, fresh fruit acidity in the taste, dense and balanced with the potential for aging. Caused relationship The hills of the Shumen Plateau and slopes of the Preslav and Dragoev Mountains, cut by the Kamchia and Vran rivers form a valley with a specific climate favoring the production of large white wines and at the same time fresh and flexible, with developed bouquets of aromas of ripe tropical fruits with colorful shades and red wines with living colors, prominent aroma of red berries, light and elegant body, fresh fruit acidity in taste, dense and balanced with potential for ageing.",
+   "original": "Данни за географския район Лозовите насаждения в землищата на гр. Велики Преслав, с. Имренчево, с. Драгоево, с. Стан, с. Осмар, с. Троица, с. Мараш, с. Войвода, с. Кочово, кв. Дивдядово – гр. Шумен попадат в югоизточната част на Дунавската хълмиста равнина, с характерен умерено-континентален климат. Сумата на годишните валежи е средно 600-650 mm. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е 3500 ºC. Средно-дневната температура на най-топлия месец е около 21 ºC. Почвите в района са предимно сиви горски, песъчливо-глинести, както и карбонатни черноземи, слабо и средно мощни. Данни за продукта Белите вина са обемни и в същото време свежи и гъвкави, с развит букет от аромати на зрели тропически плодове с цветисти нюанси. Червените вина са с живи цветове, изявен аромат на червени горски плодове, леко и елегантно тяло, свежа плодова киселинност във вкуса, плътни и балансирани с потенциал за стареене. Причинна взаимовръзка Хълмовете на Шуменското плато и склоновете на Преславската и Драгоевската планина, прорязани от реките Камчия и Врана оформят котловина със специфичен климат, благоприятстващ производството на обемни бели вина и в същото време свежи и гъвкави, с развит букет от аромати на зрели тропически плодове с цветисти нюанси и на червени вина с живи цветове, изявен аромат на червени горски плодове, леко и елегантно тяло, свежа плодова киселинност във вкуса, плътни и балансирани с потенциал за стареене.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0885",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0885_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

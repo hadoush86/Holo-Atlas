@@ -1,0 +1,266 @@
+{
+ "id": "it-sovana",
+ "name": {
+  "local": "Sovana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1490",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1490 — Sovana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6906"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sovana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.56489,
+   42.60719
+  ],
+  "bbox": [
+   11.28279,
+   42.4341,
+   11.81951,
+   42.77986
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "aleatico",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "barbera-nera",
+   "barsaglina",
+   "bonamico",
+   "bracciola-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "caloria",
+   "canaiolo-nero",
+   "canina-nera",
+   "carignan-noir",
+   "carmenere",
+   "cesanese-d-affile",
+   "ciliegiolo",
+   "colombana-nera",
+   "cot",
+   "foglia-tonda",
+   "gamay-noir",
+   "gralima",
+   "grand-noir",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "lambrusco-maestri",
+   "maiolica",
+   "malvasia-nera-di-brindisi",
+   "mazzese",
+   "merlese",
+   "merlot-noir",
+   "monastrell",
+   "mondeuse-noire",
+   "montepulciano",
+   "muscat-hamburg",
+   "nocchianello-nero",
+   "pinot-noir",
+   "pollera-nera",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "roussin",
+   "sagrantino",
+   "sangiovese",
+   "schiava-gentile",
+   "sciaccarello",
+   "syrah",
+   "tempranillo-tinto",
+   "teroldego",
+   "terzi-1",
+   "vermentino-nero"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "aleatico": "Aléatico",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "schiava-gentile": "Schiava Gentile",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "vermentino-nero": "Vermentino Nero",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sovana DOC Tipologie -Vino -rosso -Caratteristiche organolettiche Short text description Color: ruby red with violet reflections; ruby red or intense red tending to garnet with ageing in the Upper and Upper Cabernet Sauvignon, Aleatico, Sangiovese, Ciliegiolo and Merlot types; from soft pink to pink cerasuol in pink. Odore: vinous, more or less intense and characteristic, with spicy notes in Cabernet Sauvignon Superiore and fruity notes in Sangiovese Superiore and Merlot Superiore; delicate, with intense fruity notes in the rosé. Taste: dry, harmonious and balanced, more full-bodied in the Upper typologies; sweet in the Aleatico Passito, from dry to sweet in the Upper Aleatico; dry, harmonious, slightly sour in the rosé. ...",
+   "original": "Sovana DOC Tipologie -Vino -rosso -Caratteristiche organolettiche Breve descrizione testuale Colore: rosso rubino con riflessi violacei; rosso rubino o rosso intenso tendente al granato con l’invecchiamento nelle tipologie Superiore e Superiore Cabernet Sauvignon, Aleatico, Sangiovese, Ciliegiolo e Merlot; dal rosa tenue al rosa cerasuolo nel rosato. Odore: vinoso, più o meno intenso e caratteristico, con note speziate nel Cabernet Sauvignon Superiore e note fruttate nel Sangiovese Superiore e Merlot Superiore; delicato, con intense note fruttate nel rosato. Sapore: asciutto, armonico ed equilibrato, più corposo nelle tipologie Superiore; dolce nell’Aleatico Passito, da secco a dolce nell’Aleatico Superiore; asciutto, armonioso, leggermente acidulo nel rosato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1490",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Sovana DOC The territory is hilly and pedecollinare, with good rainfall and little summer rain; the soils are on formations consisting mainly of effusive rocks and volcanoclastic, tufai, whose chemical and biological fertility is elevated. It is a historical wine area, dating back to the Etruscans, where the wines were kept in caves dug into the tuff. The vineyards had already had high plant density and, among the varieties, are present both the traditional of the territory (Aleatico, Ciliegiolo, Sangiovese) and other more modern (Cabernet Sauvignon, Merlot), which can express a strong characterization of the wines, full, round, wide, velvety, with a complex aromatic painting.",
+   "original": "Sovana DOC Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. È una zona viticola storica, risalente agli Etruschi, dove i vini erano conservati in grotte scavate nel tufo. I vigneti già anticamente avevano elevate densità di impianto e, tra le varietà, sono presenti sia le tradizionali del territorio (Aleatico, Ciliegiolo, Sangiovese) che altre più moderne (Cabernet Sauvignon, Merlot), che riescono a esprimere una forte caratterizzazione dei vini, pieni, rotondi, ampi, vellutati, con un quadro aromatico complesso.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1490",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

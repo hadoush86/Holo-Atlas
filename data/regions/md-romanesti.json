@@ -1,0 +1,113 @@
+{
+ "id": "md-romanesti",
+ "name": {
+  "local": "Romăneşti"
+ },
+ "country": "MD",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Republic of Moldova: national register of appellations of origin (DOP) (Law 66/2008 on the protection of geographical indications, appellations of origin and traditional specialities)",
+  "level": "DOP (denumire de origine protejată)",
+  "eu_type": null,
+  "register_id": "AGEPI DO-1",
+  "status": "registered",
+  "year_created": {
+   "value": 1998,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=1",
+     "title": "AGEPI national register of appellations of origin: ROMĂNEŞTI (DO-1)",
+     "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_1.txt."
+    }
+   ],
+   "note": "Year of national registration (09.11.1998)."
+  },
+  "governing_body": "AGEPI (register); National Office of Vine and Wine (ONVV)",
+  "status_note": "Registered 09.11.1998 (filed 07.07.1997). Product: 33 vin roşu sec. Also protected in the UK (see second source)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=1",
+   "title": "AGEPI national register of appellations of origin: ROMĂNEŞTI (DO-1)",
+   "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_1.txt."
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/romanesti",
+   "title": "UK GI register: Romăneşti",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the single document (amended version where one exists).",
+  "rule_text": "Vinul cu DOP „Romăneşti\" roşu sec este produs din soiurile de vița-de-vie Cabernet Sauvignon, Merlot şi Malbec, incluse în Catalogul soiurilor de plante al Republicii Moldova şi în Catalogul comun al soiurilor de viță-de-vie al Uniunii Europene",
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=1",
+    "title": "AGEPI: single document (Documentul unic) for ROMĂNEŞTI",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Linked from the register detail page (\"Documentul unic\"); saved as pipeline/raw/md_agepi/du_1.pdf."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   28.70504,
+   47.21616
+  ],
+  "bbox": [
+   28.66504,
+   47.18615,
+   28.74504,
+   47.24616
+  ],
+  "sources": [
+   {
+    "url": "https://www.db.agepi.md/GeogrIndications/Details.aspx?id=1",
+    "title": "AGEPI national register of appellations of origin: ROMĂNEŞTI (DO-1)",
+    "publisher": "AGEPI, State Agency on Intellectual Property of the Republic of Moldova",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Register database http://www.db.agepi.md/GeogrIndications/SearchGI.aspx. Detail page saved as pipeline/raw/md_agepi/details_1.txt."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/MD.zip",
+    "title": "GeoNames gazetteer, Moldova (MD.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point: centroid of the villages the register names (Romăneşti, Rădeni). The register describes the area in words, not as a map."
+ }
+}

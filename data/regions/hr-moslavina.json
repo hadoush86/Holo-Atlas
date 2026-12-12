@@ -1,0 +1,250 @@
+{
+ "id": "hr-moslavina",
+ "name": {
+  "local": "Moslavina"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1653",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1653 — Moslavina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14959"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-moslavina.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.73255,
+   45.54813
+  ],
+  "bbox": [
+   16.27396,
+   45.23835,
+   17.19491,
+   45.85787
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-cortis",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dornfelder",
+   "furmint",
+   "gamay-noir",
+   "gewuerztraminer",
+   "johanniter",
+   "kadarka-kek",
+   "kerner",
+   "manzoni-bianco",
+   "merlot-noir",
+   "merzling",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "muscat-ottonel",
+   "neuburger",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "plavec-zuti",
+   "portugieser-blau",
+   "regent",
+   "riesling-weiss",
+   "saint-laurent",
+   "savagnin-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "skrlet",
+   "solaris",
+   "staufer",
+   "syrah",
+   "urbanitraube",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Gamay Teinturier N",
+    "why": "ambiguous: [4380, 4382]"
+   },
+   {
+    "name": "Kraljevina Crvena Rs",
+    "why": "ambiguous: [9625, 24904]"
+   },
+   {
+    "name": "Štajerska Belina B",
+    "why": "ambiguous: [5374, 9908]"
+   },
+   {
+    "name": "Sauvignon",
+    "why": "ambiguous: [1929, 10790]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "blauburger": "Blauburger",
+   "portugieser-blau": "Blauer Portugieser",
+   "blaufraenkisch": "Blaufrankisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "urbanitraube": "Dišeća Ranina Bijela",
+   "dornfelder": "Dornfelder",
+   "furmint": "Furmint",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "kadarka-kek": "Kadarka",
+   "kerner": "Kerner",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "neuburger": "Neuburger",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "plavec-zuti": "Plavec Žuti",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "saint-laurent": "Saint Laurent",
+   "savagnin-blanc": "Savagnin Blanc",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Silvaner",
+   "syrah": "Syrah",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "skrlet": "Škrlet Bijeli",
+   "cabernet-cortis": "Cabernet Cortis",
+   "johanniter": "Johanniter",
+   "merzling": "Merzling",
+   "phoenix": "Phoenix",
+   "regent": "Regent",
+   "solaris": "Solaris",
+   "staufer": "Staufer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1653",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1653_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "Moslavina se nalazi u prostoru savsko-dravskog međurječja, a zauzima prostor Lonjsko-česmanske zavale, odnosno čitavog moslavačkog podgorja okruženog rijekom Česmom sa sjevera i zapada, Lonjom i Trebežom s juga te Ilovom s istoka. Prosječna suma efektivnih temperatura tijekom vegetacije u regiji Moslavina kreće se od 1250 do 1450 ºC, što je dovoljno za postizanje optimalnih količina šećera u grožđu, ali i za očuvanje nešto višeg sadržaja kiselina nego u vinima Slavonije i Hrvatskog Podunavlja. U tijeku godine padne od oko 800 mm oborina ravnomjerno raspoređenih tijekom cijele godine. Ovakvi uvjeti pogodni su za vinogradarstvo i omogućavaju dozrijevanje sorata II. i III epohe. Najzastupljenije sorte su tako Graševina, Škrlet, Chardonnay, Pinot bijeli, Rajnski rizling i Moslavac, a od crnih (Frankovka, Cabernet sauvignon i Pinot crni. Veći dio tala ovog područja sadrži kvarcne pijeske, koji u kombinaciji s glinastim česticama osiguravaju dobru vododržnost tla. Tla su lagana i ocjedita, te uz klimatološke čimbenike snažno utječu na organoleptičke karakteristike vina iz ovoga područja. Dodatno, utjecaj pojedine mikrolokacije, zajedno s drugim ekološkim čimbenicima a posebice odabirom neke od autohtonih sorata (Moslavac, Škrlet), imaju odlučujući utjecaj na kvalitetu i organoleptičku specifičnosti (buket) vina ove regije. Vino: Zahvaljujući utjecaju umjerene kontinentalne klime i položajima vinograda koji se nalaze na brežuljkasto brdovitim položajima pretežito jugoistočnih, južnih i jugozapadnih ekspozicija, stvorena je velika pogodnost za uzgoj vinove loze, a posebice Graševine, koja u ovoj regiji daje svježa, pitka i lepršava vina umjerene alkoholne jakosti, najčešće suha vina s skladnim odnosom ukupnih kiselina i alkohola. . Od ostalih bijelih sorata mogu se istaknuti Škrlet, Chardonnay, Pinot bijeli, Rajnski rizling i Moslavac. Sorte Moslavac i Škrlet smatraju se autohtonima te na ovom području postižu izuzetne rezultate, daju svježa i pitka vina, vitkog tijela i živahnih kiselina, uglavnom herbalnih i voćnih aroma. Od crnih sorata među najzastupljenijim su Frankovka, Cabernet sauvignon i Pinot crni, koja u ovoj regiji daju svježa crna vina blagih tanina, različitog intenziteta rubin crvene boje. Srednje su alkoholna, umjerene kiselosti, umjerenog intenziteta zrelosti tanina, te izraženih voćnih aroma. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1653",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1653_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ }
+}

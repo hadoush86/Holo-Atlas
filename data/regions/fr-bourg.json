@@ -1,0 +1,192 @@
+{
+ "id": "fr-bourg",
+ "name": {
+  "local": "Bourg",
+  "alt": [
+   "Côtes de Bourg",
+   "Bourgeais"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0828",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6133",
+     "title": "Cahier des charges (PDO-FR-A0828, eAmbrosia attachment 6133)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 11 septembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1819 of 7 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6133",
+     "title": "Cahier des charges (PDO-FR-A0828, eAmbrosia attachment 6133)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0828 — Bourg / Côtes de Bourg / Bourgeais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1986"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bourg.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -0.54934,
+   45.06019
+  ],
+  "bbox": [
+   -0.66401,
+   45.00262,
+   -0.46975,
+   45.11757
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "colombard",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "colombard": "Colombard",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics These still wines are available in dry white and red wines. Red and white wines have a minimum natural alcoholic strength by volume of 10,5 % and do not, after enrichment, exceed the total alcoholic strength by volume of 13 % for red wines and 12,5 % for white wines. -Before packaging, the wines meet the following analytical standards: Fermentable sugar content Less than or equal to 3 Less than or equal to 4 (glucose and fructose) (grams per litre) Maximum total SO2 content 140 180 (milligrams per litre) Maximum volatile acidity content (milliequivalents per litre or grams per litre expressed as acetic acid) 13.26 or 0.79 13.26 or 0.79 Until 31 July of (0.65 grams per litre (0.65 grams per litre per litre per year following harvest expressed as H SO ) expressed as H SO ) 2 4 2 4 16.33 or 0.98 13.26 or 0.79 Beyond 31 July of (0.80 grams per litre (0.65 grams per litre per litre per litre per year following harvest expressed as H SO ) expressed as H SO ) 2 4 2 4 Total acidity levels shall be those laid down in Community regulations. ...",
+   "original": "Caractéristiques analytiques Ces vins tranquilles se déclinent en vins blancs secs et en vins rouges. Les vins rouges et blancs présentent un titre alcoométrique volumique naturel minimum de 10,5 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins rouges et de 12,5 % pour les vins blancs. -Avant conditionnement, les vins répondent aux normes analytiques suivantes : PARAMÈTRES VINS ROUGES VINS BLANCS ANALYTIQUES Teneur en sucres fermentescibles Inférieure ou égale à 3 Inférieure ou égale à 4 (glucose et fructose) (grammes par litre) Teneur maximale en SO 2 total 140 180 (milligrammes par litre) Teneur maximale en acidité volatile (milliéquivalents par litre ou grammes par litre exprimé en acide acétique) 13,26 ou 0,79 13,26 ou 0,79 Jusqu’au 31 juillet de (0,65 grammes par litre (0,65 grammes par litre l’année qui suit la récolte exprimé en H SO ) exprimé en H SO ) 2 4 2 4 16,33 ou 0,98 13,26 ou 0,79 Au-delà du 31 juillet de (0,80 grammes par litre (0,65 grammes par litre l’année qui suit la récolte exprimé en H SO ) exprimé en H SO ) 2 4 2 4 Les teneurs en acidité totale sont celles fixées par la règlementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0828",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0828_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the link: The geographical area is characterized by an rugged morphology consisting of hillsides and valleys culminating at 92 meters. Drained by several tributary streams of the Dordogne and Gironde, the valleys flow into the plateau. The two main ones, \"Le Brouillon\" and \"Le Moron\", cross the geographical area to the north and south. The temperate climate of Bourgeais is subject to Atlantic influences and temperature regulation by the estuarine water body. Compared to the Bordeaux average, solar radiation is 10% higher, temperatures are 1°C at 2°C higher and rainfall is 10% to 25% lower depending on the year. The geographical area covers the territory of 15 communes in the canton of Bourg, in the department of Gironde, on the right bank of the Dordogne and Gironde. Soil conditions are characterized by soils composed of severe, clay, silt and sand. Three types of soil predominate: - soils on quaternary silts, very specific to the region and located on the plateaus, of red colour \"Siena earth\"; -the soils on severe sandy clay on the hillsides; - the clay-calcium soils which are the most widespread. The geographical area is divided into three landscape units: the limestone cornice, at the western limit of the geographical area, the central system of the slopes in the sommital zone, and the Paleo-delta of Pugnac. The limestone cornice, overlooking the Dordogne valley and then the Gironde, is marked by the traces of many galleries where the extraction of stone has participated, in particular, in the construction of several buildings of the city of Bordeaux but especially of the local habitat. Overlooking the river directly, it moves north and south of the geographical area, leaving room for a recent hillside foot and alluvial area called \"palus\". The central plateau is covered with vines and only the valley depressions are wooded. The small villages of each of the communes and some hamlets are scattered on this plateau. b) - Description of Human Factors Contributing to the Link From the Middle Ages, Bourg is an important wine port and its estuary vineyard extends to the rhythm of river life and trade. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien : La zone géographique se caractérise par une morphologie accidentée constituée de coteaux et de vallons culminant à 92 mètres. Drainés par plusieurs cours d’eau affluents de la Dordogne et de la Gironde, les vallons s’encaissent dans le plateau. Les deux principaux, « Le Brouillon » et « Le Moron », traversent la zone géographique au nord et au sud. Le climat tempéré du Bourgeais est soumis aux influences atlantiques et à la régulation des températures par la masse d'eau estuarienne. Par rapport à la moyenne bordelaise, le rayonnement solaire est supérieur de 10%, les températures sont plus élevées de 1°C à 2°C et la pluviométrie est moins importante de 10% à 25% selon les années. La zone géographique s’étend sur le territoire de 15 communes du canton de Bourg, dans le département de la Gironde, sur la rive droite de la Dordogne et de la Gironde. Le contexte pédologique se caractérise par des sols composés de graves, d’argile, de limons et de sable. Trois natures de sols prédominent : -les sols sur limons quaternaires, très spécifiques à la région et situés sur les plateaux, de couleur rouge « terre de Sienne » ; -les sols sur graves sablo-argileuses sur les coteaux ; -les sols argilo-calcaires qui sont les plus répandus. La zone géographique se divise en trois unités paysagères : la corniche calcaire, à la limite occidentale de la zone géographique, le système central des coteaux en zone sommitale et le paléo-delta de Pugnac. La corniche calcaire, surplombant la vallée de la Dordogne puis de la Gironde, est marquée par les traces de nombreuses galeries où l’extraction de la pierre a participé, notamment, à la construction de plusieurs bâtiments de la ville de Bordeaux mais surtout de l’habitat local. Surplombant directement le fleuve, elle s’en éloigne au nord et au sud de la zone géographique, laissant place à une zone de pied de coteau et d’alluvions récentes dénommées « palus ». Le plateau central est recouvert de vignes et seules les dépressions des vallons sont boisées. Les petits bourgs de chacune des communes et quelques hameaux sont disséminés sur ce plateau. b) -Description des facteurs humains contribuant au lien Dès le Moyen Âge, Bourg est un port viticole important et son vignoble d'estuaire s’étend au rythme de la vie et du commerce fluvial. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0828",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0828_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

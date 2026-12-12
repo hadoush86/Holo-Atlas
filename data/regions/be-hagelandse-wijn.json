@@ -1,0 +1,188 @@
+{
+ "id": "be-hagelandse-wijn",
+ "name": {
+  "local": "Hagelandse wijn"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A1499",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A1499 — Hagelandse wijn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3741"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-hagelandse-wijn.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   4.89984,
+   50.87638
+  ],
+  "bbox": [
+   4.6403,
+   50.70335,
+   5.18809,
+   51.0499
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "bacchus-weiss",
+   "bianca",
+   "blaufraenkisch",
+   "chardonnay-blanc",
+   "domina",
+   "dornfelder",
+   "johanniter",
+   "kerner",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "optima",
+   "ortega",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "regent",
+   "riesling-weiss",
+   "schoenburger",
+   "siegerrebe",
+   "sirius",
+   "wuerzer"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "bianca": "Bianca",
+   "chardonnay-blanc": "Chardonnay",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "johanniter": "Johanniter",
+   "kerner": "Kerner",
+   "blaufraenkisch": "Limberger",
+   "merlot-noir": "Merlot",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "optima": "Optima",
+   "ortega": "Ortega",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "regent": "Regent",
+   "riesling-weiss": "Riesling",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "sirius": "Sirius",
+   "wuerzer": "Würzer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 67.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: •The minimum natural alcoholic strength by volume must reach 8 % vol. •The minimum effective alcoholic strength by volume must reach 8.5% vol. •The total alcoholic strength by volume shall not be less than 9% vol. •In the event of an increase in the natural alcoholic strength, the total alcoholic strength by volume shall in no case exceed 13.5 % vol. •The total acidity in g H2SO4/1 (total acidity content) must be at least 3.5 grams per litre expressed in tartaric acid or 46.6 milliequivalents per litre. Organoleptic characteristics: Each wine complying with the analytical characteristics shall be subject to organoleptic checks. This refers to colour, clarity, smell and taste. The wine under examination must reach at least 11 points up to a maximum of 20. The review sheet is added below. Property Points Points COLOUR Abnormal 0 Normal 2 CLIABILITY Abnormal 0 Normal 2 REUK Abnormal 0 Normal 2 Insufficient 0 Light 1 Intensity 2 Very intense 4 SMAKE Abnormal 0 Normal 2 Insufficient 0 Still unbalanced 2 Balanced 4 Harmonic 8 Normality min 8 12 Quality max TOTAL: min 11/20",
+   "original": "Analytische kenmerken: •Het minimum natuurlijk alcohol-volumegehalte moet 8 % vol bereiken. •Het minimum effectieve alcohol-volumegehalte moet 8,5 % vol bereiken. •Het totale alcohol-volumegehalte mag niet lager zijn dan 9% vol. •In geval van verhoging van het natuurlijk alcoholgehalte mag het totale alcohol-volumegehalte in geen geval hoger zijn dan 13,5 % vol. •De totale zuurtegraad in g H2SO4/1 (totaalgehalte aan zuren) moet ten minste 3,5 gram per liter, uitgedrukt in wijnsteenzuur ofwel 46,6 milli-equivalent per liter bedragen. Organoleptische kenmerken: Elke wijn die voldoet aan de analytische kenmerken wordt onderworpen aan een organoleptische controle. Deze heeft betrekking op kleur, klaarheid, reuk en smaak. De onderzochte wijn moet ten minste 11 punten behalen op een maximum van 20. De beoordelingsfiche (degustatiefiche) is hieronder toegevoegd. Eigenschap Punten Punten KLEUR Abnormaal 0 Normaal 2 KLAARHEID Abnormaal 0 Normaal 2 REUK Abnormaal 0 Normaal 2 Onvoldoende 0 Licht 1 Intens 2 Zeer intens 4 SMAAK Abnormaal 0 Normaal 2 Onvoldoende 0 Nog onevenwichtig 2 Evenwichtig 4 Harmonieus 8 Normaliteit min 8 12 Kwaliteit max TOTAAL: min 11/20",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1499",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1499_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Data on the geographical area: The plots are mainly located on southern slopes and hills with correct drainage. The peaks of the hills, with a southwest to northeast orientation, are sandbanks that were exposed after the sea withdrew 7 million years ago. The hillsides are iron-rich. Product details: One of the characteristics of the Hageland is the wide variety of grape varieties. There are wine growers who make monocépages while others do assembly. This gives you plenty of wine flavors in the Hageland. A first type of wines are the Chardonnay wines reminiscent of Burgundy. A second type is the wines produced on the basis of pinot grapes which are more consistent with Alsace wine and the Müller-Thurgau types that refer to Luxembourg wines. Red wines are also produced, albeit to a lesser extent. The Hageland wines have special characteristics such as minerality, elegance, finesse and beautiful structured acidity. Causal bandage: The quality of these wines is due inter alia to the beautiful southern slopes of the hills on which the vineyards are located and the fact that the yields are kept much lower than the allowed values. The properties of the soil and the iron layers give the Hageland wines special characteristics such as minerality, elegance, finesse and beautiful structured acidity, which brings them to an international level. Many of the vineyards are relatively young. However, it is noted that every year with the ageing of the vineyard the quality of the wine also increases (increased sugar content and balanced acidity).",
+   "original": "Gegevens over het geografische gebied: De percelen bevinden zich hoofdzakelijk op zuidelijk gerichte hellingen en heuvels met een correcte drainering. De toppen van de heuvels, met een zuidwest-tot noordoostoriëntatie, zijn zandbanken die bloot kwamen te liggen nadat de zee zich 7 miljoen jaar geleden terugtrok. De heuvelhellingen zijn ijzerrijk. Gegevens van het product: Een van de eigenschappen van het Hageland is de grote diversiteit van druivensoorten. Er zijn wijnbouwers die monocépages maken terwijl anderen assemblages realiseren. Hierdoor bekomt men in het Hageland tal van wijnsmaken. Een eerste type van wijnen zijn de Chardonnaywijnen die doen denken aan Bourgogne. Een tweede type zijn de wijnen geproduceerd op basis van pinotdruiven die meer aansluiten bij de Elzasser wijn en ten derde de Müller-Thurgau types die verwijzen naar Luxemburgse wijnen. Er worden ook rode wijnen geproduceerd , zij het in mindere mate. De Hagelandse wijnen hebben bijzondere karakteristieken zoals mineraliteit, elegantie, finesse en mooie gestructureerde aciditeit. Causaal verband: De kwaliteit van deze wijnen is ondermeer te danken aan de mooie zuiderhellingen van de heuvels waarop de wijngaarden zijn gevestigd en het feit dat de opbrengsten veel lager worden gehouden dan de toegelaten waarden. De eigenschappen van de grond en de ijzerlagen geven aan de Hagelandse wijnen bijzondere karakteristieken zoals mineraliteit, elegantie, finesse en mooie gestructureerde aciditeit waardoor ze een internationaal niveau halen. Vele van de wijngaarden zijn relatief jong. Men stelt echter vast dat elk jaar met het ouder worden van de wijngaard ook de kwaliteit van de wijn toeneemt (toename van het suikergehalte en het evenwichtig worden van de zuurtegraad).",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1499",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1499_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "it-carso",
+ "name": {
+  "local": "Carso",
+  "alt": [
+   "Carso - Kras"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0910",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0910 — Carso / Carso - Kras",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6164"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-carso.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.71497,
+   45.74944
+  ],
+  "bbox": [
+   13.46696,
+   45.58089,
+   13.91866,
+   45.91885
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "chardonnay-blanc",
+   "cot",
+   "fleurtai",
+   "friulano",
+   "gamay-noir",
+   "garganega",
+   "gewuerztraminer",
+   "glera",
+   "julius",
+   "malvasia-bianca-lunga",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "palava",
+   "picolit",
+   "pignolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "ribolla-gialla",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "schioppettino",
+   "semillon",
+   "silvaner-gruen",
+   "soreli",
+   "terrano",
+   "verdot-petit",
+   "verduzzo-friulano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Piccola Nera N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Vitouska B",
+    "why": "ambiguous: [16017, 24412]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "blaufraenkisch": "Franconia",
+   "gamay-noir": "Gamay",
+   "garganega": "Garganega",
+   "glera": "Glera",
+   "cot": "Malbech",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "verdot-petit": "Petit Verdot",
+   "picolit": "Picolit",
+   "pignolo": "Pignolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schioppettino": "Schioppettino",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "viognier": "Viognier",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "fleurtai": "Fleurtai",
+   "julius": "Julius",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "palava": "Palava",
+   "ribolla-gialla": "Ribuele",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "soreli": "Soreli"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Load” or “Load – Kras” Glera Short text description Color: straw yellow more or less intense; Odor: delicate, with characteristic aroma; Taste: dry, harmonious. Title Alcolometric total volume minimum: 10,50 % vol; Minimum non-reducer extract: 15,0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “Load” or “Load – Kras” Malvasia (from Istrian Malvasia) also Reserve Short text description Color: from straw yellow to golden yellow more or less intense; Odor: aromatic, characteristic, fruity; Flavour: dry, pleasing, harmonious; Title Alcolometric total volume minimum: 11.50% vol; for the mention “reserve”: 12,00% vol; Extract not reduced minimum: 15,0 g/l; for the mention “reserve”: 18,0 g/l. ...",
+   "original": "“Carso” o “ Carso – Kras” Glera Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: delicato, con aroma caratteristico; Sapore: asciutto, armonico. Titolo Alcolometrico volumico totale minimo: 10,50 % vol; Estratto non riduttore minimo: 15,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Carso” o “Carso – Kras” Malvasia (da Malvasia istriana) anche Riserva Breve descrizione testuale Colore: da giallo paglierino a giallo dorato più o meno intenso; Odore: aromatico, caratteristico, fruttato; Sapore: asciutto, gradevole, armonico; Titolo Alcolometrico volumico totale minimo: 11,50% vol; per la menzione “riserva”: 12,00% vol; Estratto non riduttore minimo: 15,0 g/l; per la menzione “riserva”: 18,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0910",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0910_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Carso\" or \"Carso -Kras\" for all types The territory is karst (calcareo) with affiorant rocks and depressions sometimes relevant It overlooks the Adriatic sea. The soils are mainly clayey or lymoso-argillosis of poor depth and along the coast have rocky substrate of marnous-arenaceous nature. A widespread presence of caves and caverns that take away precipitation water by creating summer deficits. The climate is Mediterranean with the presence of Bora (wind from the north east). The cultivation of the vine dates back to ancient times so it is true that the Roman historian Pliny the Elder argues on a wine then called “Pucino”.",
+   "original": "\"Carso” o “Carso -Kras\" per tutte le tipologie Il territorio è carsico (calcareo) con rocce affioranti e depressioni talvolta rilevanti Si affaccia sul mare Adriatico. I terreni sono prevalentemente argillosi o limoso-argillosi di scarsa profondità e lungo la costiera presentano substrato roccioso di natura marnoso-arenaceo. Presenza diffusa grotte e caverne che sottraggono l’acqua di precipitazione creando deficit estivo. Il clima è mediterraneo con presenza di Bora (vento da nord est).La coltivazione della vite risale ad epoca antica tanto è vero che lo storico romano Plinio il Vecchio argomenta su un vino allora denominato “Pucino”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0910",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0910_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

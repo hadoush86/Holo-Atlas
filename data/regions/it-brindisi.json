@@ -1,0 +1,279 @@
+{
+ "id": "it-brindisi",
+ "name": {
+  "local": "Brindisi"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0543",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0543 — Brindisi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5203"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-brindisi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.89431,
+   40.58271
+  ],
+  "bbox": [
+   17.72257,
+   40.45661,
+   18.04522,
+   40.70829
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "barbera-nera",
+   "bianco-d-alessano",
+   "bombino-bianco",
+   "bombino-nero",
+   "bratkovina-bijela",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "chardonnay-blanc",
+   "cinsaut",
+   "cot",
+   "fiano",
+   "garganega",
+   "greco",
+   "grillo",
+   "lacrima",
+   "lagorthi",
+   "lambrusco-maestri",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "manzoni-bianco",
+   "merlot-noir",
+   "minutolo",
+   "montepulciano",
+   "moscatello-selvatico",
+   "muscat-a-petits-grains-blancs",
+   "negro-amaro",
+   "notardomenico",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "susumaniello",
+   "syrah",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "uva-di-troia",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "welschriesling",
+   "zlatarica-vrgorska"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Negroamaro Precoce N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "chardonnay-blanc": "Chardonnay",
+   "fiano": "Fiano",
+   "zlatarica-vrgorska": "Francavidda",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "grillo": "Grillo",
+   "lacrima": "Lacrima",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "manzoni-bianco": "Manzoni Bianco",
+   "bratkovina-bijela": "Maresco",
+   "merlot-noir": "Merlot",
+   "minutolo": "Minutolo",
+   "montepulciano": "Montepulciano",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "negro-amaro": "Negro Amaro",
+   "notardomenico": "Notardomenico",
+   "cinsaut": "Ottavianello",
+   "lagorthi": "Pampanuto",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "susumaniello": "Susumaniello",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3800.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) «Brindisi» Red Short text description Color: ruby red more or less intense any reflections tending to brick red with ageing; Odore: characteristic ethereal, intense; Flavor: full, harmonious; Total volume alcohol content minimum 12% vol. Extract not reduced minimum:24 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Wine (1) «Brindisi» Red Reserve Short text description Color: ruby red more or less intense any reflections tending to brick red with ageing; Odore: characteristic ethereal, intense; Flavor: full, harmonious; Total volume alcohol content minimum 12.5% vol. Extract not reduced minimum:24 g/l. ...",
+   "original": "Vino (1) «Brindisi» Rosso Breve descrizione testuale Colore: rosso rubino più o meno intenso eventuali riflessi tendenti al rosso mattone con l'invecchiamento; Odore: etereo caratteristico, intenso; Sapore: pieno, armonico; Titolo alcolometrico volumico totale minimo:12% vol. Estratto non riduttore minimo:24 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino (1) «Brindisi» Rosso Riserva Breve descrizione testuale Colore: rosso rubino più o meno intenso eventuali riflessi tendenti al rosso mattone con l'invecchiamento; Odore: etereo caratteristico, intenso; Sapore: pieno, armonico; Titolo alcolometrico volumico totale minimo:12,5% vol. Estratto non riduttore minimo:24 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0543",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0543_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Brindisi DOC The origin of the DOC Brindisi is to be attributed to some historical producers present in the area of Municipalities of Brindisi and Mesagne, which already from the early years of the last century produced red and pink wines based on Negroamaro (Negroamaro) and Malvasia Nera. In 1976, thanks to the affirmation of these wines on national and international markets, the name Origine Brindisi was established. The name of this wine comes from the homonymous town of salento. The Negromaro has been introduced in the southern area of Puglia since the 6th century BC. The most used forms of breeding of the vineyards of the DOC Brindisi are the Apulian tree and the shore.",
+   "original": "Brindisi DOC L'origine della DOC Brindisi è da attribuirsi ad alcuni produttori storici presenti nel comprensorio di Comuni di Brindisi e Mesagne, i quali già a partire dai primi anni del secolo scorso producevano vini rossi e rosati a base di Negroamaro (Negroamaro) e Malvasia Nera. Nel 1976, grazie anche all’affermazione di tali vini su mercati Nazionali e Internazionali, è stata istituita la denominazione di Origine Brindisi. Il nome di questo vino deriva dalla omonima città del salento. Il Negromaro é stato introdotto nell'area meridionale della Puglia sin dal VI secolo a.C. Le forme di allevamento dei vigneti della DOC Brindisi maggiormente utilizzate sono l'alberello pugliese e la spalliera.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0543",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0543_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

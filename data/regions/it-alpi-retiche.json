@@ -1,0 +1,215 @@
+{
+ "id": "it-alpi-retiche",
+ "name": {
+  "local": "Alpi Retiche"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1352",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1352 — Alpi Retiche",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5085"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignola-valtellinese",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "BONARDA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "SCHIAVA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1352",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-alpi-retiche.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.2592,
+   46.32018
+  ],
+  "bbox": [
+   9.24853,
+   46.01151,
+   10.62543,
+   46.63219
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC44 Sondrio). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1352",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Straight terraces of white Sondrio also with the specification of the name of the vine Short text description Color: straw yellow, sometimes with green reflections; Odor: fresh, delicate, floral; Taste: dry, wise, pleasing. Minimum total volume alcoholic strength: 10.5% vol; Minimum non-reducer extract: 13 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Terrazze Retiche di Sondrio rosso also with the specification of the name of the vine and Terrazze Retiche di Sondrio novello Short text description For the Terrazze Retiche di Sondrio rosso: Color: ruby red; Odore: fresh, fruity; Taste: wise, slightly tannic. For the Terrazze Retiche di Sondrio novello: Color: ruby red more or less intense; Odore: vinous, slightly fruity; Flavour: fresh, round, velvety; Minimum total volume alcoholic strength: 10.5% vol; Extract not reduced minimum: 17 g/l. ...",
+   "original": "Terrazze Retiche di Sondrio bianco anche con la specificazione del nome del vitigno Breve descrizione testuale Colore: giallo paglierino, talvolta con riflessi verdognoli; Odore: fresco, delicato, floreale; Sapore: asciutto, sapido, gradevole. Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 13 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terrazze Retiche di Sondrio rosso anche con la specificazione del nome del vitigno e Terrazze Retiche di Sondrio novello Breve descrizione testuale Per il Terrazze Retiche di Sondrio rosso: Colore: rosso rubino; Odore: fresco, fruttato; Sapore: sapido, leggermente tannico. Per il Terrazze Retiche di Sondrio novello: Colore: rosso rubino più o meno intenso; Odore: vinoso, lievemente fruttato; Sapore: fresco, rotondo, vellutato; Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 17 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1352",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Terrazze Retiche di Sondrio Natural factors: the specific pedological, horographic and climatic characteristics of the delimited geographical area, proved the link with the territory. Human factors: the maintenance of the terraced territory and the constant work of man allowed the development of the Valtellinese society. The vines suitable for the production of the wine in question are those traditionally cultivated in the area considered. The morphological characteristics of the territory, the constant work of man for the maintenance of this territory prove the existing connection between land and wines, where the peculiar characteristics of the latter are enhanced.",
+   "original": "Terrazze Retiche di Sondrio Fattori naturali: le specifiche caratteristiche pedologiche, orografiche e climatiche della zona geografica delimitata, comprovano il legame con il territorio. Fattori umani: il mantenimento del territorio terrazzato e il lavoro costante dell’uomo permisero lo sviluppo della società valtellinese. I vitigni idonei alla produzione del vino in questione sono quelli tradizionalmente coltivati nell’area considerata. Le caratteristiche morfologiche del territorio, il lavoro costante dell’uomo per il mantenimento di questo territorio provano la connessione esistente tra terra e vini,dove le caratteristiche peculiari di questi ultimi vengono esaltati.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1352",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

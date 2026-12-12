@@ -1,0 +1,256 @@
+{
+ "id": "fr-la-liviniere",
+ "name": {
+  "local": "La Livinière"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0667",
+  "status": "registered",
+  "year_created": {
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+     "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 12 février 1999 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1799 of 6 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+     "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0667 — La Livinière",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1543"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-la-liviniere.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.62734,
+   43.2982
+  ],
+  "bbox": [
+   2.57042,
+   43.28456,
+   2.74262,
+   43.36054
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aspiran-noir",
+   "carignan-noir",
+   "cinsaut",
+   "garnacha-peluda",
+   "garnacha-tinta",
+   "monastrell",
+   "piquepoul-noir",
+   "syrah",
+   "terret-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "garnacha-tinta": "Grenache",
+   "garnacha-peluda": "Lledoner Pelut",
+   "monastrell": "Mourvèdre",
+   "piquepoul-noir": "Piquepoul Noir",
+   "aspiran-noir": "Rivairenc",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledonner pelut"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Rivairenc",
+      "id": "aspiran-noir"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "garnacha-peluda"
+  ],
+  "roles_version": "6 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - La proportion des cépages principaux est supérieure ou égale à 60 % ; b) - La proportion des cépages mourvèdre N et syrah N, ensemble ou séparément, est supérieure ou égale à 40 %.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+   "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 51.0,
+   "min_planting_density_vines_ha": 4200.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5613",
+    "title": "Cahier des charges (PDO-FR-A0667, eAmbrosia attachment 5613)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red dry wines. -Red wines have a minimum natural alcoholic strength by volume of 12.5 % vol. -The wines ready to be marketed in bulk or packaged have a malic acid content of less than or equal to 0.4 grams per litre. -The wines ready to be marketed, in bulk or packaged, have a fermentable sugar content (glucose and fructose): less than or equal to 3 grams per litre, for wines having a natural alcoholic strength by volume of less than or equal to 14%. 4 grams per litre, for wines having a natural alcoholic strength by volume exceeding 14 %. -The levels of total acidity, volatile acidity, total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines come from the assembly of several grape varieties, according to the tradition of the Languedoc vineyard, with a majority of the grape varieties Grenache N, Mourvèdre N and Syrah N. They have a sustained colour, purple, with tiled reflections, and are endowed with a rich and dense material. They are complex, evolving on spicy notes, of cooked or candied fruit, embellished by vanilla or cocoa scents, when the wines are farmed in oak barrels. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouge. -Les vins rouge présentent un titre alcoométrique volumique naturel minimum de 12.5 % vol. -Les vins prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en acide malique inférieure ou égale à 0.4 gramme par litre. -Les vins prêts à être commercialisés, en vrac ou conditionnés, présentent une teneur en sucres fermentescibles (glucose et fructose) : inférieure ou égale à 3 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %. inférieure ou égale à 4 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est supérieur à 14 %. -Les teneurs en acidité totale, acidité volatile, anydride sulfureux total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont issus de l’assemblage de plusieurs cépages, selon la tradition du vignoble languedocien, avec une proportion majoritaire des cépages grenache N, mourvèdre N et syrah N. Ils présentent une couleur soutenue, pourpre, aux reflets tuilés, et sont dotés d’une matière riche et dense. Ils sont complexes, évoluant sur des notes épicés, de fruits cuits ou confiturés, agrémentées par des senteurs de vanille ou de cacao, lorsque les vins font l’objet d’un élevage en fûts de chêne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0667",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0667_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area lies at the heart of the geographical area of the controlled designation of origin \"Minervois\", in the region of the \"Little Causse\", backed by the piedmont of the Black Mountain, the southernmost part of the Cevennes. In a landscape with bright perspectives and turbulent relief, the vine alternates with hills covered with pines, garrigues, junipers or oaks, interspersed with thalwegs or wider depressions. The vineyard is exposed south/southeast, at an altitude of 120 meters to 330 meters. The geographical area is limited, for its western part, by the river \"Ognon\", tributary of the Aude, and for its eastern part, by the Massif of \"the greenhouse of Oupia\" and by the river Espène. The geographic area belongs to a synclinal filled with tertiary molass sediments, cut off from sandstone banks, in the centre, lake limestone conglomerates, in the north, and scattered rock terraces, in the south. The climate is characterized by a low annual rainfall between 400 mm and 500 mm, an annual temperature above 14°C with more than 2400 hours of sunshine per year. The \"Little Causse\" region is protected from the rains coming from the west by the natural obstacle of the \"Laure Minervois\" hills, while the \"Oupia greenhouse\" blocks maritime entrances from the Mediterranean. Hot and dry region, with a very marked summer water deficit, however, it enjoys fresh nocturnal currents that descend from the peaks of Causse. The presence of centuries-old olive trees, which resisted the extreme frosts of the winters 1956 and 1963 and the dreadful droughts of the 1950s, bears witness to this particular climate. The geographical area extends over the territory of 5 communes in the department of Herault and one commune in the department of Aude. Description of Human Factors Contributing to Linkage The vine has been present in \"Minervois\" since Roman times. With the founding of the province of Narbonnaise in 118 B.C., this culture is permanently established in this region, which is very conducive to exchanges, as it is crossed by a Roman way from Toulouse to Lodève, north of the Via Domitia. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique se situe au cœur de la zone géographique de l’appellation d’origine contrôlée « Minervois », dans la région du « Petit Causse », adossée au piémont de la Montagne Noire, partie la plus méridionale des Cévennes. Dans un paysage aux perspectives lumineuses et au relief tourmenté, la vigne alterne avec des collines couvertes de pins, de garrigues, de genévriers ou chênes, entrecoupées de thalwegs ou de dépressions plus amples. Le vignoble est exposé sud/sud-est, à une altitude comprise entre 120 mètres et 330 mètres. La zone géographique est limitée, pour sa partie occidentale, par la rivière « Ognon », affluent de l’Aude, et pour sa partie orientale, par le Massif de « la serre d’Oupia » et par la rivière Espène. La zone géographique appartient à un synclinal comblé par des sédiments molassiques tertiaires, coupés de bancs de grès, au centre, des conglomérats de calcaires lacustres, au nord, et des terrasses caillouteuses disséminées, au sud. Le climat est, caractérisé une pluviométrie annuelle faible, comprise entre 400 millimètres et 500 millimètres, une température annuelle supérieure à 14°C avec plus de 2400 heures d’ensoleillement par an. La région du « Petit Causse » est protégée des pluies venant de l’ouest par l’obstacle naturel que constituent les collines de « Laure Minervois », tandis que « la serre d’Oupia » bloque les entrées maritimes en provenance de la Méditerranée. Région chaude et sèche, avec un déficit hydrique estival très marqué, elle bénéficie toutefois de courants frais nocturnes qui descendent des crêtes du Causse. La présence d’oliviers centenaires, qui ont résistés aux gelées extrêmes des hivers 1956 et 1963 et aux terribles sècheresses des années 1950, témoigne de ce climat particulier. La zone géographique s’étend sur le territoire de 5 communes du département de l’Hérault et d’une commune du département de l’Aude. Description des facteurs humains contribuant au lien La vigne est présente en « Minervois » depuis l’époque romaine. Avec la fondation de la province Narbonnaise en 118 avant Jésus-Christ, cette culture s’installe durablement dans cette région très propice aux échanges, car traversée par une voie romaine reliant Toulouse à Lodève, au nord de la « Via Domitia ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0667",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0667_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "id": "hu-kali",
+ "name": {
+  "local": "Káli"
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1505",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1505 — Káli",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5797"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-kali.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.58774,
+   46.88302
+  ],
+  "bbox": [
+   17.52168,
+   46.80166,
+   17.66374,
+   46.9637
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bakator-kek",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "furmint",
+   "grasa-de-cotnari",
+   "harslevelue",
+   "irsai-oliver",
+   "juhfark",
+   "kadarka-kek",
+   "keknyelue",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "rozsakoe",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zenit",
+   "zeusz",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Budai B",
+    "why": "ambiguous homonym in VIVC: BUDAI ZOELD (881); BAKATOR BELYI (904)"
+   },
+   {
+    "name": "Piros Bakator N",
+    "why": "colour mismatch"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "furmint": "Furmint",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "kadarka-kek": "Kadarka",
+   "bakator-kek": "Kék Bakator",
+   "blaufraenkisch": "Kékfrankos",
+   "keknyelue": "Kéknyelü",
+   "portugieser-blau": "Kékoportó",
+   "grasa-de-cotnari": "Kövérszölö",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "rozsakoe": "Rózsakö",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "zeusz": "Zeus",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 85.0,
+   "max_yield_kg_ha": 12200.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: Minimum actual wine type total alcoholic strength [% vol] acidity [g / l] [% vol] The soil is rich in basanite 1. White rock content (high magnesium) with a slightly salty character with almond, pebble ringing. Salmon rose-coloured fresh wine, typical of the variety, succulent, fruity wine. The soil is rich in basanite 2. It has a slightly salty character with an almond, pearly ringing. Rubint is red, finely velvety and fresh, with a characteristic smell of the variety, aromatic, fruity wine. The soil is rich in basanite 3. Red rock content (high magnesium) with a slightly salty character with almond, pearly ringing. KALI QUEEN BOR Green Veltelini wines are green-gold, the other types are golden yellow, yellow color is the result of the harvest in the state of full maturity and the peel is soaked. The relatively large body, fiery (alcohol over 12,5 vol%), determined but pleasant to reach 4...",
+   "original": "Analitikai jellemzők: Minimális Minimális Minimális tényleges Bortípus összes alkohol-összes alkohol-tartalom tartalom [%vol] savtartalom [g/l] [%vol] KÁLI BOR 1. Fehér 11,0 4,5 11,0 2. Rozé 11,0 4,5 11,0 3. Vörös 12,6 4,6 12,1 KÁLI KIRÁLYI BOR 4. Fehér 12,8 4,4 12,5 5. Rozé 12,8 4,4 12,5 6. Vörös 13,6 4,4 12,8 KÁLI KIRÁLYI FŐBOR Káli Királyi 7. Főbor 16,66 4,4 13,6 Érzékszervi jellemzők: bortípus érzékszervi jellemzők KÁLI BOR Szalmasárga, üde, a fajtára jellemző illatú, zamatú, gyümölcsösségű bor. A talaj gazdag bazanit 1. Fehér kőzetmálladék (magas magnézium) tartalmának hatására enyhén sós karakterű, mandulás-, kesernyés lecsengéssel. Lazacrózsa színnel rendelkező üde, a fajtára jellemző illatú, zamatú, gyümölcsösségű bor. A talaj gazdag bazanit 2. Rozé kőzetmálladék (magas magnézium) tartalmának hatására enyhén sós karakterű, mandulás-, kesernyés lecsengéssel. Rubint piros színű, finom bársonyosságú és üde, a fajtára jellemző illatú, zamatú, gyümölcsösségű bor. A talaj gazdag bazanit 3. Vörös kőzetmálladék (magas magnézium) tartalmának hatására enyhén sós karakterű, mandulás-, kesernyés lecsengéssel. KÁLI KIRÁLYI BOR A Zöld veltelini borok zöld-arany, a többi fajta aranysárga, sárga színe a teljes érettség állapotában végzett szüret és a héjon áztatás következménye. A viszonylag nagy test, tüzesség (12,5 vol% feletti alkohol), határozott, de kellemesen lekerekedett 4. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1505",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1505_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: 1. Description of the demarcated area Natural factors The Káli Bor protected zone (in short: Kali Basin) is bordered by historical history, tradition of Monatorapátii, Henyei, Monoslai, Salföld Basin), from the north by the High Bakony, including the eastern, northern, western and, less contiguous, south-facing hills and protrusions, which are open only from the southern direction of Lake. Through this hill line, separated sharply from the surrounding landscape, a unique geographical, geomorphologically uniform wine-growing landscape developed by former basalt volcanic activity was created. The north side of the hills is forest, southern-exposed slopes. The hill line: (in brackets, their geological origin and altitude above sea level): Mountain (volcanic, 336 m), Bálint mountain (limestone and red sandstone, 290 m), Small mountain (volcanic, 238 m), Philip mountain (red sandstone, 276 m), Coriander wine (red sandstone, 321 m), Tepécs (red sandstone, 237 m), Orysi mountain (red sandstone, 311 m), Tótiók mountain (volcanic, sandy, 346 m), Tobánc castle mountain (volcanic, sandy, 375 m), Törsiköm (sandy), plum, plum (glass), galvanic), plexi. The foundations of the hills and the ascension are basalt, basanite, red sandstone, limestone, and the Pannonian pontus series of periodical sand and clay. This is covered by the largest volcanic complex. The geologic structure is essentially volcanic, but it is also quite diverse: Therefore, it has created, with its qualms of a relatively rich basalt, basanite base rock, which is relatively rich in calcium, potassium, magnesium, iron, phosphorus, meso- and microelements, highly rich in mineral nutrients, high-heat, geologically called \"warm\" rock and skeletal soil. The production of grapes on the basalt and basanitos basal stone is mainly traditional. The planting of grape varieties producing red wines is traditional in the first place on meager soils with a much smaller area than the former. The Kali basin is characterised by a particularly favourable field climate for wine production....",
+   "original": "A földrajzi terület részletei: 1. A körülhatárolt terület bemutatása Természeti tényezők A Káli Bor eredetvédett Körzetet (röviden: Káli medencét) a hozzá szorosan kapcsolódó azonos természeti adottságú, történelmi múltú, hagyományú Monostorapátii, Henyei, Monoszlai, Salföldi medencét), külső körben északról a Magas Bakony, ezen belül keleti, északi, nyugati és – kevésbé összefüggően – déli irányból egymással szorosan érintkező dombok és kiemelkedések határolják, amelyek szélesebb völgyekkel csak déli irányból, a Balaton fele nyitottak. E dombsor révén, a környező tájtól élesen elválasztottan, egy sajátos, az egykori bazalt vulkáni tevékenység által kialakított, geológiailag, geomorfológiailag egységes, kiváló bortermő tájék keletkezett. A dombok északi oldala erdő, délies kitettségű lejtői szőlőhegyek. A dombsor: (zárójelben geológiai eredetük és tengerszint feletti magasságuk): Hegyestű (vulkanikus, 336 m), Bálint-hegy (mészkő és vöröshomokkő, 290 m), Kishegyestű (vulkanikus, 238 m), Fülöpi-hegy (vöröshomokkő, 276 m), Küszöborra (vöröshomokkő, 321 m), Tepécs (vöröshomokkő, 237 m), Örsi-hegy (vöröshomokkő, 311 m), Tóti-hegy (vulkanikus, homokos, 346 m), Csobánc-várhegy (vulkanikus, homokos, 375 m), Sátormál (vulkanikus, 366 m), Ágó (vulkanikus, homokos, 198 m), Bondoró (vulkanikus, 382 m), Áldozó-tető (vulkanikus, 378m), Apáti-hegy (vulkanikus, 448 m), Táltos (vulkanikus, 302 m), Fekete-hegy (vulkanikus, dolomit, 369 m), Magyal-tető (vulkanikus 322 m), Belsőhorka (vulkanikus, mészkő, 305 m), Tó-hegy (mészkő, 362 m), és Hangyás-tető (mészkő, 339 m), amely zárja a határoló dombok sorát a Hegyestű felé. A dombok, emelkedések alapkőzetét a triász korban feltört bazalt, bazanit, a permi korú vöröshomokkő, mészkő és a pannon-pontusi időszaki homok-és agyagmárgás sorozat alkotja. Ezt fedi be a legnagyobb kiterjedésű vulkáni komplexum. A földtani felépítés ugyan alapvetően vulkáni, de e mellett eléggé változatos is: Ezért kalciumban, káliumban, magnéziumban, vasban, foszforban, mezo-és mikroelemekben viszonylag gazdag bazaltos, bazanitos alapkőzet málladékával az ásványi tápelemekben nagyon gazdag, magas fajhőjű – geolóiailag úgy nevezett – „meleg” kőzethatású – és váztalajféleségeket hozott létre. A bazalt és bazanitos alapkőzeten kialakult talajokon főleg fehér és rozé borokat termő szőlőfajták termelése hagyományos. Az előbbieknél sokkal kisebb területű meszesebb (változatos mészköveken, domborzaton képződött) talajokon első sorban a vörösborokat termő szőlőfajták telepítése hagyományos. A Káli-medencét a bortermelésnek különösen kedvező mezoklíma jellemzi. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1505",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1505_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

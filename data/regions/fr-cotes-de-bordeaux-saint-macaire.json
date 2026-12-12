@@ -1,0 +1,153 @@
+{
+ "id": "fr-cotes-de-bordeaux-saint-macaire",
+ "name": {
+  "local": "Côtes de Bordeaux-Saint-Macaire"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0707",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de triees successives, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0707 — Côtes de Bordeaux-Saint-Macaire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1612"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-bordeaux-saint-macaire.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.14128,
+   44.64293
+  ],
+  "bbox": [
+   -0.2358,
+   44.56234,
+   -0.10741,
+   44.65501
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dry white wine Text description concise The seed variety B frequently presents delicate aromas of white flowers and fruits followed by a broad and sweet mouth. It is often accompanied by sauvignon B, sauvignon grey G and muscadel B, which bring fruity notes and freshness. TAVNM11%. Fermentable sugar content less than 4g/l .The wines do not exceed, after enrichment, the TAVT of 13.5%. General analytical characteristics Maximum total alcoholic strength (% volume) Minimum actual alcoholic strength (% volume) Minimum total acidity Maximum volatile acidity 13.26 (in milliequivalents per litre) Maximum content in 200 total sulphur dioxide (in milligrams per litre) Soft white wine Text description concise The seed variety B frequently presents delicate aromas of white flowers and fruits followed by a broad and sweet mouth. It is often accompanied by sauvignon B, sauvignon grey G and muscadel B, which bring fruity notes and freshness. TAVNM 13.5%. Fermentable sugar content between 34 and 45 g/l. ...",
+   "original": "Vins blancs secs Description textuelle concise Le cépage sémillon B présente fréquemment des arômes délicats de fleurs et fruits blancs suivis d’une bouche ample et douce. Il est souvent accompagné des cépages sauvignon B, sauvignon gris G et muscadelle B, qui apportent des notes fruitées et de la fraîcheur. TAVNM11%.teneur en sucres fermentescibles inférieure à 4g/l.Les vins ne dépassent pas, après enrichissement, le TAVTde 13,5 %. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 13,26 (en milliéquivalents par litre) Teneur maximale en 200 anhydride sulfureux total (en milligrammes par litre) Vins blancs moelleux Description textuelle concise Le cépage sémillon B présente fréquemment des arômes délicats de fleurs et fruits blancs suivis d’une bouche ample et douce. Il est souvent accompagné des cépages sauvignon B, sauvignon gris G et muscadelle B, qui apportent des notes fruitées et de la fraîcheur. TAVNM 13,5%. teneur en sucres fermentescibles comprise entre 34 et 45 g/l. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0707",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The plots of the southern slopes, consisting of sandy clay soils and gravel beds on the molasses of the Agenas, lend themselves particularly to the expression of white vines. The wines, characterized by their mellowness, roundness or aromatic expression, are obtained from grapes of good maturity. To do this, the vines are cut so as to limit the load of the feet; the planting density is sufficient and the maximum load on the plot is limited before over-maturation. The yield is also controlled according to the type of product developed (dry, mellow or liquid white wine) and even lower as the sugar richness of the product is high.",
+   "original": "Les parcelles des coteaux sud, constituées de sols sablo-argileux et de lits de graviers sur la molasse de l’Agenais, se prêtent particulièrement à l’expression des cépages blancs. Les vins, caractérisés par leur moelleux, leur rondeur ou leur expression aromatique, sont obtenus à partir de raisins à bonne maturité. Pour ce faire, les vignes sont taillées de manière à limiter la charge des pieds ; la densité de plantation est suffisante et la charge maximale à la parcelle est limitée avant sur-maturation. Le rendement est également maîtrisé en fonction du type de produit élaboré (vins blancs secs, moelleux ou liquoreux) et d’autant plus faible que la richesse en sucre du produit est élevée.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0707",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

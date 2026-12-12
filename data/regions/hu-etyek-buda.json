@@ -1,0 +1,246 @@
+{
+ "id": "hu-etyek-buda",
+ "name": {
+  "local": "Etyek-Buda",
+  "alt": [
+   "Etyek-Budai"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1350",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1350 — Etyek-Buda / Etyek-Budai",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6425"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-etyek-buda.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.74534,
+   47.31365
+  ],
+  "bbox": [
+   18.44509,
+   46.9981,
+   19.33493,
+   47.62821
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bakator-kek",
+   "bequignol-gris",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cserszegi-fueszeres",
+   "csoka-szoeloe",
+   "ezerfuertue",
+   "ezerjo",
+   "feteasca-regala",
+   "furmint",
+   "harslevelue",
+   "irsai-oliver",
+   "juhfark",
+   "kadarka-kek",
+   "karat",
+   "keknyelue",
+   "matrai-muskotaly",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sarfeher",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-gruen",
+   "viognier",
+   "welschriesling",
+   "zefir",
+   "zengoe",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Budai B",
+    "why": "ambiguous homonym in VIVC: BUDAI ZOELD (881); BAKATOR BELYI (904)"
+   },
+   {
+    "name": "Gohér B",
+    "why": "ambiguous homonym in VIVC: GRASA DE COTNARI (4948); AUGSTER WEISS (767)"
+   },
+   {
+    "name": "Piros Bakator N",
+    "why": "colour mismatch"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "csoka-szoeloe": "Csókaszölö",
+   "ezerfuertue": "Ezerfürtü",
+   "ezerjo": "Ezerjó",
+   "furmint": "Furmint",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "kadarka-kek": "Kadarka",
+   "karat": "Karát",
+   "feteasca-regala": "Királyleányka",
+   "bakator-kek": "Kék Bakator",
+   "blaufraenkisch": "Kékfrankos",
+   "keknyelue": "Kéknyelü",
+   "portugieser-blau": "Kékoportó",
+   "merlot-noir": "Merlot",
+   "matrai-muskotaly": "Mátrai Muskotály",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "bequignol-gris": "Pintes",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "sarfeher": "Sárfehér",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "viognier": "Viognier",
+   "zefir": "Zefir",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "silvaner-gruen": "Zöld Szilváni",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 13600.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine Analytical characteristics: Total actual total alcoholic strength by volume - Total alcoholic strength of sulphuric acid - Total alcoholic wine type acid content m volatile acid content of sugar content m [% vol] [g / l] [% vol] [g / l] (SO2) mg / l [g / l] minimum maximum 0,1. white wine 9,0 4,6 - 9,0 9,0 * 1,08 * * * * * * * 1.2 rosé wine 9,0 4,6 - 9,0 9,0 * 1,08 * * * * * * * * * * * * 1.3 red wine 9,0 4,6 - 8,0 9,0 * 1,2 * * * * * * * * * * * * * * * * * * * * Exception: In case of sweetening of Etyek- Budai wine with musts, the actual alcoholic strength may be at least 6% vol. * * Exception: \"Selected harvest wine,\" \"late harvest wine\" is a traditional term and \"wine made of grappled grapes\" and \"ice wine\" may be used for restricted use in the case of other terms with a maximum volatile acid content of 2,0 g / litre. * * * Total sulphur content in accordance with existing legislation. * * * * Sugar content as shown in the table in Part B of Annex XIV to Commission Regulation (EC) No 607 / 2009. Sensory characteristics: wine type organoleptic characteristics White wine, which varies from green to golden yellow colour. Discreet, wine with a high odour intensity, in which the odoriferous characteristics of white flowers (bodza, harsh flower, acacia), 1.1 white wine and the fruity (white peach) fragrances appear. In a taste, fresh fruit is made complete by strong, yet mature and elegant acids. Rosé wine from salmon to light red colour....",
+   "original": "Bor Analitikai jellemzők: Tényleges Összes Összes Összes alkohol-tartaloMaximális kénessav-Összes alkohol-tartalo Bortípus savtartalom m illósav-tartalom cukortartalom m [%vol] [g/l] [%vol] tartalom [g/l] (SO2) mg/l [g/l] minimum minimum maximum 1.1. fehérbor 9,0 4,6 – 9,0 9,0 * 1,08** *** **** 1.2. rozébor 9,0 4,6 – 9,0 9,0 * 1,08** *** **** 1.3. vörösbor 9,0 4,6 – 8,0 9,0 * 1,2** *** **** *Kivétel: Etyek-Budai bor musttal történő édesítése esetén a tényleges alkoholtartalom minimum 6% vol lehet. **Kivétel: „Válogatott szüretelésű bor”, „késői szüretelésű bor” hagyományos kifejezés, valamint „töppedt szőlőből készült bor” és „jégbor” korlátozottan használható egyéb kifejezések feltüntetése esetén a megengedett maximális illósavtartalom 2,0 g/liter. *** Összes kénessavtartalom a hatályos jogszabályoknak megfelelően. **** Cukortartalom a 607/2009/EK bizottsági rendelet XIV. melléklet „B” részének táblázata szerint. Érzékszervi jellemzők: bortípus érzékszervi jellemzők Zöldessárgától az aranysárga színvilágig változó színű fehérbor. Diszkrét, magas illatintenzitású bor, melyben a fehér virágokra (bodza, hársfavirág, akác) jellemző illatjegyek, 1.1. fehérbor valamint a gyümölcsös (fehérhúsú barack) illatjegyek jelennek meg. Ízérzetben az üde gyümölcsösséget a markáns, ugyanakkor érett és elegáns savak teszik teljessé. A lazacszíntől a világospiros színig terjedő rozébor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1350",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1350_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine Details of the geographical area: In the northeastern areas of the Dunánány Middle Mountains, from the southern part of the Gereche Mountains to the Venetian and Budai Mountains, the demarcated areas of Etyek-Buda, which are cultivated on hill and mountain and plateau. The area of production is situated in the northern part of the vine growing at latitude 47th. In terms of soil, Etyek-Buda is the dominant soil type of brown forest soil with high calcareous content, most of which formed on a limestone basis. The climate of Etyek-Buda - due to its northern location and its mountainous nature - is cooler than the average in Hungary, since the average annual temperature is 9,5 - 10,5 ° C. The average annual precipitation is 650 mm, most of which fall during the growing season. The important common feature of the climate of Etyek-Buda is that there is continuous wind in the whole region of the wine region, the prevailing wind direction is the northwest wind, which always carries cool air masses into the wine region. In EtyekBuda, with an advanced grape and wine culture since the time of Árpád, the historical changes in the countryside and the different ethnic languages established here have had an important impact on the development of the traditional grape and wine practices. Each group brought its unique wine culture, which enriched the diversity of Etyek-Buda. This diversity is best represented by the large number of varieties grown here, which have settled in the countryside over the centuries. It explains the use of a large number of varieties in order to enable local producers to produce raw material of the quality necessary for the production of high quality wines in order to reduce the seasonal effects. In the development of diversity of varieties, the native Hungarians played a crucial role, the varieties imported into Etyek-Buda were selected by local producers over thousands of years. Many of the descendants of these varieties are still growing in the countryside, one of which is called Budai, referring to the name of the wine region. Following the Turkish conquest, the German-speaking population, established in the countryside, has established the production of the Kékport, the Portugieser variety, and with it the drenching process of red wine making. In the aftermath of the philoxera crisis, local winemakers brought western varieties that were well adapted to local ecological characteristics and found the specific characteristics of the region of Etyek-Buda in the wines produced. That is how they were brought into production at the end of the 19th century, at the beginning of the 20th century, the Italian Riesling, Grey Barbara, and the Chardonnay, which is the wine region....",
+   "original": "Bor A földrajzi terület részletei: A Dunántúli-középhegység északkeleti területein, a Gerecse-hegység déli részétől a Velencei-és a Budai-hegységig húzódik az Etyek-Budai lehatárolt termőterület, melyek domb-és hegyoldalain, illetve fennsíkjain történik a szőlőtermesztés. A termőterület a szőlőtermesztés északi részén, a 47.szélességi fokon helyezkedik el. Talaját tekintve Etyek-Buda meghatározó talajtípusa a magas mésztartalmú barna erdőtalaj, mely többségében mészkő alapon alakult ki . Etyek-Buda klímája – északi elhelyezkedéséből és dombvidéki jellegéből adódóan -a magyarországi átlagnál hűvösebb, hiszen az évi középhőmérséklet 9,5-10,5 °C. Az évi átlagos csapadékmennyiség 650 mm, melynek legnagyobb része a vegetációs időszak alatt hullik le. Etyek-Buda klímájának fontos közös vonása, hogy a borvidék egész területén folyamatos széljárás jellemző, az uralkodó szélirány az észak-nyugati szél, mely mindig hűvös légtömegeket szállít a borvidékre. Az Árpád kor óta fejlett szőlő-és borkultúrával rendelkező Etyek-Budán a jelenleg hagyományos szőlészeti és borászati eljárások kialakulására fontos hatást gyakoroltak a vidék történelmi változásai, és az itt letelepedett különböző ajkú nemzetiségek. Valamennyi népcsoport magával hozta egyedi borászati kultúráját, mely gazdagította Etyek-Buda sokszínűségét. Ezt a sokszínűséget leginkább az itt termesztett nagy számú fajta jelképezi a legjobban, melyek az évszázadok folyamán honosodtak meg a vidéken. A nagyszámú fajta használatát magyarázza, hogy a helyi termelők az évjárathatásokat mérsékelendő, mindig a magas minőségű borok előállításához szükséges minőségű alapanyagot tudjanak előállítani. A fajták sokszínűségének kialakulásában meghatározó szerepet töltöttek be a honfoglaló magyarok, akik által Etyek-Budára behozott szőlőfajtákat az évezredek folyamán szelektálták a helyi termelők. E fajták számos leszármazottját a mai napig termesztik a vidéken, mely fajták egyike az elnevezésében a borvidék nevére utaló Budai. A török hódoltságot követően a vidéken letelepedett német ajkú lakosság honosította meg a kékszőlők közül a Kékoportó, mai nevén a Portugieser fajta termesztését, és vele együtt a vörösborkészítés áztatásos eljárását. A filoxéra vészt követően a helyi borászok olyan nyugati fajtákat vontak termesztésbe, amelyek jól alkalmazkodtak a helyi ökológiai adottságokhoz, és a belőlük készült borokban felfedezhették Etyek-Buda termőterületének egyedi jellemzőit. Így vonták termesztésbe a XIX. század végén, a XX. század elején az Olasz rizlinget, Szürkebarátot, illetve a borvidéken meghatározó Chardonnay fajtát. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1350",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1350_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

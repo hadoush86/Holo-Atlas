@@ -1,0 +1,160 @@
+{
+ "id": "it-nebbiolo-d-alba",
+ "name": {
+  "local": "Nebbiolo d'Alba"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1213",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1213 — Nebbiolo d'Alba",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6504"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-nebbiolo-d-alba.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.91029,
+   44.7006
+  ],
+  "bbox": [
+   7.7563,
+   44.5454,
+   8.13765,
+   44.85659
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "nebbiolo"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "nebbiolo": "Nebbiolo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Nebbiolo d’Alba Short text description Wine Nebbiolo d’Alba Dop is a red wine obtained from the wine making of the Nebbiolo grapes. A wine widespread throughout Piedmont but in particular in Langa and Roero where it finds its natural habitat and expresses its characteristics. Color: ruby red tending to garnet; smell: fruity and characteristic; taste: dry velvety and harmonious with possible hint of wood. Minimum total volume alcoholic strength 12.0%vol for the Superior 12.5% vol Non-reducer extract 21 g/l, for the Superior 22g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Nebbiolo d’Alba Spumante e Spumante rosè Short text description The Nebbiolo d’Alba Spumante Dop and Nebbiolo d’Alba Spumante Rosè DOP is a sparkling wine obtained from the wine making of the Nebbiolo grapes. A wine widespread throughout Piedmont but in particular in Langa and Roero where it finds its natural habitat and expresses its characteristics. Color: ruby red more or less intense until the rose; Spuma: fine and persistent; Brightness: brilliant. ...",
+   "original": "Nebbiolo d’Alba Breve descrizione testuale Il Vino Nebbiolo d’Alba Dop è un vino rosso ottenuto dalla vinificazione delle uve Nebbiolo. Vino molto diffuso in tutto Piemonte ma in modo particolare in Langa e Roero dove trova il suo habitat naturale ed esprime al meglio le sue caratteristiche. Colore: rosso rubino tendente al granato; odore: fruttato e caratteristico; sapore: secco vellutato ed armonico con eventuale sentore di legno. Titolo alcolometrico volumico totale minimo 12,0%vol per il Superiore 12,5% vol Estratto non riduttore minimo 21 g/l, per ilò Superiore 22g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Nebbiolo d’Alba Spumante e Spumante rosè Breve descrizione testuale Il Vino Nebbiolo d’Alba Spumante Dop e Nebbiolo d’Alba Spumante Rosè DOP è un vino spumante ottenuto dalla vinificazione delle uve Nebbiolo. Vino molto diffuso in tutto Piemonte ma in modo particolare in Langa e Roero dove trova il suo habitat naturale ed esprime al meglio le sue caratteristiche. Colore: rosso rubino più o meno intenso fino al rosato; Spuma: fine e persistente; Limpidezza: brillante. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1213",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1213_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Nebbiolo d'Alba Nebbiolo is the variety that unites the productive destiny of the hills to the right and left of the Tanaro river. It is cultivated on the slopes better exposed to shelter from spring frosts. The area is characterized by the formation of the Rocche due to a particular geological phenomenon known as \"Taint of the Tanaro\" with which it is indicated the change of path of the river following a movement of the earth's crust. This particular evolution has led to the formation of alternating layers of sands, clays and limestone, which can be mixed differently depending on the areas and which are decisive in the aromas and structures of the wines of this area.",
+   "original": "DOC Nebbiolo d'Alba Il Nebbiolo è la varietà che accomuna le sorti produttive delle colline alla destra ed alla sinistra del fiume Tanaro. Viene coltivato sui versanti meglio esposti al riparo dalle gelate primaverili. La zona è caratterizzata dalla formazione delle Rocche dovuta ad un particolare fenomeno geologico noto come “cattura del Tanaro” con il quale si indica il cambiamento di percorso del fiume a seguito di un movimento della crosta terrestre. Questa particolare evoluzione ha portato alla formazione di strati alternati di sabbie, argille e calcare, che possono trovarsi miscelati in maniera diversa a seconda delle zone e che sono determinanti nei profumi e nelle strutture dei vini di quest’area.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1213",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1213_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

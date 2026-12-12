@@ -1,0 +1,327 @@
+{
+ "id": "de-pfalz",
+ "name": {
+  "local": "Pfalz"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1272",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1272 — Pfalz",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4651"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-pfalz.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.20328,
+   49.35516
+  ],
+  "bbox": [
+   7.82571,
+   48.99932,
+   8.4918,
+   49.71089
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "accent",
+   "acolon",
+   "albalonga",
+   "allegro",
+   "auxerrois",
+   "bacchus-weiss",
+   "blaufraenkisch",
+   "bolero",
+   "cabernet-carbon",
+   "cabernet-carol",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "helfensteiner",
+   "heroldrebe",
+   "hoelder",
+   "huxelrebe",
+   "johanniter",
+   "juwel",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "malingre-precoce",
+   "mariensteiner",
+   "merlot-noir",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "palas",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "prinzipal",
+   "prior",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-weiss",
+   "rondo",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "siegerrebe",
+   "silvaner-gruen",
+   "sirius",
+   "solaris",
+   "staufer",
+   "syrah",
+   "veltliner-gruen",
+   "wuerzer",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Früher Roter Malvasier N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Färbertraube N",
+    "why": "ambiguous: [4053, 4380, 12304]"
+   },
+   {
+    "name": "Roter Muskateller Rg",
+    "why": "ambiguous: [8186, 8248, 12931]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "allegro": "Allegro",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "bolero": "Bolero",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "malingre-precoce": "Früher Malingre",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "silvaner-gruen": "Grüner Silvaner",
+   "veltliner-gruen": "Grüner Veltliner",
+   "helfensteiner": "Helfensteiner",
+   "heroldrebe": "Heroldrebe",
+   "huxelrebe": "Huxelrebe",
+   "hoelder": "Hölder",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "mariensteiner": "Mariensteiner",
+   "merlot-noir": "Merlot",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "nobling": "Nobling",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "palas": "Palas",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "elbling-rot": "Roter Elbling",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "staufer": "Staufer",
+   "syrah": "Syrah",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer",
+   "muscat-hamburg": "Muscat Hamburg",
+   "optima": "Optima"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values, which must be reached for the specified wine varieties in order to be able to use the designation: •Existing alcohol content of at least 5.5% vol. for Beerenauslese etc. or 7.0% vol. for quality wine •Total alcohol content after enrichment max. 15% vol •Total sugar content according to Part A + B of Annex XIV to Regulation (EC) No 607/2009 Without prejudice to the conditions of use mentioned above in Part A of Annex XIV, the sugar content may not differ by more than 3 g/l and from Part B by more than 1 g/l from the indication on the label of the product. Flavour indication for still wine sugar content: dry If the sugar content does not exceed the following values: -4g/l or 9g/l, if the total acidity expressed in g/l of tartaric acid is not more than 2 g/l lower than the residual sugar content semi-dry If the sugar content exceeds the abovementioned maximum but does not exceed the following values: -12 g/l or -18 g/l, if the total acidity expressed in g per litre of tartaric acid is not more than 10 g/l lower than the residual sugar content. ...",
+   "original": "Analysemerkmale: Beschreibung des Weines/der Weine 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0% vol bei Qualitätswein •Gesamtalkoholgehalt nach Anreicherung max. 15%vol •Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil A darf der Zuckergehalt um nicht mehr als 3g/l und von Teil B um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. Geschmacksangabe bei Stillwein Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1272",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area Information giving the link in accordance with Article 118b(1)(a)(i) of Regulation (EC) No 1234/2007 8.1. Geographical conditions 8.1.1. Landscape and morphology Structural geologically, the Haardtrand and the Vorderpfälzer lowland belong to the Upper Rhine Trench, a tectonic trench quarry laid out in the NNE-SSW direction. The viticulture in the Pfalz region is limited to the Vorderpfalz or Rhine Palatinate; i.e. from the mountain edge of the Palatinate Forest in the west via the Haardtrand to the Vorderpfälzer Tiefland, which occupies the central and eastern part. The average altitude of the vineyard is about 170 meters above NN. The viticulture dominates in the area of the Haardtrand and on the lössbe Covered Riedels and plates. The largest slopes of up to 60% (steep slope) can be found in the west, in the edge regions of the Palatinate Forest and on the Haardtrand. On the Riedels and plates dominates the flat position (< 10% slope). The average slope for the entire vineyard of the Palatinate is about 4.5%. Calculating an average exposure result gives 140° (southeast) 8.1.2. Geology To the east, the Palatinate Forest passes into the hillside of the Haardtrand, which represents the actual breaking zone of the Upper Rhine Trench. This zone, which is only a few kilometres wide, shows a very heterogeneous geological structure. In addition to tertiary sediments, Mesozoic rocks are also found here in places. These rocks, in turn, are often overlaid in their entirety by more or less powerful quaternary deck sediments. A large part of the vines in the Pfalz wine-growing region stands on loess or loess loam. Also on the quaternary fluviatile clays, sands and gravel one finds the vine. In third place are the tertiary lime and marl. Growing areas on sandstones of the Rotlegend and Buntsandstein are of low overall distribution. Almost exotic rocks represent the limestones, marls and dolomites of mussel lime, Keupers and Juras. As absolute individual occurrences also appear volcanites of the Rotlegend and Tertiary as well as rocks of the Old Paleozoic. For soil formation, the loess or loess loam is the most important sediment. In it, parabrown earths, chernosems or pararendzines have developed. On the fluviatile sediments you find mainly regosols and brown earths, in alluvial areas also Vegen and Gley vegen. ...",
+   "original": "Angaben zum geografischen Gebiet Angaben, aus denen sich der Zusammenhang gemäß Verordnung (EG) Nr. 1234/2007 Artikel 118b Absatz 1 Buch-stabe a Ziffer i ergibt 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Strukturgeologisch gehören der Haardtrand und das Vorderpfälzer Tiefland zum Oberrheingraben, einem in NNE-SSW-Richtung angelegten tektonischen Grabenbruch. Der Weinbau im Anbaugebiet Pfalz beschränkt sich auf die Vorderpfalz bzw. Rheinpfalz; d.h. vom Gebirgsrand des Pfälzerwaldes im Westen über den Haardtrand zum Vorderpfälzer Tiefland, welches den zentralen und östlichen Teil einnimmt. Die durchschnittliche Höhenlage der Rebfläche beträgt etwa 170 Meter über NN. Der Weinbau dominiert im Bereich des Haardtrandes und auf den lössbedeckten Riedeln und Platten. Die größten Hangneigungen von bis zu 60% (Steillage) findet man im Westen, in den Randbereichen des Pfälzerwaldes und am Haardtrand. Auf den Riedeln und Platten dominiert die Flachlage (< 10% Hangneigung). Die durchschnittliche Hangneigung für die gesamte Rebfläche der Pfalz liegt bei ca. 4,5%. Berechnet man einen Durchschnittswert für die Exposition so erhält man als Ergebnis 140° (Südost) 8.1.2. Geologie Nach Osten geht der Pfälzerwald in den Hügelsaum des Haardtrandes über, der die eigentliche Bruchzone des Oberrheingrabens darstellt. Diese nur wenige Kilometer breite Zone zeigt einen sehr heterogenen geologischen Aufbau. Neben tertiären Sedimenten findet man hier auch stellenweise mesozoische Gesteine. Diese Gesteine wiederum sind in ihrer Gesamtheit häufig durch mehr oder weniger mächtige quartäre Decksedimente überlagert. Ein großer Teil der Reben im Weinbaugebiet Pfalz stockt auf Löss bzw. Lößlehm. Auch auf den quartären fluviatilen Lehmen, Sanden und Kiesen findet man die Weinrebe. Flächenmäßig an dritter Stelle sind die tertiären Kalke und Mergel zu nennen. Von insgesamt geringer Verbreitung sind Anbauflächen auf Sandsteinen des Rotliegend und Buntsandstein. Fast schon exotische Gesteine stellen die Kalke, Mergel und Dolomite des Muschelkalkes, Keupers und Juras dar. Als absolute Einzelvorkommen tauchen zudem Vulkanite des Rotliegend und Tertiärs sowie Gesteine des Altpaläozoikums auf. Für die Bodenbildung stellt der Löss bzw. Lösslehm das wichtigste Sediment dar. In ihm haben sich Parabraunerden, Tschernoseme oder Pararendzinen entwickelt. Auf den fluviatilen Sedimenten findet man überwiegend Regosole und Braunerden, in Auenbereichen auch Vegen und Gley-Vegen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1272",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

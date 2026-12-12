@@ -1,0 +1,226 @@
+{
+ "id": "it-galluccio",
+ "name": {
+  "local": "Galluccio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0250",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0250 — Galluccio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4852"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-galluccio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.95795,
+   41.37326
+  ],
+  "bbox": [
+   13.86123,
+   41.30596,
+   14.06487,
+   41.44107
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "ancellotta",
+   "barbera-nera",
+   "bellone",
+   "biancolella",
+   "cabernet-sauvignon",
+   "casavecchia",
+   "ciliegiolo",
+   "coda-di-volpe-bianca",
+   "fiano",
+   "forastera",
+   "greco",
+   "lagorthi",
+   "merlot-noir",
+   "montepulciano",
+   "muscat-a-petits-grains-blancs",
+   "pallagrello-bianco",
+   "pallagrello-nero",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "riesling-weiss",
+   "sangiovese",
+   "sciascinoso",
+   "silvaner-gruen",
+   "trebbiano-toscano",
+   "uva-di-troia",
+   "veltliner-gruen",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "ancellotta": "Ancellotta",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "casavecchia": "Casavecchia",
+   "ciliegiolo": "Ciliegiolo",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "greco": "Greco",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "pallagrello-bianco": "Pallagrello Bianco",
+   "pallagrello-nero": "Pallagrello Nero",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sciascinoso": "Sciascinoso",
+   "silvaner-gruen": "Sylvaner Verde",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "veltliner-gruen": "Veltliner",
+   "lagorthi": "Verdeca"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 2000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Galluccio Bianco Short text description Color: straw yellow more or less intense; Odor: delicate, fruity, characteristic; Flavour: fresh, dry, harmonious alcoholic strength minimum total volume: 11 % vol minimum total acidity: 5.0 g/l; extract not reduced minimum: 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Galluccio Rosso and Rosso Riserva Short text description Color: ruby red more or less intense tending to garnet with ageing; Odor: pleasant, delicate, characteristic; Flavour: fresh harmonious dry; minimum volume alcoholic strength: 11, 50 % vol red and 12% vol red reserves total acidity minimum: 5,0 g/l; extract not reduced minimum: 18,0 g/l. ...",
+   "original": "Galluccio Bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: delicato, fruttato, caratteristico; Sapore: fresco, secco, armonico titolo alcolometrico volumico totale minimo: 11 % vol acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Galluccio Rosso e Rosso Riserva Breve descrizione testuale Colore:rosso rubino più o meno intenso tendente al granato con l’invecchiamento; Odore: gradevole, delicato, caratteristico; Sapore: asciutto fresco armonico ; titolo alcolometrico volumico totale minimo: 11, 50 % vol rosso e 12% vol rosso riserva acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 18,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0250",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0250_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Galluccio The area is one of the richest for history and natural beauty. From classical times to wine production. The orography is represented by the slopes of the extinct volcano of Roccamonfina to the south, by the mountainous group with the peaks of Monte Camino and the Defense, the dorsal includes the summit of Monte Cesima and Monte Cavallo. Giannantonio Campano, the eminent humanist born in 1429 in Cavelle, describes the grape: “It is healthy, vigorous not inferior to the imitation honey.” A more historical notoriety, more recerecent, had the same wine “red of Conca”, which refers several times in texts dating and quoted again, since the 1960s, by Luigi Veronelli.",
+   "original": "Galluccio La zona è tra le più ricche per storia e bellezze naturalistiche. Vocata sin da epoca classica alla produzione di vino. L'orografia è rappresent tata dalle pendici del vulcano spento di Roccamonfina a sud, dal gruppo montagnoso con le cime di Monte Camino e la Difesa, la dorsale comprende la cima di Monte Cesima e di Monte Cavallo. Giannantonio Campano, l’eminente umanista nato nel 1429 a Cavelle, così descrive l’uva: “E’ sana,vigorosa non inferiore al miele imetteo\". Una notorietà storica, più recerecente, l’ha avuta lo stesso vino “rosso di Conca”, cui ci si riferisce più volte in testi risalenti e citato ancora, sin dagli anni sessanta, da Luigi Veronelli.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0250",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0250_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

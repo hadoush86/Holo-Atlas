@@ -1,0 +1,292 @@
+{
+ "id": "fr-touraine",
+ "name": {
+  "local": "Touraine"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-touraine-amboise",
+  "fr-touraine-azay-le-rideau",
+  "fr-touraine-chenonceaux",
+  "fr-touraine-mesland",
+  "fr-touraine-oisly"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0501",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin mousseux, Vin primeur, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0501 — Touraine",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2781"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-touraine.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.36499,
+   47.1556
+  ],
+  "bbox": [
+   0.05594,
+   46.83017,
+   1.53487,
+   47.58946
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "cot",
+   "gamay-noir",
+   "grolleau-gris",
+   "grolleau-noir",
+   "pineau-d-aunis",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris"
+  ],
+  "unresolved": [
+   {
+    "name": "Orbois B",
+    "why": "ambiguous: [562, 7675]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "cot": "Cot",
+   "gamay-noir": "Gamay",
+   "grolleau-gris": "Grolleau Gris",
+   "grolleau-noir": "Grolleau",
+   "pinot-meunier": "Meunier",
+   "pineau-d-aunis": "Pineau D'Aunis",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Sauvignon gris G. a) – Disposition générale :"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir N. b) – Disposition particulière :"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet- « gamay » sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chardonnay-blanc",
+   "grolleau-gris",
+   "pineau-d-aunis",
+   "pinot-gris",
+   "pinot-meunier",
+   "sauvignon-gris"
+  ],
+  "roles_version": "23 novembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4049",
+   "title": "Cahier des charges (PDO-FR-A0501, eAmbrosia attachment 4049)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, red, rosé wines and sparkling white and rosé wines. The still white, red and rosé wines have a minimum natural alcoholic strength by volume of 10%. Each batch of wine shall, after preparation, have the following analytical standards: -White and rosé wines have a fermentable sugar content (glucose + fructose) of 4 grams per litre or less and a total acidity of more than 3.5 grams per litre, expressed as tartaric acid. -Red wines have a fermentable sugar content (glucose + fructose) of 2 grams per litre or less. Malolactic fermentation is completed for red wines. The malic acid content is less than or equal to 0.3 grams per litre. -White and rosé wines produced without enrichment and having a minimum actual alcoholic strength by volume of 12.5% have a fermentable sugar content (glucose + fructose) of 6 grams per litre or less. In this case, the total acidity content is not less than 1 gram per litre, expressed as tartaric acid, than the fermentable sugar content (glucose + fructose). ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges, rosés et des vins mousseux blancs et rosés. Les vins tranquilles blancs, rouges et rosés présentent un titre alcoométrique volumique naturel minimum de 10%. Tout lot de vin présente, après conditionnement, les normes analytiques suivantes : -Les vins blancs et rosés présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre et une acidité totale supérieure à 3,5 grammes par litre, exprimée en acide tartrique. -Les vins rouges présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. La fermentation malolactique est achevée pour les vins rouges. La teneur en acide malique est inférieure ou égale à 0,3 gramme par litre. -Les vins blancs et rosés élaborés sans enrichissement et présentant un titre alcoométrique volumique acquis minimum de 12,5% présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 6 grammes par litre. Dans ce cas, la teneur en acidité totale n’est pas inférieure de plus de 1 gramme par litre ,exprimée en acide tartrique, à la teneur en sucres fermentescibles (glucose + fructose). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0501",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0501_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area presents itself as a softly undulating plateau, south-west of the Parisian Basin, and corresponds to an area of confluence on which, Cher, Indre and Vienna, come to join the Loire. The vineyard, located over a hundred kilometers, is organized along the valleys, with the exception of the wine Sologne, in the east, whose vineyard rests, in a plateau, between the Cher and the Loire. The geographical zones of the complementary geographical denominations \"Amboise\" and \"Mesland\" extend to the heart of the valleys that simmer, from west to east, along the Loire Valley, while the geographical area of the complementary geographical denomination \"Azay-le-Rideau\" borders the Indre Valley. The Cher Valley is home to the complementary geographical name \"Chononceaux\", while that of \"Oisly\" occupies the eastern plateau between the Loire and Cher. The general altitude rarely exceeds 100 metres or 120 metres in the territory of the 143 communes that make up the geographical area. The wines come from parcels which have been the subject of a rigorous and precise delimitation, inspired by the historical nuclei of production. These parcels include: - parcels with soils derived from flint clay, mixed with miocene sands, locally known as perruchous Bournais, - parcels with soils developed on flint or wig clays, or clay-calcar, stony, limestone-derived soils, locally known as aubuis; They are warm and permeable soils, which rest on the first slopes or \"coasts\" of the valleys; - parcels with valley soils, based on ancient terraces, locally known as graviers. The geographical area benefits from an oceanic climate, with a clear mitigation of its influence as soon as it moves towards the eastern part of the geographical area at the level of the meridian of Tours. Temperatures and precipitation are indicative of this mitigation, with precipitation of about 550 millimetres in the west, up to 650 millimetres in the east, and a greater thermal amplitude in the east, indicating a more degraded oceanic influence. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se présente comme un plateau mollement ondulé, au sud-ouest du Bassin Parisien, et correspond à une zone de confluence sur le territoire de laquelle, le Cher, l’Indre et la Vienne, viennent rejoindre la Loire. Le vignoble, implanté sur une centaine de kilomètres, s'organise le long des vallées, à l’exception de la Sologne viticole, à l’est, dont le vignoble repose, en situation de plateau, entre le Cher et la Loire. Les zones géographiques des dénominations géographiques complémentaires « Amboise » et « Mesland » s’étendent au cœur des vallées qui s’égrènent, d’ouest en est, le long du Val de Loire, tandis que la zone géographique de la dénomination géographique complémentaire « Azay-le-Rideau » borde la vallée de l'Indre. La vallée du Cher abrite en son aval la dénomination géographique complémentaire « Chenonceaux » tandis que celle de « Oisly » occupe le plateau oriental situé entre la Loire et le Cher. L’altitude générale dépasse rarement 100 mètres ou 120 mètres, sur le territoire des 143 communes qui composent la zone géographique. Les vins sont issus de parcelles ayant fait l’objet d’une délimitation rigoureuse et précise, inspirée des noyaux historiques de production. On distingue parmi ces parcelles : -les parcelles présentant des sols dérivés de l’argile à silex, auxquels sont mêlés des sables miocènes, sols dénommés localement « bournais perrucheux », -les parcelles présentant des sols développés sur des argiles à silex ou « perruches », ou des sols argilo-calcaires, pierreux, dérivés des calcaires, dénommés localement «aubuis»; ce sont des sols chauds et perméables, qui reposent sur les premières pentes ou « côtes » des vallées ; -les parcelles présentant des sols des vallées, reposant sur des terrasses d’alluvions anciennes, dénommés localement «graviers». La zone géographique bénéficie d’un climat océanique, avec une atténuation nette de son influence dès que l’on avance vers la partie orientale de la zone géographique à hauteur du méridien de Tours. Les températures et les précipitations témoignent de cette atténuation, avec des précipitations d’environ 550 millimètres, à l’ouest, qui vont jusqu’à 650 millimètres, à l’est, et une plus grande amplitude thermique, à l’est, signe d’une influence océanique dégradée plus marquée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0501",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0501_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

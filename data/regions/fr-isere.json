@@ -1,0 +1,154 @@
+{
+ "id": "fr-isere",
+ "name": {
+  "local": "Isère"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1153",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1153 — Isère",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8121"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "persan",
+   "viognier",
+   "jacquere",
+   "chardonnay-blanc",
+   "altesse",
+   "joubertin",
+   "gamay-noir",
+   "roussanne",
+   "syrah",
+   "pinot-noir",
+   "servanin",
+   "pinot-gris",
+   "mondeuse-noire",
+   "etraire-de-la-dui",
+   "verdesse",
+   "veltliner-fruehrot",
+   "corbeau"
+  ],
+  "unresolved": [
+   {
+    "name": "Arvine",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mècle",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1153",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1153_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-isere.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.63499,
+   45.28972
+  ],
+  "bbox": [
+   4.74211,
+   44.69593,
+   6.35817,
+   45.88327
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR714 Isère). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1153",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1153_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Isère\" is reserved for still red, rosé and white wines. The wines have a minimum natural alcoholic strength by volume of 9.5% vol. The content (minimum or maximum) of total acidity, volatile acidity, total sulphur dioxide, the total alcoholic strength by volume, shall be determined by Community regulations. Organoleptic characteristics The white wines produced are mostly dry wines, remarkable for their freshness and aromatic finesse. They can sometimes be presented as liquid wines. The red wines mostly have specific fruit notes of the grape(s) used.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Isère » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins présentent un titre alcoométrique volumique naturel minimal de 9.5% vol. Les teneurs (minimum ou maximum) en acidité totale, acidité volatile, en anhydride sulfureux total, le titre alcoométrique volumique total, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins blancs produits sont majoritairement des vins secs, remarquables par leur fraîcheur et leur finesse aromatique. Ils peuvent parfois se présenter sous forme de vins liquoreux. Les vins rouges présentent majoritairement des notes de fruits spécifiques du ou des cépages utilisés.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1153",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1153_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area , which occupies the territories of the Isère department, is located in the southeastern quarter of France, in the Rhône-Alpes region. The eastern part extends over the alpine massif, while the western part, reaching the Rhone Valley, consists of more moderate altitude hills. The alpine part consists of massifs whose altitudes exceed 2000 metres, separated by large valleys. The most western massifs are limestone (Chartrouse, Vercors, Dévoluy) while those more eastward are granite (Belledonne, Ecrins). The valleys, carved by the glaciers of the Quaternary, are wide and deep, often flat bottom. They are packed with glacial moraines and sometimes lake sediments. Between the Alps and the Rhône valley, the colline region of Lower Dauphiné has a substrate of tertiary molasses (stones from alpine erosion) partially masked by important quaternary moraine formations organized in cords forming elongated hills (700 meters east, 300 meters west) and wide marshy plains. To the north, Cremieu Island is a raised limestone plateau (400 to 450 metres) with clear slopes from the moraines. Morainic formations are particularly developed in the area. Although often very stony, they are usually very clayy in depth and therefore impermeable. The soils are clayy and acidic. At the edge of the calcareous alpine mountains, the vineyard grows on limestone shovels giving poor but well drained soils. The Isère presents an oceanic climate with mountain influences for the eastern and Mediterranean part of the plain. The annual rainfall is around 900 mm and the sunshine is about 2050 hours per year. The average annual temperature is nearly 12 °C in Grenoble, but the daily and annual thermal amplitudes are contrasted. The start of growing cycle of the vine is late but is largely compensated by summer heats. The area is quite windy. \"Bose\" (northern wind) and \"wind of the south\" are the dominant winds of the region. The annual rainfall is around 900 mm and the number of hours of sunshine is 2050 hours per year. The vineyard is located in sites with the most favourable climatic and topographical conditions. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique , qui occupe les territoires du département de l’Isère, se situe dans le quart sud-est de la France, dans la région Rhône-Alpes. La partie orientale s’étend sur le massif alpin, tandis que la partie occidentale, atteignant la vallée du Rhône, est formée de collines d’altitude plus modérée. La partie alpine est constituée de massifs dont les altitudes dépassent 2000 mètres, séparées par de larges vallées. Les massifs les plus occidentaux sont de nature calcaire (Chartreuse, Vercors, Dévoluy) tandis que ceux plus à l’est sont granitiques (Belledonne, Ecrins). Les vallées, sculptées par les glaciers du Quaternaire, sont larges et profondes, souvent à fond plat. Elles sont empâtées de moraines glaciaires et parfois de sédiments lacustres. Entre les Alpes et la vallée du Rhône, la région collinéenne du Bas-dauphiné possède un substrat de molasse tertiaire (grès issus de l’érosion alpine) partiellement masqué par d’importantes formations morainiques quaternaires organisées en cordons formant des collines allongées (700 mètres à l’est, 300 mètres à l’ouest) et de larges plaines marécageuses. Au nord, l’Ile Crémieu est un plateau calcaire surélevé (400 à 450 mètres) dont les versants sont dégagés des moraines. Les formations morainiques sont particulièrement développées dans la zone. Bien que souvent très caillouteuses, elles sont généralement très argileuses en profondeur et de ce fait imperméables. Les sols y sont argileux et acides. Aux abords des massifs alpins calcaires, le vignoble se développe sur des éboulis calcaires donnant des sols pauvres mais bien drainés. L'Isère présente un climat océanique à influences montagnardes pour la partie est et méditerranéennes dans la plaine. La pluviométrie annuelle se situe autour de 900 millimètres et l’ensoleillement est d’environ 2050 heures par an. La température moyenne annuelle est de près de 12 °C à Grenoble, mais les amplitudes thermiques journalières et annuelles sont contrastées. Le début de cycle de pousse de la vigne est tardif mais est largement compensé par les chaleurs estivales. La région est assez ventée. La « bise » (vent du nord) et le « vent du midi » sont les vents dominants de la région. La pluviométrie annuelle se situe autour de 900 mm et le nombre d’heures d’ensoleillement est de 2050 heures par an. Le vignoble est implanté dans des sites présentant des conditions climatiques et topographiques les plus favorables. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1153",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1153_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

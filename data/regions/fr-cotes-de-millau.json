@@ -1,0 +1,286 @@
+{
+ "id": "fr-cotes-de-millau",
+ "name": {
+  "local": "Côtes de Millau"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0596",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1684 of 28 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5539",
+     "title": "Cahier des charges (PDO-FR-A0596, eAmbrosia attachment 5539)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0596 — Côtes de Millau",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2201"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-millau.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.14916,
+   44.21518
+  ],
+  "bbox": [
+   2.68397,
+   44.00086,
+   3.21549,
+   44.21887
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chenin-blanc",
+   "duras",
+   "fer",
+   "gamay-noir",
+   "mauzac-blanc",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chenin-blanc": "Chenin",
+   "duras": "Duras",
+   "fer": "Fer",
+   "gamay-noir": "Gamay",
+   "mauzac-blanc": "Mauzac",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Duras",
+      "id": "duras"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Duras",
+      "id": "duras"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     }
+    ]
+   }
+  ],
+  "roles_version": "28 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins rouges : - La proportion de chacun des cépages principaux est supérieure ou égale à 30 % de l'encépagement ; - La proportion du cépage complémentaire est supérieure ou égale à 10% et inférieure ou égale à",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5539",
+   "title": "Cahier des charges (PDO-FR-A0596, eAmbrosia attachment 5539)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5539",
+    "title": "Cahier des charges (PDO-FR-A0596, eAmbrosia attachment 5539)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 28 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5539",
+    "title": "Cahier des charges (PDO-FR-A0596, eAmbrosia attachment 5539)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red, rosé and white wines The wines have a minimum natural alcoholic strength by volume of: -11% for red and rosé wines; -10.5% for white wines. The wines do not exceed, after enrichment, the total alcoholic strength by volume of: -12.5%, for white wines; -13%, for red and rosé wines. Any batch of wine ready to be marketed in bulk or packaged shall have a fermentable sugar content (glucose + fructose) of less than or equal to: -4 grams per litre, for white and rosé wines; -3 grams per litre, for red wines with a natural alcoholic strength by volume of less than or equal to 14%, and 4 grams per litre for red wines with an alcoholic strength by volume of more than 14%. Lots of red wine, ready to be marketed in bulk or packaged, have a malic acid content of less than or equal to 0.4 grams per litre. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down in Community regulations Organoleptic characteristics The red wines generally have a ruby red to garnet colour with bright red reflections and are characterized, in the nose and mouth, by aromas of red fruits. The tannins are melted and elegant. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges, rosés et blancs Les vins présentent un titre alcoométrique volumique naturel minimum de : -11 % pour les vins rouges et rosés ; -10,5 % pour les vins blancs. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de : -12,5%, pour les vins blancs ; -13%, pour les vins rouges et rosés. Tout lot de vin prêt à être commercialisé en vrac ou conditionné présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à : -4 grammes par litre, pour les vins blancs et rosés ; -3 grammes par litre, pour les vins rouges dont le titre alcoométrique volumique naturel est inférieur ou égal à 14%, et 4 grammes par litre pour les vins rouges dont le titre alcoométrique volumique est supérieur à 14%. Les lots de vin rouge, prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la règlementation communautaire Caractéristiques organoleptiques Les vins rouges présentent généralement une couleur rouge rubis à grenat avec des reflets rouges vifs et sont caractérisés, au nez et en bouche, par des arômes de fruits rouges. Les tanins sont fondus et élégants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0596",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0596_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled appellation of origin \"Côtes de Millau\" is located in the upper valley of Tarn, south-east of the department of Aveyron, in boundary with the department of Lozère. The Tarn, which takes its source at the foot of Mount Lozère, dug its valley in the Jurassic limestone causses, cutting them deeply and drawing true gorges, upstream of the city of Millau. The precisely defined parcels for grape harvest are distributed mainly on the slopes of the Tarn valley and some of its tributaries. The vines are installed, periodically, on a strip of nearly 50 kilometers along the river, but the width of which never exceeds 2 kilometers, since their settlement is limited to the middle of the slopes of the hillsides. Thus the geographical area extends over the territory of 17 communes, located on both sides of the Tarn valley. The most characteristic wine-growing soils are: - i.e. young soils on trias, non-calcareous, with sometimes acidic and leached characters, encountered southwest of Millau and west of Tarn, in the area of contact between liasic and metamorphic anterior causations of the Lévezou mountain; - be ground of stony collusions favourable to the cultivation of the vine, coming from the lands of the sedimentary formations of the Jurassic which constitute the plateaus of causses detailed by the Tarn and the Dourbie, met east of the Tarn and north of Millau. In the middle of the surrounding caussenard plateaus, culminating between 800 meters and 900 meters of altitude, dedicated to the pastures of the lacauna sheep producing milk for the controlled label of origin \"Rochefort\", the vines are nestled in the heart of the valley, in the middle of the orchards, especially cherry trees. Vine plots range from 350 metres to 500 metres above sea level. Local climatic data characterize a region that benefits from both continental and Mediterranean influences, with low rainfalls regularly spread over the year (average annual rainfall of 670 mm) and moderate temperatures (10°C on average annually). However, variations in topography, altitude and orientation in the valley give rise to a wide variety of mesoclimates. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Côtes de Millau » est située dans la haute vallée du Tarn, au sud-est du département de l’Aveyron, en limite avec le département de la Lozère. Le Tarn, qui prend sa source au pied du Mont Lozère, a creusé sa vallée dans les causses calcaires jurassiques, les entaillant profondément et dessinant de véritables gorges, en amont de la ville de Millau. Les parcelles précisément délimitées pour la récolte des raisins sont réparties principalement sur les versants de la vallée du Tarn et de certains de ses affluents. Les vignes sont installées, de manière discontinue, sur une bande de près de 50 kilomètres le long de la rivière, mais dont la largeur n’excède jamais 2 kilomètres, puisque leur implantation est limitée au milieu des versants des coteaux. Ainsi la zone géographique s’étend sur le territoire de 17 communes, situées de part et d’autre de la vallée du Tarn. Les sols viticoles les plus caractéristiques sont : -soit, des sols jeunes sur grés du Trias, non calcaires, avec parfois des caractères acides et lessivés, rencontrés au sud–ouest de Millau et à l’ouest du Tarn, dans la zone de contact entre les avants causses liasiques et les roches métamorphiques de la montagne du Lévézou ; -soit, des sols de colluvions caillouteuses favorables à la culture de la vigne, issues des terrains de formations sédimentaires du Jurassique qui constituent les plateaux des causses entaillés par le Tarn et la Dourbie, rencontrés à l’est du Tarn et au nord de Millau. Au milieu des plateaux caussenards environnants, culminants entre 800 mètres et 900 mètres d’altitude, voués aux pâturages des brebis lacaunaises produisant du lait pour l’appellation d’origine contrôlée « Roquefort », les parcelles de vigne sont nichées au cœur de la vallée, au milieu des vergers, de cerisiers notamment. Les parcelles de vigne s’étagent entre 350 mètres et 500 mètres d’altitude. Les données climatiques locales caractérisent une région qui bénéficie tout à la fois des influences continentales et méditerranéennes, avec des pluies faibles réparties régulièrement sur l’année (pluviométrie annuelle moyenne de 670 millimètres) et des températures modérées (10°C en moyenne annuelle). Cependant, les variations de topographie, d’altitude et d’orientation rencontrées dans la vallée, donnent naissance à une grande variété de mésoclimats. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0596",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0596_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

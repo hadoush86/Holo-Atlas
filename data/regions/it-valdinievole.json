@@ -1,0 +1,338 @@
+{
+ "id": "it-valdinievole",
+ "name": {
+  "local": "Valdinievole"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1512",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-23",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1512 — Valdinievole",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6641"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valdinievole.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.72834,
+   43.90736
+  ],
+  "bbox": [
+   10.64772,
+   43.78881,
+   10.94202,
+   44.02638
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "albana-bianca",
+   "albarola",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "barsaglina",
+   "biancone",
+   "bonamico",
+   "bracciola-nera",
+   "bruni-54",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "caloria",
+   "canaiolo-nero",
+   "canina-nera",
+   "carignan-noir",
+   "carmenere",
+   "cesanese-d-affile",
+   "ciliegiolo",
+   "clairette-blanche",
+   "colombana-nera",
+   "cot",
+   "durella",
+   "fiano",
+   "foglia-tonda",
+   "gamay-noir",
+   "gralima",
+   "grand-noir",
+   "grechetto-bianco",
+   "greco",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "lambrusco-maestri",
+   "maiolica",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "malvasia-nera-di-brindisi",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mazzese",
+   "merlese",
+   "merlot-noir",
+   "monastrell",
+   "mondeuse-noire",
+   "montepulciano",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "nocchianello-nero",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "pinot-noir",
+   "pollera-nera",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "roussin",
+   "sagrantino",
+   "sangiovese",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "sciaccarello",
+   "semillon",
+   "syrah",
+   "tempranillo-tinto",
+   "teroldego",
+   "terzi-1",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vermentino-nero",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "biancone": "Biancone",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "clairette-blanche": "Clairette",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "bruni-54": "Incrocio Bruni 54",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "rollo": "Livornese Bianca",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vermentino-nero": "Vermentino Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.5,
+   "max_yield_kg_ha": 11500.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Valdinievole Bianco Short text description Color: yellow tending to pale golden straw; Odor: pleasant, with scents of flowers and fruits: Flavor: dry, harmonious, persistent; Minimum total volume alcoholic strength: 11,00% vol; Minimum total acid: 5.5 g/l; Extract not reducer minimum 17.5 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.50 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Valdinievole Upper White Short text description Color: straw yellow tending to light golden; Odor: pleasant, with scents of flowers and fruits: Flavor: dry, harmonious, persistent; Minimum total volume alcoholic strength: 11.50% vol; Minimum total acid: 5.5 g/l; Extract not reducer minimum 17.5 g/l. ...",
+   "original": "Valdinievole Bianco Breve descrizione testuale Colore: giallo tendente al paglierino dorato chiaro; Odore: gradevole, con sentori di fiori e frutta: Sapore: secco, armonico, persistente; Titolo alcolometrico volumico totale minimo: 11,00% vol; Acidità totale minima: 5,5 g/l; Estratto non riduttore minimo 17,5 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Valdinievole Bianco superiore Breve descrizione testuale Colore: giallo paglierino tendente al dorato chiaro; Odore: gradevole, con sentori di fiori e frutta: Sapore: secco, armonico, persistente; Titolo alcolometrico volumico totale minimo: 11,50% vol; Acidità totale minima: 5,5 g/l; Estratto non riduttore minimo 17,5 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1512",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1512_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Valdinievole\" The territory is homogeneous due to pedoclimatic and hydrogeological characteristics. The rainfall is uniform and varies between 800 and 1000 mm/years in the plain and between 1000 and 1400 on the hill. The maximum concentration of cultivation is found in the range from 50 to 300 m asl. The exposure of the area, open to the sea winds that mitigate the climate of Valdinievole, is optimal for the cultivation and maturation of grapes and affects the temperature of the cellars and the conditions of winemaking, becoming a characteristic element of wine. The red wines are characterized by the mixed polyvitigno grapes of the Tuscan tradition. Among the predominant vines Sangiovese and Canaiolo nero.",
+   "original": "DOC \"Valdinievole\" Il territorio è omogeneo per caratteristiche pedoclimatiche e idrogeologiche.La piovosità è uniforme e varia tra 800 e 1000 mm/annui in pianura e tra 1000 e 1400 in collina. La massima concentrazione della coltivazione si trova nella fascia che va da 50 a 300 m slm. L’esposizione dell’area, aperta ai venti di mare che mitigano il clima della Valdinievole, è ottimale per la coltivazione e maturazione dell’uva e condiziona la temperatura delle cantine e le condizioni di vinificazione, divenendo elemento caratterizzante del vino. I vini rossi si caratterizzano per gli uvaggi misti polivitigno della tradizione toscana. Tra i vitigni predominanti Sangiovese e Canaiolo nero.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1512",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1512_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

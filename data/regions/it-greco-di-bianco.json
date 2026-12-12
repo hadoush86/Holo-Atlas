@@ -1,0 +1,190 @@
+{
+ "id": "it-greco-di-bianco",
+ "name": {
+  "local": "Greco di Bianco"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0617",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0617 — Greco di Bianco",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4662"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-greco-di-bianco.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.1099,
+   38.11617
+  ],
+  "bbox": [
+   16.04786,
+   38.09504,
+   16.16181,
+   38.13553
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "guardavalle",
+   "guarnaccia",
+   "malvasia-bianca",
+   "manzoni-bianco",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "pecorello",
+   "pinot-blanc",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "guardavalle": "Guardavalle",
+   "guarnaccia": "Guarnaccia",
+   "malvasia-bianca": "Malvasia Bianca",
+   "manzoni-bianco": "Manzoni Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "pecorello": "Pecorello",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 45.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Greco di Bianco” Short description of the textual color: yellow tending to gilded with any amber reflections; odor: alcoholic, ethereal, characteristic of wine: taste: sweet or sweet, soft, warm, harmonious with characteristic aftertaste. minimum total volume alcoholic strength: 17.00% vol; extract not reducer minimum: 30.0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Alcoholic title 14,00 effective minimum (in % vol): Minimum total acidity: 6.0 grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "“Greco di Bianco” Breve descrizione testuale colore: giallo tendente al dorato con eventuali riflessi ambrati; odore: alcolico, etereo, caratteristico del vino: sapore: amabile o dolce, morbido, caldo, armonico con caratteristico retrogusto. titolo alcolometrico volumico totale minimo: 17,00% vol; estratto non riduttore minimo: 30,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 14,00 effettivo minimo (in % vol): Acidità totale minima: 6,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0617",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0617_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Greco di Bianco The area includes the entire administrative territory of the municipality of Bianco and in part the municipality of Casignana all in the province of Reggio Calabria. The Greek of White is produced with a variety of grapes grown on the Ionian coasts of Calabria since the times of Magna Graecia when it was called \"amine\" or \"non red\". The legend traces this wine back to the 7th century BC, when a Greek colony brought the first branches of the vine landing in today's Cape Bruzzano, in the municipality of Bianco. It is a white wine \"passito\" made from grapes that, before being squeezed, are dried in the sun on graticci of reeds or in forced air dryers and undergo a weight reduction",
+   "original": "Greco di Bianco La zona comprende l'intero territorio amministrativo del comune di Bianco e in parte il Comune di Casignana tutti nella provincia di Reggio Calabria.Il Greco di Bianco è prodotto con una varietà di uva coltivata sulle coste ioniche della Calabria sin dai tempi della Magna Grecia quando veniva chiamata \"aminea\" ovvero \"non rossa\".La leggenda fa risalire questo vino al VII° sec. a.C., quando un colono greco portò i primi tralci della vite sbarcando nell’odierno Capo Bruzzano, nel territorio comunale di Bianco.E' un vino bianco \"passito\" ricavato da uve che, prima di essere spremute, vengono appassite al sole su graticci di canne o in essiccatoi ad aria forzata e subiscono una riduzione di peso",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0617",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0617_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

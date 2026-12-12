@@ -1,0 +1,205 @@
+{
+ "id": "it-villamagna",
+ "name": {
+  "local": "Villamagna"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0883",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0883 — Villamagna",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3028"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-villamagna.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.1923,
+   42.30536
+  ],
+  "bbox": [
+   14.11936,
+   42.2609,
+   14.26405,
+   42.34991
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "cot",
+   "dolcetto",
+   "gaglioppo",
+   "garnacha-tinta",
+   "maiolica",
+   "marzemino",
+   "merlot-noir",
+   "montepulciano",
+   "nebbiolo",
+   "pinot-noir",
+   "primitivo",
+   "refosco-nostrano",
+   "sangiovese",
+   "syrah",
+   "tannat",
+   "terrano",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "ciliegiolo": "Ciliegiolo",
+   "dolcetto": "Dolcetto",
+   "gaglioppo": "Gaglioppo",
+   "maiolica": "Maiolica",
+   "cot": "Malbech",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-nostrano": "Refosco Nostrano",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "terrano": "Terrano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 1600.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Villamagna reserve Short text description Color: intense ruby red, tending to garnet with ageing; Odore: fruity, intense, sometimes ethereal and spicy; Taste: full, dry, harmonious. minimum total volume alcoholic strength: 13.5% dry extract does not reduce: 32 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Villamagna Short text description Color: intense ruby red, tending to garnet with ageing; Bouquet: fruity, intense, characteristic; Taste: full, dry, harmonious. minimum total volume alcoholic strength: 13% vol. dry extract not reducing: 30 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Villamagna riserva Breve descrizione testuale Colore: rosso rubino intenso, tendente al granato con l'invecchiamento; Odore: fruttato, intenso, talvolta etereo e speziato; Sapore: pieno, asciutto, armonico. titolo alcolometrico volumico totale minimo: 13,5%. estratto secco non riduttore: 32 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Villamagna Breve descrizione testuale Colore: rosso rubino intenso, tendente al granato con l'invecchiamento; Odore: fruttato, intenso, caratteristico; Sapore: pieno, asciutto, armonico. titolo alcolometrico volumico totale minimo: 13% vol. estratto secco non riduttore: 30 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0883",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0883_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Villamagna The horographic of the territory of the municipality of Villamagna and the nearby municipalities is characterized by large sunny hills well exposed to meridian that, thanks to the presence of the imposing massif of Maiella, favorably attracts current areas and remarkable thermal excursions, creating optimal conditions for the production of Montepulciano grapes with high quality characteristics. The interaction of these natural factors with human ones, linked to tradition and modern techniques of cultivation and wine making, allow to obtain red wines with strong distinctive elements, typical, characterized by intense aromas, of great structure and complexity.",
+   "original": "DOC Villamagna L’orografica del territorio del comune di Villamagna e dei comuni vicini è caratterizzata da ampie colline assolate ben esposte a meridione che,grazie alla presenza dell’imponente massiccio della Maiella,risentono favorevolmente delle correnti aree giornaliere oltre che delle notevoli escursioni termiche,creando condizioni ottimali per la produzione di uve Montepulciano dalle elevate caratteristiche qualitative.L’interazione di questi fattori naturali con quelli umani,legati alla tradizione nonché alle moderne tecniche di coltivazione e vinificazione, consentono di ottenere vini rossi con forti elementi distintivi, tipici, caratterizzati da profumi intensi, di grande struttura e complessità.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0883",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0883_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

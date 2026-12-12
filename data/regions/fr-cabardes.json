@@ -1,0 +1,248 @@
+{
+ "id": "fr-cabardes",
+ "name": {
+  "local": "Cabardès"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1011",
+  "status": "registered",
+  "year_created": {
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5279",
+     "title": "Cahier des charges (PDO-FR-A1011, eAmbrosia attachment 5279)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 12 février 1999 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1777 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5279",
+     "title": "Cahier des charges (PDO-FR-A1011, eAmbrosia attachment 5279)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1011 — Cabardès",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1341"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cabardes.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.37861,
+   43.27952
+  ],
+  "bbox": [
+   2.16623,
+   43.22552,
+   2.42918,
+   43.36585
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cinsaut",
+   "cot",
+   "fer",
+   "garnacha-tinta",
+   "merlot-noir",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cinsaut": "Cinsaut",
+   "cot": "Cot",
+   "fer": "Fer",
+   "garnacha-tinta": "Grenache",
+   "merlot-noir": "Merlot",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     }
+    ]
+   }
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion des cépages cabernet franc N, cabernet-sauvignon N et merlot N, ensemble ou séparément, est supérieure ou égale à 40 % de l'encépagement. - La proportion des cépages grenache N et syrah N, ensemble ou séparément, est supérieure ou égale à 40 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5279",
+   "title": "Cahier des charges (PDO-FR-A1011, eAmbrosia attachment 5279)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5279",
+    "title": "Cahier des charges (PDO-FR-A1011, eAmbrosia attachment 5279)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red and rosy dry wines. Rosé wines have a minimum natural alcoholic strength by volume of 12%. Red wines have a minimum natural alcoholic strength by volume of 12.5%. At the stage of packaging and marketing to the consumer, red wines have a malic acid content of less than or equal to 0.4 grams per litre. Red wines with a natural alcoholic strength by volume of less than or equal to 14% have a fermentable sugar content (glucose + fructose) of less than or equal to 3 grams per litre at the stage of packaging and marketing to the consumer; Red wines with an alcoholic strength by volume exceeding 14 % have a fermentable sugar content (glucose + fructose) of 4 grams per litre or less; rosé wines have a fermentable sugar content (glucose + fructose) of 4 grams per litre or less; The total acidity, volatile acidity, total sulphur dioxide and total alcoomeric strength are those laid down by Community legislation. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges et rosés. Les vins rosés présentent un titre alcoométrique volumique naturel minimum de 12 %. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12,5 %. Au stade du conditionnement et de la mise en marché à destination du consommateur les vins rouges, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement et de la mise en marché à destination du consommateur les vins rouges ayant un titre alcoométrique volumique naturel inférieur ou égal à 14% présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égal à 3 grammes par litre; les vins rouges ayant un titre alcoométrique volumique supérieur à 14% présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égal à 4 grammes par litre; les vins rosés présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égal à 4 grammes par litre; Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total et le titre alcoomètrique total sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1011",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1011_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Adjoined to the Black Mountain dominated by the Pic de Nore (1211 meters), the geographical area presents itself as a balcony inclined on a gentle slope towards the valley of the Aude with stunning views of the Pyrenean massif. Over 20 kilometres long and 12 kilometres wide, the geographical area is divided according to the streams descending from the Black Mountain, between the Lampy in the east and the hills separating it from the \"Minervois\" region in the west. The geographical area is based on various geological formations, resulting from the surrection of the Pyrenees, which are represented by, from north to south: - the formations of shales and gneiss of the primary base, at the origin of a rugged relief with an altitude of more than 350 meters. - calcareous causes of the Tertiary forming a tabular relief at an altitude between 350 meters and 200 meters. -Molases of the Tertiary resting on a hilly relief are altitude is between 200 meters and 100 meters, and are covered, locally, by the high and medium terrace of the Fresquel dated from the Quaternary. In this diverse geological context, the precisely defined parcel area for the harvest of grapes classifies plots with varying but still stony soils: - on the ancient siliceous formations of the Black Mountain, the soils are stony with argilo-sable matrix when they are developed on shale or decompose into granitic arenas on the gneiss - on limestone causations, the soils are red, stony, alternating with more mary soils; - on molasses, the soils are sandy to slender; -Finally, on the old terraces, the floors are stony, leached and well drained. The geographical area enjoys a peri-Mediterranean transition climate with Atlantic influences. This results mainly in a attenuated summer dryness. This period of water deficit, characteristic of the Mediterranean climate, usually lasts only from 15 July to 10 August (average over 30 years), thus allowing the soil to maintain a good water reserve. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Adossé à la Montagne Noire dominé par le Pic de Nore (1211 mètres), la zone géographique se présente comme un balcon incliné en pente douce vers la vallée de l’Aude avec une vue imprenable sur le massif pyrénéen. Sur 20 kilomètres de long et 12 kilomètres de large, la zone géographique se compartimente au gré des ruisseaux descendant de la Montagne Noire, entre le Lampy, à l’est, et les collines le séparant de la région du « Minervois », à l’ouest. La zone géographique repose sur des formations géologiques variées, conséquence de la surrection des Pyrénées, et qui sont représentées par, du nord au sud : -des formations de schistes et de gneiss du socle primaire, à l’origine d’un relief accidenté d’une altitude supérieure à 350 mètres. -des causses calcaires du Tertiaire formant un relief tabulaire d’une altitude comprise entre 350 mètres et 200 mètres. -des molasses du Tertiaire reposant sur un relief collinaire sont l'altitude est comprise entre 200 mètres et 100 mètres, et qui sont recouvertes, localement,par les hautes et moyennes terrasse du Fresquel datées du Quaternaire. Dans ce contexte géologique diversifié, l’aire parcellaire précisément délimitée pour la récolte des raisins classe les parcelles présentant des sols variés mais toujours caillouteux : -sur les formations anciennes siliceuses de la Montagne Noire, les sols sont caillouteux à matrice argilo-sableuse lorsqu’ils sont développés sur schistes ou se décomposent en arènes granitiques sur les gneiss -sur les causses calcaires, les sols sont rouges, caillouteux, alternant avec des sols plus marneux ; -sur les molasses, les sols sont sablo-limoneux à gréseux ; -enfin, sur les terrasses anciennes, les sols sont caillouteux, lessivés et bien drainés. La zone géographique bénéficie d’un climat de transition périméditerranéen à influences atlantiques. Ceci se traduit principalement par une sècheresse estivale atténuée. Cette période de déficit hydrique, caractéristique du climat méditerranéen, ne dure ici habituellement que du 15 juillet au 10 août (moyenne sur trente ans), et permet ainsi aux sols de conserver une bonne réserve hydrique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1011",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1011_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

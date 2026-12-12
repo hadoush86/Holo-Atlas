@@ -1,0 +1,217 @@
+{
+ "id": "it-bagnoli-friularo",
+ "name": {
+  "local": "Bagnoli Friularo",
+  "alt": [
+   "Friularo di Bagnoli"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0467",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-12",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0467 — Bagnoli Friularo / Friularo di Bagnoli",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4722"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bagnoli-friularo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.85536,
+   45.23957
+  ],
+  "bbox": [
+   11.69669,
+   45.1469,
+   12.02197,
+   45.33226
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "cavrara",
+   "corbina",
+   "cot",
+   "julius",
+   "manzoni-moscato",
+   "marselan",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "pinot-noir",
+   "prior",
+   "raboso-piave",
+   "raboso-veronese",
+   "refosco-dal-peduncolo-rosso",
+   "regent",
+   "syrah",
+   "turchetta",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cavrara": "Cavrara",
+   "corbina": "Corbina",
+   "cot": "Malbech",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "syrah": "Syrah",
+   "turchetta": "Turchetta",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "prior": "Prior"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Bagnoli Friularo\" or \"Friularo di Bagnoli\" also reserve, late harvest, passito, all also in classic version. Short text description The Friularo is a red wine with a high polyphenol content that gives young wines a brilliant ruby red color; evolving it takes deeper, dark and grenades. The taste has strong acidity and strong tannicity, typical characteristics of the type that allow the wine a unique resistance to aging in wood and bottle. The young wine has a red fruit aroma, including marasca, plum and cherry; the evolution highlights aromas of fruit in spirit, floral sensations including pink and strong spice of tobacco, cinnamon, cocoa and vanilla. Alcoholic title vol. min. 11,50 % extract not reducer min.24,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "\"Bagnoli Friularo\" o \"Friularo di Bagnoli\" anche riserva, vendemmia tardiva, passito, tutti anche in versione classico. Breve descrizione testuale Il Friularo è un vino rosso con elevato tenore in polifenoli che conferisce ai vini giovani un colore rosso rubino brillante; evolvendo assume tonalità più profonde, cupe e granate. Al sapore presenta acidità spiccata e forte tannicità, tipiche caratteristiche della tipologia che permettono al vino una singolare resistenza all’invecchiamento in legno e in bottiglia. Il vino giovane presenta un aroma di frutta rossa, tra cui spiccano marasca, prugna e ciliegia; l’evoluzione evidenzia profumi di frutta sotto spirito, sensazioni floreali tra cui la rosa e forti speziature di tabacco, cannella,cacao e vaniglia. Titolo alcolometrico vol tot. min. 11,50 % estratto non riduttore min.24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0467",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0467_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The nutritive availability of rich soils in organic substance develops in the plant a balanced vegetative wall that maximizes the photosynthetic capacity of the foliar system and accumulates in the poloiphenol and characteristic anthocyanins bunch, of the typical hint of marasca and red fruit shredder. The great minerality of the soils determines sapid notes with almost sulphurous sensations and a rich organoleptic heritage. The breezes that arrive periodically from the sea prevent especially in summer, the stagnation of moisture, creating an ideal climate for the complete maturation of the grapes, a factor that favors the traditional techniques of drying the grapes in plant and fruit.",
+   "original": "Bagnoli Friularo (it) / Friularo di Bagnoli La disponibilità nutritiva dei terreni ricchi in sostanza organica sviluppa nella pianta un’equilibrata parete vegetativa che massimizza la capacità fotosintetizzante dell’apparato fogliare e accumula nel grappolo poloifenoli ed antociani caratteristici, del tipico sentore di marasca e frutta rossa stramatura. La grande mineralità dei suoli determina note sapide con sensazioni quasi solfuree e un ricco patrimonio organolettico. Le brezze che arrivano periodicamente dal mare impediscono specialmente d’estate, il ristagno dell'umidità, creando un clima ideale per la completa maturazione delle uve, fattore che favorisce le tecniche tradizionali di appassimento delle uve in pianta e in fruttaio.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0467",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0467_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

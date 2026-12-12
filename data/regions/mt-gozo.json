@@ -1,0 +1,212 @@
+{
+ "id": "mt-gozo",
+ "name": {
+  "local": "Gozo",
+  "alt": [
+   "Għawdex"
+  ]
+ },
+ "country": "MT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-MT-A1629",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-MT-A1629 — Gozo / Għawdex",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7082"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/mt/mt-gozo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.2582,
+   36.04671
+  ],
+  "bbox": [
+   14.18377,
+   36.00383,
+   14.3505,
+   36.08232
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "carmenere",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "garnacha-tinta",
+   "gellewza",
+   "girgentina-blanche",
+   "insolia-nera",
+   "merlot-noir",
+   "monastrell",
+   "montepulciano",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto",
+   "trebbiano-nero",
+   "verdot-petit",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Lambrusco N",
+    "why": "ambiguous: [32, 6688, 10680]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "carmenere": "Carmenere",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin Blanc",
+   "gellewza": "Gellewza",
+   "girgentina-blanche": "Girgentina",
+   "garnacha-tinta": "Grenache",
+   "insolia-nera": "Insolia",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "muscat-of-alexandria": "Moscato D'Alessandria",
+   "moscato-giallo": "Moscato Giallo",
+   "monastrell": "Mourvedre",
+   "calabrese": "Nero D'Avola",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "primitivo": "Primitivo",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-nero": "Trebbiano",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytic characteristics: Minimum total and actual alcoholic strength by volume: -Dry wines: a minimum total and actual alcoholic strength by volume of 11.0% vol. for white and rosé wines, and 11.5% vol. for red wines. -Medium dry wines: minimum total alcoholic strength by volume of 11.0% vol. and minimum actual alcoholic strength by volume of 10.0% vol. for white, rosé and red wines. -Sweet wines: minimum total alcoholic strength by volume of 13.0% vol. and minimum actual alcoholic strength by volume of 10.0% vol. for white, rosé and red wines. -Sparkling wines: 11.0% vol. for white, rosé and red wines. Minimum reduced dry extract: 16g/L for white wines and 15g/L for sparkling white wines; 17g/L for rosé wines and 16g/L for sparkling rosé wines; to 20g/lL for red wines and 18g/L for sparkling red wines. Minimum titratable acidity expressed as tartaric acid: 4.5 g/L for dry white wines, 4.0g/L for other still white, rosé and red wines and 5.0g/L for sparkling white, rosé and red wines. Maximum volatile acidity (expressed as acetic acid): 1.2 g/L for red wines and 1.0 g/L for white and rosé wines Organoleptic characteristics: Clarity: Clear to brilliant Colour: Light straw to golden yellow (for oak aged) white wines -pale to intense pink for rosé wines and ruby to intense red (with a brownish tint for aged wines) for red wines. Aroma and taste: Characteristic and harmonious. …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-MT-A1629",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-MT-A1629_sd0.txt. Official text in English"
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Gozo's climate is strongly influenced by the sea and is typically Mediterranean. Winters are mild, with the occasional short chilly period brought about by the north and north-easterly winds from central Europe. Summers are hot, dry and very sunny. Day-time temperatures in summer are often mitigated by cooling sea breezes, but in spring and autumn a very hot Sirocco wind from Africa occasionally brings non-seasonal high temperatures and humidity. The monthly mean air o o temperature ranges from 9.4 C (during the winter period) to 31.5 C (during the summer period). August is on average the hottest month, February the coolest. The annual pattern of the rainy winters is followed by the dry, generally rainless summers. The average total rainfall of the Maltese Islands is 553.1 mm. The month with the highest precipitation is December, amounting to 17.3% of the total annual precipitation. The summer period between June and August represents barely 2% of the total rainfall. The period October-December accounts for around 65% of the total annual precipitation. The soil in the island of Gozo is mostly clay soil (carbonate raw soil) with some small areas consisting of other soil types, such as a sandy soil found in the Ramla Valley of Gozo. These soils are rarely deeper than one meter and are slightly to moderately alkaline (pH between 7.3 and 8.5). The underlying rock is mostly friable, porous limestone, which the roots can penetrate to access water. In the past, most vineyards were planting in these clay soils, especially the traditional goblet type, non-irrigated vineyards. Details of the product: Wine grapes in Gozo, generally mature up to a week later than their varietal counterparts cultivated in Malta. The wines that result, are characterised by enhanced flavours, good structure and balance, whilst lacking a harsh acidity. In particular the wines retain a good pH and total acid level even in the case of very mature grapes. Causal interaction: The higher clay content of the soils in Gozo, when compared to Malta, represents a cooler environment for the vine roots than sandy or loamy soils, which results in a lower pH of Gozitan wines. The island of Gozo also exhibits a much higher salinity than the island of Malta. This is due to the relative small size of the island and the cliff topography situated in coastal areas, which happens to be the direction of the prevailing winds, which causes the spray of waves hitting the cliffs during storms to be carried inland. …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-MT-A1629",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-MT-A1629_sd0.txt. Official text in English"
+    }
+   ]
+  }
+ }
+}

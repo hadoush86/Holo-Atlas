@@ -1,0 +1,247 @@
+{
+ "id": "fr-limoux",
+ "name": {
+  "local": "Limoux"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0921",
+  "status": "registered",
+  "year_created": {
+   "value": 1959,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+     "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 21 février 1959 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin mousseux, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1788 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+     "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0921 — Limoux",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 761"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-limoux.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.18776,
+   43.05723
+  ],
+  "bbox": [
+   2.07189,
+   42.90032,
+   2.37374,
+   43.1282
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "cot",
+   "garnacha-tinta",
+   "mauzac-blanc",
+   "merlot-noir",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "cot": "Cot",
+   "garnacha-tinta": "Grenache",
+   "mauzac-blanc": "Mauzac",
+   "merlot-noir": "Merlot",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet- sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "mauzac-blanc",
+   "syrah"
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "a) COULEUR DES VINS, TYPE DE PRODUIT, RÈGLES DE PROPORTION À MENTIONS COMPLEMENTAIRES L'EXPLOITATION - la proportion du cépage merlot N est supérieure ou égale à 50 % de l'encépagement ; Vins rouges - La proportion des cépages grenache N, cot N, syrah N, ensemble ou séparément, est supérieure ou égale à 30 % de l'encépagement Vins mousseux susceptibles de bénéficier de la La proportion du cépage mauzac B est supérieure mention « blanquette de Limoux » ou égale à 90 % de l'encépagement b) - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, et dont l'exploitation : - dispose d'une superficie classée au sein de l'aire parcellaire délimitée inférieure à 1,50 hectare ; et - respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+   "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6203",
+    "title": "Cahier des charges (PDO-FR-A0921, eAmbrosia attachment 6203)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The controlled label of origin \"Limoux\" is reserved for white and red still wines and white sparkling wines and white sparkling wines of quality. a) -The still wines have a natural alcoholic strength by volume of 12%. (b) -Floor wines with the designation \"Limoux blanquette\" have a natural alcoholic strength by volume of 9.5%; •a minimum alcoholic strength by volume of 6 %. -Batches of still wines, ready to be marketed in bulk or packaged, have a content of fermentable sugars (glucose and fructose) corresponding to the following values: MAXIMUMTENEUR IN FERMENT SUGRES COLOR OF VINS (glucose + fructose) (grams per litre) Red wine (with a natural alcoholic strength by volume of 14 3% or less) Red wine (with alcoholic strength 4 natural volume exceeding 14 %) White wine 4 e) -Batches of still red wines, ready to be marketed in bulk or packaged, have a malic acid content of less than or equal to 0.4 grams per litre. ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Limoux » est réservée aux vins tranquilles blancs et rouges et aux vins mousseux de qualité blancs et aux vins mousseux de qualité de type aromatique blancs. a) -Les vins tranquilles présentent un titre alcoométrique volumique naturel de 12%. b) -Les vins mousseux bénéficiant de la mention « blanquette de Limoux » présentent un titre alcoométrique volumique naturel de 9.5% ; c) -Les vins mousseux bénéficiant de la mention « méthode ancestrale » présentent : •un titre alcoométrique volumique naturel de 10% ; •un titre alcoométrique volumique acquis minimum de 6 %. d) -Les lots de vins tranquilles, prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES FERMENTESCIBLES COULEUR DES VINS (glucose + fructose) (grammes par litre) Vins rouges (avec titre alcoométrique volumique naturel inférieur ou égal à 14 3 %) Vins rouges (avec titre alcoométrique 4 volumique naturel supérieur à 14 %) Vins blancs 4 e) -Les lots de vins tranquilles rouges, prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0921",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0921_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the Blotti link to the south of the department of Aude, the vineyard of the controlled appellation of origin \"Limoux\" is implanted around the city of the same name, along the valley of the Aude and its tributaries. The geographical area closed, to the south, by the foothills of the Audian Pyrenees, to the west, by the mountains of Chalabre, Razès and, to the east, by the Corbières, opens northward on the region of Carcassonne by the valley of the Aude. Two relief zones are present: -in the north, a landscape of hills and flats with a soft model, with a dense vineyard installed between 100 meters and 250 meters of altitude; -to the south, a rugged landscape, with steep slopes, on which vine plots are located at higher altitudes between 300 meters and 500 meters. Geology is complex, turbulent and highly compartmentalized as a result of fractures generated in the Pyrenees. The nature of the mother rocks is very varied and, on the slopes, the collusive superficial formations resulting from them give soils very favorable to the vine. The precisely defined parcels for the harvest of grapes have: - mainly soil developed on molasses, detritic origin, heterogeneous (sand, gravel, clay) and eroded on the top of the slopes; - in the southern part of the geographical area, soils developed on limestone and Sparnacian clays, characterized by a high red clay content; -more rarely, soils developed on old alluvions resting on terraces in plateau position compared to valleys. The geographical area presents the peculiarity of being at the confluence of various climatic influences, oceanic, Mediterranean, and Pyrenean. In this context, geomorphology and climatic variations give this territory an original wealth that is expressed by landscapes and biodiversity. Thus, the geographical area, which extends over the territory of 41 communes, can be divided into 4 distinct geographical units. The \"Mediterranean\" geographical unit, the earliest, is located northeast of Limoux, with a warm but tempered climate by influences coming from the Mediterranean Sea. The vineyard is located between 100 meters and 250 meters above sea level. It has a high thermal balance and average annual precipitation between 550 mm and 650 mm, with high summer water stress. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Blotti au sud du département de l’Aude, le vignoble de l’appellation d’origine contrôlée « Limoux » est implanté autour de la cité du même nom, le long de la vallée de l'Aude et de ses affluents. La zone géographique fermée, au sud, par les contreforts des Pyrénées audoises, à l’ouest, par les monts du Chalabre, du Razès et, à l’est, par les Corbières, s’ouvre vers le nord sur la région de Carcassonne par la vallée de l’Aude. Deux zones de relief sont présentes : -au nord, un paysage de collines et de replats au modelé doux, avec un vignoble dense installé entre 100 mètres et 250 mètres d’altitude ; -au sud, un paysage accidenté, aux pentes fortes, sur lesquelles les parcelles de vigne sont implantées à des altitudes plus élevées comprises entre 300 mètres et 500 mètres. La géologie est complexe, mouvementée et très compartimentée suite aux fractures générées lors de l’orogenèse des Pyrénées. La nature des roches-mères est très variée et, sur les pentes, les formations superficielles colluviales qui en sont issues donnent des sols très favorables à la vigne. Les parcelles précisément délimitées pour la récolte des raisins présentent : -essentiellement des sols développés sur molasse, d’origine détritique, hétérogènes (sables, graviers, argiles) et érodés sur le haut des versants ; -dans la partie méridionale de la zone géographique, des sols développés sur calcaire et argiles du Sparnacien, caractérisés par une forte teneur en argile rouge ; -plus rarement, des sols développés sur alluvions anciennes reposant sur des terrasses en position de plateau par rapport aux vallées. La zone géographique présente la particularité d’être à la confluence d’influences climatiques diverses, océaniques, méditerranéennes, et pyrénéennes. Dans ce contexte, la géomorphologie et les variations climatiques confèrent à ce territoire une richesse originale qui s’exprime par les paysages et la biodiversité. Ainsi, la zone géographique, qui s’étend sur le territoire de 41 communes, peut être divisée en 4 unités géographiques distinctes. L’unité géographique dite « Méditerranéenne », la plus précoce, est située au nord-est de Limoux, avec un climat chaud mais tempéré par des influences venant de la mer Méditerranée. Le vignoble est établi entre 100 mètres et 250 mètres d’altitude. Il bénéficie d’un bilan thermique élevé et de précipitations annuelles moyennes comprises entre 550 millimètres et 650 millimètres, avec une contrainte hydrique estivale élevée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0921",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0921_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

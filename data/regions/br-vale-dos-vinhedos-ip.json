@@ -1,0 +1,138 @@
+{
+ "id": "br-vale-dos-vinhedos-ip",
+ "name": {
+  "local": "Vale dos Vinhedos",
+  "alt": [
+   "Vale dos Vinhedos (IP)"
+  ]
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG200002)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/copy_of_ValedosVinhedosIP.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosIP.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Vale dos Vinhedos",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI IG200002",
+  "status": "registered",
+  "year_created": {
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG200002)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/copy_of_ValedosVinhedosIP.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (19/11/2002)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 19/11/2002. Product: Vinho tinto, branco e espumantes."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-vale-dos-vinhedos-ip.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.575,
+   -29.15742
+  ],
+  "bbox": [
+   -51.66,
+   -29.26,
+   -51.49,
+   -29.12
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG200002)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/copy_of_ValedosVinhedosIP.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). The sheet's extreme coordinates are garbled (\"20º38’ e 29º15’ Oeste\"), so the municipalities are clipped to the box the DO sheet states (29°08'–29°15'S, 51°30'–51°39'W), widened by about 1 km; the IP (81 km²) is slightly larger than the DO (72 km²). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 81 km²; this outline covers about 254 km².",
+  "area_text": "A região do Vale dos Vinhedos possui uma área total de 81,23 km², distribuída, em sua maior parte, no município de Bento Gonçalves, mas também nos municípios de Garibaldi e Monte Belo do Sul. Considerando-se as coordenadas extremas, o Vale dos Vinhedos localiza-se nos paralelos 20º38’ e 29º15’ Oeste de Greenwich. Possui a forma aproximada de um triangulo isósceles, cujos vértices localizam-se a nordeste da cidade de Bento Gonçalves, a leste da cidade de Monte Belo do Sul e ao norte da cidade de Garibaldi."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
+   "tannat",
+   "pinot-noir",
+   "gamay-noir",
+   "pinotage",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "egiodola",
+   "chardonnay-blanc",
+   "welschriesling",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "pinot-blanc",
+   "gewuerztraminer",
+   "flora",
+   "glera"
+  ],
+  "unresolved": [
+   {
+    "name": "Moscatos e Malvasias",
+    "why": "generic: Muscats and Malvasias"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosIP.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-vale-dos-vinhedos-ip.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

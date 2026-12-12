@@ -1,0 +1,369 @@
+{
+ "id": "it-capriano-del-colle",
+ "name": {
+  "local": "Capriano del Colle"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1124",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1124 — Capriano del Colle",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4103"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-capriano-del-colle.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.16156,
+   45.44931
+  ],
+  "bbox": [
+   10.1199,
+   45.41588,
+   10.2196,
+   45.48264
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "bellagna",
+   "blaufraenkisch",
+   "brugnara",
+   "bussanello",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "corbeau",
+   "cortese",
+   "corvina-veronese",
+   "croatina",
+   "dolcetto",
+   "erbaluce-bianca",
+   "erbamat",
+   "fleurtai",
+   "fortana-nera",
+   "freisa",
+   "friulano",
+   "garganega",
+   "groppello-di-mocasina",
+   "groppello-gentile",
+   "helios",
+   "iasma-eco-1",
+   "iasma-eco-2",
+   "iasma-eco-3",
+   "iasma-eco-4",
+   "invernenga",
+   "johanniter",
+   "julius",
+   "kerner",
+   "lagrein",
+   "lambrusco-di-sorbara",
+   "lambrusco-grasparossa",
+   "lambrusco-maestri",
+   "lambrusco-marani",
+   "lambrusco-salamino",
+   "lambrusco-viadanese",
+   "maiolina",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "manzoni-bianco",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-noir",
+   "molinara",
+   "montepulciano",
+   "moradella",
+   "mornasca",
+   "moscato-di-scanzo",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "pignola-valtellinese",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pinot-noir",
+   "prior",
+   "raboso-veronese",
+   "rebo",
+   "riesling-weiss",
+   "rondinella",
+   "rossola-nera",
+   "sangiovese",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "schiava-lombarda",
+   "solaris",
+   "soreli",
+   "souvignier-gris",
+   "syrah",
+   "teroldego",
+   "terzi-1",
+   "timorasso",
+   "trebbiano-giallo",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "uva-rara",
+   "veltliner-gruen",
+   "verdea",
+   "verdese",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vespolina",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   },
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Negrara N",
+    "why": "ambiguous: [8448, 8449, 22682]"
+   },
+   {
+    "name": "Schiava N",
+    "why": "ambiguous: [10823, 10825]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cortese": "Cortese",
+   "corvina-veronese": "Corvina",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "erbaluce-bianca": "Erbaluce",
+   "erbamat": "Erbamat",
+   "schiava-lombarda": "Erbanno",
+   "fortana-nera": "Fortana",
+   "blaufraenkisch": "Franconia",
+   "freisa": "Freisa",
+   "garganega": "Garganega",
+   "groppello-di-mocasina": "Groppello Di Mocasina",
+   "groppello-gentile": "Groppello Gentile",
+   "invernenga": "Invernenga",
+   "kerner": "Kerner",
+   "lagrein": "Lagrein",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "maiolina": "Maiolina",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "pinot-meunier": "Meunier",
+   "molinara": "Molinara",
+   "montepulciano": "Montepulciano",
+   "moradella": "Moradella",
+   "mornasca": "Mornasca",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-scanzo": "Moscato Di Scanzo",
+   "moscato-giallo": "Moscato Giallo",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pignola-valtellinese": "Pignola",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rondinella": "Rondinella",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "corbeau": "Serbina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "timorasso": "Timorasso",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-rara": "Uva Rara",
+   "veltliner-gruen": "Veltliner",
+   "verdea": "Verdea",
+   "verdese": "Verdese",
+   "vespolina": "Vespolina",
+   "bellagna": "Bellagna",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "fleurtai": "Fleurtai",
+   "helios": "Helios",
+   "iasma-eco-1": "Iasma Eco 1",
+   "iasma-eco-2": "Iasma Eco 2",
+   "iasma-eco-3": "Iasma Eco 3",
+   "iasma-eco-4": "Iasma Eco 4",
+   "terzi-1": "Incrocio Terzi N.1",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "brugnara": "Merera",
+   "merlot-kanthus": "Merlot Kanthus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "prior": "Prior",
+   "rossola-nera": "Rossola Nera",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 87.5,
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Capriano del Colle Rosso, Capriano del Colle Rosso Riserva and Capriano del Colle Rosso Novello Short description of the text Red: color: ruby red; smell: vinous, pleasing, characteristic; taste: sapid, dry, harmonious with possible light perception of wood. Red Reserve: color: intense ruby red tending to garnet with ageing; smell: ethereal slightly vinous, wide and characteristic; taste: fine, dry, velvety, possibly with perception of wood derived from aging in casks; Red Novello: color: red with violet reflections; smell: fruity and especially of small berries; taste: fresh, round, balanced; Minimum total volume alcoholic strength: 11% vol; Minimum non-reducer extract: 20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Capriano del Colle Bianco, Capriano del Colle Bianco Superiore and Capriano del Colle Trebbiano Short description of the text color: straw yellow also with green reflections, smell: delicate, pleasing; taste: dry, fresh, harmonious, with possible perception of wood. ...",
+   "original": "Capriano del Colle Rosso, Capriano del Colle Rosso Riserva e Capriano del Colle Rosso Novello Breve descrizione testuale Rosso: colore: rosso rubino; odore: vinoso, gradevole, caratteristico; sapore: sapido, asciutto, armonico con eventuale leggera percezione di legno. Rosso Riserva: colore: rosso rubino intenso tendente al granato con l’invecchiamento; odore: etereo leggermente vinoso, ampio e caratteristico; sapore: fine, asciutto, vellutato eventualmente con percezione di legno derivante dall’affinamento in botte; Rosso Novello: colore: rosso con riflessi violacei; odore: fruttato e in particolare di piccoli frutti di bosco; sapore: fresco, rotondo, equilibrato; Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Capriano del Colle Bianco, Capriano del Colle Bianco Superiore e Capriano del Colle Trebbiano Breve descrizione testuale colore: giallo paglierino anche con riflessi verdognoli,odore: delicato, gradevole; sapore: secco, fresco, armonico, con eventuale percezione di legno. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1124",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1124_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Capriano del Colle The soils, generally clayey and free of limestone, enjoy an excellent exposure and are particularly suitable for the cultivation of the vine. The resulting wines are pleasing and characteristic and present, from analytical and organoleptic point of view, very evident and peculiar characteristics that allow a clear identification and typicalization linked to the geographical environment.",
+   "original": "DOC Capriano del Colle I terreni, generalmente argillosi e privi di calcare, godono di un’ottima esposizione e risultano particolarmente adatti alla coltivazione della vite. I vini che ne derivano risultano gradevoli e caratteristici e presentano, dal punto di vista analitico ed organolettico, caratteristiche molto evidenti e peculiari che ne permettono una chiara individuazione e tipicizzazione legata all’ambiente geografico.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1124",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1124_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "it-melissa",
+ "name": {
+  "local": "Melissa"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0619",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0619 — Melissa",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4721"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-melissa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.00741,
+   39.20491
+  ],
+  "bbox": [
+   16.7511,
+   38.99955,
+   17.20656,
+   39.41327
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "gaglioppo",
+   "greco-nero",
+   "malvasia-bianca",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gaglioppo": "Gaglioppo",
+   "greco-nero": "Greco Nero",
+   "malvasia-bianca": "Malvasia Bianca",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Melissa\" red Short description textual title alcoholic total volume minimum: 12.50% vol; total acidity minimum: 5,0 g/l; extract not reducer minimum: 18.0 g/l; colour: from the ruby-red load; smell: vinous, characteristic; taste: dry, of body, savory, characteristic. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): \"Melissa\" white Short description textual title alcoholometric minimum volume: 11.50% vol; total acidity minimum: 5,0 g/l; extract not reducer minimum: 16.0 g/l; color: straw yellow more or less soft; smell: vinous, characteristic; taste: dry, delicate, harmonious. ...",
+   "original": "\"Melissa\" rosso Breve descrizione testuale titolo alcolometrico volumico totale minimo: 12,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 18,0 g/l; colore: dal rosato carico al rosso rubino; odore: vinoso, caratteristico; sapore: asciutto, di corpo, sapido, caratteristico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Melissa\" bianco Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 16,0 g/l; colore: giallo paglierino più o meno tenue; odore: vinoso, caratteristico; sapore: secco, delicato, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0619",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0619_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The delimited geographical area includes all the administrative territory of the municipalities of: Melissa, Belvedere Spinello, Carfizzi, San Nicola dell'Alto, Umbriatico and part of the territory of the municipalities of: Casabona, Castel Silano, Crotone, Pallagorio, Rocca di Neto, Scandale, San Mauro Marchesato, Santa Severina, Strongoli. It is a legend that here the subjects of Melisso or Melisséo, dedicated to agriculture and already very experienced in the art of cultivating the vine, transformed the countryside that is very fertile, in lush vineyards from which they get a very delicious wine for goodness and refinement. Ovid recalls it in the \"Metamorphus\" as a place of at least, rich in vineyards, not far from Crotone.",
+   "original": "Vino La zona geografica delimitata comprende in tutto il territorio amministrativo dei comuni di: Melissa, Belvedere Spinello, Carfizzi, San Nicola dell’Alto, Umbriatico e parte del territorio dei comuni di: Casabona, Castel Silano, Crotone, Pallagorio, Rocca di Neto, Scandale, San Mauro Marchesato, Santa Severina, Strongoli. Narra una leggenda che qui i sudditi di Melisso o Melisséo, dediti all' agricoltura e già molto esperti nell' arte di coltivare la vite, trasformarono la campagna che è fertilissima, in lussureggianti vigneti da cui ottengono un vino molto prelibato per bontà e raffinatezza. Ovidio la ricorda nelle \"Metamorfosi\" come luogo ameno, ricco di vigne, non lontano da Crotone.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0619",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0619_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

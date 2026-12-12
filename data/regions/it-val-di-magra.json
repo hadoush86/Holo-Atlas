@@ -1,0 +1,142 @@
+{
+ "id": "it-val-di-magra",
+ "name": {
+  "local": "Val di Magra"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1431",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1431 — Val di Magra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6666"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "albarola",
+   "durella",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "ciliegiolo",
+   "merlot-noir",
+   "trebbiano-toscano",
+   "pollera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Verdello",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1431",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-val-di-magra.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.04968,
+   44.22615
+  ],
+  "bbox": [
+   9.6867,
+   43.97575,
+   10.25522,
+   44.47271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE11 Massa-Carrara). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1431",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with vines Vermentino, Albarola, Durella, Trebbiano, Verdello, Groppello, Merlot Short description of the textual color: straw yellow more or less intense; smell: delicate, intense, characteristic; taste: dry, fruity, full, harmonious, characteristic; minimum volume alcoholic strength: 10.50% vol; total acidity minimum: 4.5 g/l; extract not reduced minimum: 16.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in mln equivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine also with vines Pollera, Ciliegiolo, Groppello and Merlot Short description of the textual color: ruby red; smell: fruity with spicy notes; taste: dry, rightly balanced tannic; alcoholic strength total minimum: 10.50% vol; total acidity minimum: 4.5 g/l; extract not reduced minimum: 22.0 g/l. ...",
+   "original": "Vino Bianco anche con vitigni Vermentino,Albarola, Durella, Trebbiano, Verdello, Groppello, Merlot Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: profumo delicato, intenso, caratteristico; sapore: asciutto, fruttato, pieno, armonico, caratteristico; titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con vitigni Pollera, Ciliegiolo, Groppello e Merlot Breve descrizione testuale colore: rosso rubino; odore: fruttato con note speziate; sapore: asciutto, giustamente tannico equilibrato; titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 22.0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1431",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT \"Val di Magra\" The territory is extended, with pluviometric regime and variable thermal excursions. The vineyards, with over 4000 plants/ha, have varying gradients and suitable accommodation: sometimes on terraces of width so as to allow access to agricultural means Entrepreneurs, have on average over 50 years of age. The consolidation of the slopes, very declining, has been carried out for centuries by the construction of dry walls with stones and inerbits. The ampelography is special: for the whites the Durella, for the reds the Black Pollera express a strong characterization to the wines, guaranteeing high freshness, softness and structure.",
+   "original": "IGT \"Val di Magra\" Il territorio si presenta esteso, con regime pluviometrico e escursioni termiche variabili. I vigneti, con oltre 4000 piante/ha, hanno pendenze variabili e adeguate sistemazioni: talvolta in terrazzamenti di larghezza tale comunque da consentire accesso ai mezzi agricoli Gli imprenditori , hanno mediamente oltre 50 anni di età. Il consolidamento delle pendici, assai declivi, avviene da secoli mediante la costruzione di muretti a secco con pietre e ciglioni inerbiti. L’ampelografia è particolare: per i bianchi la Durella, per i rossi la Pollera Nera esprimono una forte caratterizzazione ai vini, garantendo elevata freschezza, morbidezza e struttura.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1431",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

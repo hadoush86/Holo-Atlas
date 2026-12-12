@@ -1,0 +1,316 @@
+{
+ "id": "it-cesanese-di-affile",
+ "name": {
+  "local": "Cesanese di Affile",
+  "alt": [
+   "Affile"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0698",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0698 — Cesanese di Affile / Affile",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6168"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-cesanese-di-affile.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.09974,
+   41.87924
+  ],
+  "bbox": [
+   13.0458,
+   41.8435,
+   13.19153,
+   41.9138
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "bellone",
+   "biancolella",
+   "blaufraenkisch",
+   "bombino-bianco",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "capolongo",
+   "carmenere",
+   "cesanese-d-affile",
+   "cianorie",
+   "cordenossa",
+   "cot",
+   "fiano",
+   "forastera",
+   "forzarin",
+   "friulano",
+   "gamay-noir",
+   "grechetto-bianco",
+   "greco",
+   "guarnaccia",
+   "julius",
+   "lambrusco-maestri",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marzemino",
+   "maturano-bianco",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "montonico-bianco",
+   "moscato-di-terracina",
+   "moscato-giallo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "pampanaro",
+   "passerina",
+   "pecorino",
+   "pignolo",
+   "pinot-blanc",
+   "pinot-noir",
+   "raboso-piave",
+   "raboso-veronese",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "refosco-nostrano",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schioppettino",
+   "semillon",
+   "tazzelenghe",
+   "terrano",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Piccola Nera N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Piculit-Neri N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "capolongo": "Capolongo",
+   "cesanese-d-affile": "Cesanese D'Affile",
+   "cianorie": "Cjanorie",
+   "cordenossa": "Cordenossa",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "forzarin": "Forgiarin",
+   "blaufraenkisch": "Franconia",
+   "gamay-noir": "Gamay",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "guarnaccia": "Guarnaccia",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemino": "Marzemino",
+   "maturano-bianco": "Maturano",
+   "merlot-noir": "Merlot",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-terracina": "Moscato Di Terracina",
+   "moscato-giallo": "Moscato Giallo",
+   "mostosa": "Mostosa",
+   "pampanaro": "Pampanaro",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pignolo": "Pignolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "refosco-nostrano": "Refosco Nostrano",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schioppettino": "Schioppettino",
+   "semillon": "Semillon",
+   "tazzelenghe": "Tazzelenghe",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "julius": "Julius",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red wine, also sweet and Reserve Short text description The wine has a colour from ruby red to lively red with violet and purple reflections, tending to garnet with ageing; delicate, characteristic, intense and persistent smell; dry, soft, harmonious velvety sweet taste. Minimum total volume alcoholic strength: 9% vol. Minimum non-reducer extract: 22 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Vino rosso, anche dolce e Riserva Breve descrizione testuale Il vino presenta un colore da rosso rubino a rosso vivace con riflessi violacei e porpora, tendenti al granato con l'invecchiamento; odore delicato, caratteristico, intenso e persistente; sapore da secco, morbido, armonico vellutato a dolce. Titolo alcolometrico volumico totale minimo: 9% vol. Estratto non riduttore minimo: 22 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0698",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0698_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Cesanese of Affile or Affile DOC The hilly orography of the production area, placed on the slopes of the Affilani Mountains, and the exposure to southwest, south, contribute to determining an airy, luminous environment and with a soil traceable to the red lands particularly called for for the cultivation of vineyards. The thousand-year history of wine also enshrined in the Municipal Statute of Affile, which provided “very serious considerations to anyone who had the duty to bear damage to the vineyards”, which from Roman times has come to the present day, is the general and fundamental evidence of the close connection and interaction between the natural and human factors and the peculiar characteristics of the wines of the DOC “Cesanese di Affile”.",
+   "original": "Cesanese di Affile o Affile DOC L’orografia collinare dell’areale di produzione, posto alle pendici dei monti Affilani, e l’esposizione ad sud-ovest, sud, concorrono a determinare un ambiente arioso, luminoso e con un suolo riconducibile alle terre rosse particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola sancita anche dallo Statuto Municipale di Affile che prevedeva “pene severissime a chiunque avesse avuto l’ardire di recare danno alle vigne”, che dall’epoca romana è giunta fino ai giorni nostri, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori naturali ed umani e le peculiari caratteristiche dei vini della DOC “Cesanese di Affile”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0698",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0698_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

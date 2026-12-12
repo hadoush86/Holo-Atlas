@@ -1,0 +1,179 @@
+{
+ "id": "pt-colares",
+ "name": {
+  "local": "Colares"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1461",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1461 — Colares",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5568"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-colares.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -9.40507,
+   38.83578
+  ],
+  "bbox": [
+   -9.5004,
+   38.73858,
+   -9.32977,
+   38.93243
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "arinto",
+   "castelao",
+   "fernao-pires",
+   "galego-dourado",
+   "graciano",
+   "jampal",
+   "parreira-matias",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia B",
+    "why": "ambiguous: [107, 213, 2473, 2742, 5082, 5648, 7256, 7266, 7269, 9927, 12231, 12628, 12989, 13127, 15162, 15674, 15676, 17676, 17689, 22730, 22968, 23555, 40880]"
+   },
+   {
+    "name": "Tinta Negra N",
+    "why": "ambiguous homonym in VIVC: MOLLAR CANO (7901); MOLAR (15678)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arinto": "Arinto",
+   "castelao": "Castelão",
+   "fernao-pires": "Fernão Pires",
+   "galego-dourado": "Galego Dourado",
+   "jampal": "Jampal",
+   "parreira-matias": "Parreira Matias",
+   "graciano": "Tinta Miúda",
+   "vital": "Vital"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colar wines Analytical characteristics: Red and white wines with DO Necklaces must have a minimum alcoholic strength of 10% vol. Organoleptic characteristics: From an organoleptic point of view, DO Colares wines must meet the appropriate requirements for colour, clarity, aroma and taste. The wine with the right to the above-mentioned OD must be clear, and in white wines it has a colour between citrus and golden straw and red wines with a color between ruby and garnet. With regard to the aroma, the accepted organoleptic descriptive elements range from the slightly aromatic (tints) or light fruity (white) to wines with a certain distinction, fine or typical aroma and others with a very distinct or typical intense aroma The taste of wines with the right to DO Colares stands out for its balance and a final complex flavor in which there is the perfect fusion of tannins and acid elements characterizing the wines of this region.",
+   "original": "Vinhos DO Colares Características analíticas: Os vinhos tintos e brancos com DO Colares devem ter um título alcoométrico mínimo de 10% vol. Características organolépticas: Do ponto de vista organoléptico, os vinhos DO Colares devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor. O vinho com direito à DO acima referida deve apresentar-se límpido, sendo que nos vinhos brancos apresentam-se com uma cor entre citrino e palha dourado e nos vinhos tintos com uma cor entre rubi e granada. No que respeita ao aroma os elementos descritivos organoléticos aceites vão do pouco aromático (tintos) ou ligeiro frutado (brancos) para vinhos com aroma com certa distinção, fino ou típico e outros com aroma bastante distinto ou típico intenso O sabor dos vinhos com direito à DO Colares destaca-se pelo seu equilíbrio e um sabor complexo final nos quais existe a fusão perfeita dos taninos e dos elementos ácidos caracterizadores dos vinhos desta região.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1461",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1461_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colar Wine Details of the geographical area: It is a region characterized by a climate of marked Atlantic maritime influence. Vineyards intended for the production of wines entitled to the name Colares shall be installed on the following soils: Psamitic regosols, of sands based on consolidated materials, traditionally referred to as ‘sand floor’ and/or Brown limestone soils of margas or similar materials, traditionally referred to as ‘hard ground’, suitable for the production of white wine or red wine Product data: The Ramisco red wine has a ruby color, is astringent, but softens with aging, acquiring a beautiful brownish hue and developing an extraordinary aroma. The white wines of the Malvasia variety have citrus color, a very fruity aroma, with fruit taste that makes them quite pleasant. Cause: The designation of origin Colares is located near Lisbon, between the Sintra Mountain and the Atlantic Ocean. The very particular characteristics of the vineyards in this region are due to the proximity of the sea and the influence of the sea winds, as well as to the composition of the soils of deep clay covered by sand floor, conditions such that they were not affected by the phyloxera that devastated the vineyards in the late 19th century. The unique characteristics of Colares wine are due to the varieties, soils and temperate and humid climate in summer.",
+   "original": "Vinho DO Colares Elementos relativos à área geográfica: É uma região que se caracteriza por apresentar um clima de marcada influência marítima atlântica. As vinhas destinadas à produção dos vinhos com direito à denominação Colares devem ser instaladas nos seguintes solos: Regossolos psamíticos, de areias assentes sobre materiais consolidados, tradicionalmente designados «chão de areia» e/ou Solos calcários pardos de margas ou materiais afins, tradicionalmente designados «chão rijo», aptos para a produção de vinho branco ou de vinho tinto Dados sobre o produto: O vinho tinto da casta Ramisco apresenta uma cor rubi, é adstringente, mas amacia com o envelhecimento, adquirindo uma bela tonalidade acastanhada e desenvolvendo um aroma extraordinário. Os vinhos brancos da casta Malvasia têm cor citrina, um aroma bastante frutado, com gosto a fruta que os torna bastante agradáveis. Nexo causal: A denominação de origem Colares situa-se próximo de Lisboa, entre a Serra de Sintra e o Oceano Atlântico. As características muito particulares das vinhas desta região são devidas à proximidade do mar e à influência dos ventos marítimos, bem como à composição dos solos de chão de argila profundo cobertos por chão de areia, condições tais que permitiram não terem sido afectadas pela filoxera que devastou as vinhas no final do século XIX. As características únicas do vinho de Colares devem-se às castas, solos e clima temperado e húmido no Verão.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1461",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1461_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "id": "fr-estaing",
+ "name": {
+  "local": "Estaing"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1000",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1440 of 3 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7210",
+     "title": "Cahier des charges (PDO-FR-A1000, eAmbrosia attachment 7210)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1000 — Estaing",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2181"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-estaing.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.69207,
+   44.55137
+  ],
+  "bbox": [
+   2.62635,
+   44.52326,
+   2.74926,
+   44.59267
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "abouriou",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "castets",
+   "chenin-blanc",
+   "duras",
+   "fer",
+   "gamay-noir",
+   "mauzac-blanc",
+   "merlot-noir",
+   "mouyssagues",
+   "negret-de-banhars",
+   "pinot-noir",
+   "saint-pierre-dore"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "abouriou": "Abouriou",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "castets": "Castets",
+   "chenin-blanc": "Chenin",
+   "duras": "Duras",
+   "fer": "Fer",
+   "gamay-noir": "Gamay",
+   "mauzac-blanc": "Mauzac",
+   "merlot-noir": "Merlot",
+   "mouyssagues": "Mouyssaguès",
+   "negret-de-banhars": "Négret De Banhars",
+   "pinot-noir": "Pinot Noir",
+   "saint-pierre-dore": "Saint-Côme"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rosés et rouges",
+    "wine_en": "rosé and red wines",
+    "principal": [
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Abouriou",
+      "id": "abouriou"
+     },
+     {
+      "name": "Castet"
+     },
+     {
+      "name": "Duras",
+      "id": "duras"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Mouyssaguès",
+      "id": "mouyssagues"
+     },
+     {
+      "name": "Négret de Banhars",
+      "id": "negret-de-banhars"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Saint-côme",
+      "id": "saint-pierre-dore"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "castets"
+  ],
+  "roles_version": "3 novembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins rosés et rouges : - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement ; - la proportion du cépage fer N est supérieure ou égale à 30 % de l'encépagement ; - La proportion de l'ensemble des cépages complémentaires est supérieure ou égale à 10 % de l'encépagement ; - La proportion de chaque cépage accessoire est inférieure ou égale à 30 % de l'encépagement. b) - Vins blancs : - La proportion du cépage chenin B est supérieure ou égale à 50 % de l'encépagement ; - La proportion du cépage mauzac B est supérieure ou égale à 10 % de l'encépagement ; - La proportion du cépage accessoire est inférieure ou égale à 25 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7210",
+   "title": "Cahier des charges (PDO-FR-A1000, eAmbrosia attachment 7210)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7210",
+    "title": "Cahier des charges (PDO-FR-A1000, eAmbrosia attachment 7210)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red, rosé and white wines Wines have a minimum natural alcoholic strength by volume of 10.5%. The wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.5%. At the packaging stage, the wines have a fermentable sugar content (glucose + fructose) of less than or equal to: -3 grams per litre for red wines; -4 grams per litre for white and rosé wines. Lots of red wine ready for marketing in bulk or packaged have a malic acid content of less than or equal to 0.4 grams per litre. The levels of total acidity, volatile acidity, total sulphur dioxide, are those laid down in Community regulations Organoleptic characteristics The red wines are ruby in colour and are characterized by fruity aromas including red fruits with plant notes and pleasant freshness. Tannins are present but not aggressive and the balance is harmonious. Farming allows them to improve, by ensuring their stabilization, the fixation of anthocyanins by tannins, which brings more roundness and better expression before placing on the market to the consumer. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges, rosés et blancs Les vins présentent un titre alcoométrique volumique naturel minimum de 10.5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5%. Au stade du conditionnement, les vins présentent, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à : -3 grammes par litre pour les vins rouges ; -4 grammes par litre pour les vins blancs et rosés. Les lots de vin rouge prêts à être commercialisés en vrac ou conditionnés présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total, sont celles fixées par la règlementation communautaire Caractéristiques organoleptiques Les vins rouges présentent une couleur rubis et sont caractérisés par des arômes fruités notamment de fruits rouges associés à des notes végétales et une fraîcheur agréable. Les tanins sont présents mais non agressifs et l’équilibre est harmonieux. L’élevage leur permet de se bonifier, en assurant leur stabilisation, la fixation des anthocyanes par les tanins, laquelle apporte plus de rondeur et une meilleure expression avant mise en marché à destination du consommateur. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1000",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1000_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) – Description of the natural factors contributing to the link The geographical area is located in the upper Lot Valley, north of the Aveyron department and at the foot of the Aubrac massif. The geological substrate is composed of permian sandstones, of purple red colour due to their richness in iron oxides and locally known as \"rougiers\", secondary limestones and metamorphic shales. The soils that have developed, generally rich in stony debris, are shallow and have low fertility. The vineyard is a \"mountain\" vineyard, with plots ranging from 350 meters to 500 meters above sea level. Vine plots are located on the slopes of well-exposed valleys, and are usually planted on terraces. These terraces bear the local name of \"barbas\" and give the valley an iconic landscape. Traditionally, the slopes exposed to the south are reserved for the vine, while the slopes oriented to the north are dedicated to the exploitation of chestnut trees and wood. The geographical area thus extends over the territory of three communes, located on both sides of the Lot Valley. The climate of the geographical area is subject to multiple influences, continental, oceanic and Mediterranean. The winters are harsh, given the proximity of the high plateaus of the Aubrac massif. Springs are rainy while summers are warm and dry. Autumns are usually very sunny and mild. The annual rainfall is between 850 mm and 1000 mm. b) - Description of Human Factors Contributing to the Link The establishment of the first vines in the heart of the Lot Valley certainly dates back to Roman times. But the expansion of the vineyard is linked to the presence of the religious communities of the Bonneval Abbey located in the commune of Cayrol, the Domerie d'Aubrac and especially the Abbey of Conques, built in 732. The village of Estaing is a must-see on the \"Via Podensis\", which connects the Puy-en-Velay to Santiago de Compostela via Conques. The reception of many pilgrims contributes to the development of the vineyard, which reached its peak in the late nineteenth century. During this long period, the whole economy, and the life of the Lot Valley, organizes around the cultivation of the vine and the sale of wine, mainly made with the \"Mountain\" (Aubrac and Cantal). ...",
+   "original": "Informations détaillées sur la zone géographique: a) – Description des facteurs naturels contribuant au lien La zone géographique est située dans la haute vallée du Lot, au nord du département de l’Aveyron et au pied du massif de l’Aubrac. Le substratum géologique est composé de grès permiens, de couleur rouge violacé due à leur richesse en oxydes de fer et dénommés localement « rougiers », de calcaires secondaires et de schistes métamorphiques. Les sols qui se sont développés, généralement riches en débris pierreux, sont peu profonds et présentent une faible fertilité. Le vignoble est un vignoble de « montagne », dont les parcelles s’étagent entre 350 mètres et 500 mètres d’altitude. Les parcelles de vigne sont situées sur les pentes des vallées bien exposées, et sont plantées généralement en terrasses. Ces terrasses portent le nom local de « bancas » et confèrent à la vallée un paysage emblématique. Traditionnellement, les versants exposés au sud sont réservés à la vigne, alors que les versants orientés au nord sont voués à l’exploitation de châtaigniers et de bois. La zone géographique s’étend ainsi sur le territoire de 3 communes, situées de part et d’autre de la vallée du Lot. Le climat de la zone géographique est soumis à de multiples influences, continentales, océaniques et méditerranéennes. Les hivers sont rigoureux, compte tenu de la proximité des hauts plateaux du massif de l’Aubrac. Les printemps sont pluvieux alors que les étés sont chauds et secs. Les automnes sont généralement très ensoleillés et doux. La pluviométrie annuelle est comprise entre 850 millimètres et 1000 millimètres. b) -Description des facteurs humains contribuant au lien L’implantation des premières vignes au cœur de la vallée du Lot date certainement de l’époque romaine. Mais l’expansion du vignoble est liée à la présence des communautés religieuses de l’Abbaye de Bonneval située sur la commune du Cayrol, de la Domerie d’Aubrac et surtout de l’Abbaye de Conques, bâtie en 732. Le village d’Estaing constitue une étape incontournable sur la « Via Podensis », voie reliant le Puy-en-Velay à Saint-Jacques-de-Compostelle, en passant par Conques. L’accueil de nombreux pèlerins contribue alors au développement du ème vignoble, qui atteint son apogée vers la fin du XIX siècle. Durant cette longue période, toute l’économie, et la vie de la vallée du Lot, s’organise autour de la culture de la vigne et de la vente du vin, essentiellement réalisée avec « la Montagne » (l’Aubrac et le Cantal). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1000",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1000_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

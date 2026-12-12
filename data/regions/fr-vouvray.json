@@ -1,0 +1,221 @@
+{
+ "id": "fr-vouvray",
+ "name": {
+  "local": "Vouvray"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0146",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3037",
+     "title": "Cahier des charges (PDO-FR-A0146, eAmbrosia attachment 3037)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 8 décembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin mousseux, Vin pétillant, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0146 — Vouvray",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1546"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vouvray.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.83359,
+   47.41847
+  ],
+  "bbox": [
+   0.71359,
+   47.40472,
+   0.92179,
+   47.50302
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Orbois B",
+    "why": "ambiguous: [562, 7675]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chenin-blanc": "Chenin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Orbois B. b) Sont interdites les plantations"
+     },
+     {
+      "name": "Replantations réalisées avec les clones du cépage chenin B suivants: 417"
+     },
+     {
+      "name": "278"
+     }
+    ]
+   }
+  ],
+  "roles_version": null,
+  "proportion_rules": {
+   "text": "La proportion du cépage orbois B est inférieure ou égale à 5% de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3037",
+   "title": "Cahier des charges (PDO-FR-A0146, eAmbrosia attachment 3037)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "min_planting_density_vines_ha": 6000.0,
+   "yields": [
+    {
+     "wine": "tranquilles",
+     "wine_en": "still wines",
+     "base_hl_ha": 52.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "mousseux ou pétillants",
+     "wine_en": "sparkling or semi-sparkling wines",
+     "base_hl_ha": 65.0,
+     "ceiling_hl_ha": 78.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3037",
+    "title": "Cahier des charges (PDO-FR-A0146, eAmbrosia attachment 3037)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines, sparkling and sparkling. Still wines have a minimum natural alcoholic strength by volume of 11%. Still wines do not exceed, after enrichment, a total alcoholic strength by volume of 15%. Sparkling or sparkling wines, after taking foam, do not exceed the total alcoholic strength by 13 % in case of enrichment of the must. The quiet dry wines have after conditioning: - a content of fermentable sugars (glucose + fructose) less than or equal to 8 grams per litre; -a total acidity content, expressed in grams of tartaric acid per litre, which is not less than 2 grams per litre than the fermentable sugar content (glucose + fructose). The levels of volatile acidity, total acidity, total sulphur dioxide, carbon dioxide for sparkling and sparkling wines are those laid down by Community legislation. Organoleptic characteristics The quiet dry wines usually present in their youth, fruity and floral aromas, which can, as they age, give way to notes of evolution, such as honey or lime. When they contain fermentable sugars, their complexity and storage potential are generally greater. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles, mousseux et pétillants. Les vins tranquilles présentent un titre alcoométrique volumique naturel minimum de 11 %. Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Les vins mousseux ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 %. Les vins tranquilles secs présentent après conditionnement : -une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; -une teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). Les teneurs en acidité volatile, acidité totale, anhydride sulfureux total, anhydride carbonique pour les vins mousseux et pétillants, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins tranquilles secs présentent généralement dans leur jeunesse, des arômes fruités et floraux, qui peuvent, en vieillissant, faire place à des notes d'évolution, telles le miel ou le tilleul. Lorsqu'ils contiennent des sucres fermentescibles, leur complexité et leur potentiel de garde sont en général plus importants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0146",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0146_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link Near and upstream of the city of Tours, the geographical area of the controlled designation of origin \"Vouvray\" extends over a plateau cut by multiple dry valleys or valleys ending with a cliff often steep on the Loire valley. The plateau has a fairly marked relief with an altitude between 85 meters and 110 meters. In this turbulent relief, visitors can discover caves and troglodytic houses dug in the cliffs of the valleys. A soft chalk seat (Turonian tuffeau) forms the frame of this tray. Overwhelmed by argilo-silicose elements of Senonian, Eocene and Mio-Pliocene, this base is crowned with quaternary deposits of wind origin. The geographical area consists of 8 communes, bordering the river or in the immediate vicinity of the Val and the tributary valleys. The precisely defined parcels for the collection of grapes have soils derived from the erosion of the geological substrate forming the plateau, corresponding to the edge of the cliff overlooking the Loire, and those of the valleys and valleys that cut it. These plots are either located on the hillsides, with argilo-calcar soils, or located on the edge of the plateau, with clay-silicose soils. The climate of the geographical area is a degraded ocean climate, at the crossroads of oceanic and continental influences. The Loire serves as a thermal regulator, as well as the valleys draining cold air from the hillsides. Summers usually experience at least one annual canicule episode of a few days. Precipitation is about 680 millimetres per year. b) - Description of Human Factors Contributing to the Link According to legend, during the foundation of the monastery of Marmoutier (372) which is located in the territory of the commune of Sainte-Radegonde now attached to the city of Tours, Saint-Martin introduced in the fourth century the grape varieties, still planted, and the techniques of vine size still in force in 2010. The greed of his donkey would have revealed the benefits of a short size for the vine. From the beginning of the 13th century, white grape varieties were reserved for plots located on the hillsides and plateau edges with stony and limestone soils. Ancient texts attest that the chenin B grape variety, locally called \"pineau de la Loire\", is the noble grape variety of the vineyard. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien A proximité et en amont de la ville de Tours, la zone géographique de l’appellation d’origine contrôlée « Vouvray » s’étend sur un plateau entaillé par de multiples vallées ou vallons secs finissant par une falaise souvent abrupte sur la vallée de la Loire. Le plateau présente un relief assez marqué avec une altitude comprise entre 85 mètres et 110 mètres. Le visiteur peut, dans ce relief tourmenté, découvrir des caves et des maisons troglodytiques creusées dans les falaises de tuffeau jaune des vallées. Une assise de craie tendre (tuffeau du Turonien) constitue l'armature de ce plateau. Surmontée par des éléments argilo-siliceux du Sénonien, de l'Eocène et du Mio-pliocène, cette assise est couronnée par des dépôts limoneux quaternaires d'origine éolienne. La zone géographique regroupe le territoire de 8 communes, riveraines du fleuve ou à proximité immédiate du Val et des vallons affluents. Les parcelles précisément délimitées pour la récolte des raisins présentent des sols issus de l'érosion du substratum géologique formant le plateau, correspondant au rebord de la falaise donnant sur la Loire, et à ceux des vallées et vallons qui le découpent. Ces parcelles sont, soit localisées sur les coteaux, avec des sols argilo-calcaires, soit localisées sur les rebords du plateau, avec des sols argilo-siliceux. Le climat de la zone géographique est un climat océanique dégradé, au carrefour des influences océaniques et continentales. La Loire exerce un rôle de régulateur thermique, ainsi que les vallées qui drainent l’air froid des coteaux. Les étés connaissent en général, au moins un épisode caniculaire annuel de quelques jours. Les précipitations sont d’environ 680 millimètres par an. b) -Description des facteurs humains contribuant au lien Selon la légende, lors de la fondation du monastère de Marmoutier (372) qui est situé sur le territoire de la commune de Sainte-Radegonde maintenant rattachée à la ville de Tours, Saint-Martin aurait introduit au IVème siècle les cépages, toujours plantés, et les techniques de taille de la vigne toujours en vigueur en 2010. La gourmandise de son âne aurait fait découvrir les bienfaits d'une taille courte pour la vigne. Dès le début du XIIIème siècle, les cépages blancs sont réservés aux parcelles situées sur les coteaux et rebords de plateau présentant des sols caillouteux et calcaires. Des textes anciens attestent que le cépage chenin B, appelé localement « pineau de la Loire », est le cépage noble du vignoble. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0146",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0146_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

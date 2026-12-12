@@ -1,0 +1,181 @@
+{
+ "id": "fr-listrac-medoc",
+ "name": {
+  "local": "Listrac-Médoc"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0276",
+  "status": "registered",
+  "year_created": {
+   "value": 1957,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3422",
+     "title": "Cahier des charges (PDO-FR-A0276, eAmbrosia attachment 3422)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 8 juin 1957 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1498 of 9 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3422",
+     "title": "Cahier des charges (PDO-FR-A0276, eAmbrosia attachment 3422)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0276 — Listrac-Médoc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1703"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-listrac-medoc.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.77939,
+   45.08693
+  ],
+  "bbox": [
+   -0.82621,
+   45.04621,
+   -0.74534,
+   45.10359
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 7000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red vns. The wines have a minimum natural alcoholic strength by volume of 11% and after enrichment do not exceed the total alcoholic strength by volume of 13%. Each batch of wine marketed (in bulk) or packaged has a malic acid content of 0.20 grams or less per litre. Any consignment of wine marketed (in bulk) or packaged shall have a content of fermentable sugars (glucose + fructose) not exceeding 3 grams per litre; Any batch of wine marketed (in bulk) or packaged before 1 October of the year following the harvest has a volatile acidity content of less than or equal to 12.25 milliequivalents per litre (0.60 grams per litre expressed as H SO ). After that date, the maximum volatile acidity content shall be 2 4 16.33 milliequivalents per litre (0.80 grams per litre expressed as H SO ) ; 2 4 Each batch of wine marketed (in bulk) has a total sulphur dioxide content of less than or equal to 140 milligrams per litre. Total acidity levels shall be those laid down in Community regulations. Organoleptic characteristics The wines are of intense colour, tannic and come most often from blends where the variety merlot N is majority, associated mainly with the grape Cabernet-sauvignon N. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vns tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,20 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre ; er Tout lot de vin commercialisé (en vrac) ou conditionné avant le 1 octobre de l’année qui suit celle de la récolte présente une teneur en acidité volatile inférieure ou égale à 12,25 milliéquivalents par litre (0,60 gramme par litre exprimé en H SO ). Au-delà de cette date, la teneur maximale en acidité volatile est fixée à 2 4 16,33 milliéquivalents par litre (0,80 gramme par litre exprimé en H SO ) ; 2 4 Tout lot de vin commercialisé (en vrac) présente une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre. Les teneurs en acidité totale sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins sont de couleur intense, tanniques et sont issus le plus souvent d’assemblages où le cépage merlot N est majoritaire, associé principalement au cépage cabernet-sauvignon N. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0276",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0276_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled designation of origin \"Listrac-Médoc\" is mainly composed of a plateau culminating at 43 meters of altitude which is also the highest point of the Médoc. This plateau is limited by the rump of Fonréaud in the South and Fourcas in the North. This geographical area corresponds to the commune of Listrac-Médoc in the Gironde department, in the Medoc peninsula on the Bordeaux – Le Verdon road axis. The municipality of Listrac-Medoc benefits from the general climate of the east-facing slope of the Medoc, characterized by a relative levelling of seasonal fluctuations as well as moderate rainfall (800 to 850 mm per year on average). In fact, despite its central position in the Medoc peninsula, the wine-growing part of Listrac-Médoc remains under the regulating thermal effect generated by the water masses of the Atlantic Ocean and Gironde. The geological formations consist of alluvial slicks carried by the Garonne and Dordogne (Glasses of the Quaternary) which are based on a tertiary argilo-calcary base. This was deformed by an anticlinal thrust and then decapitated by erosion. It is thus outcropping locally. The limestone called \"Listrac\" is the oldest in the Medoc. At the end of the Tertiary, the Garonne left the region of the Arcachon Basin to spread to Medoc. The river leaves large meanders with the highest banks made of silts in the western part of the commune. The bed, more cashed, consists of gravel sediments and sands. During the Quaternary there is a phenomenon of relief reversal. The erosion then creates the depression of the Peyrelevade Plain where will emerge along the slope of soils on limestone and marry layers. This configuration of outcropping clay-calcium soils is specific to the controlled label of origin \"Listrac-Médoc\". In the central part of the commune, the méander graves today constitute the high terrace of serious Pyreneans. In the east, the graves of the hill on the medium terrace of Médrac also belong to these serious glacials. The vineyard, which extends in 2010 on about 650 hectares, is structured around the town of the municipality in land units of varying sizes. Several wine castles operating large areas appear isolated in the middle of their vineyards. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Listrac-Médoc » est principalement constituée d’un plateau culminant à 43 mètres d’altitude qui est aussi le point le plus haut du Médoc. Ce plateau est limité par la croupe de Fonréaud au Sud et par celle de Fourcas au Nord. Cette zone géographique correspond à la commune de Listrac-Médoc du département de la Gironde, située dans la presqu’île du Médoc sur l’axe routier Bordeaux – Le Verdon. La commune de Listrac-Médoc bénéfice du climat général du versant orienté à l’est du Médoc, caractérisé par un nivellement relatif des fluctuations saisonnières ainsi que par une pluviosité modérée (800 à 850 mm par an en moyenne). En effet, malgré sa position centrale dans la presqu’île du Médoc, la partie viticole de Listrac-Médoc demeure sous l’effet thermique régulateur engendré par les masses d’eau de l’Océan Atlantique et de la Gironde. Les formations géologiques se composent de nappes alluviales charriées par la Garonne et la Dordogne (graves glaciaires du Quaternaire) qui reposent sur un socle argilo-calcaire tertiaire. Celui-ci a été déformé par une poussée anticlinale, puis décapé par l’érosion. Il est ainsi affleurant localement. Le calcaire dit de « Listrac » est le plus ancien du Médoc. À la fin du Tertiaire, la Garonne quitte la région du Bassin d’Arcachon pour se répandre en Médoc. Le fleuve, laisse de grands méandres dont les rives les plus élevées sont faites de limons dans la partie occidentale de la commune. Le lit, plus encaissé, est constitué de sédiments graveleux et de sables. Au cours du Quaternaire se produit un phénomène d’inversion de relief. L’érosion crée alors la dépression de la plaine de Peyrelevade où vont émerger au fil de la pente des sols sur couches calcaires et marneuses. Cette configuration de sols argilo-calcaires affleurants est propre à l’appellation d’origine contrôlée « Listrac-Médoc ». Dans la partie centrale de la commune, les graves du méandre constituent aujourd’hui la haute terrasse de graves pyrénéennes. A l’est, les graves de la butte de la moyenne terrasse de Médrac appartiennent également à ces graves glaciaires. Le vignoble, qui s’étend en 2010 sur 650 hectares environ, est structuré autour du bourg de la commune en unités foncières de tailles variables. Plusieurs châteaux viticoles exploitant de grandes surfaces apparaissent isolés au milieu de leur vignoble. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0276",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0276_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "be-cremant-de-wallonie",
+ "name": {
+  "local": "Crémant de Wallonie"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A0012",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A0012 — Crémant de Wallonie",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5347"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-cremant-de-wallonie.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   5.39934,
+   50.15481
+  ],
+  "bbox": [
+   2.84217,
+   49.49724,
+   6.40787,
+   50.81212
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-meunier": "Pinot Meunier",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 95.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics Short text description The minimum natural alcoholic strength by volume is 8 % vol; the actual alcoholic strength by volume may not be less than 8.5 % vol. The sugar content must be less than 50 grams per litre. General analytical characteristics Maximum total alcoholic strength (% volume) Minimum actual alcoholic strength (% volume) Minimum total acidity Maximum volatile acidity 18 (in milliequivalents per litre) Maximum content in 150 total sulphur dioxide (in milligrams per litre) Organoleptic characteristics Short text description The Wallonia Cremant is a sparkling white or rosé wine. All wines must be shiny. The wines can be raw, dry or semi-dry. The olfactory and taste characteristics are determined on the one hand by the \"traditional method\" of taking foam, and on the other hand dependent on the characteristics of the basic wines used and the sugar dosage of the liqueur sent. The bubbles must be fine, numerous and persistent. On the palate, the wines have a typical acidity that gives them freshness and a sharp attack. Their aging on lees of at least nine months gives them fat. The finish is mineral for white wines. ...",
+   "original": "Caractéristiques analytiques Description textuelle concise Le titre alcoométrique volumique naturel minimal est de 8 % vol ; le titre alcoométrique volumique effectif ne peut être inférieur à 8.5 % vol. La teneur en sucre doit être inférieure à 50 grammes par litre. Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 18 (en milliéquivalents par litre) Teneur maximale en 150 anhydride sulfureux total (en milligrammes par litre) Caractéristiques organoleptiques Description textuelle concise Le Crémant de Wallonie est un vin effervescent blancs ou rosés. Tous les vins doivent être brillants. Les vins peuvent être bruts, secs ou demi-secs. Les caractères olfactifs et gustatifs sont d’une part déterminés par la « méthode traditionnelle » de prise de mousse, et d’autre part dépendants des caractéristiques des vins de base utilisés et du dosage en sucre de la liqueur d’expédition. Les bulles doivent être fines, nombreuses et persistantes. En bouche, les vins présentent une acidité typique qui leur confère de la fraîcheur et une attaque vive. Leur vieillissement sur lies de minimum neuf mois leur donnent du gras. La finale est minérale pour les vins blancs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0012_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Creaming of Wallonia The geographical area linked to the name \"Crémant de Wallonia\" corresponds to Wallonia as a whole. The cool, sunny and humid climate characterizes this region and the grapes it produces. Indeed, maturation is slowed, the concentration of acids in grapes remains high and the accumulation of sugars is low. The resulting basic wine is acidic and has a low natural alcohol content. It is therefore particularly conducive to obtaining sparkling wines. The know-how of the winegrowers and the use of the traditional winemaking method makes it possible to obtain a Cremant proper to Wallonia.",
+   "original": "Crémant de Wallonie L’aire géographique liée à la dénomination « Crémant de Wallonie » correspond à la Wallonie dans son entièreté. Le climat frais, peu ensoleillé et humide caractérise cette région et le raisin qu'on y produit. En effet, la maturation est freinée, la concentration en acides dans les raisins reste donc élevée et l'accumulation de sucres faible. Le vin de base qui en découle est acide, et possède un taux d'alcool naturel faible. Il est donc particulièrement propice à l'obtention de vins effervescents. Le savoir-faire des vignerons et l'utilisation de la méthode de vinification traditionnelle permet d'obtenir un Crémant propre à la Wallonie.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0012_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

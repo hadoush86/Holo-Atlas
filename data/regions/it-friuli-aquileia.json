@@ -1,0 +1,239 @@
+{
+ "id": "it-friuli-aquileia",
+ "name": {
+  "local": "Friuli Aquileia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0950",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0950 — Friuli Aquileia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6398"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-friuli-aquileia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.3481,
+   45.85246
+  ],
+  "bbox": [
+   13.20358,
+   45.7237,
+   13.46178,
+   45.98143
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "blaufraenkisch",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "chardonnay-blanc",
+   "cianorie",
+   "cordenossa",
+   "cot",
+   "forzarin",
+   "friulano",
+   "gamay-noir",
+   "gewuerztraminer",
+   "julius",
+   "lambrusco-maestri",
+   "malvasia-istriana",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "pignolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "refosco-nostrano",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schioppettino",
+   "tazzelenghe",
+   "terrano",
+   "verdot-petit",
+   "verduzzo-friulano"
+  ],
+  "unresolved": [
+   {
+    "name": "Piculit-Neri N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cianorie": "Cjanorie",
+   "cordenossa": "Cordenossa",
+   "forzarin": "Forgiarin",
+   "blaufraenkisch": "Franconia",
+   "gamay-noir": "Gamay",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-istriana": "Malvasia Istriana",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "verdot-petit": "Petit Verdot",
+   "pignolo": "Pignolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "refosco-nostrano": "Refosco Nostrano",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schioppettino": "Schioppettino",
+   "tazzelenghe": "Tazzelenghe",
+   "terrano": "Terrano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "friulano": "Friulano",
+   "julius": "Julius",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Friuli Aquileia Rosato, Friuli Aquileia Rosato Frizzante e Superiore Short description of the text title alcoholic total volume minimum: 10,50%vol, for the type \"superior\" 11,00%vol; acidity' total minimum: 4,0 g/l; extract not reduce minimum: 15.0 g/l. For the pressing type: sugar residue: not more than 20 g/l. color: pinkish, tending to the soft wax; smell: vinous, intense, pleasing; taste: dry, harmonious, full, lively in the specific type. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Friuli Aquileia Cabernet franc, Friuli Aquileia Cabernet franc Superiore and Riserva Short description of the text title alcoholic volume total minimum: 10,50% vol, for the type \"superiore\" 11,00% vol, for the type reserve 12,00% vol; acidity' total minimum: 4,0 g/l; extract not reduced minimum: 18.0 g/ color: intense ruby red; smell: characteristic herbaceous, pleasing; taste: characteristic herbaceous, fine, dry, harmonious. ...",
+   "original": "Friuli Aquileia Rosato, Friuli Aquileia Rosato Frizzante e Superiore Breve descrizione testuale titolo alcolometrico volumico totale minimo: 10,50%vol, per la tipologia «superiore» 11,00%vol; acidita' totale minima: 4,0 g/l; estratto non riduttore minimo: 15,0 g/l. Per la tipologia Frizzante: residuo zuccherino: non superiore a 20 g/l. colore: rosato, tendente al cerasuolo tenue; odore: vinoso, intenso, gradevole; sapore: asciutto, armonico, pieno, vivace nel tipo specifico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Friuli Aquileia Cabernet franc, Friuli Aquileia Cabernet franc Superiore e Riserva Breve descrizione testuale titolo alcolometrico volumico totale minimo: 10,50% vol, per la tipologia «superiore» 11,00% vol, per la tipologia riserva 12,00% vol; acidita' totale minima: 4,0 g/l; estratto non riduttore minimo: 18,0 g/ colore: rosso rubino intenso; odore: caratteristico erbaceo, gradevole; sapore: caratteristico erbaceo, fine, asciutto, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0950",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0950_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Friuli Aquileia The area consists of the ground that overlooks the Lagoon of Grado and continues north towards Aquileia to Palmanova. The lands of the Aquileiese plain are mainly clayey with a sandy component, rich in mineral debris; originated in the course of the millennia by alluvial phenomena, they have an incredible variability: they alternate glandous veins with yellowish marl and darker clays. The climate is temperate thanks to the proximity of the sea and the shelter offered by the mountains. Aquileia has been, since the period of ancient Rome, the area of production, marketing and consumption of wine, as evidenced by ancient writings, and the discovery of amphoras and glasses.",
+   "original": "Friuli Aquileia La zona è costituita dalla fascia di terra che si affaccia sulla Laguna di Grado e prosegue a nord verso Aquileia fino a Palmanova. I terreni della pianura aquileiese sono prevalentemente argillosi con una componente sabbiosa, ricchi di detriti minerali; originatisi nel corso dei millenni da fenomeni alluvionali, presentano una incredibile variabilità: si alternano venature ghiaiose a marne giallastre e argille più scure. Il clima è temperato grazie alle vicinanza del mare e al riparo offerto dai monti. Aquileia è stata, fin dal periodo dell’antica Roma, zona di produzione, commercializzazione e consumo di vino, come testimoniano antichi scritti, e il ritrovamento di anfore e bicchieri.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0950",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0950_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

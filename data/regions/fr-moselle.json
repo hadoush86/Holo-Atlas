@@ -1,0 +1,234 @@
+{
+ "id": "fr-moselle",
+ "name": {
+  "local": "Moselle"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0669",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0669 — Moselle",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2621"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-moselle.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.07022,
+   49.08225
+  ],
+  "bbox": [
+   6.0264,
+   48.78652,
+   6.54719,
+   49.46638
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "gamay-noir",
+   "gewuerztraminer",
+   "mueller-thurgau-weiss",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Auxerrois",
+      "id": "auxerrois"
+     },
+     {
+      "name": "Müller-thurgau"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gewurztraminer",
+      "id": "gewuerztraminer"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Riesling",
+      "id": "riesling-weiss"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "mueller-thurgau-weiss"
+  ],
+  "roles_version": "14 novembre 2011",
+  "proportion_rules": {
+   "text": "a) – Vins blancs : - La proportion des cépages principaux est supérieure ou égale à 70% de l'encépagement ; - La proportion du cépage auxerrois B est supérieure ou égale à 30% de l'encépagement. Cette obligation ne s'applique pas aux opérateurs exploitant moins de 2 hectares en appellation d'origine contrôlée ; - La proportion du cépage gewurztraminer Rs est inférieure ou égale à 10%. b) – Vins rosés : La proportion du cépage principal est supérieure ou égale à 70% de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5214",
+   "title": "Cahier des charges (PDO-FR-A0669, eAmbrosia attachment 5214)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 73.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5214",
+    "title": "Cahier des charges (PDO-FR-A0669, eAmbrosia attachment 5214)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, rosé and red wines. ALCOOMETRIC TITLE colour of wines VOLUMIQUE NATURAL MINIMUM White and rosé wine 10% Red wine 10.5% Red wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.5%; The rosé and white wines do not exceed, after enrichment, the total alcoholic strength by volume of 12%, with the exception of white wines originating exclusively from the grape variety Müller-thurgau B whose total alcoholic strength by volume does not exceed 11%. Red wines, ready to be marketed in bulk and at the packaging stage, have a malic acid content of less than or equal to 0.4 grams per litre. Lots of wines ready to be marketed in bulk or at the packaging stage have a fermentable sugar content (glucose and fructose): -less than or equal to 4 grams per litre for white and rosé wines; -less than or equal to 3 grams per litre for red wines. The levels of volatile acidity, total acidity and sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Still wines are available in white, red and rosé wines. They are dry and characterized by their freshness. White wines are light and fine and often have floral notes. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rosés et rouges. TITRE ALCOOMETRIQUE couleur des vins VOLUMIQUE NATUREL MINIMUM Vins blancs et rosés 10% Vins rouges 10,5% Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5% ; Les vins rosés et blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12%, à l’exception des vins blancs issus exclusivement du cépage müller-thurgau B dont le titre alcoométrique volumique total ne dépasse pas 11 %. Les vins rouges, prêts à être commercialisés en vrac et au stade du conditionnement, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les lots de vins prêts à être commercialisés en vrac ou au stade du conditionnement présentent une teneur en sucres fermentescibles (glucose et fructose) : -inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés ; -inférieure ou égale à 3 grammes par litre pour les vins rouges. Les teneurs en acidité volatile, acidité totale, anhydride sulfureux, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins tranquilles se déclinent en vins blancs, rouges et rosés. Ils sont secs et caractérisés par leur fraîcheur. Les vins blancs sont légers et fins et présentent fréquemment des notes florales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0669",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0669_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is to the north-east of French territory, where it occupies a characteristic relief of cuesta with adjacent valleys with slopes exposed to the east and south. It covers 19 municipalities in the Moselle and Meurthe-et-Moselle departments. The coastal fronts consist of hard layers of limestone, sandstone or dolomite. The slopes of the slopes are marry, softer, cleared by erosion and covered with colluding products from the overlying coastal fronts. In some places, the Moselle is located on the lower part of the slopes. The soils are predominantly argilocalcary and have relatively abundant coarse elements. The parcels, precisely defined for the harvest of grapes, are part of a landscape characterized by a hillside vineyard based on cuestas of the eastern Parisian Basin: - the Côte de Moselle and its before-coast, as well as the most extensive slopes of the associated returning valleys, characterizing the Messin Country; -the Infraliasic Coast which stretches from north to south into two disjointed groups, the area of Sierck, near the Luxembourg border, and Vic-sur-Seille, south of Château-Salins, -the Côte de Lorraine which represents only a small part of the area of Sierck (relief of Stromberg.) The Mosellan vineyard is a northern vineyard, subject to temperate continental climatic influence, responsible for sometimes destructive frosts and a favourable summer sunshine. However, this influence is mitigated by the opening of the geographical area to the west, rainy but less cold ocean fluxes, and especially strongly influenced by the local orographic characteristics of cuestas. The latter, whose fronts are mostly wooded, form a protective screen favouring relatively high sunshine (1600 hours per year in Metz), rather low rainfall (annual precipitation of the order of 1000 mm to 1200 mm on the Lorrain plateau, compared with about 800 mm on the wine slopes), and good rear-season conditions. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe au nord-est du territoire français, où elle occupe un relief caractéristique de cuesta dont des vallées adjacentes présentent des coteaux exposés à l’est et au sud. Elle s’étend sur 19 communes des départements de la Moselle et de la Meurthe-et-Moselle. Les fronts de côte sont constitués de couches dures de calcaire, de grès ou de dolomie. Les pentes des coteaux sont marneuses, plus tendres, déblayées par l’érosion puis recouvertes de produits de colluvionnement provenant des fronts de côte sus-jacents. Par endroit, des placages discontinus d’alluvions anciennes de la Moselle sont localisés sur la partie inférieure des versants. Les sols sont à dominante argilo-calcaire et comportent des éléments grossiers relativement abondants. Les parcelles, précisément délimitées pour la récolte des raisins, s’inscrivent dans un paysage caractérisé par un vignoble de coteau reposant sur des cuestas de l’est du Bassin Parisien : -la Côte de Moselle et son avant-côte, ainsi que les plus amples versants des vallées rentrantes associées, caractérisant le Pays Messin ; -la Côte Infraliasique qui s’étire du nord au sud en deux ensembles disjoints, le secteur de Sierck, à proximité de la frontière luxembourgeoise, et Vic-sur-Seille, au sud de Château-Salins, -la Côte de Lorraine qui ne représente qu’une faible partie du secteur de Sierck (relief du Stromberg.) Le vignoble mosellan est un vignoble septentrional, soumis à une influence climatique continentale tempérée, responsable de gelées parfois destructrices et d’un ensoleillement favorable l’été. Cette influence est cependant atténuée par l’ouverture de la zone géographique aux flux océaniques d’ouest, pluvieux mais moins froids, et surtout fortement influencée par les caractéristiques orographiques locales que sont les cuestas. Ces dernières, dont les fronts sont majoritairement boisés, forment un écran protecteur favorisant un ensoleillement relativement élevé (1600 heures par an à Metz), une pluviométrie assez faible (précipitations annuelles de l’ordre de 1000 millimètres à 1200 millimètres sur le plateau lorrain, contre environ 800 millimètres sur les versants viticoles), et de bonnes conditions d’arrière-saison. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0669",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0669_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

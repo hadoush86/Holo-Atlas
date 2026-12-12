@@ -1,0 +1,301 @@
+{
+ "id": "fr-cheverny",
+ "name": {
+  "local": "Cheverny"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0164",
+  "status": "registered",
+  "year_created": {
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+     "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 26 mars 1993 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1178 of 23 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+     "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0164 — Cheverny",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1212"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cheverny.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.36732,
+   47.45381
+  ],
+  "bbox": [
+   1.25345,
+   47.41768,
+   1.55091,
+   47.68226
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "cot",
+   "gamay-noir",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris"
+  ],
+  "unresolved": [
+   {
+    "name": "Orbois B",
+    "why": "ambiguous: [562, 7675]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "cot": "Cot",
+   "gamay-noir": "Gamay",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Orbois"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 septembre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins blancs - La proportion de l'ensemble des cépages principaux est comprise entre 60 % et 84 % de l'encépagement. - La proportion de l'ensemble des cépages complémentaires est comprise entre 16 % et 40 % de l'encépagement. b) - Vins rouges - La proportion du cépage pinot noir N est comprise entre 60 % et 84 % de l'encépagement. - La proportion du cépage gamay N est comprise entre 16 % et 40 % de l'encépagement. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. c) - Vins rosés - La proportion du cépage pinot noir N est comprise entre 60 % et 84 % de l'encépagement. - La proportion du cépage gamay N est comprise entre 16 % et 40 % de l'encépagement. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 25 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+   "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "yields": [
+    {
+     "wine": "Vins blancs",
+     "wine_en": "white wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    },
+    {
+     "wine": "Vins rouges et rosés",
+     "wine_en": "red and rosé wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2940",
+    "title": "Cahier des charges (PDO-FR-A0164, eAmbrosia attachment 2940)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, red or rosé wines. The wines have the following minimum natural alcoholic strength by volume: Minimum natural alcoholic strength by volume Red wine 10% White wine Without production of wines with a fermentable sugar content (glucose + fructose) exceeding 4 10 % grams per litre With a production of wines with a fermentable sugar content (glucose + fructose) exceeding 13% to 4 grams per litre Rosé wines Without production of wines with a fermentable sugar content (glucose + fructose) exceeding 4 10 % grams per litre With wine production with a fermentable sugar content (glucose + fructose) exceeding 13% to 4 grams per litre After fermentation, the red wines have a fermentable sugar content (glucose + fructose) of 2 grams per litre or less. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges ou rosés. Les vins présentent un titre alcoométrique volumique naturel minimum suivant : Couleur des vins Titre alcoométrique volumique naturel minimum Vins rouges 10 % Vins blancs Sans production de vins présentant une teneur en sucres fermentescibles (glucose + fructose) supérieure à 4 10 % grammes par litre Avec une production de vins présentant une teneur en sucres fermentescibles (glucose + fructose) supérieure 13 % à 4 grammes par litre Vins rosés Sans production de vins présentant une teneur en sucres fermentescibles (glucose + fructose) supérieure à 4 10 % grammes par litre Avec une production de vins présentant une teneur en sucres fermentescibles (glucose + fructose) supérieure 13 % à 4 grammes par litre Après fermentation, les vins rouges présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0164",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0164_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the controlled label of origin « Cheverny » forms a rather softly corrugated plateau, on which the vineyard is located in islets, near the Loire, or, often, in the clearings in the heart of the wooded massifs. On the left bank of the Loire, it forms a band along the river, which expands appreciably in its southwest part, opposite the town of Blois. The geographical area is drained from east to west by Cosson and Beuvron and some of their tributaries. It is limited to the northwest by the Loire, and in its eastern part by the Grande Sologne, especially by the continuous afforestations of Chambord Park and the Cheverny Forest. The precisely defined area classifies the following situations: -In the north-east of the geographical area, along the Loire, the vineyard is located in a \"balcony\" position on the filtering soils of the high terraces of the river; -In the south-west, the vineyard is mainly located on the formations of Sologne characterized by their soils with predominantly sandy to clay-sandy texture, resting in depth on a clay horizon, but it is also implanted on the limestone of Beauce characterized by its limestone brown soils. The degraded oceanic climate is the most continental of the region in particular: - a little drier, with 25 to 50 millimetres of annual precipitation less, - and significantly cooler, especially during the vegetative period of the vine, with average temperatures below 0.5 to 1°C, and minimum temperatures below 1°C. This climate is under the local influence of the forested mountains and the valleys of the Beuvron, Cosson and their small tributaries. b) - Description of Human Factors Contributing to the Link In 1577, the Paris Parliament promulgated an edict prohibiting the inhabitants of the city from buying wines produced in less than twenty leagues (88 kilometres) from the capital. In order to meet the demand, the plantations were first extended around Orléans, then more and more downstream towards Blois and Tours. The commissioning in the 17th century of the canal linking the Loire to the Seine, then facilitates the transport of wine and in the 18th century, the Cassini Map indicates a continuous vineyard on both banks of the Loire. Plantations of large-scale grape varieties are developing. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l'appellation d’origine contrôlée « Cheverny » forme un plateau assez mollement ondulé, sur lequel le vignoble est implanté en îlots, à proximité de la Loire, ou, souvent, dans les clairières au cœur des massifs boisés. Sur la rive gauche de la Loire, elle forme une bande, le long du fleuve, qui s'élargit sensiblement dans sa partie sud-ouest, face à la ville de Blois. La zone géographique est drainée d'est en ouest par le Cosson et le Beuvron et quelques uns de leurs affluents. Elle est limitée au nord-ouest par la Loire, et, dans sa partie orientale, par la Grande Sologne, plus particulièrement par les boisements continus du parc de Chambord et de la forêt de Cheverny. L’aire parcellaire précisément délimitée classe les situations suivantes : -Au nord-est de la zone géographique, le long de la Loire, le vignoble est implanté en situation de « balcon » sur les sols filtrants des hautes terrasses du fleuve ; -Au sud-ouest, le vignoble est majoritairement implanté sur les formations de Sologne caractérisées par leurs sols à dominante texturale sableuse à argilo-sableuse, reposant en profondeur sur un horizon argileux, mais il est également implanté sur le calcaire de Beauce caractérisé par ses sols bruns calcaires. Le climat océanique dégradé est le plus continental de la région notamment : -un peu plus sec, avec 25 à 50 millimètres de précipitations annuelles en moins, -et sensiblement plus frais, notamment au cours de la période végétative de la vigne, avec des températures moyennes inférieures de l'ordre de 0,5 à 1°C, et des températures minimales inférieures de l'ordre de 1°C. Ce climat est sous l'influence locale des massifs boisés et des vallées du Beuvron, du Cosson et de leurs petits affluents. b) -Description des facteurs humains contribuant au lien En 1577, le Parlement de Paris promulgue un édit interdisant aux habitants de cette ville l'achat de vins produits à moins de vingt lieues (88 kilomètres) de la capitale. Pour répondre à la demande, l'extension des plantations se fait, dans un premier temps, autour d'Orléans, puis de plus en plus vers l'aval, en direction de Blois et Tours. La mise en service au XVIIème siècle du canal reliant la Loire à la Seine, facilite alors le transport du vin et au XVIIIème siècle, la Carte de Cassini indique un vignoble continu sur les deux rives de la Loire. Les plantations en cépages gros producteurs se développent. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0164",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0164_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

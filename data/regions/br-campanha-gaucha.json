@@ -1,0 +1,147 @@
+{
+ "id": "br-campanha-gaucha",
+ "name": {
+  "local": "Campanha Gaúcha"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/CampanhaGachaalteracao27maio25.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Campanha Gaúcha (BR402017000009-1)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/CampanhaGachaalteracao27maio25.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/CampanhaGacha..pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Campanha Gaúcha",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402017000009-1",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/CampanhaGachaalteracao27maio25.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Campanha Gaúcha (BR402017000009-1)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/CampanhaGachaalteracao27maio25.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (05/05/2020)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 05/05/2020. Product: Vinho."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-campanha-gaucha.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -55.6142,
+   -30.4036
+  ],
+  "bbox": [
+   -57.6497,
+   -31.9569,
+   -53.56,
+   -28.8481
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/CampanhaGachaalteracao27maio25.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Campanha Gaúcha (BR402017000009-1)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/CampanhaGachaalteracao27maio25.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities and districts the sheet names (IBGE). The districts of Torquato Severo (Dom Pedrito) and Joca Tavares (Bagé) are included only in part and are left out of the outline. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 44,365 km²; this outline covers about 43,327 km².",
+  "area_text": "Área geográfica contínua de 44.365km² que inclui integralmente a área dos municípios de Aceguá, Barra do Quaraí, Candiota, Hulha Negra, Itaqui, Quaraí, Rosário do Sul, Santana do Livramento e Uruguaiana; integralmente a área dos distritos de Alegrete (pertencente ao município de Alegrete); de Bagé, Piraí e José Otávio (pertencentes ao município de Bagé); de Dom Pedrito (pertencente ao município Dom Pedrito); de Ibaré (pertencente ao município de Lavras do Sul), de Maçambará, Bororé e Encruzilhada (pertencentes ao município de Maçambará); parcialmente a área do distrito de Torquato Severo, pertencente ao município Dom Pedrito; e parcialmente a área do distrito de Joca Tavares, pertencente ao município de Bagé."
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "alvarinho",
+   "ancellotta",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "colombard",
+   "gamay-noir",
+   "gewuerztraminer",
+   "garnacha-tinta",
+   "uva-longanesi",
+   "cot",
+   "marselan",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "moscato-giallo",
+   "verdot-petit",
+   "pinot-gris",
+   "pinot-noir",
+   "pinotage",
+   "welschriesling",
+   "riesling-weiss",
+   "ruby-cabernet",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "touriga-nacional",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/CampanhaGacha..pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-campanha-gaucha.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

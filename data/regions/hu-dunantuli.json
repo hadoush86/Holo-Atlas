@@ -1,0 +1,240 @@
+{
+ "id": "hu-dunantuli",
+ "name": {
+  "local": "Dunántúli",
+  "alt": [
+   "Dunántúl"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1351",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1351 — Dunántúli / Dunántúl",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6446"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "silvaner-gruen",
+   "pecsi-szagos",
+   "zeusz",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "vulcanus",
+   "viognier",
+   "cabernet-franc",
+   "silvaner-blau",
+   "pinot-precoce-noir",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "bacchus-weiss",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerjo",
+   "ezerfuertue",
+   "dornfelder",
+   "domina",
+   "veltliner-fruehrot",
+   "feteasca-regala",
+   "portugieser-blau",
+   "keknyelue",
+   "blaufraenkisch",
+   "bakator-kek",
+   "karat",
+   "kadarka-kek",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "csomorika",
+   "csoka-szoeloe",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "merlot-noir",
+   "medoc-noir",
+   "koevidinka",
+   "grasa-de-cotnari",
+   "tannat",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "sagrantino",
+   "rubintos",
+   "rozsakoe",
+   "rozala-bianca",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "bequignol-gris",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Zala gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Viktória gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet sauv",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Budai",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alicante boushet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Leányka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Korona",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pölöskei muskotály",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros veltelíni",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros bakator",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1351",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1351_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-dunantuli.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.54762,
+   46.89166
+  ],
+  "bbox": [
+   16.11385,
+   45.73928,
+   19.00485,
+   48.02247
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU233 Tolna, HU232 Somogy, HU231 Baranya, HU223 Zala, HU222 Vas, HU221 Győr-Moson-Sopron, HU213 Veszprém, HU212 Komárom-Esztergom, HU211 Fejér). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1351",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1351_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White and rosé wines Short text description White to yellow color, light white wine, medium odour intensity and developed acids. Rosé Salmon to light red colour with medium-odour rosé wine with sprouted acids. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total acidity expressed as 4 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Red wines Short text description Colour from red to ruby red colour. Fruit-scented red wine with medium tannin content, contiguous, harmonic acids. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): expressed as minimum total 4 tartaric acid (g / l) acidity: Maximum volatile acid content 20 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l):",
+   "original": "Fehér és roséborok Rövid szöveges leírás Fehér Zöldessárgától az aranysárga színvilágig változó színű, könnyed fehérbor, közepes illatintenzitással és lekerekedett savakkal. Rosé A lazacszíntől a világos piros színig terjedő, közepes illatintenzitású rozébor lekerekedett savakkal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Vörösborok Rövid szöveges leírás Színe a vöröstől a rubinvörös színig terjed. Gyümölcsös illatú vörösbor közepes tannintartalommal, lekerekedett, harmonikus savakkal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 20 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l):",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1351",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1351_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The sub-Mediterranean nature of the production area is determined by the air flow from the western mountain and from the south from the Mediterranean. The soil of the crop area is the brown soil of Rahmann's clay scrubbing. A number of new varieties well-linked to the production site have been grown for the varieties grown. All over-the-Danube wines are characterised by discrete, moderately intense odor, with the calcified acids and the light, moderate, intense odour, and light freshness. Western air currents also provide sufficient precipitation during the summer period. The autumn is sunny and dry, so the acids of the wines are soft and elegant in the case of ripe, rosé and red wines.",
+   "original": "Bor A termőterület szubmediterrán jellegét a nyugatról érkező hegyvidéki-óceáni, és délről a földközi-tengeri eredetű légáramlat határozza meg. A termőterület talaja a Rahmann-féle agyagbemosódásos barna erdőtalaj. A termesztett fajták tekintetében számos új, a termőhelyhez jól köthető fajta került termesztésbe. Valamennyi dunántúli borra a diszkrét, közepesen intenzív illat mellett a lekerekedett savak és a könnyed közepesen intenzív illat mellett a lekerekedett savak és a könnyed frissesség a jellemző. A nyugati légáramlatok a nyári időszakban is kellő mennyiségű csapadékot biztosítanak. Az ősz napos és száraz, ezért a borok savai lekerekedettek, érettek, rozé-és vörösborok esetében a tanninok selymesek és elegánsak.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1351",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1351_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

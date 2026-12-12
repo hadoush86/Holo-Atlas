@@ -1,0 +1,304 @@
+{
+ "id": "fr-faugeres",
+ "name": {
+  "local": "Faugères"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0996",
+  "status": "registered",
+  "year_created": {
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+     "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 5 mai 1982 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1802 of 6 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+     "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0996 — Faugères",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 362"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-faugeres.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.20476,
+   43.56284
+  ],
+  "bbox": [
+   3.09587,
+   43.49346,
+   3.26428,
+   43.59251
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-peluda",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "roussanne",
+   "syrah",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "garnacha-peluda": "Lledoner Pelut",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "6 décembre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins rouges et rosés : - la proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement; - la proportion des cépages grenache N et lledoner pelut N, ensembles ou séparément, est supérieure ou égale à 20 % de l'encépagement ; - la proportion du cépage syrah N est supérieure ou égale 15 % de l'encépagement ; - la proportion du cépage mourvèdre N est supérieure ou égale à 5 % de l'encépagement ; - la proportion du cépage carignan N est comprise entre 10 % et 40 % de l'encépagement ; - la proportion du cépage cinsaut N est inférieure ou égale à 20 % de l'encépagement. b) - Vins blancs : - la proportion de chacun des cépages principaux est inférieure ou égale à 70 % de l'encépagement ; - la proportion du cépage roussanne B est supérieure ou égale à 30 % de l'encépagement ; - la proportion des cépages accessoires, ensembles ou séparément, est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+   "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 57.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "Vins rosés",
+     "wine_en": "rosé wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 57.0
+    },
+    {
+     "wine": "Vins rouges et vins blancs",
+     "wine_en": "red and wines white wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+    "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 6 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+    "title": "Cahier des charges (PDO-FR-A0996, eAmbrosia attachment 6402)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Faugères\" are still white, red or rosy dry wines. The minimum natural alcoholic strength by volume of wines is 12%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage or ready for marketing in bulk. The wines have, after fermentation, a fermentable sugar content (glucose + fructose) of less than or equal to: White and rosé wines: 4 g/l Red wines with a natural alcoholic strength by volume of less than or equal to 14 %: 3g/l Red wines with a natural alcoholic strength by volume of more than 14 %: 4g/l The total acidity, volatile acidity and total sulphur dioxide, the total alcoholic strength by volume, are those laid down by Community legislation. Organoleptic characteristics The red wines play on the complementarity of the grape varieties ensuring them a good balance. They are characterized by low acidity, present in their youth, a rather dark dress, complex aromas, dominated by ripe fruits, spices with a smooth finish. Their silky tannins, which can leave a slight impression of bitterness, allow an average guard between 5 years and 10 years, sometimes beyond, the wine then winning in finesse and aromatic power. ...",
+   "original": "Caractéristiques analytiques Les vins de l’appellation « Faugères » sont des vins secs tranquilles blancs, rouges ou rosés. Le titre alcoométrique volumique naturel minimum des vins est de 12%. Les vins rouges présentent, au stade du conditionnement ou prêts à être commercialisés en vrac, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à : Vins blancs et rosés : 4 g/l Vins rouges avec titre alcoométrique volumique naturel inférieur ou égal à 14 % : 3g/l Vins rouges avec titre alcoométrique volumique naturel supérieur à 14 % : 4g/l Les teneurs en acidité totale, en acidité volatile et en anhydride sulfureux total, le titre alcoométrique volumique total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges jouent sur la complémentarité des cépages leur assurant un bon équilibre. Ils se caractérisent par une faible acidité, présentent dans leur jeunesse, une robe plutôt sombre, des arômes complexes, à dominante de fruits mûrs, d’épices avec une finale réglissée. Leurs tanins soyeux, qui peuvent laisser une légère impression d’amertume, permettent une garde moyenne comprise entre 5 ans et 10 ans, quelquefois au-delà, le vin gagnant alors en finesse et puissance aromatique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0996",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0996_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) Description of the natural factors contributing to the link The geographical area extends 10 kilometres long from east to west and 4 kilometres wide, with a relief of sometimes steep hills and narrow valleys, consequences of tectonic phenomena and erosion. It is bordered: -in the north, by small massifs called \"Les Avant-Monts\" among which \"Le Pic de la Coquillade\" on the town of Cabrerolles (696 meters) which offers a unique point of view on the whole vineyard; -to the south, by a gently sloping valley area, ending the area of hills with steep slopes beyond the commune of Autignac, at 95 meters altitude East and west by higher hills (350 meters) covered with green oak, which constitute the natural limits of the area. This area is delimited to 7 communes in the heart of the Hérault department, 25 kilometres north of Béziers. Between garrigues and wooded spaces, the wine landscape offers the originality of countless walls and \"capitelles\" (dry stone constructions) to the characteristic shape of a dome, built according to the technique known as \"false vault in corbellation\". The natural vegetation, according to the topography of the site, consists of pubescent oaks and chestnut trees above 600 meters, green oaks above 350 meters, shrubs in lower zone, heather and junipers, as well as 6 varieties of cists. The parcels, precisely defined for the harvest of grapes, are based only on the schist of the upper Visean, sandy and laminated, of grey colour, sometimes yellow or ochre in the altered parts. In the wine-growing area, these relatively soft rocks quickly break down as a result of tillage. The well-drained soils provide in-depth regular water supply. They are often acidic and low in organic matter. Backed by the last reliefs of the Massif Central, between 100 meters and 350 meters above sea level, the vineyard is sheltered from the north winds, cold winter and dry summer. Its main south/south-east orientation is favourable to the accumulation of temperatures during the summer. The sum of the annual temperatures is 1800°C. The average annual rainfall is less than 700 mm, distributed in autumn (quick rain) and in spring, however, with interannual variations characteristic of the Mediterranean climate. This context offers good sunshine and reduces the risk of frost. ...",
+   "original": "Informations détaillées sur la zone géographique: a)-Description des facteurs naturels contribuant au lien La zone géographique s’étend sur 10 kilomètres de long d’est en ouest et sur 4 kilomètres de large, et présente un relief de collines parfois en forte pente et de vallées étroites, conséquences des phénomènes tectoniques et de l’érosion. Elle est bordée : -au nord, par de petits massifs appelés « Les Avant-Monts » parmi lesquels « le Pic de la Coquillade » sur la commune de Cabrerolles (696 mètres) qui offre un point de vue unique sur l’ensemble du vignoble ; -au sud, par une zone de vallons en pente douce, terminaison du secteur de collines à fortes pentes au-delà de la commune d’Autignac, à 95 mètres d’altitude A l’est et à l’ouest par des collines plus élevées (350 mètres) couvertes de chêne vert, qui constituent les limites naturelles de l’aire. Cette zone est délimitée sur 7 communes au cœur du département de l’Hérault, à 25 kilomètres au nord de Béziers. Entre garrigues et espaces boisés, le paysage viticole offre l’originalité d’innombrables murets et « capitelles » (constructions en pierres sèches) à la forme caractéristique d’une coupole, construites selon la technique dite « de la fausse voute en encorbellement ». La végétation naturelle, selon la topographie du lieu, se compose de chênes pubescents et de châtaigniers au-dessus de 600 mètres, de chênes verts au-dessus de 350 mètres, d’arbousiers en zone plus basse, de bruyère et de genêts mais aussi de 6 variétés de cistes. Les parcelles, précisément délimitées pour la récolte des raisins, reposent uniquement sur les schistes du Viséen supérieur, gréseux et feuilletés, de couleur grise, parfois jaune ou ocre dans les parties altérées. Dans la zone viticole, ces roches relativement tendres se délitent rapidement sous l’effet du travail du sol. Les sols, bien drainés, assurent en profondeur une alimentation en eau régulière. Ils sont souvent acides et pauvres en matières organiques. Adossé aux derniers reliefs du Massif Central, entre 100 mètres et 350 mètres d’altitude, le vignoble est à l’abri des vents du nord, froids l’hiver et desséchants l’été. Son orientation principale sud/sud-est est favorable au cumul des températures pendant la période estivale. La somme des températures annuelles est de 1800° C. La pluviométrie moyenne annuelle est inférieure à 700 mm, répartis en automne (pluies d’équinoxe) et au printemps avec toutefois des variations interannuelles caractéristiques du climat méditerranéen. Ce contexte offre un bon ensoleillement et limite les risques de gelée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0996",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0996_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "gr-achaia",
+ "name": {
+  "local": "Αχαΐα",
+  "translit": "Achaia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1568",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1568 — Αχαΐα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7362"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "muscat-a-petits-grains-blancs",
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "riesling-weiss",
+   "chardonnay-blanc",
+   "robola",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "lagorthi",
+   "trebbiano-toscano",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Sideritis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kalavritino Mavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1568",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1568_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-achaia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.88522,
+   38.05096
+  ],
+  "bbox": [
+   21.35107,
+   37.7809,
+   22.37297,
+   38.33868
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR232 Achaia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1568",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1568_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine, semi-dry, semi-sweet and sweet analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11.0% Vol. -Minimum natural alcoholic strength: 10.0 % Vol. -Content in total sugars (g/l): Maximum 9.0* -Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7,5 -Poterial acidity expressed in acetic acid (g/l): Max 1.08 -Content of wines in sulphur dioxide (total): 200 mg/L 2. White wine semi-sercuric -Minimum obtained alcoholic strength: 11.0 % Vol. -Minimum natural alcoholic strength: 10.0 % Vol. - Content in total sugars (g/l): Minimum 4,5-maximum 17,5 % vol. 11.0 % Vol -Minimum natural alcoholic strength: 10,0 % Vol. -Content in total sugars (g/l): Minimum 12,5 -Max. 45 -Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Max. 7.5 -Flat acidity expressed in acetic acid (g/l): Max 1.08 -Content of wines in sulphur dioxide (total): 250mg/L 4. ...",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1568",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1568_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. In the area of Achaia was known since ancient times the viticulture and wine production as evidenced by ancient linnes discovered, from archaeological excavations, scattered around the area. Also, they have been found mosaic Roman era with scenes of harvest-Dionusian depictions. The area of Achaia becomes the center of wine production during the 19th century with a main export character until today. According to the data from the Agriculture Achaia Directorate, 28 small and large wineries are active, wined at 45,000 tonnes of wine per year and 72,000 acres are cultivated. Based in Mycenae, in the Peloponnese, a very large Greek culture is developed, the Mycenaean (acme around 1400 BC). Mycenaean culture and wine were interrelated concepts, since wine had a primary place in the society, economy and life of the Mycenaeans. Kings honor him and enjoy him in special gold wine glasses, such as those of Bapheius (15 c.c.E.). On signs of the decrypted linear B, found in Pylos Messinia, there is a special ideogram for wine and the words \"Dionyssos\" and \"Vinos\" are recorded (where the words wine, vinum, vino, wine, wine, wein etc. are produced). Thus, the return of Greek wines (about 1300) brings to the fore Thrace, Halkidiki, Evia, Peloponnese and Crete, with the already-named variety of Athiri. From around 1400, two are the sea wine roads for the Greek wine trade. One of Crete, Rhodes, Peloponnese, Ionia, Cyprus, heads towards western Europe and the other, through Crete, Peloponnese, Macedonia and Thrace, heads towards Constantinople and the Black Sea. Since 1685 and for 30 years, the Peloponnese was under Venetian rule, when efforts were made to rebuild it. Public areas were shared including vineyards and taxes were collected. Venetian and Peloponnesian wine benefited each other, but the occupation of the Peloponnese by the Turks in 1715 will mean the end of Venetian rule in the Aegean and the rise of new dark years for the Greek vineyard B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Στην περιοχή της Αχαΐας ήταν γνωστή από την αρχαιότητα η αμπελουργία και η παραγωγή οίνου όπως μαρτυρούν οι αρχαίοι λινοί που ανακαλύφθηκαν , από αρχαιολογικές ανασκαφές , διάσπαρτοι στην περιοχή. Επίσης, έχουν βρεθεί μωσαϊκά ρωμαϊκής εποχής με σκηνές τρύγου-Διονυσιακές απεικονίσεις. ο Η περιοχή της Αχαΐας γίνεται το κέντρο της οινοπαραγωγής κατά τον 19 αιώνα με κύριο εξαγωγικό χαρακτήρα μέχρι τις μέρες μας. Σύμφωνα με τα στοιχεία της Διεύθυνσης Γεωργίας Αχαΐας δραστηριοποιούνται 28 οινοποιεία μικρά και μεγάλα, οινοποιούνται κατά τους 45.000 τόνους κρασί κατ’ έτος και καλλιεργούνται 72.000 στρέμματα. Με έδρα τις Μυκήνες, στην Πελοπόννησο, αναπτύσσεται ένας πολύ μεγάλος ελληνικός πολιτισμός, ο Μυκηναϊκός (ακμή γύρω στο 1400 π.Χ.). Μυκηναϊκός πολιτισμός και κρασί αποτελούσαν αλληλένδετες έννοιες, αφού ο οίνος είχε πρωταρχική θέση στην κοινωνία, την οικονομία και τη ζωή των Μυκηναίων. Οι βασιλιάδες τον τιμούν και τον απολαμβάνουν σε ειδικά ος χρυσά κρασοπότηρα, όπως αυτά του Βαφειού (15 αι. π.Χ.). Σε πινακίδες της αποκρυπτογραφημένης γραμμικής Β, που βρέθηκαν στην Πύλο Μεσσηνίας, υπάρχει ειδικό ιδεόγραμμα για το κρασί και καταγράφονται οι λέξεις «Διόνυσος» και «Βίνος» (από όπου παράγονται οι λέξεις οίνος, vinum, vin, vino, wine, wein κ.λπ.). Έτσι, η επάνοδος των ελληνικών κρασιών (περί το 1300) ξαναφέρνει στο προσκήνιο τη Θράκη, τη Χαλκιδική, την Εύβοια, την Πελοπόννησο και την Κρήτη, με την ήδη ονομαστή ποικιλία της αθήρι. Από το 1400 περίπου, δύο είναι οι θαλάσσιοι οινικοί δρόμοι για το εμπόριο ελληνικού κρασιού. Ο ένας από Κρήτη, Ρόδο, Πελοπόννησο, Ιωνία, Κύπρο, κατευθύνεται προς τη δυτική Ευρώπη και ο άλλος, μέσω Κρήτης, Πελοποννήσου, Μακεδονίας και Θράκης κατευθύνεται προς την Κωνσταντινούπολη και τον Εύξεινο Πόντο. Από το 1685 και για 30 χρόνια, η Πελοπόννησος βρέθηκε υπό βενετική κυριαρχία, οπότε έγιναν προσπάθειες για την ανασυγκρότησή της. Μοιράστηκαν δημόσιες εκτάσεις μεταξύ των οποίων και αμπελώνες και εισπράχθηκαν φόροι. Βενετοί και πελοποννησιακό κρασί αλληλοωφελήθηκαν, αλλά η κατάληψη της Πελοποννήσου από τους Τούρκους, το 1715, θα σημάνει το τέλος της Ενετοκρατίας στο Αιγαίο και την ανατολή νέων σκοτεινών χρόνων για τον ελληνικό αμπελώνα Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1568",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1568_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

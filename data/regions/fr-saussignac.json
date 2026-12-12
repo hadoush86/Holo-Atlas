@@ -1,0 +1,258 @@
+{
+ "id": "fr-saussignac",
+ "name": {
+  "local": "Saussignac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0189",
+  "status": "registered",
+  "year_created": {
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2724",
+     "title": "Cahier des charges (PDO-FR-A0189, eAmbrosia attachment 2724)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 avril 1982 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1183 of 23 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2724",
+     "title": "Cahier des charges (PDO-FR-A0189, eAmbrosia attachment 2724)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0189 — Saussignac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1163"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saussignac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.32128,
+   44.78721
+  ],
+  "bbox": [
+   0.2667,
+   44.76068,
+   0.38971,
+   44.82573
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc",
+   "muscadelle",
+   "ondenc",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chenin-blanc": "Chenin",
+   "muscadelle": "Muscadelle",
+   "ondenc": "Ondenc",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   }
+  ],
+  "roles_version": "23 septembre 2011",
+  "proportion_rules": {
+   "text": "- La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. - La proportion de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2724",
+   "title": "Cahier des charges (PDO-FR-A0189, eAmbrosia attachment 2724)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 30.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 25.0,
+     "ceiling_hl_ha": 30.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2724",
+    "title": "Cahier des charges (PDO-FR-A0189, eAmbrosia attachment 2724)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 septembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2724",
+    "title": "Cahier des charges (PDO-FR-A0189, eAmbrosia attachment 2724)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines. After fermentation, the wines have a fermentable sugar content (glucose + fructose) greater than 68 grams per litre. The wines have an actual alcoholic strength by volume of at least 11%. The wines have a minimum natural alcoholic strength by volume of 17%. The levels of volatile acidity and total sulphur dioxide are those laid down in Community regulations. Organoleptic characteristics The wines, although high in fermentable sugars, are fine, elegant, rich and expressive. The dress is a beautiful golden yellow color. On the nose, depending on the evolution of the overmaturity and the quality of the grapes from the grape harvest, subtle aromas of honey, flowers and citrus often develop. In the palate, the most common flavours are candied fruit, quince or d'abricot. These wines have an interesting balance after 2 years to 3 years of ageing and some large vintages can sometimes be preserved for several decades.",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles. Les vins présentent après fermentation une teneur en sucres fermentescibles (glucose + fructose) supérieure à 68 grammes par litre. Les vins présentent un titre alcoométrique volumique acquis minimum de 11 %. Les vins présentent un titre alcoométrique volumique naturel minimum de 17 %. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins, bien que présentant une teneur élevée en sucres fermentescibles, sont fins, élégants, riches et expressifs. La robe est d’une belle couleur jaune dorée. Au nez, en fonction de l’évolution de la surmaturité et de la qualité des raisins issus du tri de la vendange, se développent souvent des arômes subtils de miel, de fleurs et d’agrumes. En bouche, les saveurs les plus fréquentes sont celles de fruits confits, de coing ou d’abricot. Ces vins présentent un équilibre intéressant au bout de 2 ans à 3 ans de vieillissement et certains grands millésimes peuvent se conserver parfois plusieurs décennies.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0189",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0189_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is naturally limited to the north, by the Dordogne valley, to the west, by the Seignal valley, and to the east, by the Gardonnette and its tributary the Brajaud which separates it from the geographical area of the controlled designation of origin \"Monbazillac\". It is characterized by a set of plateaus, sometimes steep slopes and highlighted by hedges and tillages, the intermediate parts of which are mainly occupied by the vineyard. The top of the rumps often bears natural woodlands, particularly visible in the landscape, and remains of a pre-phylloxeric vineyard. In the vast alluvial plain of the Dordogne, the vineyard is located only on hillside hills and the plain is mainly cereal, with orchards of plum trees. The geographical area, consisting of 4 communes, is located in the south-western part of the Dordogne department, at the borders of the departments of Gironde and Lot-et-Garonne. The outcropping formations of the geological substrate belong exclusively to the Tertiary's fluvio-lake deposits. These formations originated either from marshy deltaic plains in which clay molasses were deposited, or from lakes in which carbonated elements were deposited. The structure of the tertiary plateaus is thus conditioned by the presence of limestone levels which are inserted into the molasses. Two calcareous levels are of significant wine-growing interest: - Castillon limestone, hard and whitish, which forms a cliff about ten meters high; it outcrops in the form of stony flats that sometimes extend several hundred meters wide, from the cliff. -the limestone of Monbazillac, white, more friable, of low thickness (from 1 meter to 4 meters depending on the locations) and intersected in the powerful formation of the molasses of \"L agenais\" consisting of carbonated clays. The soils developed on molass slopes are thick brown clay soils. The presence of inflating clays, by limiting water supply, reduces the vigour that they can induce to the plant. Soils developed on hard limestone are sparsely thick, chlorosant, able to provide a limited water supply to the plant and to induce low vigour. Tray molass soils are brown soils that are more or less leached. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est limitée naturellement au nord, par la vallée de la Dordogne, à l’ouest, par celle du Seignal, et à l’est, par celle de la Gardonnette et de son affluent le Brajaud qui la sépare de la zone géographique de l’appellation d’origine contrôlée « Monbazillac ». Elle se caractérise par un ensemble de plateaux, aux versants parfois abrupts et soulignés par des haies et des taillis, dont les parties intermédiaires sont occupées essentiellement par le vignoble. Le sommet des croupes porte souvent des boisements naturels, particulièrement visibles dans le paysage, et vestiges d’un vignoble pré-phylloxérique. Dans la vaste plaine alluviale de la Dordogne, le vignoble est implanté uniquement sur les colluvions de pied de coteau et la plaine est essentiellement céréalière, avec des vergers de pruniers. La zone géographique, constituée par 4 communes, se situe dans la partie sud-ouest du département de la Dordogne, aux confins des départements de la Gironde et du Lot-et-Garonne. Les formations affleurantes du substratum géologique appartiennent exclusivement aux dépôts fluvio-lacustres du Tertiaire. Ces formations sont issues soit de plaines deltaïques marécageuses dans lesquelles se sont déposées des molasses argileuses, soit de lacs dans lesquels se sont déposés des éléments carbonatés. La structure des plateaux tertiaires est ainsi conditionnée par la présence de niveaux calcaires venus s’insérer dans les niveaux molassiques. Deux niveaux calcaires présentent un intérêt viticole important : -le calcaire de Castillon, dur et blanchâtre, qui forme une falaise d’une dizaine de mètres de hauteur ; il affleure sous forme de replats pierreux qui s’étendent parfois sur plusieurs centaines de mètres de largeur, à partir de la falaise. -le calcaire de Monbazillac, blanc, plus friable, de faible épaisseur (de 1 mètre à 4 mètre selon les endroits) et intercalé dans la puissante formation des molasses de « l’agenais » constituée d’argiles carbonatées. Les sols développés sur versants molassiques sont des sols bruns argileux, épais. La présence d’argiles gonflantes, en limitant l’alimentation hydrique, réduit la vigueur qu’ils peuvent induire à la plante. Les sols développés sur calcaire dur sont peu épais, chlorosants, capables d’assurer une alimentation hydrique limitée de la plante et induisant à celle-ci une faible vigueur. Les sols molassiques de plateau sont des sols bruns plus ou moins lessivés. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0189",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0189_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

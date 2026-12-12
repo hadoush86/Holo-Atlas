@@ -1,0 +1,69 @@
+{
+ "id": "lb-jezzine",
+ "name": {
+  "local": "جزين",
+  "en": "Jezzine"
+ },
+ "country": "LB",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "No legal appellation system (wine-growing area named in secondary sources)",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Lebanon has no wine appellation law; the Union Vinicole du Liban (1997) is a producers' association without regulatory power. Area as named in secondary sources. Southern Lebanon, particularly Jezzine: one of the high-altitude areas named beside the Bekaa.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lebanese_wine",
+   "title": "Lebanese wine",
+   "publisher": "Wikipedia",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "grapes",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   35.58444,
+   33.54167
+  ],
+  "bbox": [
+   35.48444,
+   33.44167,
+   35.68444,
+   33.64167
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lebanese_wine",
+    "title": "Lebanese wine",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/LB.zip",
+    "title": "GeoNames gazetteer (LB.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Jezzine, feature P.PPLA2); no defined boundary exists."
+ }
+}

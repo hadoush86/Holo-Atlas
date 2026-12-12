@@ -1,0 +1,205 @@
+{
+ "id": "it-montepulciano-d-abruzzo",
+ "name": {
+  "local": "Montepulciano d'Abruzzo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0723",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0723 — Montepulciano d'Abruzzo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2803"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-montepulciano-d-abruzzo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.13067,
+   42.37195
+  ],
+  "bbox": [
+   13.35657,
+   41.75427,
+   14.78288,
+   42.89506
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "cot",
+   "dolcetto",
+   "gaglioppo",
+   "garnacha-tinta",
+   "maiolica",
+   "marzemino",
+   "merlot-noir",
+   "montepulciano",
+   "nebbiolo",
+   "pinot-noir",
+   "primitivo",
+   "refosco-nostrano",
+   "sangiovese",
+   "syrah",
+   "tannat",
+   "terrano",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "ciliegiolo": "Ciliegiolo",
+   "dolcetto": "Dolcetto",
+   "gaglioppo": "Gaglioppo",
+   "maiolica": "Maiolica",
+   "cot": "Malbech",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-nostrano": "Refosco Nostrano",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "terrano": "Terrano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 1600.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Montepulciano d’Abruzzo subzone Terre dei Vestini e Montepulciano d’Abruzzo subzone Terre dei Vestini reserve Short description of the text Color: ruby red with slight purple hues, tending to garnet with ageing; Bouquet: aromas of ripe red fruits, dry vegetable, spices, intense, ethereal; Flavour: full, dry, robust, harmonious, velvety. Minimum total volume alcoholic strength: 12.5% vol (13% vol for mention reserve). Minimum non-reducer extract: 23 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Montepulciano d'Abruzzo Montepulciano d'Abruzzo reserves Short description of the text Color: intense ruby red with slight purple hues, tending to garnet with ageing; Odor: aromas of red fruits, spices, intense, ethereal; Taste: full, dry, harmonious, rightly tannic. Minimum total volume alcoholic strength: 12% vol (12.5% vol for reserve mention). Minimum non-reducer extract: 21 g/l (22 g/l for reserve mention). ...",
+   "original": "Montepulciano d’Abruzzo sottozona Terre dei Vestini e Montepulciano d’Abruzzo sottozone Terre dei Vestini riserva Breve descrizione testuale Colore: rosso rubino intenso con lievi sfumature violacee, tendente al granato con l'invecchiamento; Odore: profumi di frutti rossi maturi, vegetale secco, spezie, intenso, etereo; Sapore: pieno, secco, robusto, armonico, vellutato. Titolo alcolometrico volumico totale minimo: 12,5% vol (13% vol per la menzione riserva). Estratto non riduttore minimo: 23 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Montepulciano d’Abruzzo Montepulciano d’Abruzzo riserva Breve descrizione testuale Colore: rosso rubino intenso con lievi sfumature violacee, tendente al granato con l'invecchiamento; Odore: profumi di frutti rossi, spezie, intenso, etereo; Sapore: pieno, secco, armonico, giustamente tannico. Titolo alcolometrico volumico totale minimo: 12% vol (12,5% vol per la menzione riserva). Estratto non riduttore minimo: 21 g/l (22 g/l per la menzione riserva). …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0723",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0723_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Montepulciano d'Abruzzo The particular horographic conformation of the area concerned, characterized by sunny and ventilated hills, the temperate climate, the remarkable thermal excursions between day and night, favoured by the presence of the Adriatic sea and the proximity of the massifs of Gran Sasso and Maiella, the presence of well drained soils, together with the human factors - connected on one side to the long historical tradition and on the other to the modern techniques of cultivation and vines",
+   "original": "DOC Montepulciano d'Abruzzo La particolare conformazione orografica del territorio interessato, caratterizzata da colline assolate e ventilate, il clima temperato, le notevoli escursioni termiche tra giorno e notte, favorite dalla presenza del mare Adriatico e dalla vicinanza dei massicci del Gran Sasso e della Maiella, la presenza di suoli ben drenati, unitamente ai fattori umani -connessi da un lato alla lunga tradizione storica e dall’altra alle moderne tecniche di coltivazione e vinificazione -determinano le condizioni ottimali per la produzione di uve Montepulciano di straordinaria qualità, dalle quali si ottengono vini di grande struttura e corpo, eleganti, morbidi, dai profumi intensi e caratterizzati.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0723",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0723_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

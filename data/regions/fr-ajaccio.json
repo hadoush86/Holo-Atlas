@@ -1,0 +1,304 @@
+{
+ "id": "fr-ajaccio",
+ "name": {
+  "local": "Ajaccio"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0156",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+     "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 21 avril 1971 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1085 of 8 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+     "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0156 — Ajaccio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 123"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ajaccio.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   8.80065,
+   41.73321
+  ],
+  "bbox": [
+   8.57471,
+   41.70765,
+   8.94557,
+   42.21672
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "barbaroux",
+   "biancu-gentile",
+   "carignan-noir",
+   "cinsaut",
+   "cudiverta",
+   "garnacha-tinta",
+   "genovese",
+   "graciano",
+   "parraleta",
+   "sangiovese",
+   "sciaccarello",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aléatico",
+   "barbaroux": "Barbaroux",
+   "biancu-gentile": "Biancu Gentile",
+   "parraleta": "Carcajolo",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "cudiverta": "Codivarta",
+   "genovese": "Genovèse",
+   "garnacha-tinta": "Grenache",
+   "graciano": "Morrastel",
+   "sangiovese": "Nielluccio",
+   "sciaccarello": "Sciacarello",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Biancu gentile",
+      "id": "biancu-gentile"
+     },
+     {
+      "name": "Codivarta",
+      "id": "cudiverta"
+     },
+     {
+      "name": "Genovese",
+      "id": "genovese"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Barbaroux",
+      "id": "barbaroux"
+     },
+     {
+      "name": "Nielluccio",
+      "id": "sangiovese"
+     },
+     {
+      "name": "Sciaccarello",
+      "id": "sciaccarello"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aleatico",
+      "id": "aleatico"
+     },
+     {
+      "name": "Carcajolo",
+      "id": "parraleta"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Morrastel",
+      "id": "graciano"
+     }
+    ]
+   }
+  ],
+  "roles_version": "8 septembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : - La proportion du cépage vermentino B (malvoisie de Corse) est supérieure ou égale à 80 % de l'encépagement ; - La proportion de l'ensemble des cépages biancu gentile B, codivarta B et genovese B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges et rosés : - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 60 % de l'encépagement ; - La proportion du cépage sciaccarello N est supérieure ou égale à 40 % de l'encépagement ; - La proportion de cépage carignan N est inférieure ou égale à 15 % de l'encépagement ; - La proportion de l'ensemble des cépages aleatico N, carcajolo N et morrastel N (minustello) est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+   "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed/prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2067",
+    "title": "Cahier des charges (PDO-FR-A0156, eAmbrosia attachment 2067)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 8 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Ajaccio\" are still wines that are available in red, rosé and white wines. The natural alcoholic strength by volume shall be as follows: White and rosé wine 11.5 % Red wine 12 % -Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. -The wines have, after fermentation, a fermentable sugar content (glucose + fructose) not exceeding: Wines with a natural alcoholic strength by volume not exceeding 14 %: 4 g/l Wines with a natural alcoholic strength by volume exceeding 14 %: 5 g/l -The wines meet the following maximum levels of volatile acidity at the packaging stage: White and rosé wines: 14 milliequivalents per litre Red wines: 16 milliequivalents per litre -The total acidity and sulphur dioxide levels are those laid down by Community legislation. Organoleptic characteristics The wines are quiet dry wines. The rosé wines, mainly made from the vines sciaccarello N and grenache N are elegant and fine wines, with fruity, spicy and even mineral notes. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Ajaccio\" sont des vins tranquilles qui se déclinent en vins rouges, rosés et blancs. Les titres alcoométriques volumiques naturels répondent aux caractéristiques suivantes : TITRE ALCOOMÉTRIQUE volumique COULEUR DES VINS, CEPAGES naturel minimum Vins blancs et rosés 11,5 % Vins rouges 12 % -Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. -Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à : Vins avec titre alcoométrique volumique naturel inférieur ou égal à 14 % : 4 g/l Vins avec titre alcoométrique volumique naturel supérieur à 14 % : 5 g/l -Les vins répondent, au stade du conditionnement, aux teneurs maximales en acidité volatile suivante: Vins blancs et rosés : 14 milliéquivalents par litre Vins rouges : 16 milliéquivalents par litre -Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont des vins tranquilles secs. Les vins rosés, essentiellement élaborés à partir des cépages sciaccarello N et grenache N sont des vins élégants et fins, avec des notes fruitées, épicées voire minérales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0156",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0156_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link In the heart of Western Corsica, between Balagne, in the north, and Sartenais, in the south, from the Gulf of Porto to Valinco, from Cargesis to Casalabriva, the geographical area covers the territory of a set of so-called \"coast\" communes. Its landscape is shaped by a succession of valleys generally oriented east/west, which are all micro-regions with limits, sometimes delicate to cross, accentuated by sometimes powerful coastal rivers. Its physical features make it its originality, with dissymmetric slopes cut off by long, rectilinear valleys. Opened on the Mediterranean Sea, bordered by mountainous reliefs, the geographical area extends over the territory of 36 communes of the department of South Corsica. In the heart of the Hercynian crystalline Corsica known as \"Ancient Corsica with Magmatic Rocks\", the geological substrate of the geographical area is dominated by granite fields. Between the granite masses, a few shreds of detrital sediment lie in carboniferous and permian basins. The soils developed on these granites are usually light, gravely sablo, more or less browned on low-altered rock at low depth or on a more or less deep arena, mixed with clay. They are poor, dry, draining soils with little water supply. The geographical area consists of two substantially different territories: the maritime facade and the nearby hinterland. The maritime facade, with reliefs not exceeding 150 meters at 200 meters altitude, is marked by the penetration of sea breezes and coastal fogs. The atmosphere is often humid in autumn and winter. Thermal differences are small. The near hinterland, composed of various slopes of orientations above the low and medium valleys, has a more contrasting climate. Due to higher altitudes of up to 400 metres, precipitation is significantly higher and mesoclimates increase. The climate is Mediterranean, very maritime over most of the geographical area. The most sunny area of Corsica (2728 hours of sunshine per year in Ajaccio), it is regulated by ubiquitous winds, whether from sea, land or mountain. Both the Tramontane and the Libeccu are dominated by the Maestral. This temperate sweetness makes the Gulf of Ajaccio the region of early spring. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Au cœur de la Corse occidentale, entre Balagne, au nord, et Sartenais, au sud, du golfe de Porto à celui de Valinco, de Cargèse à Casalabriva, la zone géographique couvre le territoire d’un ensemble de communes dites « littorales ». Son paysage est façonné par une succession de vallées globalement orientées est/ouest qui constituent autant de micro-régions aux limites, parfois délicates à franchir, accentuées par des fleuves côtiers parfois puissants. Ses traits physiques en font son originalité, avec des versants dissymétriques tailladés par de longues vallées encaissées et rectilignes. Ouverte sur la mer Méditerranée, bordée par des reliefs montagneux la zone géographique s’étend sur le territoire de 36 communes du département de Corse-du-Sud. Au cœur de la Corse cristalline hercynienne dite « Corse ancienne à roches magmatiques », le substratum géologique de la zone géographique est dominé par les terrains granitiques. Entre les masses granitiques, quelques lambeaux de sédiments détritiques reposent dans des bassins carbonifères et permiens. Les sols développés sur ces granites sont le plus souvent légers, sablo graveleux, plus ou moins brunifiés sur roche peu altérée à faible profondeur ou sur arène plus ou moins profonde, mêlée d’argile. Ce sont des sols pauvres, secs, drainants, avec peu de réserve hydrique. La zone géographique est constituée de deux territoires sensiblement différents : la façade maritime et l’arrière-pays proche. La façade maritime, avec des reliefs ne dépassant pas 150 mètres à 200 mètres d’altitude, est marquée par la pénétration des brises marines et des brouillards côtiers. L’atmosphère est souvent humide en automne et en hiver. Les écarts thermiques sont faibles. L’arrière-pays proche, formé de versants d’orientations diverses au dessus des basses et moyennes vallées, connaît un climat plus contrasté. En raison d’altitudes plus élevées, pouvant aller jusqu’à 400 mètres, les précipitations sont sensiblement plus conséquentes et les mésoclimats s’y multiplient. Le climat est méditerranéen, très maritime sur la majeure partie de la zone géographique. Région la plus ensoleillée de Corse (2728 heures de soleil par an à Ajaccio), elle est régulée par des vents omniprésents qu’ils soient de mer, de terre ou de montagne. La Tramontane et le « Libecciu » y sont tous deux dominés par le « Maestrale ». Cette douceur tempérée, fait du golfe d’Ajaccio la région des printemps précoces. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0156",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0156_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

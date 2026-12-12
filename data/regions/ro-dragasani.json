@@ -1,0 +1,180 @@
+{
+ "id": "ro-dragasani",
+ "name": {
+  "local": "Drăgăşani"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0286",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0286 — Drăgăşani",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4726"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dragasani.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   24.21645,
+   44.6379
+  ],
+  "bbox": [
+   24.07732,
+   44.44331,
+   24.32249,
+   44.83063
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "crimposie-selectionata",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "negru-de-dragasani",
+   "novac",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "crimposie-selectionata": "Crâmpoşie Selecţionată",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "negru-de-dragasani": "Negru De Drăgăşani",
+   "novac": "Novac",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"DRĂGĂŞANI\" must have the following composition characteristics: -acquired alcoholic strength: -minimum 11% by volume in white and pink wines; -minimum 12% by volume in red wines; -total sugars (expressed as glucose and fructose), g / l: depending on the type of wine; -total acidity (tartaric acid): minimum 3,5 g / l -dry extract non-reducing: -minimum 17 g / l - D.O.C.M.D. and D.O.C.C.T. at white and pink wines; -minimum 20 g / l -D.O.C.M.D., minimum 23g / l -C.T.M. minimum -C.O.D. at least. -volatile acidity content may not exceed: -18 milliequivalents / litre for partially fermented grape must; -18 milliequivalents / litre for white or pink wines; -20 milliequivalents / litre for red wines; Maximum allowed for the D.O.C. \"DRĂGĂŞANI\" is 25 milliequivalents / litre, if they will bear the traditional term D.O.C.-C.T., if the wines have undergone a maturation period of at least two years....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile cu D.O.C. „DRĂGĂŞANI” trebuie să aiba următoarele caracteristici de compoziţie: -tărie alcoolică dobândită: -minim 11 % în volume la vinurile albe şi roze; -minim12% în volume la vinurile roşii; -zaharuri totale (exprimate ca glucoza şi fructoză), g/l: în funcţie de tipul vinului; -aciditate totală (acid tartric): minim 3,5 g/l -extract sec nereducător: -minim 17 g/l – D.O.C.-C.M.D. şi D.O.C.-C.T. la vinurile albe şi roze; -minim 20 g/l –D.O.C.-C.M.D., minim 23g/l –D.O.C.-C.T. la vinurile roşii; -minim 22 g/l la vinurile D.O.C-C.I.B.. -conţinutul în aciditate volatilă nu poate depăşi: -18 miliechivalenţi/litru pentru musturile de struguri parţial fermentate; -18 miliechivalenţi/litru pentru vinurile albe sau roze; -20 miliechivalenţi/litru pentru vinurile roşii; Maxim admis pentru D.O.C. „DRĂGĂŞANI” este de 25 miliechivalenţi/litru, dacă vor purta menţiunea tradiţională D.O.C.-C.T., dacă vinurile au fost supuse unei perioade de maturare de cel puţin doi ani. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0286",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0286_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with the defined area Details of the geographical area: Dragasani vineyard lies between the Gethic Subcarpathians to the north and the Roman Campian to the south and south-east, being situated between parallel 44 ° 30 '-44 ° 55' north latitude and meridians 23 ° 55 '-24 ° 15' east longitude. The vineyard is about 50 km long. between Strejesti localities, in the south and Ionesti, in the north, with a deep development, on the east-west side over a distance of about 30km. The vineyard is administratively located in Vâlcea and Olt counties. The natural landscape of Religion is characterized by river peaks with steep slopes, parallel to the river Olt and oriented from N to S. The altitude of the hills in the vineyard grows from S (Oporelu - 193 m) to N (Short 463 m) giving birth to various exhibitions, favorable to the vineyard culture. The literature, the mother rock is generally represented by an alternative of clay, marn and tertiary sands on the slopes and forks of the hills and alluviums of different textures in the Olt's Lunca. Soils on the platform land are characterized by the presence of white luvisoles, planosos and luvic brown soils (podzolites). On narrow, well drained peaks, on the top of the slopes and on the terraces have formed brown clay soils. On the slopes are brown soils eu- mesobasic and regosos. The brownish-red soils appear on the terraces in the southern part of the vineyard. The hydrography is dominated by the river Olt, the main collector who gathers the rainfall surpluses that flow from the hills, into the deep valleys that separate them. The climate is tempered continental, with cold winters and warm summers, but with a more attenuated East-European excess, with mild Mediterranean influences. The average annual temperature (11.3 ° C), moderate precipitation (642mm annually) along with the insolation during the vegetation period (1520 hours) induces favourable climatic conditions for vine culture with direct influence on harvest quality. The wines obtained on the floors of Olt Hill, Dobruşa, Shutesti, Mitrofan, Calina, Prundeni, Orleşti, Guşoeni are recognized by the exceptional quality of the wines flavoured by Romanian and Sauvignon. They also noticed the red wines of Pinot noir. The dominant soils: luvisorile, luvic brown together with the thermohydrical conditions allow and recommend the crop of varieties for white wines, in particular: Sauvignon, Selected Crampodacie, Romanian Silky and for red wines: Black Dragăşani, Novac and Pinot noir....",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Podgoria Dragasani se intinde între Subcarpaţii Getici la nord si Campia Romana la sud şi sud-est, fiind situata între paralele 44°30'-44°55' latitudine nordica şi meridianele 23°55'-24°15' longitudine estică. Podgoria are o lungime de cca 50 km. intre localitaţile Strejeşti, în sud şi Ioneşti , în nord ,cu o dezvoltare în adincime, pe latura est-vest pe o distanta ce ajunge la cca 30km. Administrativ, podgoria se află localizată în judeţele Vâlcea şi Olt. Cadrul natural Relieful este caracterizat prin culmi interfluviale cu versanţi abrupţi , paralele cu râul Olt şi orientate de la N la S . Altitudinea dealurilor din podgorie creste de la S ( Oporelu – 193 m) la N ( Scundu 463 m ) dand naştere la diferite expoziţii, favorabile culturii de viţă de vie. Litologia , roca mama este reprezentata în general dintr-o alternanţă de argile , marne şi nisipuri terţiare pe pantele şi cumpenele dealurilor şi aluviuni de diferite texturi în Lunca Oltului. Solurile de pe terenurile de platformă sunt caracterizate prin prezenţa luvisolurilor albice, planosolurilor şi solurilor brune luvice (podzolite). Pe culmile înguste, bine drenate, în partea superioară a versanţilor şi pe terase s-au format soluri brune argiloiluviale. Pe versanţi sunt soluri brune eu-mezobazice şi regosoluri. Solurile brun-roşcate apar pe terase, în partea sudica a podgoriei. Hidrografia este dominata de râul Olt, principalul colector care aduna surplusurile de precipitaţii ce se scurg de pe dealuri, în văile adinci ce le despart . Climatul este temperat continental, cu ierni reci si veri calde, dar cu o mai atenuata excesivitate est-europeana, cu usoare influenţe mediteraneene. Temperatura medie anuala(11,3°C), precipitatiile moderate (642mm anual) alaturi de insolatia din perioada de vegetatie(1520 ore) induc conditii climatice favorabile culturii vitei de vie cu influenta directa asupra calitatii recoltei . Detalii privind produsul: Vinurile obtinute pe plaiurile Dealul Olt, Dobruşa, Şuteşti, Mitrofani, Călina, Prundeni, Orleşti, Guşoeni sunt recunoscute prin calitatea exceptionala a vinurilor aromate de Tămâioasă românească şi de Sauvignon. De asemenea s-au remarcat şi vinurile roşii de Pinot noir . Solurile dominante: luvisolurile, brune luvice impreuna cu conditiile termohidrice permit si recomanda cultura soiurilor pentru vinurile albe, in mod special: Sauvignon, Crâmpoşie selecţionată, Tămâioasă românească iar pentru vinurile roşii: Negru de Drăgăşani, Novac şi Pinot noir. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0286",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0286_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

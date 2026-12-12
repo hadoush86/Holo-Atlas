@@ -1,0 +1,155 @@
+{
+ "id": "at-mittelburgenland",
+ "name": {
+  "local": "Mittelburgenland"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0214",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Mittelburgenland“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006694",
+   "title": "DAC-Verordnung „Mittelburgenland“, consolidated text (Gesetzesnummer 20006694)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0214 — Mittelburgenland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4285"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-mittelburgenland.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.49379,
+   47.50495
+  ],
+  "bbox": [
+   16.27984,
+   47.34316,
+   16.71453,
+   47.6653
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "blaufraenkisch": "Blaufränkisch"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analysis characteristics: The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). The existing alcohol content is at least. 13.0%vol. to be indicated on the label. The minimum acidity is 4 g/l. Further analytical characteristics can be found in the product specification Organoleptic properties: The designation of origin Mittelburgenland may only be used for wines of the Blaufränkisch variety with a distinct fruity, spicy variety characteristic. Further organoleptic properties can be found in the product specification.",
+   "original": "Analysemerkmale: Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit mind. 13,0%vol. am Etikett anzugeben. Der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden Organoleptische Eigenschaften: Die Ursprungsbezeichung Mittelburgenland darf nur für Weine der Sorte Blaufränkisch mit ausgeprägt fruchtiger, würziger Sortencharakteristik verwendet werden. Weitere organoleptische Eigenschaften finden sich in der Produktspezifikation.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0214",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0214_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The soils in Mittelburgenland consist of tegel, clay, sand and debris soils from which old coral banks of leithakalk stand out in places. The soils are, not least because of their good water storage capacity in conjunction with the heat regulating influence of the nearby Neusiedl Lake, ideal for the production of the Blaufränkisch variety. The production structure in the wine-growing region of Mittelburgenland is characterised by family-run winegrowers, most of whom process grapes from their own production and often sell them ex farm in direct marketing. 2 modern cooperatives complement the family-run structure. There is a strong link between tourism and the wine industry. Information on the product: The wine must have the following typical characteristics: Fruity, spicy. The removal must take place in the large oak barrel, in used barrels or in the steel tank. With the additional designation ‘reserve’, the wine must have the following characteristics: fruity, spicy, strong. Extension in the large oak barrel or barrique causal connection: The subsoil consists of tegel, clay, sand and debris soils, from which in places old coral benches of leithakalk stick out. The soils of this region prove, not only because of their good water storage capacity in conjunction with the heat regulating influence of the nearby Neusiedl Lake, as an ideal basis for the cultivation of the variety Blaufränkisch. In Mittelburgenland the Pannonian climate is predominant. Through the protection of three hill chains in the north, south and west as well as the opening to the Pannonian plain, the Blaufränkisch variety offers ideal climatic conditions. At least 300 days of sunshine and a rainfall of only about 600 mm per year ensure excellent grape and wine quality. Due to the predominantly family-run winegrowing structure, the traditional style of winemaking is passed on across generations, which also contributes to the distinctive character of Mittelburgenland wines.",
+   "original": "Angaben zum geografischen Gebiet Die Böden im Mittelburgenland bestehen aus Tegel-, Ton-, Sand-und Geröllböden, aus denen stellenweise alte Korallenbänke aus Leithakalk herausragen. Die Böden sind, nicht zuletzt wegen ihres guten Wasserspeichervermögens in Verbindung mit dem wärmeregulierenden Einfluss des nahen Neusiedlersees, ideal für die Produktion der Sorte Blaufränkisch. Die Produktionsstruktur im Weinbaugebiet Mittelburgenland ist geprägt von familienbetrieblich organisierten Winzern, die zum überwiegenden Teil Trauben aus eigener Produktion verarbeiten und vielfach auch in der Direktvermarktung ab Hof verkaufen. 2 moderne Genossenschaften ergänzen die familienbetriebliche Struktur. Es besteht ein starker Zusammenhang zwischen dem ausgeprägten Tourismus und der Weinwirtschaft. Angaben zum Erzeugnis: Der Wein muss folgende typische Eigenschaften aufweisen: Fruchtig, würzig. Der Ausbau muss im großen Eichenfass, in gebrauchten Barriques oder im Stahltank erfolgen. Mit der Zusatzbezeichnung „Reserve“ muss der Wein folgende Eigenschaften aufweisem: Fruchtig, würzig, kräftig. Ausbau im großen Eichenfass oder Barrique Kausaler Zusammenhang: Der Untergrund besteht aus Tegel-, Ton-, Sand-und Geröllböden, aus denen stellenweise alte Korallenbänke aus Leithakalk herausragen. Die Böden dieser Region erweisen sich, nicht nur wegen ihres guten Wasserspeichervermögens in Verbindung mit dem wärmeregulierenden Einfluss des nahen Neusiedlersees, als ideale Basis für den Anbau der Sorte Blaufränkisch. Im Mittelburgenland ist das pannonische Klima vorherrschend. Durch den Schutz von drei Hügelketten im Norden, Süden und Westen sowie die Öffnung zur pannonischen Tiefebene werden der Sorte Blaufränkisch ideale klimatische Bedingungen geboten. Mindestens 300 Sonnentage und eine Niederschlagsmenge von nur ca. 600 mm im Jahr gewährleisten hervorragende Trauben-und Weinqualität. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Mittelburgenland Weine beiträgt.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0214",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0214_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

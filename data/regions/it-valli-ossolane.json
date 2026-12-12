@@ -1,0 +1,296 @@
+{
+ "id": "it-valli-ossolane",
+ "name": {
+  "local": "Valli Ossolane"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1242",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1242 — Valli Ossolane",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8023"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valli-ossolane.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.24935,
+   46.11547
+  ],
+  "bbox": [
+   8.10823,
+   45.93269,
+   8.45588,
+   46.29908
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "ancellotta",
+   "arneis",
+   "avana",
+   "avarengo",
+   "baratuciat",
+   "barbera-bianca",
+   "barbera-nera",
+   "brachetto",
+   "bragat-rosa",
+   "bussanello",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cellerina",
+   "chardonnay-blanc",
+   "chatus",
+   "ciliegiolo",
+   "cornarea",
+   "cortese",
+   "croatina",
+   "dolcetto",
+   "doux-d-henri",
+   "durasa",
+   "erbaluce-bianca",
+   "favorita",
+   "freisa",
+   "gamay-noir",
+   "gamba-rossa",
+   "grignolino",
+   "lambrusca-di-alessandria",
+   "malvasia-di-casorzo",
+   "malvasia-di-schierano",
+   "malvasia-moscata",
+   "malvasia-nera-lunga",
+   "manzoni-bianco",
+   "merlot-noir",
+   "montanera",
+   "moscato-nero-di-acqui",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nascetta",
+   "nebbiolo",
+   "ner-d-ala",
+   "neretta-cuneese",
+   "neretto-di-bairo",
+   "passau",
+   "pelaverga",
+   "pelaverga-piccolo",
+   "persan",
+   "pinot-blanc",
+   "pinot-noir",
+   "plassa",
+   "quagliano",
+   "riesling-weiss",
+   "rossese-bianco",
+   "ruche",
+   "sangiovese",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "teroldego",
+   "timorasso",
+   "uva-rara",
+   "uvalino",
+   "verdot-petit",
+   "vespolina",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "arneis": "Arneis",
+   "avarengo": "Avarengo",
+   "baratuciat": "Baratuciat",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "cortese": "Cortese",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "erbaluce-bianca": "Erbaluce",
+   "favorita": "Favorita",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nascetta": "Nascetta",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rossese-bianco": "Rossese Bianco",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "cellerina": "Slarina",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "timorasso": "Timorasso",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "viognier": "Viognier",
+   "avana": "Avana'",
+   "bragat-rosa": "Bragat Rosa",
+   "malvasia-moscata": "Malvasia Moscata",
+   "montanera": "Montanera",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine “Valli Ossolane” Bianco is obtained from the Chardonnay vine (min 60%), the color is more or less intense straw, the perfume is fruity, fragrant and delicate, the taste is dry and harmonious alcoholic title volume minimal total: 11,00% vol.; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Ossolane red, Nebbiolo and NebbioLo Superiore Short text description The wine “Valli Ossolane” Red is obtained from the Nebbiolo, Croatina, Merlot (min 60% alone or jointly) is of intense ruby red colour, tending to the garnet, the aroma is intense vinous and the taste is dry and harmonious The wine “Valli Ossolane” Nebbiolo and Nebbiolo Superiore is obtained less ...",
+   "original": "Valli Ossolane bianco Breve descrizione testuale Il vino “Valli Ossolane” Bianco è ottenuto dal vitigno Chardonnay (min 60%), il colore è paglierino più o meno intenso, il profumo è fruttato, fragrante e delicato, il sapore è secco e armonico titolo alcolometrico volumico totale minimo: 11,00% vol.; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Valli Ossolane rosso,Nebbiolo e NebbioLo Superiore Breve descrizione testuale Il vino “Valli Ossolane” Rosso è ottenuto dai vitigni Nebbiolo, Croatina, Merlot (min 60% da soli o congiuntamente) è di colore rosso rubino intenso, tendente al granato, il profumo è vinoso intenso e il sapore è asciutto e armonico Il vino “Valli Ossolane” Nebbiolo e Nebbiolo Superiore è ottenuto dal vitigno Nebbiolo (min 85%) è di colore rosso più o meno intenso, dal profumo fruttato, fragrante e delicato e dal sapore secco e armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Valli Ossolane The Denomination d'Origine Controllata \"Valli Ossolane\" was born to valorize a particular wine area in the territory of Ossola, in which the winery has been witnessed since 1345 in the Statute of Villadossola. The soils are generated by ancient terraced and wavy river deposits, even rather declining. It is a geographical area affected by a strong variability of the characteristics of the soil according to their location and morphology of the territory itself. The combination of soil type, high temperature excursions, maximum temperatures and solar radiation, which can be traced back to a mountain climate, make this territory and its products unique.",
+   "original": "DOC Valli Ossolane La Denominazione d'Origine Controllata \"Valli Ossolane\" nasce per valorizzare un'area viticola particolare nel territorio dell'Ossola , in cui l’attività viticola è testimoniata fin dal 1345 nello Statuto di Villadossola. I terreni sono generati da antichi depositi fluviali terrazzati ed ondulati, anche piuttosto declivi. E’ un’area geografica interessata da una forte variabilità delle caratteristiche dei terreni in base alla loro localizzazione e alla morfologia del territorio stesso.Il connubio tra tipo di terreno, escursioni termiche elevate, temperature massime ed irraggiamento solari , riconducibili ad un clima di montagna , rendono unico questo territorio e i suoi prodotti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

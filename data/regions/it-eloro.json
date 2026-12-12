@@ -1,0 +1,219 @@
+{
+ "id": "it-eloro",
+ "name": {
+  "local": "Eloro"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0778",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0778 — Eloro",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5519"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-eloro.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.03027,
+   36.86245
+  ],
+  "bbox": [
+   14.83702,
+   36.6469,
+   15.18336,
+   37.07625
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "ansonica",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "catanese-nero",
+   "catarratto-bianco-comune",
+   "ciliegiolo",
+   "cot",
+   "frappato-di-vittoria",
+   "gaglioppo",
+   "magliocco-dolce",
+   "merlot-noir",
+   "mondeuse-noire",
+   "montepulciano",
+   "nerello-mascalese",
+   "nocera",
+   "perricone",
+   "pinot-noir",
+   "sangiovese",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Corinto Nero N",
+    "why": "ambiguous homonym in VIVC: KORINTHIAKI MAVRO (6410); SANGIOVESE SEEDLESS (24403); SANGIOVESE (10680)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "ciliegiolo": "Ciliegiolo",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "cot": "Malbech",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Eloro” red, Nero d’Avola, Frappato, Pignatello, Pachino. Short description textual color: ruby red more or less intense, with garnet violet reflections or brick red after aging. odor: frank, robust, slightly ethereal, vinous, characteristic, intense, musk, generous. flavor: sapid, bitter, characteristic, typical, dry, pleasing, dry, harmonious, velvety, tannic. minimum total volume alcoholic strength: 12,00% vol; extract not reducer minimum: 21.0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “They” rose. Short text description Color: grey pink (pernice eye) more or less intense, with garnet reflections; smell: delicate, with fruit aroma; taste: fruity, characteristic, velvety, slightly acidic. ...",
+   "original": "“Eloro” rosso, Nero d’Avola, Frappato, Pignatello, Pachino. Breve descrizione testuale colore: rosso rubino più o meno intenso, con riflessi violetti granati o rosso mattone dopo l’invecchiamento. odore: franco, robusto, leggermente etereo, vinoso, caratteristico, intenso, muschiato, generoso. sapore: sapido, amarognolo, caratteristico, tipico, asciutto, gradevole, secco, armonico, vellutato, tannico. titolo alcolometrico volumico totale minimo: 12,00% vol; estratto non riduttore minimo: 21,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Eloro” rosato. Breve descrizione testuale Colore: rosa grigio (occhio di pernice) più o meno intenso, con riflessi granati; odore: delicato, con aroma di frutta; sapore: fruttato, caratteristico, vellutato, leggermente acidulo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0778",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0778_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Eloro The link with the geographical area delimited by the ELORO DOC is proven by the pedoclimatic peculiarities. The deposit is plain and low hill, the climate is warm Mediterranean arid, with high temperatures and low rainfall during the summer. The average annual rainfall is 3-400 mm. The night-day thermal excursions are very strong with an average of 10°C. The soils are brown-calcareous with sufficient quantity is organic substance and good endowment of mineral elements. The winemaking practices of the area are consolidated and recall old techniques that coupled with the good management of the vineyards allow to obtain wines with specific characteristics.",
+   "original": "Eloro Il legame con la zona geografica delimitata dalla DOC ELORO, è comprovato dalle peculiarità pedoclimatiche. La giacitura è di pianura e bassa collina, il clima è mediterraneo caldo arido, con temperature elevate e scarse piogge nel periodo estivo. La piovosità media annua è di 3-400 millimetri. Le escursioni termiche notte-giorno sono fortissime con una media di 10°C. I terreni sono di tipo bruno-calcareo con sufficiente quantità si sostanza organica e buona dotazione di elementi minerali. Le pratiche di vinificazione della zona sono consolidate e richiamano vecchie tecniche che accoppiate alla buona gestione dei vigneti permettono di ottenere vini con caratteristiche specifiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0778",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0778_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

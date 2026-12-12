@@ -1,0 +1,186 @@
+{
+ "id": "gr-kyklades",
+ "name": {
+  "local": "Κυκλάδες",
+  "translit": "Kyklades"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1343",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1343 — Κυκλάδες",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7104"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "mavrotragano",
+   "gaidouria",
+   "aidani-mavro",
+   "aidani-aspro",
+   "limnio",
+   "kotsifali",
+   "athiri-lefko-kotinis",
+   "katsano",
+   "platania",
+   "mandilaria",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Voidomatis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Monemvasia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Fokiano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Athiri Mavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mandilaria Aspri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Asprouda Santorinis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kritiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vaftra",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Potamisi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Maloukato",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1343",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kyklades.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   25.47225,
+   37.06216
+  ],
+  "bbox": [
+   24.10216,
+   36.24285,
+   26.07108,
+   37.99416
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR422 Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros,  Syros, Tinos). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1343",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine White dry, semi-dry, semi-sweet, sweet, liqueur Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11.0% Vol. - Minimum natural alcoholic strength: 10.0 % Vol. - Content in total sugars (gr/l): Maximum 9.0* - Total acidity expression in tartaric acid (gr/l): Minimum 3,5 -maximum 7.5 -Actual acidity expression in acetic acid (gr/l): Maximum 1,08 - Content of wines in sulphur dioxide (total): 200 mg/L 2. White semi-dry wine - Minimum alcohol strength obtained: 11.0 % Vol. - Minimum natural alcoholic strength: 10.0% Vol. - Content in total sugars (gr/l): Minimum 4,5 -maximum 17,5** - Total acidity expression in tartaric acid (gr/l): Minimum 3,5 -maximum 7,5 -Vulnerable acidity expression in acetic acid (gr/l): Maximum 1,08 -Content of wines in sulphur dioxide (total):250 mg/L** 3. White semi-glucose wine -Minimum alcohol obtained: 11.0 % Vol -Minimum natural alcoholic strength: 10.0% Vol. -Content of total sugars (gr/ l): Minimum 12,5 -Max. 45-total acidity expression in tartaric acid (gr/l): Minimum 3,5-maximum 7.5-Vestual acidity expression in acetic acid (gr/l): Maximum 1,08-Content of wines in sulphur dioxide (total): 250 mg/L 4. ...",
+   "original": "Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός, λικέρ Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Μέγιστη 9,0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό):250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1343",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social bond of Wines (Category 1) and geographical environment Details of the geographical area: A. Historical link. The islands of Cyclades make up a prefecture with a great tradition and history from ancient times. Wine, an integral part of everyday eating habits, was a leading role in the lives of the Cycladic people. Due to the high index of sunshine and in general the subtropical – Mediterranean climate in almost all the islands of Cyclades, we have had and have viticulture and as a result of wine production. Since ancient times, elements that come to light at times prove that not only have we produced wine but because of their high quality, we find that there is a system of protection of origin corresponding to the present system of designations of origin to ensure quality with strict consequences for those who would try to abuse, distort or usurp wines with a geographical indication. The cultivation of the vine in the Archaic period and more specifically during the 7th century BC, has now spread throughout Greece, since their climate and territory are offered for vine cultivation. Dionysian worship spreads, creating, through the dionysian festivals dramatic poetry, theatre and tragedy. At the same time, old and new winemaking techniques, such as the melting of grapes and the addition of various plants, herbs, honey, as well as resin, are spread for the preservation or aromatization of wine. The large wine-growing centres include Naxos. The Venetians dominated the islands of the Cyclades. Europeans have always appreciated Greek wines, not only for their quality, but also because they have endured long sea travel. Thus, the Frankish and Venetian ships begin to load more and more wines, of the Cyclades. The golden age of Cycladic wines in Venetian rule will end with the final rule of the Turks, after an excellent course, with glorious moments, such as that of the reputation of Santorini wines in Paris B. Cultural, social and economic ties. Vineyards and wine are inextricably tied to the cultural, social and economic life of the Cyclades from antiquity to today. In the Cyclades, almost everywhere the historical vineyards meet. The vineyard in Paros, as well as Naxos, Amorgos, Kea (Jia) and Syros, had a reputation since antiquity. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός των Οίνων (Κατηγορία 1) και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Τα νησιά των Κυκλάδων απαρτίζουν ένα νομό με μεγάλη παράδοση και ιστορία από αρχαιοτάτων χρόνων. Το κρασί, αναπόσπαστο κομμάτι των καθημερινών διατροφικών συνηθειών αποτέλεσε ένα πρωταγωνιστικό ρόλο στη ζωή των Κυκλαδιτών. Λόγω του υψηλού δείκτη ηλιοφάνειας και γενικότερα του υποτροπικού – μεσογειακού κλίματος σχεδόν σε όλα τα νησιά των Κυκλάδων είχαμε και έχουμε αμπελοκαλλιέργεια και κατά συνεπεία παραγωγή οίνων. Από την αρχαιότητα δε, στοιχεία που έρχονται κατά καιρούς στο φως, αποδεικνύουν ότι όχι μόνο είχαμε παραγωγή οίνου αλλά λόγω της υψηλής ποιότητάς των, διαπιστώνουμε την ύπαρξη συστήματος προστασίας της προέλευσης αντίστοιχο με το σημερινό σύστημα Ονομασιών Προέλευσης για την διασφάλιση της ποιότητας με αυστηρότατες συνέπειες για όσους θα προσπαθούσαν να κακομεταχειριστούν, να νοθεύσουν ή να σφετεριστούν τους οίνους με Γεωγραφική ένδειξη. Η καλλιέργεια του αμπελιού στην Αρχαϊκή περίοδο και πιο συγκεκριμένα κατά τον ο 7 αι. π.Χ., έχει διαδοθεί πλέον σε όλο τον ελλαδικό χώρο, αφού το κλίμα και το έδαφός τους προσφέρονται για αμπελοκαλλιέργεια. Η διονυσιακή λατρεία εξαπλώνεται, δημιουργώντας, μέσα από τις διονυσιακές γιορτές τη δραματική ποίηση, το θέατρο και την τραγωδία. Ταυτόχρονα, διαδίδονται παλαιές και νέες οινοποιητικές τεχνικές, όπως το λιάσιμο σταφυλιών και η προσθήκη διαφόρων φυτών, βοτάνων, μελιού, καθώς και ρητίνης, για συντήρηση ή τον αρωματισμό του κρασιού. Στα μεγάλα αμπελουργικά κέντρα περιλαμβάνεται και η Νάξος. ος ος Στην Ενετοκρατία (12 -17 αι.), οι Βενετοί κυριάρχησαν στα νησιά των Κυκλάδων. Ανέκαθεν, οι Ευρωπαίοι εκτιμούσαν τους ελληνικούς οίνους, όχι μόνο για την ποιότητά τους, αλλά και γιατί άντεχαν στα μακρινά θαλάσσια ταξίδια. Έτσι, τα φράγκικα και τα βενετσιάνικα πλοία αρχίζουν να φορτώνουν όλο και πιο πολλά κρασιά, των Κυκλάδων. Η χρυσή εποχή των Κυκλαδικών κρασιών στην Ενετοκρατία, θα λήξει με την οριστική κυριαρχία των Τούρκων, μετά από εξαιρετική πορεία, με ένδοξες στιγμές, όπως αυτή της φήμης των σαντορινιών κρασιών στο Παρίσι Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των Κυκλαδιτών από την αρχαιότητα μέχρι και σήμερα. Στις Κυκλάδες, παντού σχεδόν συναντώνται οι ιστορικοί αμπελώνες. Ο αμπελώνας στην Πάρο, αλλά και στη Νάξο, την Αμοργό, την Κέα (Τζια) και τη Σύρο, είχαν φήμη από την αρχαιότητα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1343",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

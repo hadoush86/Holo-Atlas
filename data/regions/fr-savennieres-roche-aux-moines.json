@@ -1,0 +1,192 @@
+{
+ "id": "fr-savennieres-roche-aux-moines",
+ "name": {
+  "local": "Savennières Roche aux Moines"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0982",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1626 of 23 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4661",
+     "title": "Cahier des charges (PDO-FR-A0982, eAmbrosia attachment 4661)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0982 — Savennières Roche aux Moines",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2521"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-savennieres-roche-aux-moines.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.64384,
+   47.38886
+  ],
+  "bbox": [
+   -0.64943,
+   47.38684,
+   -0.63734,
+   47.39492
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chenin-blanc": "Chenin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 35.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "Vins secs",
+     "wine_en": "dry wines",
+     "base_hl_ha": 30.0,
+     "ceiling_hl_ha": 35.0
+    },
+    {
+     "wine": "Vins moelleux ou doux",
+     "wine_en": "medium-sweet or sweet wines",
+     "base_hl_ha": 25.0,
+     "ceiling_hl_ha": 30.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4661",
+    "title": "Cahier des charges (PDO-FR-A0982, eAmbrosia attachment 4661)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4661",
+    "title": "Cahier des charges (PDO-FR-A0982, eAmbrosia attachment 4661)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics Wines are white, quiet, dry, mellow or sweet wines with the following main analytical characteristics: -the minimum natural alcoholic strength by volume for dry wines is 12.5 % -the minimum natural alcoholic strength by volume for other wines is 15.5 % -the wines have, after fermentation, a minimum actual alcoholic strength by volume of 11.5 %. -Dried wines have, after fermentation, a fermentable sugar content (glucose + fructose) not exceeding 4 grams per litre. After fermentation, soft wines have a fermentable sugar content (glucose + fructose) of 30 grams or more per litre. -the levels of volatile acidity, total acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines are white and mostly dry. Their pale yellow dress, sometimes golden with green reflections, has a rare elegance. The nose, complex and fine, often combines floral aromas with more fruity notes exalted by a touch of minerality. The mouth is ample, suave with a touch of vivacity that always banishes heavyness. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles secs, moelleux ou doux dont les principales caractéristiques analytiques sont les suivantes : -le titre alcoométrique volumique naturel minimum pour les vins secs est de 12,5 % -le titre alcoométrique volumique naturel minimum pour les autres vins est de 15,5 % -les vins présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11,5 %. -les vins secs présentent, après fermentation, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Les vins moelleux présentent, après fermentation, une teneur en sucres fermentescibles (glucose + fructose) supérieure ou égale à 30 grammes par litre. -les teneurs en acidité volatile, en acidité totale et en anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs et le plus souvent secs. Leur robe jaune pâle, parfois dorée avec des reflets verts présente une rare élégance. Le nez, complexe et fin, associe souvent des arômes floraux à des notes plus fruitées exaltées par une touche de minéralité. La bouche est ample, suave avec une pointe de vivacité qui bannit toujours la lourdeur. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0982",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0982_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The \" Roche aux Moines\" is a renowned place of the controlled label of origin \"Savennières\". Located a dozen kilometers west of Angers, it has always been considered one of the flagships of this controlled label of origin. The hillside corresponds to an advance in point, a veritable rocky spur, from the Armo Rican base overlooking the Loire. It is bordered, in the east, by the \"Serrant Coulee\" and, in the west, by a valley overlooking the \"Forges\" which separates it from the hillside of the \"Moulin du Gué\". Its surface area is approximately 35 hectares. The top of the hill is on a gentle slope facing at noon. The slope becomes more important in the lower part of the hill and in the western part of the hill, in view of the \"Moulin du Gué\". The geological formations belong to the Armenian Massif. The soils are mainly from the schistose and schistogenic formations of the Ordovician higher than the lower Devonian. Locally, volcanic veins appear whose initial acid material produced rhyolites. At one point on the hillside, the hard rock that gave its name to the site is strikingly sharp. Some plots at the beginning of the plateau have soils slightly covered with Quaternary wind sands. In hillside situations, the mother rock is most often very close to the surface. The soils are generally shallow, not fertile and very stony. They have a significant drainage capacity and their water supply is low. The climate of the \" Roche aux Moines\" is part of the climate of the ocean-like vineyard of Anjou. The Massifs des Maguges, located to the west, shade this oceanic characteristic by a foehn effect. Average annual precipitation is 600 millimetres and characterizes a sheltered set of wet winds while it exceeds 800 millimetres on the Magnesium hills. This difference in rainfall is even greater during the vegetative cycle of the vine, particularly from June to the harvest period. Average annual temperatures are relatively high (approximately 12°C). These characteristics are reinforced at the mesoclimatic level. The steep slopes, facing south, optimize the sun's radiation, limit the humidity of the air and guarantee good ventilation of the plots. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La « Roche aux Moines » est un lieu-dit réputé de l'appellation d’origine contrôlée « Savennières ». Situé à une douzaine de kilomètres à l'ouest d'Angers, il a toujours été considéré comme un des fleurons de cette appellation d’origine contrôlée. Le coteau correspond à une avancée en pointe, véritable éperon rocheux, du socle armoricain dominant la Loire. Il est bordé, à l’est, par la « Coulée de Serrant » et, à l’ouest, par une vallée donnant sur « les Forges » qui le sépare du coteau du « Moulin du Gué ». Sa surface délimitée est d’environ 35 hectares. Le haut du coteau est en pente douce orientée au midi. La pente devient plus importante dans la partie basse du coteau et dans sa partie occidentale, au regard du « Moulin du Gué ». Les formations géologiques appartiennent au Massif Armoricain. Les sols sont essentiellement issus des formations schisteuses et schisto-gréseuses de l'Ordovicien supérieur au Dévonien inférieur. Localement, apparaissent des filons volcaniques dont le matériau initial acide a produit des rhyolites. En un point du coteau, affleure, de façon marquante, cette roche dure qui a donné son nom au site. Quelques parcelles situées en amorce du plateau présentent des sols légèrement recouverts de sables éoliens du Quaternaire. En situation de coteaux, la roche mère est le plus souvent très proche de la surface. Les sols sont généralement peu profonds, peu fertiles et très caillouteux. Ils ont une capacité de drainage importante et leur réserve hydrique est faible. Le climat de la « Roche aux Moines » s'inscrit dans le contexte climatique du vignoble de l’Anjou, de type océanique. Les massifs des Mauges, situés à l'ouest, nuancent cette caractéristique océanique par un effet de foehn. Les précipitations moyennes annuelles sont de 600 millimètres et caractérisent un ensemble abrité des vents humides alors qu’elles dépassent 800 millimètres sur les collines des Mauges. Cet écart de pluviosité est encore plus marqué durant le cycle végétatif de la vigne, notamment à partir du mois de juin jusqu’à la période des vendanges. Les températures moyennes annuelles sont relativement élevées (environ 12°C). Ces caractéristiques sont renforcées au niveau mésoclimatique. Les pentes fortes, orientées vers le sud, optimisent le rayonnement du soleil, limitent l'humidité de l'air et garantissent une bonne aération des parcelles. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0982",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0982_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

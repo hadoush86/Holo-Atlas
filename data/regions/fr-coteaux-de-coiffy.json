@@ -1,0 +1,151 @@
+{
+ "id": "fr-coteaux-de-coiffy",
+ "name": {
+  "local": "Coteaux de Coiffy"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1120",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1120 — Coteaux de Coiffy",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1805"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "viognier",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "aligote",
+   "arbane",
+   "gamay-noir",
+   "gewuerztraminer",
+   "syrah",
+   "merlot-noir",
+   "pinot-noir",
+   "meslier-petit",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier",
+   "auxerrois",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1120",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1120_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-de-coiffy.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.25723,
+   48.13591
+  ],
+  "bbox": [
+   4.62683,
+   47.57695,
+   5.89058,
+   48.6893
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR214 Haute-Marne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1120",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1120_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Coteaux de Coiffy\" is reserved for still red, rosé or white wines, and sparkling wines of quality, red, rosé or white, Still wines have a minimum actual alcoholic strength by volume of 9% vol. for red and rosé wines and 9.5% vol. for white wines. For still wines, the maximum or minimum levels of total acidity, volatile acidity, total sulphur dioxide, total alcoholic strength by volume are laid down in Community regulations. In the case of quality sparkling wines, the levels (minimum or maximum) of total acidity, volatile acidity, total sulphur dioxide, carbon dioxide, the actual and total alcoholic strength by volume shall be fixed by Community regulation. Organoleptic characteristics Red and rosé wines with the protected geographical indication \"Coteaux de Coiffy\" are marked by aromas of small red fruits (griotte cherry, currant, raspberry, blackcurrant) embellished with a small plant touch. The mouth is flexible supported by quality tannins requiring rounding and freshness for rosé wines. White wines with the protected geographical indication \"Coteaux de Coiffy\" are characterized by a pale golden dress with green reflections. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux de Coiffy » est réservée aux vins tranquilles rouges, rosés ou blancs, et aux vins mousseux de qualité, rouges, rosés ou blancs, Les vins tranquilles présentent un titre alcoométrique volumique acquis minimum de 9 % vol. pour les vins rouges et rosés et de 9,5 % vol. pour les vins blancs. Pour les vins tranquilles, les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total, le tire alcoométrique volumique total, sont fixés par la règlementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total, anhydride carbonique, les tires alcoométriques volumiques acquis et total, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins rouges et rosés bénéficiant de l’indication géographique protégée « Coteaux de Coiffy » sont marqués par des arômes de petits fruits rouges (cerise griotte, groseille, framboise, cassis) agrémentés d’une petite touche végétale. La bouche est souple soutenue par des tanins de qualité demandant à s’arrondir et par une fraîcheur pour les vins rosés. Les vins blancs bénéficiant de l’indication géographiques protégée « Coteaux de Coiffy » sont caractérisés par une robe d’or pale à reflets verts. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1120",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1120_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area is located in the eastern part of the Haute-Marne department, between the Langres plateau and the Vosges massif. It is a hilly region, drained by Amance and Apance, small tributary rivers of the Saône. The Meuse takes its source on the northern plateau of the area. The communes of Coiffy-le-Haut and Coiffy-le-Bas, which gave their name to this wine, are located approximately in the center of the area, comprising 24 communes. The substrate consists mainly of bariolated marnes and clays, interspersed with sand banks and dolomitic, from the Trias, in which are cut from vigorous hillsides. The top and bottom cornices consist of an important sandstone bank of the Rhetian. The altitudes range from about 240 meters in the valley bottom to 400 to 450 meters in the plateaus. To the north-east of the area outcrop the limestones of Lias overtaking the Rhetian sandstones. Soils are generally clayy and acidic. Sandstone banks in the upper slopes are locally marked by sandy soils. The soils are superficially stony due to the abundance of sandstone fragments and dolomite platelets. Drainage in these low permeable formations is mainly provided by the slope. The northern region enjoys a cool ocean climate, marked by continental influences: high amplitudes of annual temperatures, around an average of 10.5 °C and warm and humid summers. Annual precipitation does not exceed 800 mm and is well distributed over the year. Detailed product information: The Coteaux de Coiffy wines are traditionally still wines. A third production of sparkling wines, however, has been attested since the 19th century. Soyers' sparkling wine (a village close to Coiffy's one located in the geographical area) was particularly well known, as the song by Alphonse CONSTANTIN \"The little wine of Coiffy\" which states: \"his little wine sparkling and moss\". Encépagement, typical of the great north-eastern region of France, is particularly well adapted to local climatic conditions. The precocity of the grape varieties of the Pinots family allows harvests of good maturity to be obtained while preserving a potential acidity favourable to a good freshness. This balance also guarantees the ability to age. Aromatic grape varieties add a fruity component. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique est située dans l’est du département de la Haute-Marne, entre le plateau de Langres et le massif vosgien. C’est une région vallonnée, drainée par l’Amance et l’Apance, petites rivières affluentes de la Saône. La Meuse prend sa source sur le plateau du nord de la zone. Les communes de Coiffy-le-Haut et de Coiffy-le-Bas, qui ont donné leur nom à ce vin, sont situées approximativement au centre de la zone, regroupant 24 communes. Le substrat est principalement composé de marnes et argiles bariolées, entrecoupées de bancs gréseux et dolomitiques, du Trias, dans lesquelles sont découpés des coteaux vigoureux. Les plateaux et corniches sommitales sont constitués par un important banc de grès du Rhétien. Les altitudes varient entre 240 mètres environ en fond de vallée et 400 à 450 mètres pour les plateaux. Au nord-est de la zone affleurent des calcaires du Lias surmontant les grès rhétiens. Les sols sont d’une manière générale argileux et acides. Des bancs de grès dans la partie supérieure des versants se marquent localement par des sols plus sableux. Les sols sont superficiellement pierreux du fait de l’abondance de fragments de grès et de plaquettes de dolomie. Sur ces formations peu perméables, le drainage est assuré principalement par la pente. La région, septentrionale, bénéficie d’un climat océanique frais, marqué par des influences continentales: de fortes amplitudes des températures annuelles, autour d'une moyenne de 10,5 °C et des étés chauds et humides. Les précipitations annuelles ne dépassent pas 800 millimètres, et sont bien réparties sur l'année. Informations détaillées sur le produit: Les vins des Coteaux de Coiffy sont traditionnellement des vins tranquilles. Une ème production de vins mousseux est cependant attestée dès le XIX siècle. Le vin mousseux de Soyers (village voisin de celui de Coiffy et situé dans l’aire géographique) était alors particulièrement réputé, comme en atteste la chanson d’Alphonse CONSTANTIN « Le petit vin d’Coiffy » qui énonce : « son petit vin pétille et mousse ». L’encépagement, typique de la grande région nord-est de la France, est particulièrement bien adapté aux conditions climatiques locales. La précocité des cépages de la famille des pinots permet l’obtention de vendanges de belle maturité tout en préservant un potentiel d’acidité favorable à une bonne fraîcheur. Cet équilibre est par ailleurs gage d’aptitude au vieillissement. Des cépages à caractère aromatique ajoutent une composante fruitée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1120",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1120_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

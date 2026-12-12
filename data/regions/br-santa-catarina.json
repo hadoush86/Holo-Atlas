@@ -1,0 +1,144 @@
+{
+ "id": "br-santa-catarina",
+ "name": {
+  "local": "Vinhos de Altitude de Santa Catarina",
+  "alt": [
+   "Santa Catarina"
+  ]
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SantaCatarina.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Santa Catarina (BR402020000008-6)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SantaCatarina.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SantaCatarina.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Santa Catarina",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402020000008-6",
+  "status": "registered",
+  "year_created": {
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SantaCatarina.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Santa Catarina (BR402020000008-6)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SantaCatarina.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (29/06/2021)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 29/06/2021. Product: Vinhos: vinho fino, vinho nobre, vinho licoroso, espumante natural e vinho moscatel espumante; e o brandy."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-santa-catarina.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -50.74802,
+   -27.5976
+  ],
+  "bbox": [
+   -51.884,
+   -28.6316,
+   -48.9601,
+   -26.5637
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SantaCatarina.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Santa Catarina (BR402020000008-6)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SantaCatarina.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: union of the municipalities the sheet names, whose limits are the legal limit (IBGE). The sheet gives 19,676 km²; this outline covers about 19,779 km².",
+  "area_text": "A delimitação da área geográfica da Indicação de Procedência dos Vinhos de Altitude de Santa Catarina é única, contínua e está entre os paralelos e meridianos de 26º31’43,301”S, 51º54’1,015”W e 28º38’20,92”S, 48º54’27,098”W. Abrange totalmente a área territorial de 29 municípios de Santa Catarina, com área de 19.676 km2, correspondendo a 20% do território catarinense. O limite da área geográfica em questão é estabelecido pelos limites político-administrativos dos municípios que a compõe, conforme definidos pelo IBGE (2018), a seguir discriminados: Água Doce, Anitápolis, Arroio Trinta, Bom Jardim da Serra, Bom Retiro, Brunópolis, Caçador, Campo Belo do Sul, Capão Alto, Cerro Negro, Curitibanos, Fraiburgo, Frei Rogério, Iomerê, Lages, Macieira, Painel, Pinheiro Preto, Rancho Queimado, Rio das Antas, Salto Veloso, São Joaquim, São José do Cerrito, Tangará, Treze Tílias, Urubici, Urupema, Vargem Bonita e Videira."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "garganega",
+   "gewuerztraminer",
+   "cot",
+   "marselan",
+   "merlot-noir",
+   "montepulciano",
+   "muscat-a-petits-grains-blancs",
+   "moscato-giallo",
+   "calabrese",
+   "verdot-petit",
+   "pignolo",
+   "pinot-noir",
+   "rebo",
+   "refosco-dal-peduncolo-rosso",
+   "ribolla-gialla",
+   "rondinella",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "touriga-nacional",
+   "vermentino"
+  ],
+  "unresolved": [
+   {
+    "name": "Grecheto",
+    "why": "ambiguous: Grechetto di Orvieto or Grechetto di Todi"
+   }
+  ],
+  "note": "Authorised varieties, Art. 6º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SantaCatarina.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 6º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-santa-catarina.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "hu-tihany",
+ "name": {
+  "local": "Tihany",
+  "alt": [
+   "Tihanyi"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1503",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1503 — Tihany / Tihanyi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5800"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-tihany.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.8695,
+   46.90497
+  ],
+  "bbox": [
+   17.8236,
+   46.87842,
+   17.91294,
+   46.93267
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "portugieser-blau",
+   "syrah",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Pinot Noir",
+   "syrah": "Syrah",
+   "zweigeltrebe-blau": "Zweigelt"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 55.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "rosé short text description Blond pink - pale violet - pale salmon (onion shell) color rosé wines, with medium-intensity fruity fragrances. They taste fresh, vivid acidity, fresh, without traces of barrel ripening. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 11 alcoholic strength (% w / w): acidity expressed as minimum total 4 tartaric acid content (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): red Short description -Ude, fruity red wines: Blond rubin - more powerful rubin - dark rubin colour, intense fruity wines, sometimes spicy aroma wines. They have a fruity, vivid acidity, youthful, minimum oak and tannin aroma, usually characterised by low alcohol content and smooth structure. -Medium-willed red wines: more powerful rubies - dark rubies - pale granate-red wines with an intense spicy and fruity illustration. Their taste is fruity, sometimes mineral, with medium, sometimes high alcohol content. They usually have velvet structures. Their main virtue is that the subject of the cuvée does not have a tannin emphasis....",
+   "original": "rozé Rövid szöveges leírás Halvány rózsaszín – halvány ibolya – halvány lazac (hagymahéj) színű rosé borok, illatában közepes intenzitású gyümölcsös illataromák érezhetők. Ízükben friss, élénk savérzetű, üde, a hordós érlelés nyomait nélkülöző illat-és ízvilággal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 11 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): vörös Rövid szöveges leírás -Üde, gyümölcsös vörösborok: Halvány rubin – erőteljesebb rubin – sötét rubin színű, intenzív gyümölcsös, esetenként fűszeres aromájú borok. Ízükben gyümölcsös, élénk savérzetű, fiatalos, minimális tölgyfa és tannin aromával rendelkeznek, általában az alacsony alkoholtartalom és a sima struktúra jellemző. -Közepesen telt és testes vörösborok: Erőteljesebb rubin – sötét rubin – halvány gránátvörös színű borok, intenzív fűszeres és gyümölcsös illataromával. Ízükben gyümölcsös, esetenként minerális íz mellett közepes, néha magas alkoholtartalom jelenik meg. Rendszerint bársonyos struktúrával rendelkeznek. Főbb erényük, hogy a cuvée – k esetében sem jellemző a tanninhangsúly. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1503",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1503_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The sharp appearance of mature, expressive acidity and mineral flavors is due to the high mineral content of the soil in Tihany. The sun rays reflected on the water surface of the shallow deep lake in spring cause a steady warming of the mountain sides and provide permanent conditions for the grapes during the sprouting. Thanks to Tihany's early last spring frostbite, the possibility of developing spring frostbite in the wine region is less, so every year, the growth of the shoots is even, there is an adequate amount of foliage, so the gratification of the grapes is optimal.",
+   "original": "Az érett, kifejező savstruktúra és a minerális ízjegyek hangsúlyos megjelenése a tihanyi talaj magas ásványtartalmára vezethető vissza. A sekély mélységű tó vízfelszínén visszatükröződő napsugarak tavasszal a hegyoldalak egyenletes felmelegedését okozzák, és a szőlőnek a rügyfakadás folyamán állandó körülményeket biztosít. Tihany korai utolsó tavaszi fagynapjának köszönhetően kisebb a tavaszi fagyok kialakulásának lehetősége a borvidéken, így minden évben egyenletes a hajtásnövekedés, megfelelő nagyságú lombfelület alakul ki, tehát a szőlő beérése optimális.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1503",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1503_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "be-heuvellandse-wijn",
+ "name": {
+  "local": "Heuvellandse wijn"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A1426",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A1426 — Heuvellandse wijn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3743"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-heuvellandse-wijn.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   2.84601,
+   50.76768
+  ],
+  "bbox": [
+   2.71238,
+   50.70834,
+   2.96044,
+   50.82731
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dornfelder",
+   "johanniter",
+   "kerner",
+   "mueller-thurgau-weiss",
+   "muscat-noir",
+   "pinot-gris",
+   "pinot-noir",
+   "regent",
+   "riesling-weiss",
+   "siegerrebe"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "dornfelder": "Dornfelder",
+   "johanniter": "Johanniter",
+   "kerner": "Kerner",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "muscat-noir": "Muscat",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "regent": "Regent",
+   "riesling-weiss": "Riesling",
+   "siegerrebe": "Siegerrebe",
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: •The minimum natural alcoholic strength by volume must reach 8 % vol. •The actual alcoholic strength by volume must be at least 8.5% vol. •The total alcoholic strength by volume shall not be less than 9% vol. •In the event of an increase in the natural alcoholic strength, the total alcoholic strength by volume shall in no case exceed 13.5 % vol. •The total acidity in g H2SO4/1 (total acidity content) must be at least 3.5 grams per litre expressed in tartaric acid or 46.6 milliequivalents per litre. Organoleptic characteristics: Each wine complying with the analytical characteristics shall be subject to organoleptic checks. This refers to colour, clarity, smell and taste. The wine under examination must reach at least 11 points up to a maximum of 20. The review sheet is added below. Property Points Points COLOUR Abnormal 0 Normal 2 CLIABILITY Abnormal 0 Normal 2 REUK Abnormal 0 Normal 2 Insufficient 0 Light 1 Intensity 2 Very intense 4 SMAKE Abnormal 0 Normal 2 Insufficient 0 Still unbalanced 2 Balanced 4 Harmonic 8 Normality min 8 12 Quality max TOTAL: min 11/20",
+   "original": "Analytische kenmerken: •Het minimum natuurlijk alcohol-volumegehalte moet 8 % vol bereiken. •Het effectieve alcohol-volumegehalte moet minstens 8,5 % vol bedragen. •Het totale alcohol-volumegehalte mag niet lager zijn dan 9 % vol. •In geval van verhoging van het natuurlijk alcoholgehalte mag het totale alcohol-volumegehalte in geen geval hoger zijn dan 13,5 % vol. •De totale zuurtegraad in g H2SO4/1 (totaalgehalte aan zuren) moet ten minste 3,5 gram per liter, uitgedrukt in wijnsteenzuur ofwel 46,6 milli-equivalent per liter bedragen. Organoleptische kenmerken: Elke wijn die voldoet aan de analytische kenmerken wordt onderworpen aan een organoleptische controle. Deze heeft betrekking op kleur, klaarheid, reuk en smaak. De onderzochte wijn moet ten minste 11 punten behalen op een maximum van 20. De beoordelingsfiche (degustatiefiche) is hieronder toegevoegd. Eigenschap Punten Punten KLEUR Abnormaal 0 Normaal 2 KLAARHEID Abnormaal 0 Normaal 2 REUK Abnormaal 0 Normaal 2 Onvoldoende 0 Licht 1 Intens 2 Zeer intens 4 SMAAK Abnormaal 0 Normaal 2 Onvoldoende 0 Nog onevenwichtig 2 Evenwichtig 4 Harmonieus 8 Normaliteit min 8 12 Kwaliteit max TOTAAL: min 11/20",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1426",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1426_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Data on the geographical area: In the Hillland there is a cool climate with fresh nights which is conducive to viticulture. The proximity of the North Sea makes the winters softer and avoids too low temperatures that would be detrimental to the grape harvester. The plots are located mainly on southern slopes and hills with good drainage, namely on the southern slopes of the hills Monteberg, Kemmelberg, Banebergen Vidaigneberg, Rodeberg, Zwarteberg and Scherpenberg. The Hillland has a poor acid sand floor with a very good drainage thanks to the iron sandstone in the bottom and a deep groundwater table. Product details: The Heuvelland wines have an aromatic, mineral and fresh character. They can be quite light to moderately powerful wines. Thanks to the combination of grape variety and the specific soil, the wines often have an original spicy and flowery bouquet. Depending on the year and the grape variety, the Dutch wines have a storage potential that can go from 2 to more than 5 years. The sparkling wines are quite powerful, elegant and complex. Causal bandage: The cool climate and the fresh nights ensure a long ripening period. For example, more flavouring fertilizers are produced without producing too much sugar. This way one gets aromatic wines that always stay fresh. The alcohol content remains generally low, i.e. < 12.5 %. The iron sandstone on the surface provides a warmer microclimate that allows the grapes to rip off a little better each time, to obtain a wine that is balanced in the sweet acid balance. The dry and low soil ensures that the grape grower stays faster in the phase of growth retardation or growth stop. This is the phase that makes photosynthesis more efficient and makes more polyphenols and secondary metabolites. The wines get more structure, are aromatic and can be kept longer. The cool climate gives us the opportunity to make white and red wines thanks to the assets mentioned above, although one year easier than the other. On the other hand, the grapes with this climate do not produce as much sugar and there always remain enough acidity. In Heuvelland you can produce very fine sparkling wines.",
+   "original": "Gegevens over het geografische gebied: In het Heuvelland heerst een koel klimaat met frisse nachten hetgeen bevorderlijk is voor de wijnbouw. Door de nabijheid van de Noordzee zijn de winters zachter en vermijdt men te lage temperaturen die nefast zouden zijn voor de druivelaar. De percelen bevinden zich hoofdzakelijk op zuidelijk gerichte hellingen en heuvels met een goede drainage, namelijk op de zuiderflanken van de heuvels Monteberg, Kemmelberg, Banebergen Vidaigneberg, Rodeberg, Zwarteberg en Scherpenberg. Het Heuvelland heeft een arme zure zand -leembodem met een heel goede drainage dankzij de ijzerzandsteen in de bodem en een diepe grondwatertafel. Gegevens van het product: De Heuvellandse wijnen hebben een aromatisch, mineraal en fris karakter. Het kunnen vrij lichte tot matig krachtige wijnen zijn. Dankzij de combinatie van druivenras en de specifieke bodem, hebben de wijnen veelal een origineel kruidig en bloemig boeket. Afhankelijk van het jaartal en het druivenras, hebben de Heuvellandse wijnen een bewaarpotentieel die kan gaan van 2 tot meer dan 5 jaar. De mousserende wijnen zijn vrij krachtig, elegant en complex. Causaal verband: Het koele klimaat en de frisse nachten zorgen voor een lange rijpingsperiode. Zo worden meer aroma’s aangemaakt zonder het aanmaken van te veel suiker. Op die manier krijgt men aromatische wijnen die altijd fris blijven. Het alcoholgehalte blijft dan meestal laag, nl. < 12.5 %. De ijzerzandsteen aan de oppervlakte zorgt voor een warmer microklimaat die ervoor zorgt dat de druiven ieder keer net iets beter kunnen afrijpen, om later een wijn te verkrijgen die evenwichtig is in de zoet -zuur balans. De droge en schrale bodem zorgt ervoor dat de druivenlaar vlugger in de fase van groeivertraging of groeistop vertoeft. Dit is de fase die ervoor zorgt dat er efficiënter aan fotosynthese wordt gedaan en dat er meer polyfenolen en secundaire metabolieten worden aangemaakt. Zo krijgen de wijnen meer structuur, zijn ze aromatisch en kunnen langer bewaard worden. Het koele klimaat geeft ons de mogelijkheid om witte en rode wijnen te maken dankzij de bovenvermelde troeven, weliswaar het ene jaar gemakkelijker dan het andere. Anderzijds produceren de druiven met dit klimaat niet zo veel suiker en blijven er altijd voldoende zuren over. Zo kan men in Heuvelland heel fijne mousserende wijnen produceren.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1426",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1426_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

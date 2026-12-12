@@ -1,0 +1,229 @@
+{
+ "id": "fr-clairette-de-die",
+ "name": {
+  "local": "Clairette de Die"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0301",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin mousseux, Vin mousseux \"Méthode ancestrale\"",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1156 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4299",
+     "title": "Cahier des charges (PDO-FR-A0301, eAmbrosia attachment 4299)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0301 — Clairette de Die",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 222"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-clairette-de-die.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.46161,
+   44.69257
+  ],
+  "bbox": [
+   5.03856,
+   44.60388,
+   5.51172,
+   44.79567
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "clairette-blanche",
+   "clairette-rose",
+   "gamay-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "gamay-noir": "Gamay",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "muscat-a-petits-grains-rouges": "Muscat À Petits Grains Rouges"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "susceptibles de bénéficier de la mention « méthode ancestrale »",
+    "wine_en": "wines labelled \"méthode ancestrale\"",
+    "principal": [
+     {
+      "name": "Muscat à petits grains"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "clairette-rose",
+   "gamay-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges"
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "- Pour les vins susceptibles de bénéficier de la mention « méthode ancestrale », la proportion du cépage muscat à petits grains B est supérieure ou égale à 75 % de l'encépagement. - La conformité de l'encépagement est appréciée, pour le type de vin considéré, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4299",
+   "title": "Cahier des charges (PDO-FR-A0301, eAmbrosia attachment 4299)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 70.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4299",
+    "title": "Cahier des charges (PDO-FR-A0301, eAmbrosia attachment 4299)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 septembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4299",
+    "title": "Cahier des charges (PDO-FR-A0301, eAmbrosia attachment 4299)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The controlled label of origin \"Clairette de Die\" is reserved for quality sparkling white wines and quality sparkling white wines of aromatic type. (a) -Any consignment of wine which may qualify for the term \" ancestral method\" and which is ready to be placed on the market to the consumer shall have a sugar content, expressed as fermentable sugars, greater than or equal to 35 grams per litre. (b) -Any batch of wine prepared by second fermentation in a bottle and ready to be placed on the market to the consumer has a sugar content, expressed as fermentable sugars, not exceeding 15 grams per litre. (c) -Conditioned wines shall not exceed, in the event of enrichment of the must: •the total alcoholic strength by volume of 12,5 % for wines which may qualify for the term \" ancestral method\"; •the actual alcoholic strength by volume of 13.5% for wines produced per second fermentation in bottle. (d) -The total acidity, volatile acidity, total sulphur dioxide and carbon dioxide overpressure levels measured at 20°C are those laid down by Community legislation. Organoleptic characteristics -The wines benefiting from the mention \" ancestral method\" are the true standard of the vineyard with 88% of the production of the Diois. ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Clairette de Die » est réservée aux vins blancs mousseux de qualité et aux vins blancs mousseux de qualité de type aromatique. a) -Tout lot de vin susceptible de bénéficier de la mention « méthode ancestrale » et prêt à être mis en marché à destination du consommateur présente une teneur en sucre, exprimée en sucres fermentescibles, supérieure ou égale à 35 grammes par litre. b) -Tout lot de vin élaboré par seconde fermentation en bouteille et prêt à être mis en marché à destination du consommateur présente une teneur en sucre, exprimée en sucres fermentescibles, inférieure ou égale à 15 grammes par litre. c) -Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : •le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; •le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) -Les teneurs en acidité totale, en acidité volatile, en anhydride sulfureux total et la surpression de gaz carbonique mesurée à la température de 20°C, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques -Les vins bénéficiant de la mention « méthode ancestrale » sont le véritable étendard du vignoble avec 88% de la production du Diois. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0301",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0301_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is south-east of Valencia, in the northern part of the southern subalpine chains. To the north, it is bounded by the high cliffs of Vercors and the plateau du Glandasse, to the south, by the Saou mountain and, to the west, by the Rhodanian depression. At the heart of the mountains open the valleys of the Bez and Drôme, consisting of vast alluvial plains and draining a series of separate basins, gullets alternated with vast combs like that of Die and Vercheny. This situation gives the geographical area a climate marked by Mediterranean influences which are nevertheless degraded by the proximity of mountain reliefs. The vineyard is located on the slopes overlooking the Drôme Valley, on both sides of this river. On the way up, there are 31 communes on the territory of which can be produced indifferently the appellations of controlled origin \"Clairette de Die\", \"Coteaux de Die\" and \"Crémant de Die\". It should be noted that 12 of these communes are included in the geographical area of the controlled designation of origin \"Châtillon-en-Diois\". By its encépagement, the vineyard of the Diois constitutes a trait of union between the wine Provence, thanks to the muscat vines with small grains B and light B present in the wines of the label of origin controlled \"Clairette de Die\", and the Burgundy where come the type of vines gamay N, tied B and chardonnay B entering in the elaboration of the wines of the name \"Châtillon-en-Diois\". Coming from the Vocontian pit, the contrast between the general north-south orientation of the folds of the Vercors massif and the east-west orientation of the reliefs of the Diois is striking. The great geological complexity of this region results from intense erosion and strong physical constraints related mainly to alpine folds. There are, however, two main sets: On the one hand, the front country, which has the eastern limit of the Saillans Cluse and whose rocks, of Cretaceous origin, consist of alternating marnes and clay limestones, and on the other hand, the country, upstream of Saillans, formed by an anticlinorium of Jurassic age, ventilated by erosion and which gave rise to a succession of depressions such as Aurel, Barsac and Vercheny. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe au sud-est de la commune de Valence, dans la partie nord des chaînes subalpines méridionales. Elle est limitée, au nord, par les hautes falaises du Vercors et du plateau du Glandasse, au sud, par la montagne de Saou et, à l’ouest, par la dépression rhodanienne. Au cœur des montagnes s’ouvrent les vallées du Bez et de la Drôme, constituées de vastes plaines alluviales et drainant une série de bassins séparés, des goulets alternés avec de vastes combes comme celle de Die et Vercheny. Cette situation confère à la zone géographique, un climat marqué par les influences méditerranéennes néanmoins dégradées par la proximité des reliefs montagnards. Le vignoble est installé sur les versants dominant la vallée de la Drôme, de part et d’autres de cette rivière. En remontant son cours, on dénombre 31 communes sur le territoire desquelles peuvent être produites indifféremment les appellations d’origines contrôlées « Clairette de Die », « Coteaux de Die » et « Crémant de Die ». Il faut noter que 12 de ces communes sont incluses dans la zone géographique de l’appellation d’origine contrôlée « Châtillon-en-Diois ». Par son encépagement, le vignoble du Diois constitue un trait d’union entre la Provence viticole, grâce aux cépages muscat à petits grains B et clairette B présents dans les vins de l’appellation d’origine contrôlée « Clairette de Die », et la Bourgogne d’où proviennent les cépages gamay N, aligoté B et chardonnay B entrant dans l’élaboration des vins de l’appellation « Châtillon-en-Diois ». En venant de la fosse Vocontienne, le contraste entre l'orientation générale nord-sud des plis du massif du Vercors et celle est-ouest des reliefs du Diois est saisissant. La grande complexité géologique de cette région résulte d’une intense érosion et de fortes contraintes physiques liées essentiellement aux plissements alpins. On peut cependant y distinguer deux grands ensembles : D’une part, l’avant pays, qui a pour limite orientale la cluse de Saillans et dont les roches, d’origine crétacée, sont constituées d’alternance de marnes et de calcaires argileux, et d’autre part, le pays, en amont de Saillans, formé d’un anticlinorium d’âge jurassique, éventré par l’érosion et qui a donné naissance à une succession de dépressions comme celles d’Aurel, de Barsac et de Vercheny. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0301",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0301_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

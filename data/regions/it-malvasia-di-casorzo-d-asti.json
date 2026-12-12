@@ -1,0 +1,168 @@
+{
+ "id": "it-malvasia-di-casorzo-d-asti",
+ "name": {
+  "local": "Malvasia di Casorzo d'Asti",
+  "alt": [
+   "Malvasia di Casorzo",
+   "Casorzo"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1194",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1194 — Malvasia di Casorzo d'Asti / Malvasia di Casorzo / Casorzo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6485"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-malvasia-di-casorzo-d-asti.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.39091,
+   45.01145
+  ],
+  "bbox": [
+   8.30504,
+   44.95023,
+   8.44171,
+   45.07202
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "freisa",
+   "grignolino",
+   "malvasia-di-casorzo"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "freisa": "Freisa",
+   "grignolino": "Grignolino",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 11000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Malvasia di Casorzo d'Asti o Malvasia di Casorzo o Casorzo passito Short description of textual color: ruby red load; odor: intense, complex, characteristic; taste: sweet, velvety, characteristic; alcoholic title minimal total: 15,00 % vol extract not reducer minimum 25,0 g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength 10 (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Malvasia di Casorzo d'Asti o Malvasia di Casorzo or Casorzo Spumante Short text description Color: from pink to ruby red; smell: characteristic and fragrant aroma; taste: sweet, slightly aromatic, soft, characteristic; Total alcoholic strength minimum 11,00% vol;iExtract not reduced minimum 15,0 g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Alcoholic Title 6,5 actual minimum (in % vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Malvasia of Casorzo d'Asti or Malvasia of Casorzo or Casorzo Bre ...",
+   "original": "Malvasia di Casorzo d'Asti o Malvasia di Casorzo o Casorzo passito Breve descrizione testuale colore: rosso rubino carico; odore: intenso, complesso, caratteristico; sapore: dolce, vellutato, caratteristico; titolo alcolometrico volumico totale minimo: 15,00 % vol estratto non riduttore minimo 25,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 10 effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Malvasia di Casorzo d’Asti o Malvasia di Casorzo o Casorzo Spumante Breve descrizione testuale Colore :da rosato più o meno intenso a rosso rubino ; odore: aroma caratteristico e fragrante; sapore: dolce, leggermente aromatico, morbido, caratteristico; Titolo alcolometrico volumico totale minimo 11,00% vol ;iEstratto non riduttore minimo 15,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 6,5 effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Malvasia di Casorzo d’Asti o Malvasia di Casorzo o Casorzo Bre …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1194",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1194_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Malvasia of Casorzo d'Asti or Malvasia of Casorzo or Casorzo It is produced using particular variety of black berry Malvasia with short cluster Casorzo Malvasia . The Malvasia di Casorzo has an ancient history and the presence in Monferrato, as an imported wine, dates back to the 13th century. Probably from the Greek port of Monenvasaia, thanks to Venetian navigators skilled in the trade, arrived the first vines of malvaxia that were also called Greek grapes. It is well known to winemakers for particular aromas, all of high finesse.",
+   "original": "Malvasia di Casorzo d'Asti o Malvasia di Casorzo o Casorzo È prodotto utilizzando particolare varietà di Malvasia a bacca nera con grappolo corto la Malvasia di Casorzo . Il Malvasia di Casorzo ha una storia antica e la presenza in Monferrato, come vino importato, si fa risalire al XIII secolo. Probabilmente dal porto greco di Monenvasaia, grazie a navigatori veneziani abili nei commerci, arrivarono le primi viti di malvaxia che erano dette anche uve greche. E’ ben nota agli enologi per gli aromi particolari, tutti di elevata finezza.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1194",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1194_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

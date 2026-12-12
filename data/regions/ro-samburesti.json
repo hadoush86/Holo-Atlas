@@ -1,0 +1,180 @@
+{
+ "id": "ro-samburesti",
+ "name": {
+  "local": "Sâmbureşti"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0282",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0282 — Sâmbureşti",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4363"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-samburesti.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   24.35937,
+   44.7924
+  ],
+  "bbox": [
+   24.27463,
+   44.72938,
+   24.44785,
+   44.85501
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "negru-de-dragasani",
+   "novac",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "negru-de-dragasani": "Negru De Drăgăşani",
+   "novac": "Novac",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with the D.O.C. \"SUNDAY\" must have the following composition characteristics: • Acquired alcoholic strength: min. 11% vol. in white wines D.O.C.-C.M.D.; min. 12% volume in red wines DO.C.-C.M.D min. 12% vol. White wines D.O.C. -C.T.; min. 12.5% vol red wines D.O.C.-C.T. • total sugars, g / l, (expressed as fructose and glucose), depending on the type of wine; • Total acidity (tartaric acid): minimum 3,5 g / l; • volatile acidity (acetic acid): i) 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; ii) 20 milliequivalents per litre or 1,2 g / l for red wines; iii) 25 milliequivalents per litre, depending on the use of traditional terms; • non-reducing dry extract: minimum 17 g / l - D.O.C.-C.M.D., minimum 18g / l--D.O.C.-C.T. in white wines and minimum 22 g / l -D.O.C.-C.M.D., minimum 23g / l -D.O.C.-C.T. in red and pink wines; • total sulphur dioxide, maximum accepted: -150 mg / l for dry red wines; -200 mg / l for white and dry pink wines; -200 mg / l for red wines, whose sugar content is greater than or equal to 5 g / l; Too much free sulphur dioxide in red wines prevents malolactic fermentation. The wines with the D.O.C....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile cu D.O.C. „SÂMBUREŞTI” trebuie să prezinte următoarele caracteristici de compoziţie: •tărie alcoolică dobândită: min. 11 % vol. la vinurile albe D.O.C.-C.M.D. ; min. 12% în volume la vinurile roşii DO.C.-C.M.D min. 12 % vol. vinuri albe D.O.C. –C.T.; min. 12,5 % vol vinuri rosii D.O.C.-C.T. •zaharuri totale, g/l, (exprimate ca fructoza si glucoza), în funcţie de tipul de vin; •aciditate totală (acid tartric): minim 3,5 g/l; •aciditate volatilă (acid acetic): i) 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; ii) 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; iii) 25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale; •extract sec nereducător: minim 17 g/l – D.O.C.-C.M.D., minim 18g/l--D.O.C.-C.T. la vinurile albe şi minim 22 g/l –D.O.C.-C.M.D., minim 23g/l –D.O.C.-C.T. la vinurile roşii şi roze ; •dioxid de sulf total, maxim acceptat : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; Cantităţi prea mari de dioxid de sulf liber, în vinurile roşii, împiedică fermentaţia malolactică. Vinurile cu D.O.C. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0282",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0282_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with the defined area Details of the geographical area: The Sâmbureşti vineyard is situated in the southern part of the country, at 44 ° 48 \"northern latitude and 24 ° 48\" southern longitude, 20 km east of the Dragăşani vineyard and holds a privileged position due to its settlement in the transition zone between the geological hills and the extended hills which make up the southern half of the Cotmeana Piedmont, formed south of the Meridional Carpathians. The Piedmont religion is dominated by hills with medium heights and low inclination, with numerous plateaus and long valleys. The vineyards are located on the south-eastern side of the hills of Sâmbuşti, at the foot of which the waters of the Cundara Mare and the twin, tributaries of Olt flow, with a large opening to the south with the slopes in the south-western position, bathed in the sun and providing a special oenoclimat for vines. The edific factor is of major importance for the vine culture. The soils of the Sâmbureşti vineyard are largely clay, clay-clay and clay-clay soils in depth, in various stages of podzolation. Climate factors have a strong influence on the quality of grape production through their influence on physiological processes in the vine culture. The characteristic natural factor is the carolinary area with intense sunstroke throughout the year. The vineyards benefit from the southern, south-western or south-eastern exhibition, with most of the plantations situated on straight slopes and plateaus. Ecolimatic data: the average annual temperature is 10.6 ° C, the thermal resources of the area being also given by the global thermal balance between 3338.1 and 3961.9 ° C and the useful (effective) thermal balance between 1526 and 2439.8 ° C, particularly favourable indices for vine cultivation. Amount of annual precipitation over 555.2 mm, amount of active precipitation 364 mm. Product details: Sâmbureşti vineyard is famous for the red wines produced in this geographical area such as Cabernet Sauvignon, but also Pinot noir, Merlot and Burgund large. The red wines of Sâmbureşti and especially Cabernet Sauvignon improve their qualities by maturing in barrels and aging in glass. They are harsh, slightly wild in the first months of life, and then they gather together, as a result of the changes they pass through, qualities that address all senses: visual, olfactory, tasty, thus becoming difficult to forget as their qualities are discovered....",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Podgoria Sâmbureşti este situata în partea sudica a ţării, la 44°48\" latitudine nordica şi 24°48\" longitudine sudica, la 20 de km est de podgoria Drăgăşani şi deţine o poziţie privilegiată datorită aşezării sale în zona de tranziţie dintre dealurile getice şi colinele prelungi care alcătuiesc jumătatea sudică a Piemontului Cotmeana, format la sud de Carpaţii Meridionali. Relieful Piemontului este dominat de dealuri cu înalţimi medii şi cu înclinaţie redusă, cu numeroase platouri şi văi lungi. Plantaţiile viticole sunt situate pe partea sud-estica a dealurilor Sâmbureştiului, la poalele carora curg apele paraului Cungrea Mare şi Geamăna, afluenţi ai Oltului, cu o deschidere mare spre sud avand versanţii cu poziţie sud-vestica, scăldaţi în soare şi asigurănd un oenoclimat deosebit viţei de vie. Factorul edafic are o importanţă majora pentru cultura viţei de vie. Solurile podgoriei Sâmbureşti sunt în mare majoritate soluri lutoase, luto-argiloase şi argilo-lutoase în profunzime, aflate în diferite faze de podzolire. Factorii climatici au o influenţa puternică asupra calitaţii producţiei de struguri prin influenţa lor asupra proceselor fiziologice in cultura viţei de vie. Factorul natural caracteristic este zona colinară cu insolaţie intensă în tot timpul anului. Plantaţiile viticole beneficiază de expoziţie sudică, sud-vestică sau sud-estică, majoritatea plantaţiilor fiind situate pe pante line şi platouri. Date ecoclimatice: temperatura medie anuală este de 10,6 °C, resursele termice ale arealului fiind date si de bilanţul termic global cuprins între 3338,1 si 3961,9°C şi bilanţul termic util (eficace) cuprins intre 1526 şi 2439,8°C, indici deosebit de favorabili culturii de viţă de vie. Suma precipitaţiilor anuale peste 555,2 mm, suma precipitaţiilor active 364 mm. Detalii privind produsul: Podgoria Sâmbureşti este renumită pentru vinurile roşii produse în această arie geografică precum Cabernet Sauvignon, dar şi Pinot noir, Merlot şi Burgund mare. Vinurile roşii de Sâmbureşti şi în special Cabernet Sauvignon îşi îmbunătăţesc calităţile prin maturare în butoaie şi învechire în sticlă. Ele sunt aspre, uşor sălbatice în primele luni de viaţă, iar apoi strâng laolaltă, în urma schimbărilor prin care trec, calităţi care se adresează tuturor simţurilor: vizual, olfactiv, gustativ, devenind astfel greu de uitat pe măsură ce le sunt descoperite calităţile. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0282",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0282_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

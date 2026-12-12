@@ -1,0 +1,232 @@
+{
+ "id": "it-ansonica-costa-dell-argentario",
+ "name": {
+  "local": "Ansonica Costa dell'Argentario"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1312",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1312 — Ansonica Costa dell'Argentario",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6875"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-ansonica-costa-dell-argentario.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.37691,
+   42.53614
+  ],
+  "bbox": [
+   10.86461,
+   42.2377,
+   11.6218,
+   42.71239
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "albarola",
+   "ansonica",
+   "biancone",
+   "bruni-54",
+   "clairette-blanche",
+   "durella",
+   "fiano",
+   "grechetto-bianco",
+   "greco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "ansonica": "Ansonica",
+   "biancone": "Biancone",
+   "clairette-blanche": "Clairette",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "bruni-54": "Incrocio Bruni 54",
+   "rollo": "Livornese Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Ansonica Costa dell'Argentario Short description -color: straw yellow more or less intense; -odore: characteristic, slightly fruity; - taste: dry, soft, lively and harmonious. -Total minimum volume alcoholic strength: 11.50% vol; -extract not reducer minimum: 15,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 18,0 (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Ansonica Costa dellArgentario Breve descrizione testuale -colore: giallo paglierino più o meno intenso; -odore: caratteristico, leggermente fruttato; -sapore: asciutto, morbido, vivace e armonico. -titolo alcolometrico volumico totale minimo: 11,50% vol; -estratto non riduttore minimo: 15,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,0 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1312",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1312_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Ansonica Costa dell'Argentario\" The delimited area falls in the hilly area, pedecollinare and insulare of the southern area of the province of Grosseto. The territory consists of reliefs of low and medium hill, whose soils are characterized by predominantly calcareous, anidritic and plaster formations. The promontory of Monte Argentario and the island of Giglio are formed almost entirely by a granite topper with small limestone areas. The climate of the area is of Mediterranean type characterized by a very high percentage of sunny days, with mild temperatures and unhealthy but generally poor rainfall.",
+   "original": "DOC \"Ansonica Costa dell'Argentario\" La zona delimitata ricade nella zona collinare, pedecollinare e insulare dell’area sud della provincia di Grosseto. Il territorio è costituito da rilievi di bassa e media collina, i cui terreni sono caratterizzati da formazioni prevalentemente calcaree, anidritiche e gessose. Il promontorio del Monte Argentario e l’isola del Giglio sono formati quasi interamente da un plutone granitico con piccole aree calcaree. Il clima dell’area è di tipo mediterraneo caratterizzato da una percentuale molto alta di giornate di sole, con temperature miti e precipitazioni disordinate ma generalmente scarse.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1312",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1312_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

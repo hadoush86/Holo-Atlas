@@ -1,0 +1,291 @@
+{
+ "id": "it-barletta",
+ "name": {
+  "local": "Barletta"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0542",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-13",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0542 — Barletta",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5101"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-barletta.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.29026,
+   41.22468
+  ],
+  "bbox": [
+   15.93656,
+   41.00857,
+   16.46767,
+   41.44168
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "antinello",
+   "barbera-nera",
+   "bianco-d-alessano",
+   "biancolella",
+   "bombino-bianco",
+   "bombino-nero",
+   "bratkovina-bijela",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "cinsaut",
+   "cococciola",
+   "coda-di-volpe-bianca",
+   "cot",
+   "fiano",
+   "garganega",
+   "greco",
+   "grillo",
+   "lacrima",
+   "lagorthi",
+   "lambrusco-maestri",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "manzoni-bianco",
+   "marchione",
+   "merlot-noir",
+   "minutolo",
+   "montepulciano",
+   "montonico-bianco",
+   "moscatello-selvatico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "negro-amaro",
+   "notardomenico",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "somarello-rosso",
+   "susumaniello",
+   "syrah",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "uva-di-troia",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "welschriesling",
+   "zlatarica-vrgorska"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Negroamaro Precoce N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "antinello": "Antinello",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "cococciola": "Cococciola",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fiano": "Fiano",
+   "zlatarica-vrgorska": "Francavidda",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "grillo": "Grillo",
+   "lacrima": "Lacrima",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marchione": "Marchione",
+   "bratkovina-bijela": "Maresco",
+   "merlot-noir": "Merlot",
+   "minutolo": "Minutolo",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "negro-amaro": "Negro Amaro",
+   "notardomenico": "Notardomenico",
+   "cinsaut": "Ottavianello",
+   "lagorthi": "Pampanuto",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "somarello-rosso": "Somarello Rosso",
+   "susumaniello": "Susumaniello",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Barletta” red Short text description Color: ruby red tending to garnet with any orange reflections with aging; Odore: characteristic vinous; Taste: dry, harmonic and body. Minimum actual alcoholic strength: 12,00 % vol.; 13.00 % vol. for the reservation. Minimum non-reducer extract: 22,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Alcoholic title 12,00 effective minimum (in % vol): Minimum total acidity: 4.5 grams per litre expressed in tartaric acid Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Barletta” white Short text description Color: straw yellow more or less intense; Odor: delicate, fruity and characteristic; Taste: dry and harmonious. Minimum non-reducer extract: 16.0 g/l. ...",
+   "original": "“Barletta” rosso Breve descrizione testuale Colore: rosso rubino tendente al granato con eventuali riflessi aranciati con l’invecchiamento; Odore: vinoso caratteristico; Sapore: asciutto, armonico e di corpo. Titolo alcolometrico effettivo minimo: 12,00 % vol.; 13,00 % vol. per il riserva. Estratto non riduttore minimo: 22,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 12,00 effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Barletta” bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: delicato, fruttato e caratteristico; Sapore: asciutto ed armonico. Estratto non riduttore minimo: 16,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0542",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0542_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Red Barletta; White Barletta Scientific criteria attest the link between the grape of Troy and the municipality of Barletta date back to 1882, when the \"Rivista di viticulture e enologia\" published the first scientific description of this grape. The millenary wine history of the Puglia region in general, and of the Barletta production area, in particular, from the landing of the Greeks to the present day, passing through the medieval period, attested by numerous documents and historical findings, is the incompetable proof of the close connection and interaction between the human/environmental factors and the quality and the peculiar characteristics of the “Barletta” wine, whether it is white, red or pink.",
+   "original": "Barletta rosso; Barletta bianco Criteri scientifici attestano il legame tra l’uva di Troia ed il comune di Barletta risalgono al 1882, quando la \"Rivista di viticoltura ed enologia\" pubblicò la prima descrizione scientifica di tale vitigno. La millenaria storia vitivinicola della regione Puglia in generale, e della zona di produzione del Barletta, in particolare, dallo sbarco dei greci fino ai giorni nostri, passando attraverso l’epoca medievale, attestata da numerosi documenti e reperti storici, è la prova inconfutabile della stretta connessione ed interazione esistente tra i fattori umani/ambientali e la qualità e le peculiari caratteristiche del vino “Barletta”, sia esso bianco, rosso o rosato.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0542",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0542_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "id": "it-reno",
+ "name": {
+  "local": "Reno"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0506",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0506 — Reno",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4504"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-reno.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.32237,
+   44.54471
+  ],
+  "bbox": [
+   10.94259,
+   44.28289,
+   11.80998,
+   44.80474
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "alionza",
+   "bombino-bianco",
+   "durella",
+   "famoso",
+   "fiano",
+   "friulano",
+   "garganega",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "marsanne",
+   "melara",
+   "montu",
+   "mostosa",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "ortrugo",
+   "pignoletto",
+   "pinot-blanc",
+   "riesling-weiss",
+   "ruggine",
+   "santa-maria",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbianina",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vernaccia-di-san-gimignano",
+   "vernaccina",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   },
+   {
+    "name": "Spergola B",
+    "why": "ambiguous: [8075, 10790, 12997]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alionza": "Alionza",
+   "vernaccia-di-san-gimignano": "Bervedino",
+   "bombino-bianco": "Bombino Bianco",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "garganega": "Garganega",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "melara": "Melara",
+   "montu": "Montù",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "ortrugo": "Ortrugo",
+   "pignoletto": "Pignoletto",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "ruggine": "Ruggine",
+   "santa-maria": "Santa Maria",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "friulano": "Tocai Friulano",
+   "trebbianina": "Trebbianina",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vernaccina": "Vernaccina",
+   "famoso": "Famoso",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 126.0,
+   "max_yield_kg_ha": 18000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Reno\" wine also with indication of vine Short text description The wines of controlled denomination \"Reno\" , elaborated in the type Fermo, must be produced following the wine making practices loyal and constant, traditional of the area, able to give the wines their peculiar characteristics of quality, such as freshness, ready drink and agreeable. Minimum total volume alcoholic strength: 10.50 % vol Minimum non-reducer extract: 16 g/l General analytical characteristics Total maximum alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Reno\" sparkling wine also with indication of vine Short text description The wines of controlled denomination \"Reno\" , processed in the typology Frizzante, must be obtained using only the practice of natural fermentation, according to the requirements of the Community. The processing techniques provide sparkling wines with freshness, ready to drink and pleasantness. ...",
+   "original": "“Reno” vino anche con indicazione di vitigno Breve descrizione testuale I vini a denominazione di origine controllata “Reno” , elaborati nella tipologia Fermo, devono essere prodotti seguendo le pratiche enologiche leali e costanti, tradizionali della zona, atte a conferire ai vini le loro peculiari caratteristiche di qualità, quali freschezza, pronta beva e gradevolezza. Titolo alcolometrico volumico totale minimo: 10,50 % vol Estratto non riduttore minimo: 16 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Reno” vino frizzante anche con indicazione di vitigno Breve descrizione testuale I vini a denominazione di origine controllata “Reno” , elaborati nella tipologia Frizzante, devono essere ottenuti ricorrendo esclusivamente alla pratica della fermentazione naturale, secondo quanto previsto dalle norme comunitarie. Le tecniche di elaborazione forniscono ai vini Frizzanti caratteristiche di freschezza, pronta beva e gradevolezza. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0506",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0506_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "“Reno” In the provinces of Modena and Bologna has always had great importance the production of sparkling wines and, especially in Bologna, of still wines. The soils of the soils of the average plain of Bologna and Modena on the right of the Panaro have mechanical physical composition of medium dough tending to the clay and white grapes are obtained straw yellow wines with medium acidity and evidence of herbaceous and fruity notes. For the transformation and processing of the grapes of the territory there were Cooperative and private capital companies that have combined tradition and innovation to obtain wines, Fermi, Sparkling and sparkling wines, fragrant, perfumed and of great quality.",
+   "original": "“Reno” Nelle provincie di Modena e Bologna ha sempre avuto grande rilevanza la produzione di vini Frizzanti e Spumanti e, soprattutto nel bolognese, di vini fermi. I suoli dei terreni della media pianura bolognese e modenese a destra del Panaro hanno composizione fisico meccanica di medio impasto tendente all’argilloso e dalle uve bianche si ottengono vini di colore giallo paglierino con media acidità ed evidenza di note erbacee e fruttate. Per la trasformazione e la lavorazione delle uve del territorio si sono costituite aziende Cooperative e a capitale privato che hanno coniugato tradizione e innovazione per ottenere vini, Fermi, Frizzanti e Spumanti, fragranti, profumati e di grande qualità.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0506",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0506_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

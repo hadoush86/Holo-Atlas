@@ -1,0 +1,79 @@
+{
+ "id": "cidadelhe",
+ "prime_name": "CIDADELHE",
+ "display_name": "Cidadelhe",
+ "vivc": 12476,
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "PRETO MARTINHO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 9685",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "TINTA DE CIDADELHE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "PORTUGAL",
+  "parents": [
+   "MARUFO",
+   "CASTELOA"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12476",
+    "title": "VIVC passport 12476 — CIDADELHE",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12476",
+   "title": "VIVC passport 12476 — CIDADELHE",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "pt-douro",
+  "pt-duriense",
+  "pt-peninsula-de-setubal",
+  "pt-porto"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

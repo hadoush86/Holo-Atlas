@@ -1,0 +1,148 @@
+{
+ "id": "gr-patra",
+ "name": {
+  "local": "Πάτρα",
+  "translit": "Patra"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1239",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1239 — Πάτρα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6523"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-patra.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   22.0316,
+   38.17566
+  ],
+  "bbox": [
+   21.43985,
+   37.83633,
+   22.37806,
+   38.31443
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "roditis"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "roditis": "Roditis"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry, semi-dry and semi-sweet wine Analytical characteristics: 1) White Dry Wine - Minimum natural alcoholic strength: — Total alcoholic strength: Minimum 11,0 % vol. 11,0 % vol. - Total sugar content (g/l): Maximum 4,0 - Total acidity expression in tartaric acid (g/l) : Minimum 4,5 -Flat acidity expression in acetic acid (g/l) : Maximum 1,08 -Maximum content of sulphur dioxide wines (total): 200 mg/l 2) White Mixed Wine -Minimum natural alcoholic strength: 11,0 % vol. 11,0 % vol. - Content in total sugars (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expression in tartaric acid (g/l) : Minimum 3,5 - Volatile acidity expression in acetic acid (g/l) : Maximum 1,08 - Maximum content of sulphur dioxide wines (total): 250 mg/l 3) White Semi-sweet Wine - Minimum natural alcoholic strength: 11.0 % vol. 11.0 % vol. - Total sugar content: 12,0 – 45,0 gr/l - Total acidity expression in tartaric acid (g/l) : Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,08 - Maximum content of sulphur dioxide wines (total): 250 mg/l 1) White dry wine 1.View: Green yellow to light yellow color 2. Smell: Fruity medium intensity perfume. ...",
+   "original": "Οίνος λευκός ξηρός,ημίξηρος και ημίγλυκος Αναλυτικά χαρακτηριστικά: 1) Λευκός Ξηρός Οίνος -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 4,0 -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 2) Λευκός Ημίξηρος Οίνος -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/l 3) Λευκός Ημίγλυκος Οίνος -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : 12,0 – 45,0 gr/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/l Οργανοληπτικά χαρακτηριστικά: 1) Oίνος Λευκός ξηρός 1.Όψη: Πρασινοκίτρινο έως ανοικτό κίτρινο χρώμα 2. Οσμή: Άρωμα φρουτώδες μέτριας έντασης. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1239",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1239_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link In the area of Achaia was known since ancient times the viticulture and wine production as evidenced by ancient linnes discovered, from archaeological excavations, scattered around the area. Also, they have been found mosaic Roman era with scenes of harvest-Dionusian depictions. B. Cultural, social & economic ties 31 wineries operate in the Achaia Prefecture as a whole and a total of 55,000 acres are cultivated, which demonstrates the great economic importance of the product. We also mention the many conferences – banquets held in Patras on the subject of wine, gastronomy, Tourism (e.g. in 1987 the city had celebrated as OINOPOLI the international year of Vine and Wine. ) Its wine tradition dates back to antiquity, continued in the Middle Ages with the famous Danilida and its cellars while wine is an exported product during the second Turkish occupation. In the modern period, the city is pioneered by Claus and Achaia Clauss, while its social life is characterized by its many wine shops (crassomers) where the patrons enjoy wine with food cooks, e.g. in 1899 in a population of 35,000, Patras has 212 wine sellers (and 300 more sellers of drinks) against 210 pantosellers with food items. ) C. Geographical environment and geographical origin The vineyard of the PDO Patra wine production zone spreads on the foothills and semi-mountain slopes of Mount Panachaikos. The soils of the vineyards are medium mechanical composition with neutral pH or mixed calcium carbonate rates. Based on the bioclimatic characteristics of the region the climate is characterized by a marine Mediterranean with an average annual temperature range of 17-18oC. The average rainfall height is 600-800mm. The variety that dominates the area is the Rhoditis variety, which has been mentioned in the Ionian Islands since the 16th century. The wine it gives, is white and tasteful with time resistance, is the favorite wine of the people of the countryside and gives the best characteristics on the soft slopes of the Panachaikos and the other mountains of the wine-growing zone where a sufficient acidity balances its delicious wealth and fruity aromas. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός Στην περιοχή της Αχαΐας ήταν γνωστή από την αρχαιότητα η αμπελουργία και η παραγωγή οίνου όπως μαρτυρούν οι αρχαίοι λινοί που ανακαλύφθηκαν , από αρχαιολογικές ανασκαφές , διάσπαρτοι στην περιοχή. Επίσης, έχουν βρεθεί μωσαϊκά ρωμαϊκής εποχής με σκηνές τρύγου-Διονυσιακές απεικονίσεις. Β. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Στο σύνολο Νομό Αχαΐας λειτουργούν 31 οινοποιεία ενώ καλλιεργούνται συνολικά 55.000 στρ., πράγμα που φανερώνει την μεγάλη οικονομική σημασία που έχει το προϊόν. αναφέρουμε επίσης τα πολλά συνέδρια – συμπόσια που γίνονται στην Πάτρα με θέμα το κρασί, την γαστρονομία, τον Τουρισμό (π.χ. το 1987 η πόλη είχε γιορτάσει ως ΟΙΝΟΠΟΛΗ το διεθνές έτος Αμπέλου και Οίνου. ) Η οινική της παράδοση χρονολογείται από την αρχαιότητα, συνεχίστηκε το Μεσαίωνα με ξακουστή την Δανιηλίδα και τα κελάρια της ενώ το κρασί αποτελεί εξαγόμενο προϊόν στην διάρκεια της δεύτερης Τουρκοκρατίας. Στην νεώτερη περίοδο η πόλη πρωτοπορεί με τον Clauss και την Achaia Clauss ενώ η κοινωνική της ζωή χαρακτηρίζεται από τα πολλά της οινοπωλεία (κρασοπουλειά) όπου οι θαμώνες απολαμβάνουν κρασί με συνοδεία μαγειρευτών φαγητών π.χ. το 1899 σ’ ένα πληθυσμό 35.000 κατοίκων η Πάτρα έχει 212 οινοπώλες (και άλλους 300 πωλητές ποτών) έναντι σε 210 παντοπώλες με τα είδη διατροφης. ) Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση Ο αμπελώνας της ζώνης παραγωγής οίνου ΠΟΠ Πάτρα απλώνεται στους πρόποδες και στις ημιορεινές πλαγιές του όρους Παναχαϊκού. Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης με ουδέτερο pH ή μεικτά ποσοστά ανθρακικού ασβεστίου. Με βάση τα βιοκλιματικά χαρακτηριστικά της περιοχής το κλίμα χαρακτηρίζεται θαλάσσιο Μεσογειακό με μέσο ετήσιο θερμοκρασιακό εύρος 17-18οC. Το μέσο ύψος βροχόπτωσης ανέρχεται σε 600-800mm. Η ποικιλία που κυριαρχεί στην περιοχή είναι η ποικιλία Ροδίτης, η οποία αναφέρεται στα Επτάνησα από τον 16ο αιώνα. Το κρασί που δίνει, είναι λευκό και εύγευστο με αντοχή στο χρόνο, είναι το αγαπημένο κρασί των ανθρώπων της υπαίθρου και δίνει τα πιο καλά χαρακτηριστικά στις μαλακές πλαγιές του Παναχαϊκού και των άλλων βουνών της αμπελουργικής ζώνης όπου μια ικανή οξύτητα ισορροπεί το γευστικό του πλούτο και τα φρουτώδη αρώματα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1239",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1239_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

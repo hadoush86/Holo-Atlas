@@ -1,0 +1,180 @@
+{
+ "id": "dk-bornholm",
+ "name": {
+  "local": "Bornholm"
+ },
+ "country": "DK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DK-A1249",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DK-A1249 — Bornholm",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 11713"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zala-gyoengye",
+   "villaris",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "cabernet-cantor",
+   "bianca",
+   "baco-noir",
+   "acolon",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "ortega",
+   "orion",
+   "muscat-bleu",
+   "merzling",
+   "madeleine-sylvaner",
+   "leon-millot",
+   "souvignier-gris",
+   "solaris",
+   "siegerrebe",
+   "sibera",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "pinot-noir",
+   "pinot-meunier",
+   "phoenix"
+  ],
+  "unresolved": [
+   {
+    "name": "Frühburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lucie/Lucy Kuhlmann",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Spätburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Reform",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Précoce Noir",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pinot Auxerrois",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1249",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/dk/dk-bornholm.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.89457,
+   55.15719
+  ],
+  "bbox": [
+   14.68981,
+   54.99204,
+   15.1993,
+   55.32769
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DK014 Bornholm). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1249",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red wine Brief text description Total sulphur dioxide content: Max 135 mg / l as SO 2 but max 180 mg / l if residual sugar > 5g / l. The wine-growing products of the wine-growing area are characterised by their power and density, compared with the other wine-growing areas of the country. The red wines are strong with very deep-bread color with purple tones. The acid is at a level that strikes a good balance with the alcoholic strength. General analytical characteristics Total alcoholic strength (% vol): In fact 9,5 minimum alcoholic strength (% vol): Total 4,5 in g / l expressed in tartaric acid minimum acidity: Maximum content of 1,1 volatile acid (in milliequivalents / l): Maximum content of 135 sulphur dioxide (in mg / l) White and rosé wines Brief text description The wines have an actual alcoholic strength of not less than 9,5% vol. However, sweet wines may be produced with a lower actual alcoholic strength if the total alcoholic strength is not less than 10,5% vol. Total acidity, min 4,5 g / l. The wine-growing products of the wine-growing area are characterised by their power and density, compared with the other wine-growing areas of the country. White wines are strong and fat with beautiful, golden color and limited acid....",
+   "original": "Rødvin Kortfattet tekstbeskrivelse Totalt svovldioxidindhold: Max 135 mg/l som SO 2 , dog max 180 mg/l hvis restsukker > 5g/l. Vinområdets vinavlsprodukter er karakteriseret ved deres kraftfuldhed og tæthed, sammenlignet med landets øvrige vinområder. De røde vine er kraftige med meget dybrød farve med lilla toner. Syren er på et niveau, der giver god balance i forhold til alkoholstyrken. Generelle analytiske karakteristika Totalt alkoholindhold (i % vol.): Virkeligt 9,5 minimumsalkoholindhold (i % vol.): Totalt 4,5 i g/l udtrykt i vinsyre minimumssyreindhold: Maksimalt indhold af 1,1 flygtig syre (i milliækvivalenter/l): Maksimalt indhold af 135 svovldioxid (i mg/l) Hvidvin og rosévin Kortfattet tekstbeskrivelse Vinene har et virkeligt alkoholindhold på minimum 9,5 % vol., søde vine kan dog fremstilles med et lavere virkeligt alkoholindhold, hvis det totale alkoholindhold er min. 10,5% vol. Totalt syreindhold, min 4,5 g/l. Vinområdets vinavlsprodukter er karakteriseret ved deres kraftfuldhed og tæthed, sammenlignet med landets øvrige vinområder. Hvide vine er kraftige og fede med smuk, gylden farve og begrænset syre. …",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1249",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt. Machine translation (Argos Translate, offline) of the official Danish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The subsoil consists predominantly of rock rocks, while the soil consists of a relatively thin layer of moraine and sand. Vine from Vinearede Bornholm is generally known for their power and density, which can be attributed to the area specific conditions. Wine area Bornholm has the highest number of hours of sunshine in the country and higher temperatures at the end of the ripening period, which means that the wines become stronger and closer than elsewhere in the country. The underground gives a noticeable minerality, which is particularly prominent in the white wines.",
+   "original": "Undergrunden består overvejende af grundfjeldsbjergarter, mens jordbunden består af et forholds vist tynd lag af moræneler og -sand. Vine fra Vinområde Bornholm er generelt kendte for deres kraftfuldhed og tæthed, som kan henføres til området specifikke forhold. Vinområde Bornholm har landets højeste antal solskinstimer og højere temperaturer i slutningen af modningsperioden, hvilket medfører, at vinene bliver kraftigere og tættere end andre steder i landet. Undergrunden giver en mærkbar mineralitet, som især er fremtrædende i de hvide vine.",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1249",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt. Machine translation (Argos Translate, offline) of the official Danish text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

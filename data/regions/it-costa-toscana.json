@@ -1,0 +1,229 @@
+{
+ "id": "it-costa-toscana",
+ "name": {
+  "local": "Costa Toscana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1434",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-22"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1434 — Costa Toscana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6664"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino-nero",
+   "vermentino",
+   "verdicchio-bianco",
+   "canina-nera",
+   "canaiolo-nero",
+   "caloria",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bracciola-nera",
+   "bonamico",
+   "biancone",
+   "barsaglina",
+   "barbera-nera",
+   "ansonica",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "aleatico",
+   "albarola",
+   "albana-bianca",
+   "abrusco",
+   "grechetto-bianco",
+   "gamay-noir",
+   "foglia-tonda",
+   "fiano",
+   "durella",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "greco",
+   "colombana-nera",
+   "clairette-blanche",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "carmenere",
+   "carignan-noir",
+   "orpicchio",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "mondeuse-noire",
+   "merlot-noir",
+   "mazzese",
+   "marsanne",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-nera-di-brindisi",
+   "malvasia-22968",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "rollo",
+   "lambrusco-maestri",
+   "syrah",
+   "semillon",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "maiolica",
+   "sagrantino",
+   "verdea",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "pollera-nera",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Verdello",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roussane",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rieslin renano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1434",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-costa-toscana.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.68951,
+   43.41807
+  ],
+  "bbox": [
+   9.6867,
+   42.23803,
+   11.81949,
+   44.47271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE1A Grosseto, ITE17 Pisa, ITE16 Livorno, ITE12 Lucca, ITE11 Massa-Carrara). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1434",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Costa Toscana\" red, red bent, sweet (also with indication of vine or vine). Short text description Color: intense red with purple reflections, characteristic in the types with indication of the vine. Odor: pleasant, fine, red berry fruit. Flavour: harmonious, structured, with elegant tannins and compounds. Minimum total volume alcoholic strength (% vol)12,00; Extract not reduced minimum (g/l)20,00. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Costa Toscana novello (also with indication of vines or vines). Short text description Color: ruby red with purple hues. Odor: vinous, fruity, with hints of banana and exotic fruit. Taste: dry, savoury, with freshly hinted tannins. Minimum total volume alcoholic strength (% vol)11,00; extract not reduced minimum (g/l)20,00. ...",
+   "original": "\"Costa Toscana\" rosso, rosso abboccato, dolce (anche con indicazione del vitigno o dei vitigni). Breve descrizione testuale Colore: rosso intenso con riflessi violacei, caratteristico nelle tipologie con indicazione del vitigno. Odore: gradevole, fine, di frutta a bacca rossa. Sapore: armonico, strutturato, con tannini eleganti e composti. Titolo alcolometrico volumico totale minimo (% vol)12,00; Estratto non riduttore minimo (g/l)20,00. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Costa Toscana novello (anche con indicazione del vitigno o dei vitigni). Breve descrizione testuale Colore: rosso rubino con tonalità violacee. Odore: vinoso, fruttato, con sentori di banana e frutta esotica. Sapore: asciutto, sapido, con tannini appena accennati. Titolo alcolometrico volumico totale minimo (% vol)11,00; Estratto non riduttore minimo (g/l)20,00. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1434",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT \"Costa Toscana\" The IGT \"Costa Toscana\" was born in 2010 from the need to diversify and characterize the wine production of the territories of the Tyrrhenian coast compared to the rest of the Tuscan territory seen the progressive diversify of techniques of cultivation and winemaking, and the traditional varieties and new introduction there.. The quality of the wines of the area is due to the combined action of factors such as daily cyclicity, solar radiation, horographic factors, and the winemaking techniques refined over the centuries, aimed at respecting and maintaining the organoleptic characteristics for obtaining the best quality of the final product.",
+   "original": "IGT \"Costa Toscana\" La IGT “Costa Toscana” nasce nel 2010 dall’esigenza di diversificare e caratterizzare la produzione vitivinicola dei territori del litorale tirrenico rispetto al resto del territorio toscano visto il progessivo diversificarsi delle tecniche di coltivazione e di vinificazione, e le varietà tradizionali e di nuova introduzione lì presenti.. La qualità dei vini dell’area si deve all’azione combinata di fattori come la ciclicità giornaliera, radiazione solare, fattori orografici, ed alle tecniche di vinificazione affinate nel corso dei secoli, volte al rispetto e al mantenimento delle caratteristiche organolettiche per l’ottenimento del miglior livello qualitativo del prodotto finale.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1434",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "ps-cremisan",
+ "name": {
+  "local": "Cremisan (Beit Jala)"
+ },
+ "country": "PS",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "No legal appellation system (wine-growing area named in secondary sources)",
+  "level": "Producer site",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Palestine has no wine appellation law. Producer site as named in secondary sources. Cremisan, a Salesian monastery near Bethlehem (Beit Jala) making wine since 1885, the oldest winery in Palestine.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Palestinian_wine",
+   "title": "Palestinian wine",
+   "publisher": "Wikipedia",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  },
+  {
+   "url": "https://ps.boell.org/en/2021/08/21/wine-palestine",
+   "title": "Wine in Palestine",
+   "publisher": "Heinrich Böll Stiftung, Palestine & Jordan office",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "grapes",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   35.18788,
+   31.71545
+  ],
+  "bbox": [
+   35.12788,
+   31.65545,
+   35.24788,
+   31.77545
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Palestinian_wine",
+    "title": "Palestinian wine",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ps.boell.org/en/2021/08/21/wine-palestine",
+    "title": "Wine in Palestine",
+    "publisher": "Heinrich Böll Stiftung, Palestine & Jordan office",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/PS.zip",
+    "title": "GeoNames gazetteer (PS.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Bayt Jālā, feature P.PPL); no defined boundary exists."
+ },
+ "political_note": "West Bank, under Israeli occupation since 1967; part of the State of Palestine as recognised by most UN member states. The app records this note and takes no position."
+}

@@ -1,0 +1,210 @@
+{
+ "id": "it-basilicata",
+ "name": {
+  "local": "Basilicata"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0531",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0531 — Basilicata",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2503"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ansonica",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "freisa",
+   "fiano",
+   "grillo",
+   "greco-nero",
+   "cortese",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorino",
+   "pecorello",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-di-basilicata",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CABERNET SOUVIGNON",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Falanghina",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-basilicata.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.12949,
+   40.53274
+  ],
+  "bbox": [
+   15.33502,
+   39.89736,
+   16.86726,
+   41.1399
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF52 Matera, ITF51 Potenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "«Basilicata» Red and Red Passito Short description textual color: ruby red; odor: complex, fruity, intense; flavor: harmonic, typical, velvety; minimum volume alcoholic strength: 11,00% vol; total acidity minimum: 4,50 g/l; extract not reduced minimum: 18,00 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): «Basilicata» Rosato Short description of the textual color: rosato cerasuolo; odor: intense, persistent; flavor: typical, characteristic, dry; alcoholic strength: minimum volume: 11,00% vol; extract not reducer minimum: 15,00 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): «Basilicata» White and White Passito Short description textual color: yellow tending to amber depending on ageing; odor: intense, fruity; flavor: characteristic, dry, sapid ...",
+   "original": "«Basilicata» Rosso e Rosso Passito Breve descrizione testuale colore: rosso rubino; odore: complesso, fruttato, intenso; sapore: armonico, tipico, vellutato; titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,50 g/l; estratto non riduttore minimo: 18,00 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Basilicata» Rosato Breve descrizione testuale colore: rosato cerasuolo; odore: intenso, persistente; sapore: tipico, caratteristico, secco; titolo alcolometrico volumico totale minimo: 11,00% vol; estratto non riduttore minimo: 15,00 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Basilicata» Bianco e Bianco Passito Breve descrizione testuale colore: giallo tendente all’ambra a seconda dell’invecchiamento; odore: intenso, fruttato; sapore: caratteristico, secco, sapido …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0531",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Basilicata\" The geographical area delimited includes the entire administrative territory of the Basilicata Region, characterized by three large morphological and geological units: the Apennines, the Bradanic Fossa and the Apulo Havana. The hilly orography of the production area and the prevailing exposure of the vineyards, oriented to the east, and located in areas particularly suited to the cultivation of the vine, contribute to a sufficiently ventilated, luminous environment, favoring the completion of all the plant’s plant and production functions.",
+   "original": "\"Basilicata\" La zona geografica delimitata comprende l’intero territorio amministrativo della Regione Basilicata, caratterizzato da tre grandi unità morfologiche e geologiche: l’Appennino, la Fossa Bradanica e l’Avampaese Apulo. L’orografia collinare del territorio di produzione e l’esposizione prevalente dei vigneti, orientati a ad est sud est, e localizzati in zone particolarmente vocate alla coltivazione della vite, concorrono a determinare un ambiente adeguatamente ventilato, luminoso, favorevole all'’espletamento di tutte le funzioni vegetali e produttive della pianta.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0531",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

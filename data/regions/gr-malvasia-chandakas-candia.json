@@ -1,0 +1,165 @@
+{
+ "id": "gr-malvasia-chandakas-candia",
+ "name": {
+  "local": "Malvasia Χάνδακας-Candia",
+  "translit": "Malvasia Chandakas-Candia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1617",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-30"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1617 — Malvasia Χάνδακας-Candia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8086"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-malvasia-chandakas-candia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.09818,
+   35.16524
+  ],
+  "bbox": [
+   24.87463,
+   34.95161,
+   25.32918,
+   35.38168
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "assyrtiko",
+   "athiri-lefko-kotinis",
+   "liatiko",
+   "malvasia-di-candia-aromatica",
+   "muscat-a-petits-grains-blancs",
+   "vidiano"
+  ],
+  "unresolved": [
+   {
+    "name": "Thrapsathiri B",
+    "why": "ambiguous homonym in VIVC: ATHIRI LEFKO (KOTINIS) (744); ATHIRI (THRAPSATHIRI) (12428)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "assyrtiko": "Assyrtiko",
+   "athiri-lefko-kotinis": "Athiri",
+   "liatiko": "Liatiko",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "muscat-a-petits-grains-blancs": "Moschato Aspro",
+   "vidiano": "Vidiano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Class 3 liqueur wine Analytical characteristics: - Minimum natural before melting alcoholic beverages: 13,0% vol -Minimum natural after melting alcoholic strength: 18,8 % vol - Total alcoholic strength: Minimum 21.0% vol. 15,0 – 22,0 % vol - Total acidity expressed in tartaric acid (g/l) : Minimum 3,5 - Volatile acidity expressed as acetic acid (g/l) : Maximum 1.8 - Maximum sulphur dioxide content of wines (total): 400 mg/l Organoleptic characteristics: View: Color shiny crimson with intense brown highlights Smell: aromas of dried fruits, nuts, coffee and cocoa Taste: especially long and aromatic Wine from sunny grapes of Category 15 Analytical characteristics: - Minimum natural before melting alcoholic beverages: 13,0% vol -Minimum natural after melting alcoholic strength: 18,8 % vol - Total alcoholic strength: Minimum 18.0% vol. ...",
+   "original": "Οίνος λικέρ της Κατηγορίας 3 Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός πριν το λιάσιμο των σταφυλιών αλκοολικός τίτλος: 13,0% vol -Ελάχιστος φυσικός μετά το λιάσιμο των σταφυλιών αλκοολικός τίτλος: 18,8 % vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 21,0% vol. -Αποκτημένος αλκοολικός τίτλος: 15,0 – 22,0 % vol -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l) : Μέγιστη 1,8 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 400 mg/l Οργανοληπτικά χαρακτηριστικά: Όψη: Χρώμα λαμπερό βυσσινί με έντονες καφετιές ανταύγειες Οσμή: αρώματα αποξηραμένων φρούτων, ξηρών καρπών, καφέ και κακάο Γεύση: ιδιαίτερα μακρά και αρωματική Οίνος από λιαστά σταφύλια της Κατηγορίας 15 Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός πριν το λιάσιμο των σταφυλιών αλκοολικός τίτλος: 13,0% vol -Ελάχιστος φυσικός μετά το λιάσιμο των σταφυλιών αλκοολικός τίτλος: 18,8 % vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 18,0% vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1617",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1617_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social bond of Category 3 liqueur wine and geographical environment Details of the geographical area: a. Quality P.O.P. Malvasia Chandakas-Candia wines that meet the physical and organoleptic characteristics of their identity easily highlight their quality characteristics, which is the recommended natural and technical factors of the region. b. Historical link Winemaking continued to exist in Crete during all historical periods. Especially during the Roman period the viticulture flourished as shown by the Cretan amphorae production workshops and the export of these amphorae across the Mediterranean (from Paphos to Carthage and Lyon and Strasbourg to the ports of the Black Sea). Also the hundreds of carved or built plagues are irrefutable witnesses to this truth. 1.The historicality of the place name Chandakas -Candia The place names Chandakas -Candia are the historical names of today's prefecture of Heraklion Crete, which characterized the area for 1000 years, while today's Heraklion, without history under that name, was essentially established during World War II. While since Venetian rule not only the city but also the entire island of Crete is called by non-Greek speakers Candia, Candie. Indicative but highly enlightening are references to international literature. As Peter Topping writes in his announcement entitled Viticulture in Venetian Crete (XIII th C.) [does IV International Cretological Conference, Vol.2, Athens 1981, p. 509-520]: \"Candia and Candida drive from Hadax, the Hellenized Byzantine from of the Arabic al-Khandaq, the ditch\". What Topping so briefly mentions, is developed by Stefan Xandoudis, a great scholar of the history of Crete, in the study of the \"provinces and cities of Crete\" published in 1926 [Sighting Society of Byzantine Studies 3/1926/34 -66]. As he writes, the main subject of his research was: \"When and how each name of the provinces and cities of Crete was given first and how it was passed to us.\" Regarding today's city and Heraklion, he writes: \"Today's Heraklion, is an Arab building. The people who understood Saracens in 824 C.E. built a fortification called Chandak. Byzantine chronographers report that the Arabs, by laying down taphrons, were born on this side of the island. The fortification became a city and capital of the island under the name Chandak (and byzantine Hadax). ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός του οίνου λικέρ της Κατηγορίας 3 και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Οι οίνοι Π.Ο.Π. Malvasia Χάνδακας-Candia που ανταποκρίνονται στα φυσικοχημικά και οργανοληπτικά χαρακτηριστικά ταυτότητάς τους αναδεικνύουν εύκολα τα ποιοτικά τους χαρακτηριστικά, που είναι η συνισταμένη των φυσικών και τεχνικών συντελεστών της περιοχής. β. Ιστορικός δεσμός Η αμπελουργία συνέχισε να υπάρχει στην Κρήτη σε όλες τις ιστορικές περιόδους. Ιδιαίτερα την Ρωμαϊκή περίοδο η αμπελουργία άνθισε όπως αυτό φαίνεται από τα εργαστήρια παραγωγής Κρητικών αμφορέων αλλά και την εξαγωγή των αμφορέων αυτών σε όλη τη Μεσόγειο (από την Πάφο ως τη Καρχηδόνα και από την Λυών και το Στρασβούργο ως τα λιμάνια του Εύξεινου πόντου). Επίσης οι εκατοντάδες λαξευτοί ή κτιστοί ληνοί είναι αδιάψευστοι μάρτυρες αυτής της αλήθειας. 1.Η ιστορικότητα του τοπωνυμίου Χάνδακας -Candia Τα τοπωνύμια Χάνδακας -Candia είναι τα ιστορικά ονόματα του σημερινού νομού Ηρακλείου Κρήτης, τα οποία χαρακτήριζαν την περιοχή επί 1000 χρόνια, ενώ το σημερινό Ηράκλειο, χωρίς ιστορία υπ΄αυτό το όνομα, εδραιώθηκε ουσιαστικά κατά τον Β΄Παγκόσμιο πόλεμο. Ενώ από την εποχή της βενετοκρατίας όχι μόνο η πόλη αλλά και ολόκληρο το νησί της Κρήτης αποκαλείται από τους μη ελληνόφωνους Candia, Candie. Ενδεικτικές αλλά εξόχως διαφωτιστικές είναι οι αναφορές στην διεθνή βιβλιογραφία. Oπως γράφει ο Peter Topping στην ανακοίνωσή του με τίτλο Viticulture in Venetian Crete (XIII th C.) [πεπραγμένα Δ΄ Διεθνούς Κρητολογικού Συνεδρίου, τ.Β΄, Αθήνα 1981, σ. 509 -520]: «Candia and Candida derive from Χάνδαξ, the hellenized Byzantine from οf the Arabic al-Khandaq, the ditch». Αυτό που τόσο συνοπτικά αναφέρει ο Topping, αναπτύσσεται από τον Στέφανον Ξανδουδίδη, μεγάλο μελετητή της ιστορίας της Κρήτης, στη μελέτη του «Επαρχίαι και πόλεις της Κρήτης» που δημοσιεύθηκε το 1926 [Επετηρίς Εταιρείας Βυζαντινών Σπουδών 3/1926/34 -66]. Όπως γράφει ο ίδιος, το κύριο θέμα της έρευνάς του ήταν: «Πότε και πως έκαστο όνομα των επαρχιών και πόλεων της Κρήτης έλαβε αρχήν και πως μετεδόθη μέχρις ημών». Σχετικά με τη σημερινή πόλη και τον νομό Ηρακλείου, γράφει τα εξής: «Το σημερινόν Ηράκλειον, είναι κτίσμα Αράβων. Οι καταλαβόντες δηλαδή την νήσον Σαρακηνοί κατά το 824 μ.Χ., έκτισαν οχύρωμα ονομάσαντες αυτό Chandak (= τάφρον, χάντακα). Οι Βυζαντινοί χρονογράφοι αναφέρουσι ότι οι Άραβες ορύξαντες τάφρον [χαντάκι], ωρμώντες εντεύθεν εγένοντο εντός μικρού κύριοι της νήσου. Το οχύρωμα εγένετο πόλις και πρωτεύ-ουσα της νήσου υπό το όνομα Chandak (και βυζαντινά Χάνδαξ). …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1617",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1617_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

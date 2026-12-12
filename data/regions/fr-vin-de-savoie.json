@@ -1,0 +1,388 @@
+{
+ "id": "fr-vin-de-savoie",
+ "name": {
+  "local": "Vin de Savoie",
+  "alt": [
+   "Savoie"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-vin-de-savoie-abymes-ou-les-abymes",
+  "fr-vin-de-savoie-apremont",
+  "fr-vin-de-savoie-arbin",
+  "fr-vin-de-savoie-ayze",
+  "fr-vin-de-savoie-chautagne",
+  "fr-vin-de-savoie-chignin",
+  "fr-vin-de-savoie-chignin-bergeron",
+  "fr-vin-de-savoie-cruet",
+  "fr-vin-de-savoie-crepy",
+  "fr-vin-de-savoie-jongieux",
+  "fr-vin-de-savoie-marignan",
+  "fr-vin-de-savoie-marin",
+  "fr-vin-de-savoie-montmelian",
+  "fr-vin-de-savoie-ripaille",
+  "fr-vin-de-savoie-saint-jean-de-la-porte",
+  "fr-vin-de-savoie-saint-jeoire-prieure"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0681",
+  "status": "registered",
+  "year_created": {
+   "value": 1973,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2372",
+     "title": "Cahier des charges (PDO-FR-A0681, eAmbrosia attachment 2372)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 4 septembre 1973 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29",
+  "status_note": "INAO categories: Vin mousseux, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1333 of 20 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2372",
+     "title": "Cahier des charges (PDO-FR-A0681, eAmbrosia attachment 2372)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0681 — Vin de Savoie / Savoie",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2202"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vin-de-savoie.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.16967,
+   45.57248
+  ],
+  "bbox": [
+   5.7704,
+   45.46404,
+   6.52606,
+   46.39862
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "altesse",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "etraire-de-la-dui",
+   "gamay-noir",
+   "gringet",
+   "jacquere",
+   "joubertin",
+   "marsanne",
+   "molette",
+   "mondeuse-blanche",
+   "mondeuse-noire",
+   "persan",
+   "pinot-noir",
+   "roussanne",
+   "roussette-d-ayze",
+   "servanin",
+   "veltliner-fruehrot",
+   "verdesse"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "altesse": "Altesse",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "etraire-de-la-dui": "Etraire De La Dui",
+   "gamay-noir": "Gamay",
+   "gringet": "Gringet",
+   "jacquere": "Jacquère",
+   "joubertin": "Joubertin",
+   "marsanne": "Marsanne",
+   "molette": "Molette",
+   "mondeuse-blanche": "Mondeuse Blanche",
+   "mondeuse-noire": "Mondeuse",
+   "persan": "Persan",
+   "pinot-noir": "Pinot Noir",
+   "roussanne": "Roussanne",
+   "roussette-d-ayze": "Roussette D'Ayze",
+   "servanin": "Servanin",
+   "veltliner-fruehrot": "Velteliner Rouge Précoce",
+   "verdesse": "Verdesse"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     },
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     },
+     {
+      "name": "Gringet B ; « Ayze » (vins blancs tranquilles"
+     },
+     {
+      "name": "Vins"
+     },
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     },
+     {
+      "name": "Pinot"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Complémentaires « Apremont »"
+     },
+     {
+      "name": "« Cruet »"
+     },
+     {
+      "name": "« chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     },
+     {
+      "name": "Velteliner rouge"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Roussette d'Ayze B blancs mousseux"
+     },
+     {
+      "name": "Pétillants)"
+     },
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Persan",
+      "id": "persan"
+     },
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Complémentaires « Crépy »"
+     },
+     {
+      "name": "« Marignan »"
+     },
+     {
+      "name": "« chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Gringet",
+      "id": "gringet"
+     },
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     },
+     {
+      "name": "Roussette"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "chasselas-blanc",
+   "etraire-de-la-dui",
+   "joubertin",
+   "marsanne",
+   "molette",
+   "mondeuse-blanche",
+   "pinot-noir",
+   "roussanne",
+   "roussette-d-ayze",
+   "servanin",
+   "veltliner-fruehrot",
+   "verdesse"
+  ],
+  "roles_version": "20 octobre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2372",
+   "title": "Cahier des charges (PDO-FR-A0681, eAmbrosia attachment 2372)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, red and rosé wines and sparkling white and sparkling rosé wines. The minimum natural alcoholic strength by volume meets the following characteristics: a) -Red wines 9% With indication of the grape variety gamay N or pinot black N 9.5% With indication of other grape varieties 9 % b) -Rosé wines 9,5 % With indication of the grape variety gamay N or pinot black N 9.5% With indication of other grape varieties 9 % c) -White wines 9 % With indication of the grape variety chardonnay B 10% With indication of the grape variety Jacquère B 8, 5% With indication of other grape varieties 9% The wines do not exceed, after enrichment, the following total alcoholic strength by volume: a) -Red wines 12.5% With indication of the grape variety gamay N or pinot black N 12,5 % With indication of other vines 12%. b) -Rosé vines 12.5% With indication of the grape variety gamay N or pinot black N 12.5%. With indication of other vines 12% c) -White wines 12% With indication of the grape variety chardonnay B 13%. With indication of the grape variety Jacquère B 11.5 % With indication of the other grape varieties 12 % d) -Fizzy wines and sparkling white and rosé 13 %, after taking foam and before degorging. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges et rosés et des vins mousseux et pétillants blancs et rosés. Le titre alcoométrique volumique naturel minimum répond aux caractéristiques suivantes : a) -Vins rouges 9 % Avec indication du cépage gamay N ou pinot noir N 9,5 % Avec indication des autres cépages 9 % b) -Vins rosés 9,5 % Avec indication du cépage gamay N ou pinot noir N 9,5 % Avec indication des autres cépages 9 % c) -Vins blancs 9 % Avec indication du cépage chardonnay B 10 % Avec indication du cépage jacquère B 8, 5 % Avec indication des autres cépages 9 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : a) -Vins rouges 12,5% Avec indication du cépage gamay N ou pinot noir N 12,5 % Avec indication des autres cépages 12 %. b) -Vins rosés 12,5 % Avec indication du cépage gamay N ou pinot noir N 12,5 %. Avec indication des autres cépages 12 % c) -Vins blancs 12 % Avec indication du cépage chardonnay B 13 %. Avec indication du cépage jacquère B 11,5 % Avec indication des autres cépages 12 % d) -Vins mousseux et pétillants blancs et rosés 13 %, après prise de mousse et avant dégorgement. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0681",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0681_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The Savoie vineyard is arched on the foothills of the Alpine massif, from Thonon-les-Bains, in the north, to the west of Albertville to the south, passing by Frangy, Lake Bourget, the south of Chambéry to go up to the Combe de Savoie. The geographical area thus covers 56 communes located in the departments of Savoie, Haute-Savoie and Ain, and a fringe north of Isère. The Savoy vineyard occupies several different geological situations: -The Savoyard foreland, corresponding to the great peri-alpine depression, filled by molasses (sea deposits resulting from the erosion of the Alps to the tertiary area), often masked by recent alluvions or over-crushed by quaternary glaciers, as evidenced by Lake Geneva or Lake Bourget; -Jurassian folds drowned in molasses; They form the most western reliefs of the massif (Dent du Chat, Chautagne), of general north-south orientation; -The alpine valleys and depressions in their crossing of the external limestone Alps (valley of the Arve, cluse of Chambéry and Combe de Savoie). The various wine-growing sites occupy generally recent geological formations, resulting from the intense erosion of the alpine massif, which is still active nowadays: -the sandy quaternary alluvies of the torrential alpine rivers (Ripaille, Marin); - glacial moraines dating from the ancient quaternary, forming veneers in piedmont or on the side of valley (Marignan, Crépy, Chautagne, Seyssel...); -the post-glacial shovels impinging on the foot of reliefs (Chignin, Combe de Savoie, Ayze...); -tertiary molasses (Frangy, Chautagne); -Finally, the substrates resulting from the collapse of Mont-Granier, resulting from a recent geological accident (1248) and reshaping marls (clay limestone) and Cretaceous limestone (Abymes). Also locally touch older rocks, not covered by recent applications, mainly marnes and limestone from the upper Jurassic (Arbin, Jongieux). The climate shows oceanic trends, under the influence of the west winds that provide humidity and moderate temperature variation. However, it is subject to continental and southern influences. Northern flows periodically bring dry colds. Southern flows bring sweetness. Topography modulates these influences. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Le vignoble de Savoie s’égrène en arc de cercle sur les contreforts du massif alpin, de Thonon-les-Bains, au nord, jusqu’à l’ouest d’Albertville au sud, en passant par Frangy, le Lac du Bourget, le sud de Chambéry pour remonter dans la Combe de Savoie. La zone géographique s’étend ainsi sur 56 communes situées dans les départements de la Savoie, de la Haute-Savoie, de l'Ain, et sur une frange au nord de l’Isère. Le vignoble de Savoie occupe plusieurs situations géologiques bien différentes : -L'avant-pays savoyard, correspondant à la grande dépression péri-alpine, comblée par des molasses (dépôts marins issus de l'érosion des Alpes à l'aire tertiaire), souvent masquées par des alluvions récentes ou sur-creusées par les glaciers quaternaires, ce dont témoignent les lacs Léman ou du Bourget ; -Des plis jurassiens ennoyés dans les molasses ; ils forment les reliefs les plus à l'ouest du massif (Dent du Chat, Chautagne), d'orientation générale nord-sud ; -Les vallées et dépressions alpines dans leur traversée des Alpes externes calcaires (vallée de l'Arve, cluse de Chambéry et combe de Savoie). Les différents sites viticoles occupent des formations géologiques généralement récentes, issues de l'érosion intense du massif alpin, toujours active de nos jours : -les alluvions quaternaires sablo-graveleuses des rivières alpines torrentueuses (Ripaille, Marin) ; -les moraines glaciaires datant du quaternaire ancien, formant des placages en piémont ou à flanc de vallée (Marignan, Crépy, Chautagne, Seyssel…) ; -les éboulis post-glaciaires empâtant le pied des reliefs (Chignin, Combe de Savoie, Ayze…) ; -les molasses tertiaires (Frangy, Chautagne) ; -Enfin, les substrats issus de l’écroulement du Mont-Granier, résultant d’un accident géologique récent (1248) et remaniant des marnes (calcaires argileux) et calcaires crétacés (Abymes). Affleurent aussi, localement, des roches plus anciennes, non recouvertes par les épandages récents, principalement des marnes et calcaires du Jurassique supérieur (Arbin, Jongieux). Le climat présente des tendances océaniques, sous l'influence des vents d’ouest qui apportent humidité et variation de températures modérée. Il est cependant soumis à des influences continentales et méridionales. Les flux du nord apportent périodiquement des froids secs. Les flux du sud apportent la douceur. La topographie module ces influences. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0681",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0681_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

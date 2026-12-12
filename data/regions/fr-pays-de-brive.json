@@ -1,0 +1,137 @@
+{
+ "id": "fr-pays-de-brive",
+ "name": {
+  "local": "Pays de Brive"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1127",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1127 — Pays de Brive",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8128"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "segalin",
+   "sauvignon-blanc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon",
+   "cabernet-franc"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1127",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1127_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pays-de-brive.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.81707,
+   45.34119
+  ],
+  "bbox": [
+   1.22706,
+   44.92354,
+   2.52883,
+   45.76512
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR631 Corrèze). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1127",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1127_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Vins de la Corrèze\" is reserved for still red, rosé and white wines, rosé and white sparkling wines, red and white pastry grape wines and red and white overripe grape wines. Still wines with the protected geographical indication \"Vins de la Corrèze\" have a minimum actual alcoholic strength by volume of 9% vol. Grapes, intended to produce wines benefiting from the protected geographical indication \"Vins de la Corrèze\", followed by the mention \"Molded wine\", must present at the time of pressing a minimum sugar richness of 272 grams per litre (glucose + fructose) Pastry grape wines benefiting from the protected geographical indication \"Vins de la Corrèze\", followed by the mention \"Vin de la Corrèze\" have the following characteristics: alcoholic strength by volume of at least 12%, alcoholic strength by volume of at least 16%, volatile acidity of at most 24.48 mq/l) and minimum fermentable sugar content (glucose + fructose) of 68 g/l. ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Vins de la Corrèze » est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux rosés et blancs, aux vins de raisins passerillés rouges et blancs et aux vins de raisins surmûris rouges et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Vins de la Corrèze » présentent un titre alcoométrique volumique acquis minimum de 9 % vol. Les raisins, destinés à produire des vins bénéficiant de l’indication géographique protégée « Vins de la Corrèze », suivie de la mention « Vin paillé », doivent présenter au moment du pressurage une richesse en sucre minimale de 272 grammes par litre (glucose + fructose) Les vins de raisins passerillés bénéficiant de l’indication géographique protégée « Vins de la Corrèze », suivie de la mention « Vin paillé » présentent les caractéristiques suivantes : titre alcoométrique volumique acquis minimum de 12%, titre alcoométrique volumique total minimum de 16%, acidité volatile maximum de 24,48 méq/l) et teneur minimale en sucres fermentescibles (glucose + fructose) de 68 g/l. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1127",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1127_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Located to the west of the Massif Central, the Corrèze department consists of three large structural ensembles from the northeast to the southwest: the mountain, the lower plateaus and the sedimentary basin. The mountain is the southern extension of the Millevaches plateau and has an altitude above 600 metres. It is a granitic zone whose soils are brown acidic, humiferous and more or less peaty soils. Agriculturally, this area is dedicated to cattle rearing and forestry. The lower Limousin plateaus, at altitudes between 300 and 400 metres, consist of metamorphic \"gneiss\" rocks. These gneiss allowed the formation of acidic brown soils, suitable for polyculture and cattle and sheep farming. Finally, south-west of the department, twin sedimentary basins of Brive and Meyssac are found on soft sediments of the Primaire. These basins form a 60-kilometre long buttonhole 10-20 kilometres wide, elongated on a north-west/south-east axis. Their natural limits are the Central Crystal Massif to the north and east, the Périgord Blanc to the south-west and the Causse de Martel to the south. This zone is a mosaic of acidic brown soils on sandstone or shale, calcic brown soils on marnous limestones and sparsely thick limestone brown soils on Causse. Agriculture is much more diversified, with the appearance of numerous orchards (pommiers, but also pear trees, cherry trees, peach, plum and apricot trees) as well as walnut and truffle on limestone soils, and vines. The climate of the Brive and Meyssac basins can be considered as a southern oceanic climate close to the aquitaine climate, with low rainfall. On a departmental scale, the rainfall is very contrasting with a gradient from 800 mm for the Brive Basin to 1,500 mm on the Millevaches Plateau. This region, of low altitude and well sheltered, enjoys a regime with southern characteristics, which contrasts with that more continental of the Limousin plateau. Summers are warm and winters are moderately cold. But the limiting factor is related to late spring and early autumn frosts. In the south-west of the Corrèze department, the wine-growing area is located in the Brive and Meyssac basins. It is an area of Piedmont which relies on its fringe is on the foothills of the Massif Central, to the west on the hills of the Périgord and on the Causse de Martel. ...",
+   "original": "Informations détaillées sur la zone géographique: Situé à l’ouest du Massif Central, le département de la Corrèze se compose, du nord-est au sud-ouest, de trois grands ensembles structuraux : la montagne, les bas plateaux périphériques et le bassin sédimentaire. La montagne est le prolongement sud du plateau de Millevaches et présente une altitude supérieure à 600 mètres. C’est une zone granitique dont les sols sont des sols bruns acides, humifères et plus ou moins tourbeux. Sur le plan agricole, cette zone est dédiée à l’élevage bovin et à la forêt. Les plateaux du bas-Limousin, dont l’altitude varie entre 300 et 400 mètres, sont constitués de roches métamorphiques de type « gneiss ». Ces gneiss ont permis la formation de sols bruns acides, propices à la polyculture et à l’élevage bovin et ovin. Enfin au sud-ouest du département, on rencontre les bassins sédimentaires jumeaux de Brive et de Meyssac, sur des sédiments tendres du Primaire. Ces bassins forment une boutonnière de 60 kilomètres de long sur 10 à 20 kilomètres de large, allongée selon un axe nord-ouest / sud-est. Leurs limites naturelles sont le Massif Central cristallin au nord et à l’est, le Périgord Blanc au sud-ouest et le Causse de Martel au sud. Cette zone constitue une mosaïque où se côtoient des sols bruns acides sur grès ou sur schistes, des sols bruns calciques sur les calcaires marneux et des sols bruns calcaires peu épais sur le Causse. L’agriculture y est beaucoup plus diversifiée, avec l’apparition de nombreux vergers (pommiers, mais aussi poiriers, cerisiers, pêchers, pruniers et abricotiers) ainsi que le noyer et la truffe sur les sols calcaires, et la vigne. Le climat des bassins de Brive et Meyssac peut être considéré comme un climat océanique méridional proche du climat aquitain, avec des précipitations peu abondantes. A l’échelle du département, la pluviométrie est très contrastée avec un gradient qui passe de 800 mm pour le Bassin de Brive à 1 500 mm sur le Plateau de Millevaches. Cette région, de faible altitude et bien abritée, jouit d’un régime à caractéristiques méridionales, qui fait contraste avec celui plus continental du plateau du Limousin. Les étés sont chauds et les hivers modérément froids. Mais le facteur limitant est lié aux gelées de printemps tardives et à celles d’automne précoces. Au sud-ouest du département de la Corrèze, la zone viticole est localisée dans les bassins de Brive et de Meyssac. C’est une zone de Piémont qui s’appuie sur sa frange est sur les contreforts du Massif Central, à l’ouest sur les collines du Périgord et sur le Causse de Martel. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1127",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1127_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "ro-stefanesti",
+ "name": {
+  "local": "Ştefăneşti"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1309",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1309 — Ştefăneşti",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7124"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-stefanesti.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.04366,
+   44.86228
+  ],
+  "bbox": [
+   24.88675,
+   44.73412,
+   25.21288,
+   44.99035
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: • Actual alcoholic strength: min. 11% vol. • Total acidity (tartaric acid): minimum 3,5 g / l; • volatile acidity (acetic acid): i) 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; ii) 20 milliequivalents per litre or 1,2 g / l for red wines; iii) 25 milliequivalents per litre, depending on the use of traditional terms; • non-reducing dry extract: minimum 17g / l, for white wines at least 19 g / l, for red wines • total sulphur dioxide, maximum accepted: -150 mg / l for dry red wines; -200 mg / l for white wines and dried rosses; -200 mg / l for red wines, whose sugar content is equal to or greater than 5 g / l; -250 mg / l for white wine and rosé, whose sugar content is greater than or equal to 5 g / l; All other analytical characteristics shall correspond to the legislation in force. Organoleptic features: 1. The royal face: Appearance: clear; Color: yellow-green for young wines; after 1-2 years of maturation touches the shade of the wheat straw: delicate, typical, flavored, discreet, fresh; Taste: savoury and with a slightly eternal bouquet, specific fruity, well-shaped, with a note of vibration; a very good balance between components, with sometimes higher acidity. It's a light and harmonious wine....",
+   "original": "Caracteristici analitice si organolpetice Caracteristici analitice: •tărie alcoolică dobândită: min. 11 % vol. •aciditate totală (acid tartric): minim 3,5 g/l; •aciditate volatilă (acid acetic): i) 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; ii) 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; iii) 25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale; •extract sec nereducător: minim 17g/l, pentru vinurile albe minim 19 g/l, pentru vinurile rosii •dioxid de sulf total, maxim acceptat : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; Toate celelalte caracteristicile analitice trebuie să corespundă legislaţiei în vigoare. Caracteristici organoleptice: 1. Fetească regală: Aspect: limpede; Culoare: galben-verzui pentru vinurile tinere; dupa 1-2 ani de maturare atinge nuanta paiului de grau Miros: delicat, tipic, aromă de flori de câmp, discretă, proaspătă; Gust: savuros si cu un buchet usor eterat, fructuozitate specifica, bine conturata, cu o nota de vioiciune; un foarte bun echilibru intre componente, cu o aciditate uneori mai ridicata. Este un vin lejer si armonios. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1309",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1309_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with the defined area Details of the geographical area: In the eastern part of Oltenia there lies the vineyards of Argeş, on the southern slopes of the hills with altitudes of 250- 300 m in rows, grapevines such as the Great Valley - Podgoria, Izvorani, Viisoara, Leordeni, or Costesti, placed on brown soils and forest ash, medium-podzolite, luturgile soils and reddish forest soils, rich in limestone. Product details: The best wines are obtained from varieties such as White Fetesti, Italian Riesling, Sauvignon and especially Romanian Twisted and the red ones are noted by Cabernet Sauvignon. The quality of the red wines is also due to the cultivated varieties and the natural framework, the assortment obtained from the royal Fetesti, Italian Riesling and Aligoté is known and highly appreciated, but also the red wines of the Great Valley and Topoloveni such as Cabernet Sauvignon or Burgund large, through the qualities printed by the natural frame and gained notoriety. Causal interaction: A proof of the existence of plantations in this area, recognised in the past as the \"Hills of the Pitesti\" is that monasteries in this area and noble families were interested in developing vine cultivation. In entries dated 1902 were found details of the tradition of picking the vine since the time of Constantin Brâncoveanu but also references from other times, about how the voivod Matei Basarab by his decrees supported cultivators to obtain good crops. Moldovan chronicler Miron Costin praised in his writings the wines in the vineyards of Ştefăneşti, referring to them as \"Pitesti, with his famous wines\" In 1635 Paul of Aleppo made references in his travel writings through the Romanian lands about quality wines from Valahia.",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: În zona colinară estică a Olteniei se întind viile Argeşului, pe versanţii sudici ai dealurilor cu altitudini de 250-300 m înşiruindu-se plaiuri viticole precum Valea Mare-Podgoria, Izvorani, Viişoara, Leordeni, ori Costeşti, aşezate pe soluri brune şi cenuşii de pădure, medii-podzolite, soluri lutoargiloase şi brun-roşcate de pădure, bogate în calcar. Detalii privind produsul: Vinurile cele mai bune se obţin din souri precum Fetească albă, Riesling italian, Sauvignon şi mai ales Tămâioasă românească iar dintre cele roşii se remarcă cel de Cabernet Sauvignon. Calitatea vinurilor roşii se datorează în egală măsură soiurilor cultivate şi cadrului natural, sortimentul obţinut din Fetească regală, Riesling italian şi Aligoté este cunoscut şi foarte apreciat, dar şi vinurile roşii din Valea Mare şi Topoloveni precum Cabernet Sauvignon sau Burgund mare, prin calităţile imprimate de cadru natural si-au câştigat notorietatea. Interacţiune cauzală: O dovadă a existenţei plantaţiilor din această zonă, recunoscută în trecut şi sub titulatura de “Dealurile Piteştilor” este aceea că mănăstiri din această zonă şi familii de viţă nobilă erau interesate să dezvolte cultivarea viţei de vie. În înscrieri datate 1902 s-au găsit detalii privind tradiţia culesului viţei de vie încă de pe vremea lui Constantin Brâncoveanu dar şi menţiuni din alte vremuri, despre cum voievodul Matei Basarab prin decretele emise de acesta sprijinea cultivatorii să obţină recolte bune. Cronicarul moldovean Miron Costin lăuda în scrierile sale vinurile din podgoriile de la Ştefăneşti, referindu-se la acestea astfel: “Piteşti, cu vinurile sale renumite” În 1635 Paul de Aleppo făcea referiri în scrierile sale de călătorie prin ţinuturile româneşti, despre vinuri de calitate din Valahia.",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1309",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1309_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

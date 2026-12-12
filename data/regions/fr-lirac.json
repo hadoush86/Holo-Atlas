@@ -1,0 +1,342 @@
+{
+ "id": "fr-lirac",
+ "name": {
+  "local": "Lirac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0331",
+  "status": "registered",
+  "year_created": {
+   "value": 1947,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3110",
+     "title": "Cahier des charges (PDO-FR-A0331, eAmbrosia attachment 3110)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 octobre 1947 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1509 of 10 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3110",
+     "title": "Cahier des charges (PDO-FR-A0331, eAmbrosia attachment 3110)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0331 — Lirac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 402"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-lirac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.70557,
+   44.03352
+  ],
+  "bbox": [
+   4.66177,
+   44.01338,
+   4.76383,
+   44.08005
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Ugni Blanc",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "10 novembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3110",
+   "title": "Cahier des charges (PDO-FR-A0331, eAmbrosia attachment 3110)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 43.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 41.0,
+     "ceiling_hl_ha": 43.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3110",
+    "title": "Cahier des charges (PDO-FR-A0331, eAmbrosia attachment 3110)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 10 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3110",
+    "title": "Cahier des charges (PDO-FR-A0331, eAmbrosia attachment 3110)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red, rosé and white wines. The wines have a minimum natural alcoholic strength by volume of: -12% for white and rosé wines; -12, 5% for red wines. The content of fermentable sugars (glucose and fructose) shall be less than or equal to 3 grams per litre for white, red or rosé wines with a natural alcoholic strength by volume of less than or equal to 14 %; 4 grams per litre or less for white, red or rosé wines with a natural alcoholic strength by volume exceeding 14 %. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 14% for white and rosé wines and 14.50% for red wines. At the packaging stage and until 1 December of the year following the year of harvest, wines have a volatile acidity content of less than or equal to 14.28 milliequivalents per litre. At the packaging stage and until 1 December of the year following the year of harvest, wines grown under wood have a volatile acid content of 16.33 milliequivalents per litre or less. At the packaging stage and after 1 December of the year following the year of harvest, the wines have a volatile acid content of 16.33 milliequivalents per litre or less. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles secs rouges, rosés et blancs . Les vins présentent un titre alcoométrique volumique naturel minimum de : -12 % pour les vins blancs et rosés ; -12, 5 % pour les vins rouges. Au conditionnement, la teneur en sucres fermentescibles (glucose et fructose) est inférieure ou égale à 3 grammes par litre pour les vins blancs, rouges ou rosés avec titre alcoométrique volumique naturel inférieur ou égal à 14 %; inférieure ou égale à 4 grammes par litre pour les vins blancs, rouges ou rosés avec titre alcoométrique volumique naturel supérieur à 14 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 % pour les vins blancs et rosés et de 14,50 % pour les vins rouges. Au stade du conditionnement et jusqu'au 1er décembre de l'année qui suit l'année de la récolte, les vins ont une teneur en acidité volatile inférieure ou égale à 14,28 milliéquivalents par litre. Au stade du conditionnement et jusqu'au 1er décembre de l'année qui suit l'année de la récolte, les vins élevés sous bois ont une teneur en acidité volatile inférieure ou égale à 16,33 milliéquivalents par litre. Au stade du conditionnement et après le 1er décembre de l'année qui suit l'année de la récolte, les vins ont une teneur en acidité volatile inférieure ou égale à 16,33 milliéquivalents par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0331",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0331_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Overlooking the right bank of the Rhone, in the heart of the Gardoise \"Coast of the Rhone\", cradle of the appellation of origin controlled eponymous, the geographical area of the appellation of origin controlled \"Lirac\" is composed of terraces and hills that stretch from the northeast to the southwest parallel to the axis of the river. This area lies between the Rhône and the limestone relief covered by the garrigue. The vineyard extends over the delimited plots of four communes in the Gard department: Lirac, Roquemaure, Saint-Génies-de-Comolas and Saint-Laurent-des-Arbres, at an altitude between 50 meters and 200 meters. The climate is Mediterranean under the influence of the Mistral, with a reduced annual rainfall of less than 700 mm. The sunshine is high (2700 hours per year), especially during the summer season. The Mistral, strong cold and dry north wind, blows on average 180 days a year. On the high terraces, red clay soils with large rolled pebbles (Terrace villafranchienne) are developed, followed by loessic or argilo-calcary skeletal soils (redziniformes) on the slopes and low slopes. All these soils are characterized by their sensitivity to summer drought. Description of Human Factors Contributing to Linkage Many remains attest to the presence of vines in the territory of the 4 communes of the geographical area at the time of Roman domination. The renown of \"Lirac\" wines, however, has been confirmed since the 18th century. A ruling of the King's Council of 27 September 1729 ordered the manufacture of barrels of chestnut wood and the modification of the gauge. Some communes specializing in vine cultivation, including Roquemaure, Saint-Laurent-des-Arbres and Lirac, joined together to form an \"agreement\" to obtain the repeal of this judgment. In 1737, this community marked its barrels, by fire, in an unalterable manner, before embarking the wines at the port of Roquemaure. The canon DURAND, in a statement of deliberation of the council of Saint-Laurent-des-Arbres, wrote: \"This community having a sterile and acidic terroir, the inhabitants planted most of it in vineyards, which very well succeeded them. For thirty years, the wines of this terroir have been of great reputation, both because of their exquisite goodness, and because they do not fear the cartroi, are transported to Paris, Rome, Flanders or Germany\". ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Surplombant la rive droite du Rhône, au cœur de la « Côte du Rhône » gardoise, berceau de l’appellation d’origine contrôlée éponyme, la zone géographique de l’appellation d’origine contrôlée « Lirac » est composée de terrasses et de coteaux qui s’étirent du nord-est au sud-ouest parallèlement à l’axe du fleuve. Cette zone s’inscrit entre le Rhône et le relief calcaire couvert par la garrigue. Le vignoble s’étend sur les parcelles délimitées de quatre communes du département du Gard : Lirac, Roquemaure, Saint-Géniès-de-Comolas et Saint-Laurent-des-Arbres, à une altitude comprise entre 50 mètres et 200 mètres. Le climat est méditerranéen sous l’influence du Mistral, avec une pluviométrie annuelle réduite, inférieure à 700 millimètres. L’ensoleillement est élevé (2700 heures par an), en particulier en été pendant la période maturité des raisins. Le Mistral, fort vent du nord froid et sec, souffle en moyenne 180 jours par an. Sur les hautes terrasses, sont développés des sols argileux rouges à gros galets roulés (terrasse villafranchienne), auxquels succèdent des sols lœssiques ou argilo-calcaires squelettiques (rendziniformes) sur les coteaux et les bas de pente. Tous ces sols se caractérisent par leur sensibilité à la sécheresse estivale. Description des facteurs humains contribuant au lien De nombreux vestiges attestent de la présence de vigne sur le territoire des 4 communes de la zone géographique à l’époque de la domination romaine. La ème renommée des vins de « Lirac » s’affirme cependant à partir du XVIII siècle. Un arrêt du Conseil du Roi du 27 septembre 1729 ordonne de fabriquer des tonneaux en bois de châtaignier et d’en modifier la jauge. Quelques communes spécialisées dans la culture de la vigne dont Roquemaure, Saint-Laurent-des-Arbres et Lirac s’associent pour former une « entente » en vue d’obtenir l’abrogation de cet arrêt. En 1737, cette communauté marque ses fûts, au feu, de façon inaltérable, avant embarquement des vins au port de Roquemaure. Le chanoine DURAND, dans un relevé de délibération du conseil de Saint-Laurent-des-Arbres, écrit : « cette communauté ayant un terroir stérile et acide, les habitants y ont planté la plus grande partie en vignoble, ce qui leur a très bien réussi. Depuis trente ans, les vins de ce terroir étant d’une grande réputation, tant à cause de leur bonté exquise, que parce qu’ils ne craignent pas le charroi, sont transportés à Paris, Rome, en Flandre ou en Allemagne ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0331",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0331_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "id": "pt-obidos",
+ "name": {
+  "local": "Óbidos"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1469",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1469 — Óbidos",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5560"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-obidos.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -9.09509,
+   39.30795
+  ],
+  "bbox": [
+   -9.20697,
+   39.16762,
+   -8.97522,
+   39.44816
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarinho",
+   "amostrinha",
+   "antao-vaz",
+   "arinto",
+   "baga",
+   "cabernet-sauvignon",
+   "caladoc",
+   "camarate-tinto",
+   "carignan-noir",
+   "castelao",
+   "chardonnay-blanc",
+   "encruzado",
+   "fernao-pires",
+   "graciano",
+   "jaen-tinto",
+   "jampal",
+   "loureiro-blanco",
+   "merlot-noir",
+   "muscat-of-alexandria",
+   "pinot-noir",
+   "planta-fina",
+   "preto-martinho",
+   "rabo-de-ovelha",
+   "ratinho",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "seara-nova",
+   "syrah",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "verdelho-branco",
+   "viognier",
+   "viosinho",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "alvarinho": "Alvarinho",
+   "amostrinha": "Amostrinha",
+   "antao-vaz": "Antão Vaz",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "baga": "Baga",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caladoc": "Caladoc",
+   "camarate-tinto": "Camarate",
+   "carignan-noir": "Carignan",
+   "castelao": "Castelão",
+   "chardonnay-blanc": "Chardonnay",
+   "encruzado": "Encruzado",
+   "fernao-pires": "Fernão Pires",
+   "jaen-tinto": "Jaen",
+   "jampal": "Jampal",
+   "loureiro-blanco": "Loureiro",
+   "merlot-noir": "Merlot",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "pinot-noir": "Pinot Noir",
+   "preto-martinho": "Preto Martinho",
+   "rabo-de-ovelha": "Rabo De Ovelha",
+   "ratinho": "Ratinho",
+   "riesling-weiss": "Riesling",
+   "sauvignon-blanc": "Sauvignon",
+   "seara-nova": "Seara Nova",
+   "syrah": "Syrah",
+   "tinta-barroca": "Tinta Barocca",
+   "graciano": "Tinta Miúda",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "verdelho-branco": "Verdelho",
+   "viognier": "Viognier",
+   "viosinho": "Viosinho",
+   "vital": "Vital"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Óbidos sparkling wine and wine Analytical characteristics: The wines of the DO Óbidos must have an actual alcoholic strength of at least: Red wine – 12 % White and pink wine – 11% Sparkling wine – 11% vol. Organoleptic characteristics: The white DO Óbidos wines are citrus, fresh, aromatic and balanced while the red wines are opened with color, fruity, with a body and a very pleasant structure. The white sparkling wines show a citrus color, fine and persistent foam, fine and fruity aroma, highlighting the secondary aromas. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. As regards taste, organoleptic descriptions are accepted: Simple Flavor of Attack - with slight imbalance (vestiges of tannin, acid) and balanced (perfect infusion) and Flavour Final Complex -taste with a certain distinction, without defects and some persistence, distinct flavor, without defects and with persistence, distinct flavor, without defects and very persistent and very distinct and very persistent flavor.",
+   "original": "Vinho e vinho espumante DO Óbidos Características analíticas: Os vinhos da DO Óbidos devem apresentar um título alcoométrico volúmico adquirido mínimo de: Vinho tinto – 12 % Vinho branco e rosado – 11% Vinho espumante – 11% vol. Características organolépticas: Os vinhos DO Óbidos brancos são citrinos, frescos, aromáticos e equilibrados enquanto que os vinhos tintos são abertos de cor, frutados, com um corpo e uma estrutura bastante agradável. Os vinhos espumantes brancos mostram uma cor citrina, espuma fina e persistente, aroma fino e frutado, sobressaindo os aromas secundários. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. Relativamente ao sabor, são aceites como descritivos organolépticos: Sabor Simples de Ataque -com ligeiro desequilíbrio (vestígios de tanino, de ácido) e equilibrado (fusão perfeita) e Sabor Complexo Final -sabor com certa distinção, sem defeitos e alguma persistência, sabor distinto, sem defeitos e com persistência, sabor distinto, sem defeitos e muito persistente e sabor muito distinto e muito persistente.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1469",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1469_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Óbidos sparkling wine and wine Details of the geographical area: From the tabs of Montejunto Mountain, to the northwest, towards and to Óbidos, there is a large succession of hills and hills, covered by a “cuttle blanket” where the vineyard stands out. The Óbidos Designation of Origin covers part of the municipalities of Bombarral, Cadaval, Caldas da Rainha and Óbidos, with free texture soils to clay of brown and red limestone. Vineyards intended for the production of DO Óbidos wines shall be, or be installed, on soils with the following characteristics and with the recommended exposure for the production of quality wines, such as normal brown or red limestone soils or parabars and/or brown or red Mediterranean soils of non-calcium materials. Product data: White wines Óbidos are citrus, fresh, aromatic and balanced. The Óbidos red wines are open in color, fruity, with a body and a very pleasant structure. The white sparkling wines show a citrus color, fine and persistent foam, fine and fruity aroma, highlighting the secondary aromas. Cause: Surrounded by its 14th century wall, which still preserves its medieval identity, Óbidos is the ex-libris of an important agricultural region, where the vineyard has always occupied a predominant place. From the tabs of Montejunto Mountain, to the northwest, towards and to Óbidos, there is a large succession of hills and hills, covered by a “cuttle blanket” where the vineyard stands out. From the combination of these factors result red wines that are opened of color, ruby tones, of soft structure and pleasant taste, fruity, soft and with some body, soft white wines, very fresh, shiny, aromas and fruity and floral with slight mineral touches. The white sparkling wines show a citrus color, fine and persistent foam, fine and fruity aroma, highlighting the secondary aromas, with good aroma complexity and a good balance between acidity and freshness.",
+   "original": "Vinho e vinho espumante DO Óbidos Elementos relativos à área geográfica: Das abas da Serra de Montejunto, para noroeste, na direcção de e até Óbidos, estende-se uma numerosa sucessão de colinas e outeiros, cobertos por uma “manta de retalhos” onde a vinha sobressai. A Denominação de Origem Óbidos abrange parte dos concelhos de Bombarral, Cadaval, Caldas da Rainha e Óbidos, com solos de textura franca a argilosa de calcários pardos e vermelhos. As vinhas destinadas à produção dos vinhos DO Óbidos devem estar, ou ser instaladas, em solos com as características a seguir indicadas e com a exposição aconselhável para a produção de vinhos de qualidade, designadamente solos calcários pardos ou vermelhos normais ou parabarros e/ou solos mediterrânicos pardos ou vermelhos de materiais não calcários. Dados sobre o produto: Os vinhos brancos Óbidos são citrinos, frescos, aromáticos e equilibrados. Os vinhos tintos Óbidos são abertos de cor, frutados, com um corpo e uma estrutura bastante agradável. Os vinhos espumantes brancos mostram uma cor citrina, espuma fina e persistente, aroma fino e frutado, sobressaindo os aromas secundários. Nexo causal: Rodeada pela sua muralha do séc. XIV, que preserva ainda a sua identidade medieval, Óbidos constitui o ex-libris duma região agrícola importante, onde a vinha ocupa desde sempre um lugar predominante. Das abas da Serra de Montejunto, para noroeste, na direcção de e até Óbidos, estende-se uma numerosa sucessão de colinas e outeiros, cobertos por uma “manta de retalhos” onde a vinha sobressai. Da conjugação destes factores resultam vinhos tintos que são abertos de cor, tons rubi, de estrutura suave e sabor bastante agradável, frutados, macios e com algum corpo, vinhos brancos suaves, muito frescos, brilhantes, de aromas e frutados e florais com ligeiros toques minerais. Os vinhos espumantes brancos mostram uma cor citrina, espuma fina e persistente, aroma fino e frutado, sobressaindo os aromas secundários, com boa complexidade de aromas e um bom equilíbrio entre acidez e frescura.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1469",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1469_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

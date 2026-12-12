@@ -1,0 +1,129 @@
+{
+ "id": "br-farroupilha",
+ "name": {
+  "local": "Farroupilha"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Farroupilha.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Farroupilha (BR402014000006-9)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/Farroupilha.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/Farroupilha.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Farroupilha",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402014000006-9",
+  "status": "registered",
+  "year_created": {
+   "value": 2015,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Farroupilha.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Farroupilha (BR402014000006-9)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/Farroupilha.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (14/07/2015)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 14/07/2015. Product: Vinho branco, espumante e licoroso."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-farroupilha.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.33965,
+   -29.1955
+  ],
+  "bbox": [
+   -51.4916,
+   -29.3331,
+   -51.2584,
+   -29.0556
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Farroupilha.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Farroupilha (BR402014000006-9)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/Farroupilha.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names (IBGE). The sheet's area (379 km², given by its extreme points) includes the whole municipality of Farroupilha (about 360 km²) and a little land around it; the outline is the municipality. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 379 km²; this outline covers about 363 km².",
+  "area_text": "A área geográfica contínua de 379,20 km2 que tem como pontos extremos as coordenadas 29º03’18”S e 51º24’10”WGR ao norte; 29º19’39”S e 51º20’04”WGR ao sul; 29º17’55”S e 51º15’10”WGR ao leste; e 29º14’17”S e 51º29’03”WGR a oeste, incluindo integralmente o Município de Farroupilha."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "moscato-giallo",
+   "muscat-of-alexandria",
+   "malvasia-bianca",
+   "muscat-hamburg"
+  ],
+  "unresolved": [
+   {
+    "name": "Moscato Branco",
+    "why": "Brazilian Moscato Branco is its own variety; not in the atlas grape list"
+   },
+   {
+    "name": "Malvasia de Candia (aromática)",
+    "why": "VIVC Malvasia di Candia aromatica is not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosado",
+    "why": "no single VIVC match"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/Farroupilha.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-farroupilha.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

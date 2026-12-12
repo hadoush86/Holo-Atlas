@@ -1,0 +1,171 @@
+{
+ "id": "pt-acores",
+ "name": {
+  "local": "Açores"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1447",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1447 — Açores",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8206"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "viosinho",
+   "sercial",
+   "bical",
+   "pinot-noir",
+   "vinhao",
+   "malvasia-fina",
+   "cabernet-franc",
+   "verdelho-branco",
+   "seara-nova",
+   "cabernet-sauvignon",
+   "malvasia-22968",
+   "arinto",
+   "merlot-noir",
+   "fernao-pires",
+   "castelao",
+   "generosa",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "galego-dourado",
+   "terrantez",
+   "gouveio",
+   "gewuerztraminer",
+   "touriga-franca",
+   "touriga-nacional",
+   "rio-grande",
+   "rufete",
+   "complexa",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Agronomica",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Saborinho",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1447",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1447_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-acores.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -25.47384,
+   37.80897
+  ],
+  "bbox": [
+   -31.26797,
+   36.93006,
+   -25.01449,
+   39.72549
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT200 Região Autónoma dos Açores). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1447",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1447_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines with IG Azores Analytical characteristics: Regional wine Azores must have an actual alcoholic strength of at least 11%. Organoleptic characteristics: Wines must meet the appropriate requirements for the colour, clarity, aroma and taste characteristic of the predominant varieties and meet the climatic conditions of the production area. White wines are of high quality, light, fresh, dry and fruity. The red wines have a slightly accentuated color, slightly full-bodied and with pleasant structure.",
+   "original": "Vinhos com IG Açores Características analíticas: O vinho regional Açores deve ter um título alcoométrico volúmico adquirido mínimo de 11%. Características organolépticas: Os vinhos devem satisfazer os requisitos apropriados quanto à cor, limpidez, aroma e sabor característicos das castas predominantes e atender às condições edafoclimáticas da área de produção. Os vinhos brancos são de elevada qualidade, leves, frescos, secos e frutados. Os vinhos tintos apresentam uma cor pouco acentuada, ligeiramente encorpados e com agradável estrutura.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1447",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1447_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IG Azores wine Details of the geographical area: Vineyards for the production of red and white regional wine Azores shall be or shall be installed on soils of the following types: Non-wet litholic soils and lithosols on a consolidated substrate of basalts or related rocks; brownish, normal and sparse or saturated soils; Regosols and regolic soils derived from basaltic rocks, trachytic rocks or pyroclastic materials based on basaltic rock at little depth; Barros or molic soils. The Azores have a temperate maritime climate with mild temperatures ranging from 16oC in winter to 26oC in summer. Sea temperatures are influenced by the Gulf Stream, also mild and between 14oC and 22oC on average. On average there are about three to four hours of solar/day incidence in winter and about seven to eight hours/day in summer. Rain is a more or less constant presence throughout the year and is usually more constant and strong in winter. The relative humidity of the air (average of the year) is about 75%. In the Azores most rain falls between October and March. In each of these months the average rainfall exceeds 100 mm and the number of days with rain is around 20 (more than 0.1 mm of precipitation). However, it rarely rains for a whole day or for several consecutive days. Rain in the Azores usually comes in the form of rain showers that may occasionally be abundant but also very weak, no more than an intermittent drizzle. Product data: White and red wines must meet the appropriate requirements for the colour, clarity, aroma and flavour characteristic of the predominant grape varieties and meet the climatic conditions of the production area. The white wines, of high quality, are fruity, light, fresh and dry and the red wines have a slightly accentuated color, are slightly full-bodied and well structured. Cause: The culture of the vineyard in the Terceira, Pico and Graciosa Islands, which are part of the Azores Archipelago, dates back to the time of its settlement in the middle of the 15th century, thought to have been the Franciscan friars responsible for introducing the planting of the vineyard in those islands. According to some authors, from very early on these religious found similarities between the weather conditions of Sicily and those of some islands of this Archipelago, by bringing from Italy the then-known variety – the Verdelho (old Verdecchio) – which expanded rapidly. ...",
+   "original": "Vinho IG Açores Elementos relativos à área geográfica: As vinhas destinadas à produção do vinho regional branco e tinto Açores devem estar ou ser instaladas em solos dos seguinte tipos: Solos litólicos não húmidos e litossolos, sob substrato consolidado de basaltos ou rochas afins; Solos pardo-ândicos, normais e pouco espessos ou saturados; Regossolos e solos rególicos derivados de rochas basálticas, de rochas traquíticas ou de materiais piroclásticos assentes sobre rocha basáltica a pouca profundidade; Barros ou solos mólicos. Os Açores têm um clima temperado marítimo com temperaturas amenas que variam desde os 16ºC no Inverno aos 26ºC no Verão. As temperaturas do mar sofrem influências da Corrente do Golfo, sendo também elas amenas e entre os 14ºC e os 22ºC em média. Em média há cerca de três a quatro horas de incidência solar/dia no Inverno e cerca de sete a oito horas/dia no Verão. A chuva é uma presença mais ou menos constante durante todo o ano sendo, regra geral, mais constante e forte no Inverno. A humidade relativa do ar (média do ano) é de cerca de 75%. Nos Açores a maior parte de chuva cai entre Outubro e Março. Em cada um desses meses a precipitação média ultrapassa os 100 mm e o número de dias com chuva ronda os 20 (mais de 0,1 mm de precipitação). No entanto, raramente chove durante um dia inteiro ou durante vários dias consecutivos. A chuva nos Açores normalmente chega sob a forma de aguaceiros que podem ser ocasionalmente abundantes mas também muito fracos, não mais do que um chuvisco intermitente. Dados sobre o produto: Os vinhos brancos e tintos devem satisfazer os requisitos apropriados quanto à cor, limpidez, aroma e sabor característicos das castas predominantes e atender às condições edafoclimáticas da área de produção. Os vinhos brancos, de elevada qualidade, são frutados, leves, frescos e secos e os vinhos tintos apresentam uma cor pouco acentuada, são ligeiramente encorpados e bem estruturados. Nexo causal: A cultura da vinha nas Ilhas Terceira, Pico e Graciosa, que fazem parte do Arquipélago dos Açores, remontam à época do seu povoamento em meados do Séc. XV, pensando-se terem sido os frades franciscanos os responsáveis pela introdução do plantio da vinha nas referidas Ilhas. De acordo com alguns autores, desde muito cedo estes religiosos constataram semelhanças entre as condições edafo-climáticas da Sicília e as de algumas Ilhas deste Arquipélago, ao trazerem de Itália a variedade então mais conhecida – o Verdelho (antigo Verdecchio) – que se expandiu rapidamente. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1447",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1447_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

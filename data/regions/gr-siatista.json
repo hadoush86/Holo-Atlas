@@ -1,0 +1,149 @@
+{
+ "id": "gr-siatista",
+ "name": {
+  "local": "Σιάτιστα",
+  "translit": "Siatista"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1326",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1326 — Σιάτιστα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7133"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "gewuerztraminer",
+   "merlot-noir",
+   "cinsaut"
+  ],
+  "unresolved": [
+   {
+    "name": "Batiki",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moschomavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chondromavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Priknadi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1326",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-siatista.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.60894,
+   40.3259
+  ],
+  "bbox": [
+   21.0644,
+   39.95824,
+   22.19517,
+   40.70794
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR133 Kozani). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1326",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: White dry wine - Minimum alcoholic strength: 11.0 % vol. - Total alcoholic strength: Minimum 11.0 % Vol. - Minimum natural alcoholic strength: 10 % Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l ):Minimum 3.5-Maximum 7,5-Phtetic acidity expressed in acetic acid (g/l): Max 1.08 - Content of sulphur dioxide wines (total): 200 mg/L *where the sugar content exceeds 4g/l the conditions laid down in Annex XIV to Regulation (EC) 607/2009 Light yellowish color with aromas of flowers, fruits that compose a characteristic and special bouquet. Rich and oily in the mouth, balanced with long aftertaste. Red dry wine Analytical characteristics: - Minimum alcoholic strength: 12,0 % Vol — Total alcoholic strength: Minimum 12.0% Vol. - Minimum natural alcoholic strength: 11.0% Vol. ...",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ):Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Ανοικτό κιτρινοπράσινο χρώμα με αρώματα λουλουδιών, φρούτων που συνθέτουν ένα χαρακτηριστικό και ιδιαίτερο μπουκέτο. Πλούσιο και λιπαρό στο στόμα, ισσοροπημένο με μακρά επίγευση. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. From a long time ago the inhabitants of Siatista were engaged in viticulture. Its farmland used to amount to 15,000 acres, while today it does not exceed 3,000 acres. The excellent quality of the Asian wines is due to the rocky soils where the vine is cultivated. The English traveler Lake, who visited Siatista in 1805, finds that “Siatists manufacture some kind of wine from the best of Rumelia”. Wine has been a marketable species in the past. Winegrowers have kept their wines in lowlands for many years. Named is the “suny” wine of Siatista, derived from a variety of black musks, which grow for up to two months. Also produced by the tsipoura is the very good raki of black musks, which soften them for up to two months. Also produced by the chips is the very good raki (chipouro) of Siatista. In the Dictionary of Encyclopedia, t.3, published by Bart and Hirs, January 1892, in the entry \"wine\" we read \"...from the wines of the servant of Greece named Naousi, Gomenja and Siatisti...\". Various travel impressions and folklore texts testify both to wine cultivation and the connection of wine as an integral element of people's daily life in the wider area of the study (Laographic Eratira, 1993-The wines of Greece, 1990). For example, we mention the impressions of English traveler Lake who visited Siatista in 1805: “From this product “The grapes” the Siatists produce a kind of wine from the finest of Rumelia (Balkan Peninsula), from which they sell enough to Macedonia, Thessaly, Epirus and Europe. Wine is four kinds: 1) Sun dried or sun dried, a mixture of white and red grapes exposed for eight days to the sun or also placed on a covered device for six weeks, after which the product becomes white sweet wine of strong substance and high taste 2) A dry white wine 3) A red wine (4) Absinth or absinth wine (Vermouth species), made in other parts of Greece. This wine is sweet and delicious. The Siatistians guard the wine of three, four, five, and once and more years, in the wagones, well-known, as in the civilized Europe. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Από πολύ παλιά ασχολήθηκαν οι κάτοικοι της Σιάτιστας με την αμπελουργία. Οι καλλιεργήσιμες εκτάσεις της παλιά ανέρχονταν σε 15.000 στρέμματα, ενώ σήμερα δεν υπερβαίνουν τις 3.000 στρέμματα. Η άριστη ποιότητα των σιατιστινών κρασιών οφείλεται στα πετρώδη εδάφη, όπου καλλιεργείται η άμπελος. Ο Άγγλος περιηγητής Lake, που επισκέφτηκε τη Σιάτιστα το 1805, διαπιστώνει ότι “Οι Σιατιστείς κατασκευάζουν εν είδος κρασιού εκ των αρίστων της Ρουμελίας”. Το κρασί αποτελούσε εμπορεύσιμο είδος από παλιά. Οι αμπελουργοί φυλάγουν τα κρασιά τους σε κατώγια για πολλά χρόνια. Ονομαστό είναι το “ηλιαστό” κρασί της Σιάτιστας, που προέρχεται από ποικιλία μαύρων μοσχοστάφυλων, που τα ηλιάζουν μέχρι και δύο μήνες. Επίσης από τα τσίπουρα παράγεται η πολύ καλή ρακή μαύρων μοσχοστάφυλων, που τα ηλιάζουν μέχρι και δύο μήνες. Επίσης από τα τσίπουρα παράγεται η πολύ καλή ρακή (τσίπουρο) της Σιάτιστας. Στο Λεξικόν Εγκυκλοπαιδικόν, τ.3, εκδ. Μπαρτ και Χηρς, Ιανουάριος, 1892, στο λήμμα «οίνος» διαβάζουμε «…από τα κρασιά της δούλης Ελλάδος ονομαστά είναι της Ναούσης, Γκομέντζας και Σιατίστης…». Διάφορες ταξιδιωτικές εντυπώσεις αλλά και λαογραφικά κείμενα μαρτυρούν τόσο την αμπελοκαλλιέργεια όσο και τη σύνδεση του κρασιού ως αναπόσπαστο στοιχείο της καθημερινής ζωής των ανθρώπων στην ευρύτερη περιοχή της μελέτης (Λαογραφικά Εράτυρας, 1993-The wines of Greece, 1990). Ενδεικτικά αναφέρουμε τις εντυπώσεις του Άγγλου περιηγητή Lake που επισκέφτηκε τη Σιάτιστα το 1805: “Από το προϊόν αυτό “Τα σταφύλια” οι Σιατιστείς παρασκευάζουν ένα είδος κρασιού εκ των αρίστων της Ρουμελίας (Βαλκανικής Χερσονήσου), από το οποίο πωλούν αρκετό εις την Μακεδονίαν, την Θεσσαλίαν, την Ήπειρον και την Ευρώπην. Το κρασί είναι τεσσάρων ειδών: 1) Ηλιασμένον ή Ηλιοστεγνωμένον, μίγμα άσπρων και κόκκινων σταφυλιών εκτεθειμένων επί οκτώ ημέρας εις τον ήλιον ή και εναποτειθεμένων εις σκεπασμένην συσκευήν επί έξι εβδομάδας, κατόπιν των οποίων το προϊόν γίνεται άσπρο γλυκό κρασί δυνατής ουσίας και υψηλής γεύσεως 2) Ένα ξηρό άσπρο κρασί 3) Ένα κόκκινο κρασί 4) Το αψιθινόν ή κρασί αψινθίου (είδος Βερμούτ), παρασκευαζόμενον και εις άλλα μέρη της Ελλάδος. Το κρασί τούτο είναι γλυκό και ευγευστότατον. Οι Σιατιστινοί φυλάγουν το κρασί των τρία, τέσσερα, πέντε, κάποτε δε και περισσότερα χρόνια, στα βαγένια, καλαισθητικώς αραδιασμένα, όπως και εις την πεπολιτισμένην Ευρώπην. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

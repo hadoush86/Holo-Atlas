@@ -1,0 +1,184 @@
+{
+ "id": "it-veneto-orientale",
+ "name": {
+  "local": "Veneto Orientale"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0522",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0522 — Veneto Orientale",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5450"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "wildbacher-blau",
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "boschera",
+   "bianchetta-trevigiana",
+   "ancellotta",
+   "grapariol",
+   "bela-dinka",
+   "glera",
+   "recantina",
+   "blaufraenkisch",
+   "flavis",
+   "fertilia",
+   "italica",
+   "corbina",
+   "chardonnay-blanc",
+   "carmenere",
+   "perera-gialla",
+   "nigra",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-nera-bastarda",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "cot",
+   "lambrusco-di-sorbara",
+   "syrah",
+   "sauvignon-blanc",
+   "turchetta",
+   "gewuerztraminer",
+   "garnacha-tinta",
+   "friulano",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "prodest",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "barbera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Manzoni Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0522",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0522_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-veneto-orientale.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.24752,
+   45.4542
+  ],
+  "bbox": [
+   11.96195,
+   45.05562,
+   13.10111,
+   45.85442
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD35 Venezia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0522",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0522_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, sparkling White Short text description White wines are characterized by an intense straw yellow color, with greenish reflections in the first months of life. The smell has a perfume that can be from delicate to intense. These wines with a taste result from amable to dry, harmonic, have a good structure accompanied by a good taste with a fresh and lively finish. Extract does not reduce minimum 13.0 g/l; organic volume alcoholic strength min. 9,00% vol. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red, Sparkling red, Novello Short text description Red wines have a colour from light red to ruby, to garnet red. The smell also has intense notes depending on the vine, such as those of very ripe fruit. The taste is dry and intense, with high sapidity. Minimum non-reducer extract 17.0 g/l; minimum natural volume alcoholic strength 9.50 % vol. ...",
+   "original": "Bianco, Bianco frizzante Breve descrizione testuale I vini bianchi sono caratterizzati da un colore da giallo paglierino da scarico a intenso, con riflessi verdognoli nei primi mesi di vita. All’olfatto presentano un profumo che può essere dal delicato all’intenso. Questi vini al sapore risultano da amabile ad asciutti, armonici, presentano una buona struttura accompagnata da una buona sapidità con un finale fresco e vivace. Estratto non riduttore minimo 13,0 g/l; titolo alcolometrico volumico naturale min. 9,00% vol. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rosso, Rosso frizzante, Novello Breve descrizione testuale I vini rossi presentano un colore dal rosso chiaro al rubino, al rosso granato. All’olfatto presentano note anche intense a seconda del vitigno, come quelle di frutta molto matura. Al sapore sono da amabili ad asciutti e intensi in relazione all’evoluzione, con elevata sapidità. Estratto non riduttore minimo 17,0 g/l; titolo alcolometrico volumico naturale minimo 9,50 % vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0522",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0522_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The characteristics of the production area, which extends in the plain between the karst and Dolomite mountains to the north and the sea and the lagoon to the south, from the temperate climate and alluvial soils rich and well drained, enhance the typical characteristics of the vines, determining in the red wines colors that arrive to the ruby red and garnet and notes that range from fruit to the herbaceous; the white wines can have a more intense yellow color. The link is based on the name with which, since 1977, wines from these areas of Eastern Veneto are designated and presented.",
+   "original": "Veneto Orientale Le caratteristiche della zona di produzione, che si estende nella pianura tra i monti carsici e dolomitici a nord e il mare e la laguna a sud, dal clima temperato e terreni alluvionali ricchi e ben drenati, esaltano le peculiarità tipiche dei vitigni, determinando nei vini rossi colori che arrivano al rosso rubino e granato e note che spaziano dalla frutta all'erbaceo; i vini bianchi possono avere un colore giallo con riflessi verdognoli più o meno intensi; profumi con note da floreali al fruttato. Il legame si basa molto sulla rinomanza del nome con il quale, dal 1977, sono designati e presentati i vini provenienti da queste zone del Veneto orientale.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0522",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0522_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

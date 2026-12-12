@@ -1,0 +1,236 @@
+{
+ "id": "fr-brulhois",
+ "name": {
+  "local": "Brulhois"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0984",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-19",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1296 of 12 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4527",
+     "title": "Cahier des charges (PDO-FR-A0984, eAmbrosia attachment 4527)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0984 — Brulhois",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1207"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-brulhois.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.83927,
+   44.0914
+  ],
+  "bbox": [
+   0.39963,
+   44.02664,
+   0.91278,
+   44.16192
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "abouriou",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "fer",
+   "merlot-noir",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "abouriou": "Abouriou",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cot": "Cot",
+   "fer": "Fer",
+   "merlot-noir": "Merlot",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cabernet-franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Fer-servadou"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Abouriou",
+      "id": "abouriou"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "fer"
+  ],
+  "roles_version": "12 octobre 2011",
+  "proportion_rules": {
+   "text": "La proportion de tannat N est comprise entre 15 p.100 et 40 p.100 de l'encépagement. La proportion de cépages principaux est supérieure ou égale à 70 p.100 de l'encépagement. La proportion de cépages complémentaires est supérieure ou égale à 10 p.100 de l'encépagement. La proportion de cépages accessoires est inférieure à 10 p.100 de l'encépagement. La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation. Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée « Brulhois » et dont l'exploitation respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement, un seul cépage principal étant suffisant.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4527",
+   "title": "Cahier des charges (PDO-FR-A0984, eAmbrosia attachment 4527)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4527",
+    "title": "Cahier des charges (PDO-FR-A0984, eAmbrosia attachment 4527)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red and rosy dry wines. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. Rosé wines and unenriched red wines with a total alcoholic strength by volume exceeding 14% vol have a fermentable sugar content (glucose + fructose) of 4 grams per litre or less. Other red wines have a fermentable sugar content (glucose + fructose) of 3 grams per litre or less. Red wines have a volatile acidity content of less than or equal to 15.30 milliequivalents per litre. Rosé wines have a volatile acidity content of less than or equal to 12.24 milliequivalents per litre. After enrichment, the wines do not exceed a total alcoholic strength by volume of 13%. for red wines and 12.5 per cent for rosé wines. The total sulphur dioxide content shall be that laid down in Community regulations. The minimum natural alcoholic strength by volume is 10.5% for rosé wines and 11% for red wines. Organoleptic characteristics Tannat N, native to Pyrenean Piedmont, will bring aromas of blackcurrant but above all its tannic structure. The iron N and the cot N, coming from Marcillac and Cahors will bring spicy touches to the aromatic palette. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges et rosés. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique fixée à 0,4 gramme par litre. Les vins rosés et les vins rouges non enrichis dont le titre alcoométrique volumique total dépasse 14% vol, ont une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Les autres vins rouges ont une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. Les vins rouges ont une teneur en acidité volatile inférieure ou égale à 15,30 milliéquivalents par litre. Les vins rosés ont une teneur en acidité volatile inférieure ou égale à 12,24 milliéquivalents par litre. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 p.100. pour les vins rouges et de 12,5 p.100 pour les vins rosés. La teneur en anhydride sulfureux total est celle fixée par la règlementation communautaire. Le titre alcoométrique volumique naturel minimum est de 10,5% pour les vins rosés et de 11% pour les vins rouges. Caractéristiques organoleptiques Le tannat N, originaire du Piémont pyrénéen, va apporter des arômes de cassis mais surtout sa structure tannique. Le fer N et le cot N, venus de Marcillac et de Cahors vont apporter des touches épicées à la palette aromatique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0984",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0984_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) Description of the natural factors contributing to the link In the heart of the South-West, between Gascogne and Quercy, the geographical area of production is divided by and other of the Garonne valley between Agen and Valenciad Agen. On the right bank are the limestone plateaus which form the lower part of the Quercy. Consisting of Aquitanian limestones, these plateaus are framed by the valley of the Seoun in the north and of the Bargueronne in the south. The hydrographic network has deeply carved the landscape to give steep cuestas that once wore vines and are now dedicated to wasteland or urbanization. On the left bank, the base consists of limestones and molasses of the Oligocene and Miocene with on the first slopes overlooking the Garonne valley, the presence of high gravel terraces very favorable to viticulture. The relief is more softened with little marked cuestas thus giving off large slopes with various exposures. Three major soil types are identified. The soils of the limestone plateaus carry clay-calcar soils that are more or less leached and lightened by rock debris. Although suitable for viticulture, these soils are intended for cereal farming. The soils of the molass croupes are of low leaching limestone brown soils and of good fertility. They must have undergone significant leaching to give bubbenes capable of carrying vines. Finally, the soil on garonite alluvions has undergone an evolution of the podzolic type on the surface and has a deep accumulation of rubefied clays. In this type of loose and deep soil, water supply allows a good balance with low soil fertility. By its position midway between Bordeaux and Toulouse, the Brulhois suffers both the maritime influences of the Atlantic and the more southern ones of the Mediterranean. The rainfall is that of an oceanic climate with a peak in May and lower precipitation in summer. Winters are relatively mild and heat is rarely excessive in summer. Autan wind in autumn repels Atlantic disturbances to the northeast, drys up the atmosphere and is very favorable for healthy ripening of grapes in the absence of rot. Some slopes benefit from privileged exposures and thus experience a meso-climate very favourable to viticulture. ...",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien Au cœur du Sud-Ouest, entre Gascogne et Quercy, la zone géographique de production se répartit de par et d’autre de la vallée de la Garonne entre Agen et Valence d’Agen. En rive droite, on trouve les plateaux calcaires qui constituent la partie inférieure du Quercy. Constitués par les calcaires aquitaniens, ces plateaux sont encadrés par la vallée de la Séoune au nord et de la Barguelonne au sud. Le réseau hydrographique a profondément ciselé le paysage pour donner des cuestas abruptes qui portaient autrefois des vignes et qui sont aujourd’hui vouées aux friches ou à l’urbanisation. En rive gauche, le socle est constitué par les calcaires et les molasses de l’Oligocène et du Miocène avec sur les premiers coteaux dominant la vallée de la Garonne, la présence de hautes terrasses graveleuses très favorables à la viticulture. Le relief est plus adouci avec des cuestas peu marquées dégageant ainsi de vastes versants aux expositions variées. Trois grands types de sols sont identifiés. Les sols des plateaux calcaires portent des sols argilo-calcaires plus ou moins lessivés et allégés par des débris rocheux. Bien qu’adaptés à la viticulture, ces sols sont plutôt destinés à la céréaliculture. Les sols des croupes molassiques sont de type sols bruns calcaires peu lessivés et de bonne fertilité. Ils doivent avoir subi un lessivage important pour donner des boulbènes aptes à porter de la vigne. Enfin les sols sur alluvions garonnaises ont subi en surface une évolution de type podzolique et présentent en profondeur une accumulation d’argiles rubéfiées. Dans ce type de sol meuble et profond, l’alimentation hydrique permet un bon équilibre avec la faible fertilité du sol. Par sa position à mi-distance entre Bordeaux et Toulouse, le Brulhois subit à la fois les influences maritimes de l’Atlantique et celles plus méridionales de la méditerranée. La pluviométrie est celle d’un climat océanique avec un pic en mai et des précipitations plus faibles en été. Les hivers sont relativement doux et la chaleur est rarement excessive en été. Le vent d’autan à l’automne repousse les perturbations atlantiques vers le nord-est, dessèche l’atmosphère et est très favorable à une maturation saine des raisins en absence de pourriture. Certains versants bénéficient d’expositions privilégiées et connaissent ainsi un méso-climat très favorable à la viticulture. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0984",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0984_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

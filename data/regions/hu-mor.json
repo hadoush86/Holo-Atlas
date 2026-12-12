@@ -1,0 +1,200 @@
+{
+ "id": "hu-mor",
+ "name": {
+  "local": "Mór",
+  "alt": [
+   "Móri"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1333",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1333 — Mór / Móri",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5935"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-mor.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.23741,
+   47.36662
+  ],
+  "bbox": [
+   18.09214,
+   47.25782,
+   18.45961,
+   47.47721
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "ezerjo",
+   "feteasca-regala",
+   "generosa",
+   "irsai-oliver",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zenit"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerjo": "Ezerjó",
+   "generosa": "Generosa",
+   "irsai-oliver": "Irsai Oliver",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 13600.0,
+   "min_planting_density_vines_ha": 3500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine Short text description White wines are green white - straw yellow - gold yellow, at the same time pale or light color, vivid, fresh acidity, floral or fruity and freshness. Types of barrel ripening are mostly lacking. In the case of moderate body weight, they are typically aromatised or characteristic. In the case of wood marking, the variety character is generally well recognised. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 4,6 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosewine Brief description The rosé wines are pink violet salmon (onion shell), pale red, light, fruity, ready for consumption within the year. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total 4,6 tartaric acid content (g / l) acid content: Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Red wine Brief description Red wines are prepared for consumption within the year, with short maceration (5-7 days) and are light, simple, reminiscent of red berries in their scent and flavour....",
+   "original": "Fehérbor Rövid szöveges leírás A fehérborok zöldfehér -szalmasárga -aranysárga, ugyanakkor halvány vagy világos szín, élénk, üde savérzet, virágos illat vagy gyümölcsösség és könnyedség, frissesség jellemzi őket. A hordós érlelés jegyeit többnyire nélkülözik. Közepes testesség esetén jellemzően aromatikusak, illetve karakterisztikusak. Fajtajelölés esetén a fajtajelleg általában jól felismerhető. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,6 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rosébor Rövid szöveges leírás A rozéborok rózsaszín -ibolya -lazac (hagymahéj) –halvány piros színűek, könnyedek, gyümölcsösek, éven belüli fogyasztásra készülnek. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,6 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Vörösbor Rövid szöveges leírás A vörösborok primőr borként, rövid macerációval (5-7 nap), éven belüli fogyasztásra készülnek, könnyűek, egyszerűek, illatukban és zamatukban a piros bogyós gyümölcsökre emlékeztetnek. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1333",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1333_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The microclimate of the production site is determined by the Móri Trench, where the dung and sand mixed with limestone debris formed the brown soil and brown soil. The climate is favourable for the production of grapes, although cooler than the average. Móri wine is usually dry, odour-rich, relatively high alcohol and acid content. The acidity of the wines is mainly ensured by the high lime content of the soils. The point of traditional vine cultivation is that the bunches on the capital are closer to the soil that heats through the sun, which provides favourable access and better quality. The highest weight of the production site is the Ezergood.",
+   "original": "Bor A termőhely mikroklímáját a Móri árok határozza meg, ahol löszön, mészkőtörmelékkel kevert löszön és homokon alakult ki az agyagbemosódásos barna erdőtalaj, illetve barnaföld. Klímája a szőlőtermesztésnek kedvező, bár hűvösebb az átlagnál. A móri bor általában száraz, illat-és zamatgazdag, viszonylag magas alkohol és savtartalmú. A borok savgerincét döntően a talajok magas mésztartalma biztosítja. A hagyományos szőlőművelés lényege, hogy a tőkéken a fürtök közelebb kerülnek a nappal átmelegedő talajhoz, mely kedvező beérést és jobb minőséget biztosít. A termőhely legnagyobb súllyal előforduló fajtája az Ezerjó.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1333",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1333_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "id": "cy-lefkosia",
+ "name": {
+  "local": "Λευκωσία",
+  "translit": "Lefkosia"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CY-A1621",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CY-A1621 — Λευκωσία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5962"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "xynisteri",
+   "ophtalmo",
+   "yiannoudhi",
+   "welschriesling",
+   "chardonnay-blanc",
+   "agiorgitiko",
+   "riesling-weiss",
+   "vertzami",
+   "cabernet-sauvignon",
+   "muscat-of-alexandria",
+   "maratheftico",
+   "pinot-blanc",
+   "flouriko",
+   "cabernet-franc",
+   "semillon",
+   "merlot-noir",
+   "morocanella",
+   "spourtico",
+   "kanella",
+   "promara"
+  ],
+  "unresolved": [
+   {
+    "name": "ΣΟΒΙΝΙΟΝ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΣΕΜΙΓΙΟΝ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΜΕΡΛΟ ΝΟΥΑΡ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΛΕΥΚΑΔΑ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΣΙΑΡΤΟΝΕΥ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΟΦΘΑΛΜΟ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΜΑΡΑΘΕΥΤΙΚΟ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΜΑΤΑΡΟ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΣΙΗΡΑΖ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΜΑΛΑΓΑ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΚΑΠΕΡΝΕ ΦΡΑΝ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΞΥΝΙΣΤΕΡΙ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ΝΤΟΠΙΟ ΜΑΥΡΟ",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Asyrtiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Shiraz",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mataro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1621",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-lefkosia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   33.23212,
+   35.12009
+  ],
+  "bbox": [
+   32.27422,
+   34.56908,
+   34.56859,
+   35.67811
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (CY Kýpros). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1621",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: In red wine crops 2006–2007: Average 13,7 %vol -anagent sugars: Average 2.4 g/l -total sulphuric acid: Average 47,5 mg/l -ptetic acidity: Average 12.9 meq/l -total acidity: Average 65 meq/l Organoleptic characteristics: Wines are characterized by: - aromatic purity - good structure - soft tannins",
+   "original": "Αναλυτικά χαρακτηριστικά: Σε ερυθρούς οίνους εσοδείας 2006 -2007: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,7 %vol -ανάγοντα σάκχαρα: Μέσος όρος 2,4 g/l -ολικό θειώδες οξύ: Μέσος όρος 47,5 mg/l -πτητική οξύτητα: Μέσος όρος 12,9 meq/l -ολική οξύτητα: Μέσος όρος 65 meq/l Οργανοληπτικά χαρακτηριστικά: Οι οίνοι χαρακτηρίζονται από: -αρωματική καθαρότητα -καλή δομή -μαλακές τανίνες",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1621",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: 1. Natural factors: The province of Nicosia is located in the northern part of the areas of Cyprus which is effectively controlled by the Republic of Cyprus and borders the province of Pafos in the south-west, the province of Kyrenia in the north, the province of Larnaca in the southeast, the province of Famagusta in the east and the province of Limassol in the south. 2 The Nicosia area occupies 2.717 km and covers 30% of the whole of Cyprus. Climatic characteristics: Wine-growing areas are mainly placed on the northern slopes of the Troodos mountain range with a relatively mild climate during the summer months and cold in the winter season. Based on measurements from 1991 to 2005, the average daily temperature varies to 15.1 degrees Celsius. The average daily temperature during the summer ranges between 22 and 24.8 degrees Celsius, while in winter ranges between 6 and 7.6 degrees Celsius. Relief/ soil characteristics: mountain terrain relief, intense natural slope at altitudes ranging from 500m to 1300m, with average slope from 20 to 40 , with many ravines and multiple mountain ranges, with volcanic and rocky and barren soils. The soil is usually formed into terraces in order to enable the establishment of vineyards. The average daily sunshine duration is 7.4 hours a day. The average annual rainfall ranges to 721.7mm. The months of December, January, February and March present the highest rainfall while the remaining months show minimal rainfall. 2. Anthropogenic agents: Vineyards occupy the barren and inclined areas resulting in their maintenance being extremely difficult. In this area they meet in the majority vineyards with irregular planting. Elementary measures are taken to combat weeds. The formation of the vineyards is done in a cup shape and the diverse structure consists almost exclusively of Local Black and Xynisteri and to a lesser extent of Marathon. The maximum yields were determined by their own producers (vine growers and winemakers) on the basis of empirical data collected over time and established in 2004 through national decrees. The permitted oenological practices are laid down in Community legislation, but traditional practices concerning acidification, addition of sulphite and clarification and stabilization of wines are mainly applied. ...",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η επαρχία Λευκωσίας βρίσκεται στο βόρειο τμήμα των περιοχών της Κύπρου που ασκεί αποτελεσματικό έλεγχο η Κυπριακή Δημοκρατία και συνορεύει με την επαρχία Πάφου στα νοτιοδυτικά, με την επαρχία Κερύνειας στα βόρεια, με την επαρχία Λάρνακας στα νοτιοανατολικά, με την επαρχία Αμμοχώστου στα ανατολικά και με την επαρχία Λεμεσού στα νότια. 2 Η περιοχή Λευκωσίας καταλαμβάνει 2.717 km και καλύπτει το 30% ολόκληρης της Κύπρου. Κλιματολογικά χαρακτηριστικά: Οι αμπελουργικές περιοχές τοποθετούνται κυρίως στις βόρειες πλαγιές της οροσειράς του Τροόδους με σχετικά ήπιο κλίμα κατά τους καλοκαιρινούς μήνες και ψυχρό τη χειμερινή περίοδο. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 15.1 βαθμούς Κελσίου. Ημέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 22 και 24.8 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 6 και 7.6 βαθμών Κελσίου. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, έντονης φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 500μ μέχρι 1300μ., με μέση ο ο κλίση από 20 έως 40 , με πολλές χαράδρες και πολλαπλές οροσειρές, με ηφαιστειογενή και πετρώδη και άγονα εδάφη. Το έδαφος συνήθως διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 7.4 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 721,7mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Οι αμπελώνες καταλαμβάνουν τις άγονες και επικλινείς περιοχές με αποτέλεσμα η συντήρηση τους να είναι εξαιρετικά δύσκολη. Σε αυτή την περιοχή συναντιούνται στην πλειοψηφία αμπελώνες με ακανόνιστη φύτευση. Στοιχειώδη μέτρα λαμβάνονται για καταπολέμηση των ζιζανίων. Η διαμόρφωση των αμπελώνων γίνεται σε κυπελλοειδές σχήμα και η ποικιλιακή δομή αποτελείται σχεδόν αποκλειστικά από Ντόπιο Μαύρο και Ξυνιστέρι και σε μικρότερο βαθμό από Μαραθεύτικο. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1621",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

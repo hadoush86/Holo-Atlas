@@ -1,0 +1,274 @@
+{
+ "id": "hr-zagorje-medimurje",
+ "name": {
+  "local": "Zagorje – Međimurje"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1662",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1662 — Zagorje – Međimurje",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14965"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-zagorje-medimurje.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.10388,
+   46.19075
+  ],
+  "bbox": [
+   15.59612,
+   45.82686,
+   16.85754,
+   46.55484
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-cortis",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "galbena-uriasa",
+   "gewuerztraminer",
+   "harslevelue",
+   "heunisch-weiss",
+   "johanniter",
+   "kavcina-crna",
+   "kerner",
+   "luglienga-bianca",
+   "manzoni-bianco",
+   "merlot-noir",
+   "merzling",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "muscat-ottonel",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "regent",
+   "riesling-weiss",
+   "rotgipfler",
+   "saint-laurent",
+   "savagnin-blanc",
+   "schiava-grossa",
+   "semillon",
+   "silvaner-gruen",
+   "smudna-belina",
+   "solaris",
+   "staufer",
+   "syrah",
+   "welschriesling",
+   "zacretska-belina",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Gamay Teinturier N",
+    "why": "ambiguous: [4380, 4382]"
+   },
+   {
+    "name": "Kraljevina Crvena Rs",
+    "why": "ambiguous: [9625, 24904]"
+   },
+   {
+    "name": "Veltliner Grüner B",
+    "why": "ambiguous: [12886, 12930]"
+   },
+   {
+    "name": "Veltliner Roter Rs",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Štajerska Belina B",
+    "why": "ambiguous: [5374, 9908]"
+   },
+   {
+    "name": "Belina Hižakovo",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Dišeća Belina Bijela",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Modra Kosovina",
+    "why": "ambiguous homonym in VIVC: ZIMMETTRAUBE BLAU (24493); ZIMMETTRAUBE BLAUSCHWARZ (17807)"
+   },
+   {
+    "name": "Sauvignon",
+    "why": "ambiguous: [1929, 10790]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "blauburger": "Blauburger",
+   "portugieser-blau": "Blauer Portugieser",
+   "blaufraenkisch": "Blaufrankisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "furmint": "Furmint",
+   "gewuerztraminer": "Gewürztraminer",
+   "kavcina-crna": "Kavčina Crna",
+   "kerner": "Kerner",
+   "harslevelue": "Lipovina",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "rotgipfler": "Rotgipfler",
+   "saint-laurent": "Saint Laurent",
+   "savagnin-blanc": "Savagnin Blanc",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Silvaner",
+   "syrah": "Syrah",
+   "schiava-grossa": "Trollinger Blau",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "cabernet-cortis": "Cabernet Cortis",
+   "johanniter": "Johanniter",
+   "merzling": "Merzling",
+   "galbena-uriasa": "Mirkovača",
+   "phoenix": "Phoenix",
+   "regent": "Regent",
+   "smudna-belina": "Smudna Belina",
+   "luglienga-bianca": "Sokol",
+   "solaris": "Solaris",
+   "heunisch-weiss": "Stara Hrvatska Belina",
+   "staufer": "Staufer",
+   "zacretska-belina": "Svetokriška Belina"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1662",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1662_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "Najveći dio površina pod vinogradima nalazi se na brežuljkastim obroncima alpskog sustava, dok se manji dio vinograda smjestio u ravničarskom dijelu. Ovo područje je tijekom neogena i kvartara bilo obala Panonskog mora. Snažnom erozijom peleozojskih kristalnih stijena, mezozoijskih glinovitih vapnenaca i različitih klastita, taložene su raznovrsne gline i sitnozrni pijesci, što je pogodovalo razvoju obradivih tala na tzv. „goricama“. Upravo iz tog razloga, vinogradarstvo ovoga kraja razvijeno je na osojnim padinama zagorskih brežuljaka koji su pokriveni diluvijalnim glinovito-pjeskovitim nanosima. Isto tako, izražena glinovitost tala (vododržnost) pogoduje uzgoju vinove loze, uz dovoljnu godišnju količinu oborina (oko 890 mm) od čega preko 55% oborina padne tijekom vegetacije. Prosječna suma efektivnih temperatura tijekom vegetacije u regiji Zagorje-Međimurje između kreće se od 1250 do 1450 ºC, što omogućava dozrijevanje sorata III. epohe (Graševina, Rajnski rizling, Moslavac, Sauvignon, Ranfol, Chardonnay, Silvanac zeleni, Kraljevina, Pinot bijeli, Pinot sivi, Muškat žuti). Veći dio područja građen je od tercijarnih sedimenata (konglomerata, pješčenjaka, lapora) istaloženih uglavnom u jezerskom okolišu, koji su zbog svoje mekoće tekućicama znatno disecirani tako da je vertikalna raščlanjenost reljefa dosta velika Na svakoj litološkoj podlozi razvile su se bar tri vrste tla, koja se oranjem miješaju i daju jedinstveni profil tla ovisno o mikrolokaciji, a koja je snažno odražavaju u organoleptičkim karakteristikama vina iz tog područja. Utjecaj pojedine mikrolokacije, zajedno s drugim ekološkim čimbenicima i odabirom sorti, imaju odlučujući utjecaj na kvalitetu i organoleptičku specifičnosti (buket) vina iz ove regije. Sve te geološke i klimatske raznolikosti rezultirale su velikim brojem različitih vina, od kojih su svima uobičajene karakteristike svježina, punoća i pitkost. Stvoreno dana 02-08-2016 11:30:01 Postojeći nazivi vina – Tehnička dokumentacija 7 /10 Vino: Ekološki čimbenici, izbor sortimenta, te odgovarajuća tehnologija proizvodnje grožđa, osiguravaju visoki potencijal za proizvodnju vina vrhunske kakvoće. Sudar kontinentalne i alpske klime uzrokuje veće razlike između dnevnih i noćnih temperatura, što pogoduje proizvodnji svježih, pitkih vina s dobrim sadržajem i sastavom kiselina (veći udio jabučne kiseline) kiselina, izraženih voćnih i cvjetnih primarnih aroma. Vina s ovog područja su uglavnom pogodna za potrošnju kao mlada. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1662",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1662_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ }
+}

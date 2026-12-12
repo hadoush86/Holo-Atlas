@@ -1,0 +1,170 @@
+{
+ "id": "gr-ileia",
+ "name": {
+  "local": "Ηλεία",
+  "translit": "Ileia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0140",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0140 — Ηλεία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5187"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "chardonnay-blanc",
+   "robola",
+   "syrah",
+   "carignan-noir",
+   "asproudes",
+   "trebbiano-toscano",
+   "mandilaria"
+  ],
+  "unresolved": [
+   {
+    "name": "Mavroudia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Skiadopoulo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Koliniatiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Refosco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0140",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0140_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-ileia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.55674,
+   37.73517
+  ],
+  "bbox": [
+   21.10524,
+   37.37743,
+   21.99353,
+   38.10214
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR233 Ileia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0140",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0140_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine, semi-dry Analytical characteristics: White dry wine - Minimum alcoholic strength obtained: 11% Vol. - Total alcoholic strength: Minimum 11% Vol. - Minimum natural alcoholic strength: 10.0% Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 - Maximum content of wines in total sulphur dioxide (mg/l):200 White semi-dry wine - Minimum alcohol content: 11% Vol. - Minimum natural alcoholic strength: 10.0% Vol. - Total sugar content (g/l): Minimum 4.5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 - Maximum content of sulphur dioxide wines (total): 250 mg/L** * where the sugar content exceeds 4g/l the conditions laid down in Annex XIV to Commission Regulation (EC) No 607/2009 **when the sugar content exceeds 12g/l the conditions laid down in Annex XIV to Regulation (EC) 607/2009** apply when the sugar content is at least 5g/l Organisational characteristics: Wine of dry white Wines of mild, medium, usually acidity, with the exception of mountain parts of the zone, and with satisfactory aromatic potential. ...",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος Αναλυτικά χαρακτηριστικά: Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11% Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής **όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 12g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής *** όταν η περιεκτικότητα σε σάκχαρα είναι τουλάχιστον ίση με 5g/l Οργανοληπτικά χαρακτηριστικά: Οίνος λευκός ξηρός Οίνοι καλόπιοτοι, μέσης συνήθως οξύτητας, με εξαίρεση τα ορεινά τμήματα της ζώνης, και με ικανοποιητικό αρωματικό δυναμικό. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0140",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0140_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. The name of the PGI zone ‘Ilia’ has been taken from the name of the administrative division (law) the extent of which it occupies. The fertile, medium fertility soil in the lowlands and lower fertility in the mountainous parts of the zone, helped to develop vine growing from ancient times to the present day, with a multitude of references to the vineyards of Ilia in ancient texts and excavation findings associated with the vine and wine production throughout its area (see Table 1). Proceedings of the Scientific Symposium \"Oinos Historos – Vineyard History and Archaeology of the northwestern Peloponnese, Publication of the Mercouri Estate Society S.A., Athens 2001). The myth of the manch of Hercules with the Centaurs on the plateau of Foloi is a well-known mythological reference that interprets the wine growing and production of high quality wines in Ilia during antiquity. During the modern times, with the liberation of Greece from the Ottoman yoke, in Ilia along with the wine growing developed especially, as in the whole North, West and Southwest Peloponnese and the Ionian islands of Zakynthos and Kefalonia, due to its great economic interest. During this period wine and grape vine were cultivated side by side but without a prevailing variety of vines such as Nemea (Agiorgitiko), Achaia (Roditis and Mavrodaphni) and elsewhere, which resulted in the spread of many varieties. The volume of production allowed the operation of a number of wineries, centered in the area of Pyrgos, but not only for the processing of the product in Ilia (Winery of Wine and Wine Company, ASA Winery series, Merkouri Estate Winery, Dafaranos etc.) with a significant volume of exports. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The P.E. zone. Ilia has a large area and its soils, depending on the area vary. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η ονομασία της ζώνης ΠΓΕ «Ηλεία» έχει ληφθεί από το όνομα της διοικητικής διαίρεσης (νομού) την έκταση του οποίου καταλαμβάνει. Το εύφορο, μέσης γονιμότητας έδαφος στα πεδινά και χαμηλότερης γονιμότητας στα ορεινά τμήματα της ζώνης , βοήθησε στην ανάπτυξη της αμπελοκαλλιέργειας από την αρχαιότητα μέχρι σήμερα, με πληθώρα αναφορών για την αμπελόεσσα Ηλεία σε αρχαία κείμενα και ανασκαφικά ευρήματα συνδεδεμένα με την άμπελο και την παραγωγή οίνου σε όλη της έκτασή της (βλ. Πρακτικά Επιστημονικού Συμποσίου «Οίνον Ιστορώ – Αμπελοοινική Ιστορία και Αρχαιολογία της ΒΔ Πελοποννήσου, Έκδοση της Εταιρείας Κτήμα Μερκούρη Α.Ε, Αθήνα 2001) . Ο μύθος της μάχρης του Ηρακλή με τους Κενταύρους στο οροπέδιο της Φολόης είναι μια πολύ γνωστή μυθολογική αναφορά που ερμηνευόμενη παραπέμπει στην αμπελοκαλλιέργεια και την παραγωγή οίνων υψηλής ποιότητας στην Ηλεία κατά την αρχαιότητα. Κατά τους νεώτερους χρόνους , με την απελευθέρωση της Ελλάδας από τον Οθωμανικό ζυγό, στην Ηλεία παράλληλα με την αμπελοκαλλιέργεια αναπτύχθηκε ιδιαίτερα και η σταφιδοκαλλιέργεια, όπως ακριβώς και σε ολόκληρη την Βόρεια, Δυτική και Νοτιοδυτική Πελοπόννησο και τα Ιόνια νησιά της Ζακύνθου και της Κεφαλλονιάς, λόγω του μεγάλου οικονομικού ενδιαφέροντος που παρουσίαζε. Κατά την περίοδο αυτή οινάμπελος και σταφιδάμπελος καλλιεργούντο πλάι πλάι χωρίς όμως επικρατούσα ποικιλία αμπέλου όπως στη Νεμέα (Αγιωργήτικο), Αχαΐα (Ροδίτης και Μαυροδάφνη) και αλλού, γεγονός που είχε σαν αποτέλεσμα την διάδοση πολλών ποικιλιών. Ο όγκος της παραγωγής επέτρεψε τη λειτουργία σειράς οινοποιείων , με κέντρο την περιοχή του Πύργου, αλλά όχι μόνο , για την μεταποίηση του προϊόντος στην Ηλεία (Οινοποιείο Εταιρείας Οίνων και Οινοπνευμάτων , σειρά Οινοποιείων ΑΣΟ , Οινοποιείο του Κτήματος Μερκούρη, Δαφαράνος κλπ.) με σημαντικό όγκο εξαγωγών. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η ζώνη Π.Γ.Ε. Ηλεία έχει μεγάλη έκταση και τα εδάφη της, ανάλογα με την περιοχή ποικίλουν . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0140",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0140_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

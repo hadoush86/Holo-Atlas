@@ -1,0 +1,361 @@
+{
+ "id": "de-franken",
+ "name": {
+  "local": "Franken"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1267",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1267 — Franken",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4645"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-franken.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.23954,
+   49.81201
+  ],
+  "bbox": [
+   9.01904,
+   49.3249,
+   10.96,
+   50.20109
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "accent",
+   "acolon",
+   "albalonga",
+   "allegro",
+   "arnsburger",
+   "auxerrois",
+   "bacchus-weiss",
+   "blauburger",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-carbon",
+   "cabernet-carol",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "fontanara",
+   "freisamer",
+   "goldriesling",
+   "helfensteiner",
+   "helios",
+   "heroldrebe",
+   "hibernal",
+   "hoelder",
+   "huxelrebe",
+   "johanniter",
+   "juwel",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "mariensteiner",
+   "merlot-noir",
+   "merzling",
+   "monarch",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "neronet",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "osteiner",
+   "palas",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "piroso",
+   "portugieser-blau",
+   "prinzipal",
+   "prior",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-weiss",
+   "rondo",
+   "rotberger",
+   "rubinet",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "siegerrebe",
+   "silcher",
+   "silvaner-blau",
+   "silvaner-gruen",
+   "sirius",
+   "solaris",
+   "staufer",
+   "tauberschwarz",
+   "wuerzer",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Früher Roter Malvasier N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Hegel B",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Roter Muskateller Rg",
+    "why": "ambiguous: [8186, 8248, 12931]"
+   },
+   {
+    "name": "Roter Traminer Rs",
+    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "allegro": "Allegro",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blauburger": "Blauburger",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "silvaner-blau": "Blauer Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "bolero": "Bolero",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "fontanara": "Fontanara",
+   "freisamer": "Freisamer",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldriesling": "Goldriesling",
+   "silvaner-gruen": "Grüner Silvaner",
+   "helfensteiner": "Helfensteiner",
+   "helios": "Helios",
+   "heroldrebe": "Heroldrebe",
+   "hibernal": "Hibernal",
+   "huxelrebe": "Huxelrebe",
+   "hoelder": "Hölder",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "mariensteiner": "Mariensteiner",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "muscat-hamburg": "Muskat Trollinger",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "neronet": "Neronet",
+   "nobling": "Nobling",
+   "optima": "Optima 113",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "osteiner": "Osteiner",
+   "palas": "Palas",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "piroso": "Piroso",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "rotberger": "Rotberger",
+   "elbling-rot": "Roter Elbling",
+   "rubinet": "Rubinet",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "silcher": "Silcher",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "staufer": "Staufer",
+   "tauberschwarz": "Tauberschwarz",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Partially Fermented Grape Must",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: 2.1 Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values which must or may be reached for the wine varieties indicated in order to be able to use the designation: 2.1.1 Alcohol content Prädikatswein, which bears the traditional term “Beerenauslese”, “Trockenbeerenauslese” or “Eiswein” min. 5,5 % vol quality wine or Prädikatswein bearing the traditional term ‘Kabinett’, ‘Spätlese’ or ‘Auslese’ min. 7,0 % vol Liqueur wine min. 15 % vol and max. 22 % vol 2.1.2 Natural alcoholic strength by volume Quality wines, quality semi-sparkling wines and sparkling wines psr min. 8.0% vol / 63 °Oe quality wines, for bottling in Bocksbeutel at least. 9.4% vol / 72°Oe Federweiser min. 8,0 % vol / 63 °Oe Products used for the production of liqueur wine min. 12 % vol. 2.1.3 Total alcoholic strength by volume of liqueur wine min. 17.5% vol. 2.1.4 Total alcoholic strength after enrichment Federweiser max. 11,5 % vol. of other wines max. 15 % vol 2.1.5 Total sugar content in accordance with Part A +B of Annex XIV to Regulation (EC) No 607/2009 2.1.6 Total acid wine min. ...",
+   "original": "Analysemerkmale: 2.1 Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu können: 2.1.1 Vorhandener Alkoholgehalt Prädikatswein, der den traditionellen Begriff „Beerenauslese“, „Trockenbeerenauslese“ oder „Eiswein“ trägt mind. 5,5 % vol Qualitätswein oder Prädikatswein, der den traditionellen Begriff „Kabinett“, „Spätlese“ oder „Auslese“ trägt mind. 7,0 % vol Likörwein mind. 15 % vol und max. 22 % vol 2.1.2 Natürlicher Alkoholgehalt Qualitätsweine, Qualitätsperlweine und Sekt b. A. mind. 8,0 % vol / 63 °Oe Qualitätsweine, für eine Abfüllung in Bocksbeutel mind. 9,4 % vol / 72 °Oe Federweißer mind. 8,0 % vol / 63 °Oe Erzeugnisse zur Herstellung von Likörwein mind. 12 % vol 2.1.3 Gesamtalkoholgehalt Likörwein mind. 17,5 % vol 2.1.4 Gesamtalkoholgehalt nach Anreicherung Federweißer max. 11,5 % vol sonstige Weine max. 15 % vol 2.1.5 Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 2.1.6 Gesamtsäure Wein mind. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1267",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area information The Franken winegrowing region is located in the northern area of the Free State of Bavaria and is spatially bordered by the central mountains Spessart, Odenwald, Rhön, Hassberge and Steigerwald. The river system of the Main drains the entire area and is at the same time a striking sign of the region. 8.1 Geology: With the exception of the Vorspessart in the west of the region, where the soils were formed from the upcoming material of the basic mountains – gneis and mica shale – the rock sequences of the geological period of the Triassic (225 to 195 mya) are landscape-forming and formative for Frankenwein. The characteristic layered landscape is formed by the rocks of the Buntsandstein, the Muschelkalke and the Keuper, which slope from west to east, and the surfaces between them. While the surfaces of the flakes, the Mainfränkian plates, are predominantly used agriculturally by loess efforts, stand on the soils of the Buntsandstein, the mollusc lime and the Keuper vines. This spatial juxtaposition of different rocks of the Triassic is unique for viticulture. In the Main Valley, sandy soils are also found due to fluviatile sediments. 8.2 Topography: Due to the meandering course of the main and its tributaries, the steep slopes, which are so characteristic for viticulture and its landscape, were formed on the so-called impact slopes of the Main Valley. These layers generally have a concave mirror-like shape oriented south to west. In many cases, these are still referred to as so-called . \"Blade\" - former drainage channels of the high surface - so that a small-scale and multi-layered structure has been created on individual layers with different microclimates. In the area of the Steigerwald, on the other hand, the clay layers of the Keuper, also facing south and west, form natural geological steps for viticulture 8.3 climate: The Franken winegrowing region lies in the transition zone from the cool temperate, suboceanic to the subcontinental climate. From west to east, the subcontinental climate range is increasing. The signs are dry and hot summers, the wine-growing region Franken counts with under 550 mm average annual precipitation to the driest region of Bavaria. In winter, on the other hand, continental eastern currents ensure a strong cooling with the result of winter frosts and late frosts. ...",
+   "original": "Angaben zum geografischen Gebiet Das Weinbaugebiet Franken liegt im nördlichen Bereich des Freistaats Bayern und wird räumlich eingefasst durch die Mittelgebirge Spessart, Odenwald, Rhön, Hassberge und den Steigerwald. Das Flusssystem des Mains entwässert den gesamten Raum und ist gleichzeitig markantes Kennzeichen der Region. 8.1 Geologie: Mit Ausnahme des Vorspessarts im Westen der Region, dort wurden die Böden aus dem anstehenden Material des Grundgebirges – Gneis und Glimmerschiefer – gebildet, sind die Gesteinsfolgen der erdgeschichtlichen Periode der Trias (225 bis 195 mya) landschaftsbildend und prägend für den Frankenwein. Die charakteristische Schichtstufenlandschaft wird durch die von West nach Ost abfallenden Gesteine des Buntsandsteins, des Muschelkalkes und des Keupers und den dazwischen liegenden Verebnungsflächen geformt. Während die Verebnungsflächen, die mainfränkischen Platten, durch Lößanwehungen überwiegend landwirtschaftlich genutzt werden, stehen auf den Böden des Buntsandsteins, des Muschelkalkes und des Keupers Reben. Dieses räumliche Nebeneinander unterschiedlicher Gesteine der Trias ist für den Weinbau einzigartig. Im Maintal sind durch fluviatile Sedimente auch sandige Böden vorzufinden. 8.2 Topographie: Durch den mäanderartigen Verlauf des Mains und seiner Nebenflüsse wurden die für den Weinbau und seine Landschaft so prägenden Steillagen an den sog. Prallhängen des Maintals heraus geformt. Diese Lagen weisen in der Regel eine süd-bis westlich ausgerichtete hohlspiegelartige Form auf. Vielfach sind diese noch durch sog. „Klingen“-ehemaligen Entwässerungsrinnen der Hochfläche durchbrochen-, so dass eine kleinräumige und vielschichtige Struktur an Einzellagen mit unterschiedlichen Mikroklimata entstanden ist. Im Bereich des Steigerwaldes dagegen bilden die Tonschichten des Keupers, ebenfalls nach Süden und Westen ausgerichtete, natürliche geologische Stufen für den Weinbau 8.3 Klima: Das Weinbaugebiet Franken liegt in der Übergangszone vom kühlgemäßigten, subozeanischen zum subkontinentalen Klima. Von West nach Ost nimmt der subkontinentale Klimabereich zu. Die Kennzeichen sind trockene und heiße Sommer, das Weinbaugebiet Franken zählt mit unter 550 mm durchschnittlicher Jahresniederschlag zu der trockensten Region Bayerns. Im Winter dagegen sorgen kontinentale östliche Strömungen für eine starke Auskühlung mit der Folge von Winterfrösten und Spätfrösten. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1267",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

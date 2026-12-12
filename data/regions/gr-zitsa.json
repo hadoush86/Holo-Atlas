@@ -1,0 +1,149 @@
+{
+ "id": "gr-zitsa",
+ "name": {
+  "local": "Ζίτσα",
+  "translit": "Zitsa"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1532",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1532 — Ζίτσα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7263"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-zitsa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   20.67715,
+   39.76337
+  ],
+  "bbox": [
+   20.60991,
+   39.69227,
+   20.72653,
+   39.83697
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "debina"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "debina": "Debina"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine White Dry Analytical characteristics: - Minimum natural alcoholic strength: — Total alcoholic strength: Minimum 11,0 % vol. 11,0 % vol. - Total sugar content: Maximum 4,0 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 4,8 -Flat acidity expression in acetic acid (g/l) : Maximum 1,08 -Maximum sulphur dioxide content (total): 200 mg/l 1. View: bright yellow-green color to straw. 2. Smell: Apple citrus fruit, pear and white flowers. 3. Taste: Balanced with full body and characteristic for the area acidity. Aftertaste discreetly aromatic with long duration. Wine White Quality Sparkling Dry and Semi-dry Analytical characteristics: 1. Wine White Sparkling Quality Dry - Minimum natural alcoholic strength: — Total alcoholic strength: Minimum 11,5 % vol. 11.5 % vol. - Total sugar content: 17,0 – 32,0 g/l - Total acidity expression in tartaric acid (g/l) : Minimum 4,8 -Flat acidity expression in acetic acid (g/l) : Maximum 1,08 - Overpressure in the bottle: Minimum 3.5 bar - Maximum sulphur dioxide content of wines (total): 185 mg/l 2.White Quality Sparkling Semi-dry Wine - Minimum natural alcoholic strength: 11,0 % vol. ...",
+   "original": "Οίνος Λευκός Ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4,0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,8 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Όψη: φωτεινό κιτρινοπράσινο χρώμα έως αχυρόχρουν. 2. Οσμή: Εσπεριδοειδών μήλου, αχλαδιού και λευκών ανθών. 3. Γεύση: Ισορροπημένη με γεμάτο σώμα και χαρακτηριστική για την περιοχή οξύτητα. Επίγευση διακριτικά αρωματική με μακρά διάρκεια. Οίνος Λευκός Αφρώδης Ποιότητας Ξηρός και Ημίξηρος Αναλυτικά χαρακτηριστικά: 1. Οίνος Λευκός Αφρώδης Ποιότητας Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : 17,0 – 32,0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,8 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Υπέρπιεση στη φιάλη: Ελάχιστη 3,5 bar -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 185 mg/l 2.Λευκός Αφρώδης Ποιότητος Ημίξηρος Οίνος -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1532",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1532_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment for wine Details of the geographical area: a. Quality Debina has been cultivated in the region of Epirus since the 7th century, as historical sources have reported, unmistakably to date. Previously used in spatial winemaking but since the mid-20th century when modern wineries were created in the region, the variety was vinified by modern methods of winemaking resulting in the emergence of all its particularities. It is a variety grown exclusively in Epirus and gives quality wines both dry and sparkling. Specifically, Debina's diversity potential is ideal for the production of white wines. The presence of PDO Zitsa in international competitions and the awards it has received prove the quality of . b. Historical bond The cultivation of the vine in Zitsa is very old. Linguistic and historical evidence suggests that Debina must have been cultivated here since 600 AD. In the IH century Zitsa has already established its reputation as a predominantly wine-growing and wine-producing area, while its wines were famous not only in Epirus but beyond it. Many foreign travelers passed through Zitsa in the early IH century and wrote enthusiastically about its nature and wines. Among them is Lord Byron who dedicated a long poem to Zitsa. . Previously used in spatial winemaking but since the mid-20th century when modern wineries were created in the region, the variety was vinified by modern methods of winemaking resulting in the emergence of all its particularities. c. Cultural, social & economic ties The vine and wine are inextricably tied to the cultural tradition, social and economic life of the people of the region from antiquity to today. This bond continues these days, with the organization of events and workshops that promote wine, as well as the cultural tradition of the place. Local feature of the vineyards of the area is that almost all vineyards in the PDO Zitsa zone area are fenced, because wild boars and other members of the fauna prey on the grapes of the Debina variety. d. Geographical environment and geographical origin The Zitsa wine-growing zone in which PDO Zitsa can be produced is located in Epirus, Ioannina region (see also on the map). It includes six villages : Zitsa, Protopapa, Karitsa, Ligopsia Klimatia, Gavrisii. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον για τον οίνο Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Η Ντεμπίνα καλλιεργείται στην περιοχή της Ηπείρου από τον 7ο αιώνα, όπως αναφέρουν ιστορικές πηγές, ανελλιπώς μέχρι σήμερα. Παλαιότερα χρησιμοποιείτο στην χωρική οινοποίηση αλλά από τα μέσα του 20ου αιώνα όταν δημιουργήθηκαν στην περιοχή σύγχρονα οινοποιεία, η ποικιλία οινοποιήθηκε με σύγχρονες μεθόδους οινοποίησης με αποτέλεσμα την ανάδειξη όλων των ιδιαιτεροτήτων της. Πρόκειται για μια ποικιλία που καλλιεργείται αποκλειστικά στην Ήπειρο και δίνει οίνους ποιότητας τόσο ξηρούς όσο και αφρώδης. Ειδικότερα το ποικιλιακό δυναμικό της Ντεμπίνας είναι ιδανικό για την παράγωγη λευκών οίνων. Η παρουσία του ΠΟΠ Ζίτσα σε διεθνείς διαγωνισμούς και οι βραβεύσεις που έχει αποσπάσει αποδεικνύουν την ποιότητα του . β. Ιστορικός δεσμός Η καλλιέργεια της αμπέλου στη Ζίτσα είναι πολύ παλιά. Γλωσσολογικά και ιστορικά στοιχεία δείχνουν ότι η Ντεμπίνα πρέπει να καλλιεργούνταν εδώ από το 600 μ.χ. Το ΙΗ αιώνα η Ζίτσα έχει ήδη εδραιώσει τη φήμη της σαν κατεξοχήν αμπελουργική και οινοπαραγωγική περιοχή, ενώ οι οίνοι της ήταν ονομαστοί όχι μόνο στην Ήπειρο αλλά και πέρα από αυτή. Πολλοί ξένοι περιηγητές πέρασαν από τη Ζίτσα στις αρχές του ΙΗ αιώνα και έγραψαν με ενθουσιασμό για τη φύση και τα κρασιά της. Ανάμεσα από αυτούς ο Λόρδος Βύρων που αφιέρωσε στη Ζίτσα μακροσκελές ποίημα.. Παλαιότερα χρησιμοποιείτο στην χωρική οινοποίηση αλλά από τα μέσα του 20ου αιώνα όταν δημιουργήθηκαν στην περιοχή σύγχρονα οινοποιεία, η ποικιλία οινοποιήθηκε με σύγχρονες μεθόδους οινοποίησης με αποτέλεσμα την ανάδειξη όλων των ιδιαιτεροτήτων της. γ. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική παράδοση, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Τοπικό χαρακτηριστικό των αμπελώνων της περιοχής είναι ότι σχεδόν όλα τα αμπέλια στην περιοχή της ζώνης ΠΟΠ Ζίτσα είναι περιφραγμένα, γιατί τα αγριογούρουνα και τα άλλα μέλη της πανίδας ορέγονται τα σταφύλια τηςποικιλίας Ντεμπίνα. δ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση Η αμπελουργική ζώνη Ζίτσας μέσα στην οποία μπορεί να παραχθεί η ΠΟΠ Ζίτσα βρίσκεται στην Ήπειρο, περιοχή Ιωαννίνων (βλέπε και στον χάρτη). Περιλαμβάνει έξι χωριά : Ζίτσα, Πρωτόπαπα, Καρίτσα, Λιγοψιά Κληματιά, Γαβρισιοί. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1532",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1532_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

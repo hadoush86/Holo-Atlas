@@ -1,0 +1,211 @@
+{
+ "id": "fr-coteaux-du-lyonnais",
+ "name": {
+  "local": "Coteaux du Lyonnais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0202",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0202 — Coteaux du Lyonnais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2661"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-lyonnais.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.67869,
+   45.8258
+  ],
+  "bbox": [
+   4.45259,
+   45.55766,
+   4.81249,
+   45.87871
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "gamay-teinturier-de-bouze",
+   "gamay-teinturier-de-chaudenay",
+   "pinot-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-teinturier-de-bouze": "Gamay De Bouze",
+   "gamay-teinturier-de-chaudenay": "Gamay De Chaudenay",
+   "gamay-noir": "Gamay",
+   "pinot-blanc": "Pinot Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay de Bouze",
+      "id": "gamay-teinturier-de-bouze"
+     },
+     {
+      "name": "Gamay de Chaudenay",
+      "id": "gamay-teinturier-de-chaudenay"
+     }
+    ]
+   }
+  ],
+  "roles_version": "8 septembre 2011",
+  "proportion_rules": {
+   "text": "2 La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : Le cépage pinot blanc B est autorisé uniquement en mélange de plants dans les vignes, et sa proportion totale est limitée à 30 % au sein de chaque parcelle. b) - Vins rouges et rosés : La proportion des cépages accessoires gamay de Bouze N et gamay de Chaudenay N, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2424",
+   "title": "Cahier des charges (PDO-FR-A0202, eAmbrosia attachment 2424)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red, rosé or white dry wines. Wines have a minimum natural alcoholic strength by volume of 10.5%. The wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.50%. Red wines, with the exception of wines which may qualify for the entry 'early' or 'new', have at the packaging stage a maximum malic acid content of 0.4 grams per litre. Finished wines, ready for consumption, present the following analytical standards: White wines Red wines Rosé wines ANALYSIS Maximum content of fermentable sugars 3 2 3 (glucose + fructose) (grams per litre) Unpackaged wines eligible for the entry \"first\" or \"new\" have a maximum volatile acidity content of 10.2 milliequivalents per litre. The levels of total acidity, volatile acidity and sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The red wines are quiet dry wines in bright colour, fragrant, fruity, with a moderate tannic structure, able to be appreciated in \"first\" for the earliest cuvées. However, the majority of wines claim their quality the following year and allow 1 to 3 years of aging in bottle. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges, rosés ou blancs. Les vins ont un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50%. Les vins rouges, à l’exception des vins susceptibles de bénéficier de la mention « primeur » ou « nouveau », présentent au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation, présentent les normes analytiques suivantes : PARAMÈTRE Vins blancs Vins rouges Vins rosés ANALYTIQUE Teneur maximale en sucres fermentescibles 3 2 3 (glucose + fructose) (grammes par litre) Les vins non conditionnés susceptibles de bénéficier de la mention « primeur » ou « nouveau » présentent une teneur maximale en acidité volatile de 10,2 milliéquivalents par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont des vins tranquilles secs à la couleur vive, parfumés, fruités, à structure tannique modérée, aptes à être appréciés en « primeur » pour les cuvées les plus précoces. Toutefois, la majorité des vins affirment leur qualité l’année suivante et s’autorisent 1 année à 3 années de vieillissement en bouteille. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0202",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0202_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the designation of origin \"Coteaux du Lyonnais\" extends over the eastern edge of the Massif Central, near the city of Lyon. It is bounded by: -The valleys of the Turdine and the Azergues and the vineyard of the \"Beaujolais\", to the north; -The Rhône and its tributary the Saône, in the east; -The Monts du Lyonnais (934 meters), west; -The Gier valley and the vineyards of the \"Côtes du Rhône\", in the south; It is part of 49 communes in the Rhône department. The landscape is characterized by a set of hills covered with various crops, orchards, meadows, groves where the best situations are planted in vines, between 200 meters altitude from the slope overlooking the River and 550 meters altitude on the first slopes of the Monts du Lyonnais. The substrates of the geographical area form 3 large geological groups: -the primary formation of the Massif Central dominate with eruptive (granites) and metamorphic rocks (gnesiss, schists), most often acidic, giving by alteration of \"sandy or sandy-clay arenas\"; -in the north-east limit, the small massif of Mont d'Or consists of secondary sedimentary formations (calcareous and marne); -in the south-east, on the banks of the Rhone, a bench with granite substrate is covered with morainic deposits deposited by the quaternary alpine glaciers; These are sometimes coarse stones more or less clayy. The soils of these substrates are light and sandy. They are generally of poor fertility but favour moderate production of good quality grapes. Mont d'Or is characterized by limestone soils, sometimes rich in clay, less filtering, drainage being ensured thanks to the slope. On the moraines, the soils are thin, often leached and force the vine to draw deep water and nutrients. The geographical area enjoys a temperate ocean climate. It is characterized by a moderate rainfall (835 mm per year) well distributed during the year and an average annual temperature close to 11°C. The western mountains stop part of the ocean rains and soften the general climate. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine « Coteaux du Lyonnais » s’étend sur la bordure orientale du Massif Central, près de la ville de Lyon. Elle est délimitée par : -Les vallées de la Turdine et de l’Azergues et le vignoble du « Beaujolais », au nord ; -Le Rhône et son affluent la Saône, à l’est ; -Les Monts du Lyonnais (934 mètres), à l’ouest ; -La vallée du Gier et le vignoble des « Côtes du Rhône », au sud ; Elle s’inscrit ainsi sur le territoire de 49 communes du département du Rhône. Le paysage se caractérise par un ensemble de collines recouvertes de cultures variées, vergers, prairies, bosquets où les meilleures situations sont plantées en vigne, entre 200 mètres d’altitude depuis le talus dominant le Fleuve et 550 mètres d’altitude sur les premières pentes des Monts du Lyonnais. Les substrats de la zone géographique forment 3 grands ensembles géologiques : -les formation primaires du Massif Central dominent avec des roches éruptives (granites) et métamorphiques (gneiss, schistes), le plus souvent acides, donnant par altération des « arènes sableuses ou sablo-argileuses » ; -en limite nord-est, le petit massif du Mont d’Or est constitué de formations sédimentaires secondaires (calcaires et marnes) ; -au sud-est, en bordure du Rhône, une banquette au substrat granitique est recouverte de dépôts morainiques déposés par les glaciers alpins quaternaires ; il s'agit de cailloutis parfois grossiers plus ou moins argileux. Hérités de ces substrats, les sols sont légers et argilo-sableux. Ils sont généralement d’une fertilité médiocre mais favorables à une production modérée de raisins de bonne qualité. Le Mont d'Or se caractérise par des sols calcaires, parfois riches en argile, moins filtrants, le drainage étant assuré grâce à la pente. Sur les moraines, les sols sont maigres, souvent lessivés et obligent la vigne à aller puiser en profondeur eau et éléments nutritifs. La zone géographique bénéficie d’un climat océanique tempéré. Il est caractérisé par une pluviométrie modérée (835 millimètres par an) bien répartie au cours de l'année et une température moyenne annuelle proche de 11°C. Les Monts de l’ouest arrêtent une partie des pluies océaniques et adoucissent le climat général. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0202",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0202_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

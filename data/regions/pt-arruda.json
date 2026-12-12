@@ -1,0 +1,207 @@
+{
+ "id": "pt-arruda",
+ "name": {
+  "local": "Arruda"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1471",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1471 — Arruda",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5556"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-arruda.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -9.09601,
+   38.97358
+  ],
+  "bbox": [
+   -9.19625,
+   38.91286,
+   -8.94043,
+   39.03583
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "arinto",
+   "cabernet-sauvignon",
+   "caladoc",
+   "camarate-tinto",
+   "castelao",
+   "chardonnay-blanc",
+   "fernao-pires",
+   "graciano",
+   "jaen-tinto",
+   "jampal",
+   "planta-fina",
+   "rabo-de-ovelha",
+   "ratinho",
+   "sauvignon-blanc",
+   "seara-nova",
+   "syrah",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "viosinho",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Rei B",
+    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caladoc": "Caladoc",
+   "camarate-tinto": "Camarate",
+   "castelao": "Castelão",
+   "chardonnay-blanc": "Chardonnay",
+   "fernao-pires": "Fernão Pires",
+   "jaen-tinto": "Jaen",
+   "jampal": "Jampal",
+   "rabo-de-ovelha": "Rabo De Ovelha",
+   "ratinho": "Ratinho",
+   "sauvignon-blanc": "Sauvignon",
+   "seara-nova": "Seara Nova",
+   "syrah": "Syrah",
+   "tinta-barroca": "Tinta Barocca",
+   "graciano": "Tinta Miúda",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "viosinho": "Viosinho",
+   "vital": "Vital"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Arruda wines Analytical characteristics: DO Arruda wines shall have a minimum alcoholic strength of: Red wine – 11,5% White wine – 11% For the other elements, wines shall bear the characteristics defined for table wines in general. Organoleptic characteristics: From an organoleptic point of view, Arruda wines must meet the appropriate requirements for colour, clarity, aroma and taste to be defined by rules of procedure in the CVR. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. As regards taste, organoleptic descriptions are accepted: Simple Flavor of Attack - with slight imbalance (vestiges of tannin, acid) and balanced (perfect infusion) and Flavour Final Complex -taste with a certain distinction, without defects and some persistence, distinct flavor, without defects and with persistence, distinct flavor, without defects and very persistent and very distinct and very persistent flavor. The wines must be clear; the white wine must be coloured between citrus and golden straw and the red wine must be coloured between ruby and garnet.",
+   "original": "Vinhos DO Arruda Características analíticas: Os vinhos da DO Arruda devem ter um título alcoométrico volúmico mínimo de: Vinho tinto – 11,5 % Vinho branco – 11% Em relação aos restantes elementos, os vinhos devem apresentar as características definidas para os vinhos de mesa em geral. Características organolépticas: Do ponto de vista organoléptico, os vinhos Arruda devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, a definir por regulamento interno na CVR. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. Relativamente ao sabor, são aceites como descritivos organolépticos: Sabor Simples de Ataque -com ligeiro desequilíbrio (vestígios de tanino, de ácido) e equilibrado (fusão perfeita) e Sabor Complexo Final -sabor com certa distinção, sem defeitos e alguma persistência, sabor distinto, sem defeitos e com persistência, sabor distinto, sem defeitos e muito persistente e sabor muito distinto e muito persistente. Os vinhos devem apresentar-se límpidos; o vinho branco deve apresentar cor entre citrino e palha dourado e o vinho tinto deve apresentar cor entre rubi e granada.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1471",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1471_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wines of the Arruda Details of the geographical area: Vineyards intended for DO Arruda wines shall be or shall be installed on normal brown limestone soils or thin mares and sandstone parabars and with the recommended exposure for the production of quality wines. Product data: The white wines DO Arruda are aromatic, manifesting a slight fruity and flavoured, denoting a slight acid that gives it the characteristic breed of this denomination. The red wines DO Arruda generally denote an early evolution, quickly acquiring a velvety and a very typical softness of the wines of this ARRUDA. Cause: The vineyards in the geographical area of the Arruda print to the landscape unmistakable traces especially with the spring where the greens manifest themselves exuberant or in the autumn where the yellow of the white grape varieties or the red of the dyemakers exhaust the shades of the richest palette of a painter. It is a region that is characterized by an atmosphere of Atlantic maritime influence, with a predominantly hillside relief, the acidification of the land influences the quality of the wines, which in whites is manifested by their aromatic nature and with a slight acidul, while red wines appear velvety and with a very typical softness that distinguishes them from the other regions.",
+   "original": "Vinhos DO Arruda Elementos relativos à área geográfica: As vinhas destinadas aos vinhos DO Arruda devem estar ou ser instaladas em solos calcários pardos normais ou parabarros de margas e arenitos finos e com a exposição aconselhável para a produção de vinhos de qualidade. Dados sobre o produto: Os vinhos brancos DO Arruda são aromáticos, manifestando um ligeiro frutado e com sabor, denotando um ligeiro acídulo que lhe confere a raça característica desta denominação. Os vinhos tintos DO Arruda denotam de um modo geral uma precoce evolução, adquirindo rapidamente um aveludado e uma macieza bem típicos dos vinhos desta ARRUDA. Nexo causal: As vinhas que se encontram na área geográfica DO Arruda imprimem à paisagem traços inconfundíveis sobretudo com a primavera onde os verdes se manifestam exuberantes ou no Outono onde o amarelo das castas brancas ou o vermelho das tintureiras esgotam os tons da mais rica paleta de um pintor. É uma região que se caracteriza por apresentar um clima de influência marítima atlântica, com um relevo um predominantemente de encosta, a acidentação dos terrenos influencia a qualidade dos vinhos, que nos brancos se manifesta pelo seu cariz aromático e com um ligeiro acidulo, enquanto que os vinhos tintos se apresentam aveludados e com uma macieza bem típica e que os distingue das restantes regiões.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1471",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1471_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

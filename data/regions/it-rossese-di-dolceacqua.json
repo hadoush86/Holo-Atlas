@@ -1,0 +1,188 @@
+{
+ "id": "it-rossese-di-dolceacqua",
+ "name": {
+  "local": "Rossese di Dolceacqua",
+  "alt": [
+   "Dolceacqua"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0358",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0358 — Rossese di Dolceacqua / Dolceacqua",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5110"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-rossese-di-dolceacqua.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.65522,
+   43.88971
+  ],
+  "bbox": [
+   7.50141,
+   43.78001,
+   7.78007,
+   43.99841
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "alicante-42205",
+   "barbera-nera",
+   "barsaglina",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "dolcetto",
+   "merlot-noir",
+   "pollera-nera",
+   "sangiovese",
+   "syrah",
+   "tibouren",
+   "vermentino-nero"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "alicante-42205": "Alicante",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "ciliegiolo": "Ciliegiolo",
+   "dolcetto": "Dolcetto",
+   "merlot-noir": "Merlot",
+   "pollera-nera": "Pollera Nera",
+   "tibouren": "Rossese",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "vermentino-nero": "Vermentino Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rossese di Dolceacqua or Dolceacqua Short description textual color ruby red garnet if aged, intense but delicate, characteristic, soft taste, aromatic, warm alcoholic strength total minimum: 12,00% vol; extract not reducer minimum: 23,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Rossese di Dolceacqua o Dolceacqua superiroe Short description textual color ruby red garnet if aged, intense but delicate, characteristic, soft taste, aromatic, warm volume alcoholic title minimum: 13,00% vol; extract not reducer minimum: 23,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Rossese di Dolceacqua o Dolceacqua Breve descrizione testuale Colore rosso rubino granato se invecchiato, odore vinoso intenso, ma delicato, caratteristico, sapore morbido, aromatico, caldo titolo alcolometrico volumico totale minimo: 12,00% vol; estratto non riduttore minimo: 23,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rossese di Dolceacqua o Dolceacqua superiroe Breve descrizione testuale Colore rosso rubino granato se invecchiato, odore vinoso intenso, ma delicato, caratteristico, sapore morbido, aromatico, caldo titolo alcolometrico volumico totale minimo: 13,00% vol; estratto non riduttore minimo: 23,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0358",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0358_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Rossese of Dolceacqua or Dolceacqua Pedoological aspects: more present marine sediments with sandstone composition, presence of seas. Coarse texture in the case of sandstone, fine texture in the case of marnosis. Topographical aspects: included between 0 and 2100 m s.l.m. with prevailing altitude between 200 and 500 m Climate aspects: average temperature of the affected area equal to 13°C. Max rainfall in December with 115 mm, Min of rainfall in July with average 17 mm, average annual rainfall of about 680 mm Human factors relevant to the commercial documentation link between Ventimiglia and Genoa port, dating back to 1258-59, cites remarkable quantities of red wine “Vermiglio” certainly the primitive model of the current Rossese",
+   "original": "Rossese di Dolceacqua o Dolceacqua Aspetti pedologici: maggiormente presenti sedimenti marini a composizione arenacea, presenza di marne. Tessitura franco grossolana nel caso di arenacei, tessitura fine nel caso di marnosi. Aspetti topografici:compresa tra lo 0 e i 2100 m s.l.m. con quota prevalente tra 200 e 500 m Aspetti climatici:temperatura media dell’area interessata pari a 13°C.Max piovosità a dicembre con 115 mm, Min di piovosità a luglio con 17 mm medi, precipitazioni medie annue di circa 680 mm Fattori umani rilevanti per il legame documentazione commerciale tra Ventimiglia e porto di Genova, risalente al 1258-59, cita quantità notevoli di vino rosso “Vermiglio” certamente il primitivo modello dell’attuale Rossese",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0358",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0358_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

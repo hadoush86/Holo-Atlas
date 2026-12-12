@@ -1,0 +1,233 @@
+{
+ "id": "cz-ceske",
+ "name": {
+  "local": "české"
+ },
+ "country": "CZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CZ-A0900",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CZ-A0900 — české",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8229"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "vrboska",
+   "veritas",
+   "veltliner-gruen",
+   "malvasia-22968",
+   "gewuerztraminer",
+   "silvaner-gruen",
+   "saint-laurent",
+   "sevar",
+   "savilon",
+   "sauvignon-blanc",
+   "welschriesling",
+   "riesling-weiss",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-blanc",
+   "rubinet",
+   "rinot",
+   "palava",
+   "neuburger",
+   "neronet",
+   "nativa",
+   "muscat-ottonel",
+   "mopr",
+   "mueller-thurgau-weiss",
+   "portugieser-blau",
+   "merlot-noir",
+   "malverina",
+   "lena",
+   "laurot",
+   "kofranka",
+   "kerner",
+   "pinot-precoce-noir",
+   "irsai-oliver",
+   "hibernal",
+   "fratava",
+   "blaufraenkisch",
+   "florianka",
+   "erilon",
+   "dornfelder",
+   "domina",
+   "devin",
+   "chardonnay-blanc",
+   "cerason",
+   "cabernet-sauvignon",
+   "cabernet-moravia",
+   "cabernet-dorsa",
+   "blauburger",
+   "auxerrois",
+   "aurelius",
+   "ariana",
+   "andre",
+   "odesskii-chernyi",
+   "agni",
+   "acolon",
+   "bojanka-bela",
+   "hans",
+   "portugieser-grau",
+   "veltliner-fruehrot",
+   "savagnin-blanc",
+   "prachttraube"
+  ],
+  "unresolved": [
+   {
+    "name": "Veltlínské červené rané (syn. Malvasier",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tramín červený (syn. Tramín",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sylvánské zelené (syn. Sylvánské",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ryzlink rýnský (syn. Rheinriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Modrý Portugal (Blauer Portugieser",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Frankovka (syn. Lemberger",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bílý Portugal",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Damascenka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Modrava",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mladen",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ryzlink buketový",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rulenka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Veltlínské červenobílé",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tramín Cervený",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ranuše muškátová",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CZ-A0900",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CZ-A0900_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cz/cz-ceske.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.58301,
+   49.99782
+  ],
+  "bbox": [
+   12.10024,
+   48.94247,
+   16.86327,
+   51.0547
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (CZ05 Severovýchod, CZ04 Severozápad, CZ032 Plzeňský kraj, CZ02 Střední Čechy, CZ01 Praha). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CZ-A0900",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CZ-A0900_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "white Czech terrestrial wine A brief text description of the Czech Regional Wine is made of grapes harvested on the vineyard suitable for quality wine specified areas which have been harvested in the same wine region. The yield per hectare of grapes must not be exceeded 14 t / ha. Grapes for the production of quality wine must reach a sugar content of at least 14 ° NM. Wine must comply with the quality requirements laid down in the implementing legislation. White terrestrial wines are characterized by a delicate fruity-floral aroma. White quality wine acidity is distinctive, fresh, spicy. The taste of white quality wines is delicate, harmonious with fruity tones. General analytical characteristics Maximum total alcoholic strength (% vol.): Minimum actual alcoholic strength (% vol.): Minimum total acidity: Maximum content of 30 volatile acids (in milliequivalents per litre): Maximum total sulphur dioxide (in milligrams per litre): Red Czech terrestrial wine Brief text description of the Czech terrestrial wine is made from grapes harvested on the vineyard suitable for quality wine of the specified regions which have been harvested in the same wine region. The yield per hectare of grapes must not be exceeded 14 t / ha. Grapes for the production of quality wine must reach a sugar content of at least 14 ° NM. Wine shall comply with the quality requirements laid down in the implementing legislation....",
+   "original": "bílé české zemské víno Stručný textový popis České zemské víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Nesmí být překročený hektarový výnos hroznů 14 t/ha. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 14°NM. Víno musí splňovat jakostní požadavky stanovené prováděcím právním předpisem. Bílá zemská vína se vyznačují jemným ovocitě-květinovým aroma. Kyselinka bílých jakostních vín je výrazná, svěží, pikantní. Chuť bílých jakostních vín je jemná, harmonická s ovocitými tóny. Všeobecné analytické vlastnosti Maximální celkový obsah alkoholu (v % objemových): Minimální skutečný obsah 4,5 alkoholu (v % objemových): Minimální celková kyselost: Maximální obsah 30 těkavých kyselin (v miliekvivalentech na litr): Maximální celkový obsah oxidu siřičitého (v miligramech na litr): červené české zemské víno Stručný textový popis České zemské víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Nesmí být překročený hektarový výnos hroznů 14 t/ha. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 14°NM. Víno musí splňovat jakostní požadavky stanovené prováděcím právním předpisem. …",
+   "lang": "cs",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CZ-A0900",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CZ-A0900_sd0.txt. Machine translation (Argos Translate, offline) of the official Czech text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

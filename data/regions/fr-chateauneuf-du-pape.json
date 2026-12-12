@@ -1,0 +1,233 @@
+{
+ "id": "fr-chateauneuf-du-pape",
+ "name": {
+  "local": "Châteauneuf-du-Pape"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0144",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3028",
+     "title": "Cahier des charges (PDO-FR-A0144, eAmbrosia attachment 3028)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 mai 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1567 of 16 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3028",
+     "title": "Cahier des charges (PDO-FR-A0144, eAmbrosia attachment 3028)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0144 — Châteauneuf-du-Pape",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 162"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chateauneuf-du-pape.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.87243,
+   44.05912
+  ],
+  "bbox": [
+   4.79241,
+   44.03235,
+   4.88912,
+   44.108
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Picardan B",
+    "why": "ambiguous: [527, 1612]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-gris": "Piquepoul Gris",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 35.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 35.0,
+     "ceiling_hl_ha": 35.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3028",
+    "title": "Cahier des charges (PDO-FR-A0144, eAmbrosia attachment 3028)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 16 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3028",
+    "title": "Cahier des charges (PDO-FR-A0144, eAmbrosia attachment 3028)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Châteauneuf-du-Pape\" are still wines which are available in red and white wines. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. At the stage of bulk packaging or transaction: -The wines have a fermentable sugar content (glucose + fructose) of less than or equal to 3 grams per litre, if the natural alcoholic strength by volume is less than 14 %, and less than or equal to 4 grams per litre, if the natural alcoholic strength by volume is greater than or equal to 14 %; -Red wines have a volatile acidity of not more than 18.37 milliequivalents per litre and a modified colour intensity of not less than 4. -The wines have a minimum natural alcoholic strength by volume of 12.5%. -White wines do not exceed, after enrichment, the total alcoholic strength by volume of 14.5%. The total acidity and sulphur dioxide levels shall be those laid down by Community legislation. Organoleptic characteristics The wines of the appellation of origin \"Châteauneuf-du-Pape\" are quiet and dry wines. Grapes from a list of eighteen grape varieties, often completed within one parcel, make it possible to produce white and red wines. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Châteauneuf-du-Pape\" sont des vins tranquilles qui se déclinent en vins rouges et blancs. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Au stade du conditionnement ou de la transaction en vrac : -Les vins présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre, si le titre alcoométrique volumique naturel est inférieur à 14 %, et inférieure ou égale à 4 grammes par litre, si le titre alcoométrique volumique naturel est supérieur ou égal à 14 % ; -Les vins rouges présentent une acidité volatile inférieure ou égale à 18,37 milliéquivalents par litre et une intensité colorante modifiée supérieure ou égale à 4. -Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. -Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5 %. Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins de l’appellation d’origine « Châteauneuf-du-Pape » sont des vins tranquilles et secs. Les raisins issus d’une liste de dix-huit cépages, souvent complantés au sein d’une même parcelle, permettent d’élaborer des vins blancs et des vins rouges. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0144",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0144_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Inscribed within the Rhodanian corridor, the geographical area of the controlled designation of origin \"Châteauneuf-du-Pape\" is located on the left bank of the Rhone, about fifteen kilometers north of the commune of Avignon, west of the plain of Comtat vendient. In the heart of the sedimentary basin of the Rhône Valley, the geographical area is marked mainly by the depositional seat of the marine molasses of the Miocene resting, to the west, on the important formations of massive limestones of the Urgonian, forming a plateau at about a hundred meters above sea level, and by its covering of coarse alluvions of the Rhône, deposited on this plateau at the end of the Pliocene. These \"Villafranchien Terraces\", emblematic of \"Châteauneuf-du-Pape\" are made up of rolled stones of alpine origin, frequently of high size and often on high thicknesses. The result is more or less deep, stony soils with many rolled pebbles mixed with a reddish clay matrix. The molasses deposited successively by the incursions of the Miocene and Pliocene seas outcrop on the northeast sector, highlighting soils of sandy, safrous, and red sandstone of the Comtat. The landscape is thus inscribed on a relief of terraces and slopes, sculpted by the alternating episodes of erosion and alluvialisation. It is dominated by the cultivation of the vine. The Mediterranean climate is under the influence of the Mistral, a cold and dry wind coming from the North, favoring sunshine and reducing rainfall (less than 650 millimetres per year). This area is one of the driest in the Rhône Valley, with a strong sunshine of about 2800 hours a year, especially during the summer period, conducive to the maturity of the berries. The geographical area covers the territory of 5 communes in the department of Vaucluse: Bédarrides, Châteauneuf-du-Pape, Courthézon, Orange and Sorgues. A description of the human factors contributing to the connection of the origin of the vineyard probably dates back to at least the eleventh century. The cultivation of the vine grew from the 14th century onwards, with the installation of the Holy See in Avignon, and especially during the reign of John XXII (1316 – 1334). The domain is directly under the authority of the pope. John XXII built the castle, his \"secondary residence\", of which the remains remain. It contributes significantly to the growth of the vineyard and the reputation of its wines. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Inscrite au sein du couloir rhodanien, la zone géographique de l’appellation d’origine contrôlée « Châteauneuf-du-Pape » est située sur la rive gauche du Rhône, à une quinzaine de kilomètres au nord de la commune d’Avignon, à l’ouest de la plaine du Comtat venaissin. Au cœur du bassin sédimentaire que constitue la Vallée du Rhône, la zone géographique est principalement marquée par l’assise de dépôt de molasse marine du Miocène s’appuyant, à l’ouest, sur les importantes formations de calcaires massifs de l’Urgonien, formant un plateau aux environs de cent mètres d’altitude, et par son recouvrement d’alluvions grossières du Rhône, déposées sur ce plateau à la fin du Pliocène. Ces « Terrasses du Villafranchien», emblématiques de « Châteauneuf-du-Pape » sont constituées de cailloux roulés de provenance alpine, fréquemment de forte dimension et souvent sur de fortes épaisseurs. Il en résulte des sols plus ou moins profonds, caillouteux avec de nombreux galets roulés mêlés à une matrice argileuse rougeâtre. Les molasses déposées successivement par les incursions des mers du Miocène et du Pliocène affleurent sur le secteur nord-est, mettant en évidence des sols de texture sableuse, safres, et grès roux du Comtat. Le paysage s’inscrit ainsi sur un relief de terrasses et de pentes, sculpté par l’alternance d’épisodes d’érosion et d’épisodes d’alluvionnement. Il est dominé par la culture de la vigne. Le climat méditerranéen est sous influence du Mistral, vent froid et sec venant du Nord, favorisant l’ensoleillement et réduisant la pluviométrie (moins de 650 millimètres par an). Ce secteur est l’un des plus secs de la vallée du Rhône, avec un fort ensoleillement d’environ 2800 heures par an, notamment pendant la période estivale, propice à la maturité des baies. La zone géographique couvre ainsi le territoire de 5 communes du département du Vaucluse : Bédarrides, Châteauneuf-du-Pape, Courthézon, Orange et Sorgues. Description des facteurs humains contribuant au lien ème L’origine du vignoble remonte, sans doute, au moins au XI siècle. La culture ème de la vigne se développe cependant à partir du XIV siècle, avec l’installation du Saint Siège à Avignon, et notamment sous le règne de Jean XXII (1316 – 1334). Le domaine relève directement de l’autorité du pape. Jean XXII y fait construire le château, sa « résidence secondaire », dont demeurent encore les vestiges. Il contribue de façon importante à l’essor du vignoble et à la renommée de ses vins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0144",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0144_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

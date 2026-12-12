@@ -1,0 +1,221 @@
+{
+ "id": "it-etna",
+ "name": {
+  "local": "Etna"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0780",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0780 — Etna",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5523"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-etna.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.0773,
+   37.68326
+  ],
+  "bbox": [
+   14.70579,
+   37.40548,
+   15.22682,
+   37.9609
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albanello",
+   "ansonica",
+   "carricante",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "chenin-blanc",
+   "fiano",
+   "garganega",
+   "glera",
+   "grillo",
+   "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-dubrovacka",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "montonico-bianco",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "pinot-blanc",
+   "planta-fina",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Minnella Bianca B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albanello": "Albanello",
+   "ansonica": "Ansonica",
+   "carricante": "Carricante",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chenin-blanc": "Chenin",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, white, upper. Short description of textual color: straw yellow, sometimes with light golden or green reflections; smell: delicate, characteristic; taste: dry, fresh, harmonious, soft. minimum total volume alcoholic strength: 11.50 % vol; extract not reduced minimum : 18.0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): «Etna» white Short description textual title alcoholic total volume minimum: 11.50% vol; total acidity: minimum 5.5 g/l; extract not reduced minimum: 18.0 g/l; color: straw yellow, sometimes with light golden reflections; smell: delicate, characteristic; taste: dry, fresh, harmonious. ...",
+   "original": "«Etna» bianco, bianco superiore. Breve descrizione testuale colore: giallo paglierino, talvolta con leggeri riflessi dorati o verdolini; odore: delicato, caratteristico; sapore: secco, fresco, armonico, morbido. titolo alcolometrico volumico totale minimo: 11,50 % vol; estratto non riduttore minimo : 18,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Etna» bianco Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale: minimo 5,5 g/l; estratto non riduttore minimo: 18,0 g/l; colore: giallo paglierino, talvolta con leggeri riflessi dorati; odore: delicato, caratteristico; sapore: secco, fresco, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0780",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0780_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Etna DOC Etna is in prov. of Catania: 20 Municipalities at the Etna slopes, variable climate and soil create a high quality of production. It was the first recognized Sicilian DOC. The climate here is tropical. Nerello Mascalese and Carricante are grown in the DOC Etna area up to high altitudes. The vineyards in the areas of steep slope are cultivated on terraces kept by dry lava stone walls. All wines have pleasing, harmonious, elegant aromas. The composition of volcanic soils and their minerality improves the longevity of wines. It is the later area in Sicily for the maturation of the grapes; the harvest is made from September until the end of October.",
+   "original": "Etna La DOC Etna è in prov. di Catania: 20 Comuni alle falde dell’Etna, clima variabile e suolo creano un’alta qualità delle produzioni. E’ stata la prima DOC siciliana riconosciuta. Il terreno è vulcanico, il clima temperato. Il Nerello Mascalese e il Carricante si coltivano nell’area DOC Etna fino a quote alte. I vigneti nelle zone di forte pendenza sono coltivati su terrazze tenute da muretti a secco di pietra lavica. Tutti i vini possiedono aromi gradevoli, armonici, eleganti. La composizione dei suoli vulcanici e la loro mineralità migliora la longevità dei vini. E’ la zona più tardiva in Sicilia per la maturazione delle uve; la raccolta si effettua da settembre fino alla fine di ottobre.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0780",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0780_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

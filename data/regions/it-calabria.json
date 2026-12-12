@@ -1,0 +1,171 @@
+{
+ "id": "it-calabria",
+ "name": {
+  "local": "Calabria"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0637",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0637 — Calabria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4806"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-of-alexandria",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "alicante-42205",
+   "aglianico",
+   "gaglioppo",
+   "guarnaccia",
+   "guardavalle",
+   "greco-nero",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorello",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "marsigliana-nera",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca",
+   "magliocco-canino",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "welschriesling",
+   "prunesta",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0637",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0637_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-calabria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.64404,
+   39.02536
+  ],
+  "bbox": [
+   15.63222,
+   37.91655,
+   17.19099,
+   40.13556
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF65 Reggio di Calabria, ITF64 Vibo Valentia, ITF63 Catanzaro, ITF62 Crotone, ITF61 Cosenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0637",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0637_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Calabria White Short description textual color: straw yellow discharge; smell: pleasing, characteristic; taste: fresh, harmonious. minimum total volume alcoholic strength: 10.5% vol; extract not reducer minimum: 14 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Calabria Bianco passito Short description textual color: intense straw yellow,; smell: intense, characteristic; taste: sweet, delicate. minimum total volume alcoholic strength: 14% vol; extract not reducer minimum: 24 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Calabria Rosso Short description textual color: red more or less load; smell: vinous, characteristic; flavor: harmonic, typical. minimum total volume alcoholic strength: 11% vol; extract not reducer minimum: 18 g/l. ...",
+   "original": "Calabria Bianco Breve descrizione testuale colore: giallo paglierino scarico; odore: gradevole, caratteristico; sapore: fresco, armonico. titolo alcolometrico volumico totale minimo: 10,5% vol; estratto non riduttore minimo: 14 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Calabria Bianco passito Breve descrizione testuale colore: giallo paglierino intenso,; odore: intenso, caratteristico; sapore: dolce, delicato. titolo alcolometrico volumico totale minimo: 14% vol; estratto non riduttore minimo: 24 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Calabria Rosso Breve descrizione testuale colore: rosso più o meno carico; odore: vinoso, caratteristico; sapore: armonico, tipico. titolo alcolometrico volumico totale minimo: 11% vol; estratto non riduttore minimo: 18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0637",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0637_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine, sparkling wine and sparkling wine Short description The geographical area delimited includes the entire administrative territory of the Calabria Region, wet to the east from the Ionian Sea, to the west from the Tyrrhenian and bordering to the north with the mountains of the chicken, to the south we find the majestic group of Sila, the chain of the Serre and finally the Aspromonte. The wine production in this area boasts solid and millenary traditions, which can be traced back to contacts with the Greek people during the first millennium A.C.. The grapes are cultivated in the middle and high hill and all the wines have chemical-physical characteristics balanced in its types, while the flavor and smell are found prevalent aromas typical of the vines.",
+   "original": "Vino, vino spumante e vino frizzate Breve descrizione La zona geografica delimitata comprende l’intero territorio amministrativo della Regione Calabria, bagnato ad oriente dal mar Ionio, ad occidente dal Tirreno e confinante a nord con i monti del pollino, più a sud troviamo il maestoso gruppo della Sila, la catena delle Serre ed infine l’Aspromonte. La produzione vitivinicola in questa area vanta tradizioni solide e millenarie, riconducibili addirittura ai contatti con il popolo greco durante il primo millennio A.C.. Le uve sono coltivate nella media e alta collina e tutti i vini presentano caratteristiche chimico-fisiche equilibrate nelle sue tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0637",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0637_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

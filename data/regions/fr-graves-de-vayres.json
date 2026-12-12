@@ -1,0 +1,167 @@
+{
+ "id": "fr-graves-de-vayres",
+ "name": {
+  "local": "Graves de Vayres"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0927",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0927 — Graves de Vayres",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8015"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-graves-de-vayres.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.33569,
+   44.89363
+  ],
+  "bbox": [
+   -0.3522,
+   44.86224,
+   -0.28092,
+   44.91434
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-blanc",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-blanc": "Merlot Blanc",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "verdot-petit": "Petit Verdot",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red and white wines. The wines have a minimum alcoholic strength by volume of : COLOUR OF THE WINE VOLUMIC ALCOOMETERIC TITLE Minimum natural Minimum Acquis Red wine 10, 5% White wine (dry) 10, 5% White wine (other) 11 % 10, 5% Red wines do not exceed, after enrichment, the total alcoholic strength by volume of 13.5%. Dry white wines do not exceed, after enrichment, the total alcoholic strength by volume of 13%. Other white wines shall not exceed, after enrichment, the total alcoholic strength by volume of 15%. Any batch of red wine marketed (in bulk or packaged) has a malic acid content of 0.3 grams or less per litre. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges et blancs. Les vins présentent un titre alcoométrique volumique minimum de : COULEUR DES VINS TITRE ALCOOMÉTRIQUE VOLUMIQUE Naturel minimum Acquis minimum Vins rouges 10, 5 % Vins blancs (secs) 10, 5 % Vins blancs (autres) 11 % 10, 5 % Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. Les vins blancs secs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les autres vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 15 %. Tout lot de vin rouge commercialisé (en vrac ou conditionné) présente un teneur en acide malique inférieure ou égale à 0,3 gramme par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0927",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0927_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is located on the left bank of the Dordogne, west of Libourne, in the department of Gironde. This geographical area, which is part of the Bordelais vineyard, enjoys an oceanic climate where sea entrances play an important thermoregulatory role. At the edge of the river, the vineyard benefits from the moderating effects of the water body, but also from a particular mesoclimate, due to the steeper relief of the opposite bank and the proximity of the Fronsac terre. The geographical area covers the territory of the communes of Vayres and Arveyres. The landscape is marked by the wine plateau, to the south, and the alluvial plain, to the northeast of Arveyres, in the convex loop of the meander of the Dordogne, dedicated to populace, cereal crops and pastures. The wine plateau, deeply cut, in the north-south direction, by two tributaries of the Dordogne, the Gestas and the Souloire, which flow in the heart of two wooded damp valleys, dominates the concave bank of the Dordogne. The two towns of the communes are located on it. Its average altitude ranges from 20 metres to 30 metres and has a slight general slope north/northeast towards the river. On the substrate composed of sandy clays and siliceous gravels, very sandy beige soils have developed, or, when the silt cover layer decreases, argilo-gravelous soils whose large stony and gravelous fraction is coated in ochre clay. Easy to work, these well-drained, slightly leached and generally low-acid soils are conducive to vine cultivation. b) – Description of the human factors contributing to the link At the crossroads between the Roman road leading from Bordeaux to Lyon and the Dordogne waterway, the Romans, who arrived about 50 BC, created a large rural estate. Around, a village of fishermen, potters and weavers settles. The village, at the confluence of the Dordogne and Gestas, takes the name Varatedo, \"Grand Passage\". The first vines were probably planted at that time in Vayres. From 1154 to 1453 Vayres was one of the English possessions in Guyenne, and numerous battles took place around the Castle, which was fortified during that period. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est située sur la rive gauche de la Dordogne, à l’ouest de Libourne, dans le département de la Gironde. Cette zone géographique inscrite dans le vignoble Bordelais, bénéficie d’un climat océanique où les entrées maritimes jouent un rôle thermorégulateur important. En bordure du fleuve, le vignoble profite des effets modérateurs de la masse d'eau, mais aussi d'un mesoclimat particulier, dû au relief plus escarpé de la rive opposée et à la proximité du tertre de Fronsac. La zone géographique s’étend sur le territoire des communes de Vayres et Arveyres. Le paysage est marqué par le plateau viticole, au sud, et la plaine alluviale, au nord-est d’Arveyres, dans la boucle convexe du méandre de la Dordogne, vouée aux peupleraies, aux cultures de céréales et aux pâturages. Le plateau viticole, profondément entaillé, dans le sens nord-sud, par deux affluents de la Dordogne, le Gestas et la Souloire, qui coulent au cœur de deux vallons humides boisés, domine la rive concave de la Dordogne. Les deux bourgs des communes sont implantés dessus. Son altitude moyenne oscille entre 20 mètres et 30 mètres, et il présente une légère pente générale vers le nord/nord-est, en direction de la rivière. Sur le substratum composé d’argiles sableuses et de graviers siliceux, se sont développés des sols de couleur beige, très sableux, ou, lorsque la couche de recouvrement de limons diminue, des sols argilo-graveleux dont l’importante fraction caillouteuse et graveleuse est enrobée dans une argile ocre. Faciles à travailler, ces sols bien drainés, légèrement lessivés et généralement peu acides sont favorables à la culture de la vigne. b) – Description des facteurs humains contribuant au lien Au carrefour entre la voie romaine menant de Bordeaux à Lyon et la voie navigable de la Dordogne, les romains, arrivés vers l’an 50 avant J.C., créent un grand domaine rural. Autour, un village de pêcheurs, de potiers et de tisserands s’installe. Le village, au confluent de la Dordogne et du Gestas, prend le nom de Varatedo, « Grand Passage ». Les premières vignes sont probablement plantées à cette époque à Vayres. De 1154 à 1453, Vayres fait partie des possessions anglaises en Guyenne, et de nombreuses batailles se déroulent autour du Château, qui est fortifié au cours cette période. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0927",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0927_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

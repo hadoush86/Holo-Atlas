@@ -1,0 +1,196 @@
+{
+ "id": "ro-iasi",
+ "name": {
+  "local": "Iaşi"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0139",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0139 — Iaşi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4848"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-iasi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.43459,
+   47.1869
+  ],
+  "bbox": [
+   27.19264,
+   47.0041,
+   27.76288,
+   47.36964
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "arcas",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "golia-23549",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sarba",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "arcas": "Arcaş",
+   "muscat-a-petits-grains-rouges": "Busuioacă De Bohotin",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "golia-23549": "Golia",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling De Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "sarba": "Şarba"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 85.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"IASI\" must have the following composition characteristics: -actual alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): -18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; -20 milliequivalents per litre or 1,2 g / l, for red wines; -25 milliequivalents per litre, depending on the use of traditional terms -non-reducing extract: minimum 17 g / l for white wines and 18g / l for total sugar, glucose + fructose, g / l, depending on the maximum of the maximum of the maximum number of the active ingredients of the products; Organoleptic characteristics: 1. Muscat Ottonel: * Appearance: clear, balanced * Color: yellow-straw or intense yellow, without traces of oxidation * Smell: typical, very strong muscat flavor, which evolves by short-term ageing in a very complex bouquet. * Taste: typical bite, strong. 2....",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. ”IAŞI” trebuie să prezinte următoarele caracteristici de compoziţie : -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l; -aciditate volatilă (acid acetic): -18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; -20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; -25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale -extract sec nereducător: minim 17 g/l pentru vinuri albe şi 18g/l pentru vinuri roşii -zaharuri totale, glucoză+fructoză, g/l, in funcţie de tipul vinului; -dioxid de sulf total, maxim : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; Caracteristici organoleptice: 1. Muscat Ottonel: * Aspect: limpede, echilibrat * Culoare: galben-pai sau galben intens, fără urme de oxidare * Miros: aroma tipică de muscat, foarte pregnantă, care evoluează prin învechire de scurtă durată într-un buchet foarte complex. * Gust: tipic de muscat, puternic. 2. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0139",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0139_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link to geographical area Geographical detail: The Iaşi vineyard is situated in the east-north-east of the Moldovan Podisului, in the area of contact of the Moldavian hill plain with the Central Moldavian Podish, marked by the imposing \"Coastal of the Iasi.\" Administratively, Iaşi vineyard is found in the county of the same name. The lithological substrate is characterized by the presence of pleistocene loess deposits, as well as the clay-brown and sandy faciosis belonging to the bessarabian. The texture of the solidification sediment resulting from the lithological deposits above is predominantly clay. Soile. representative of this vineyard are: cambic cernosiomas, grey soils, regosos and anthropogenic soils. The religion is located in two large steps, corresponding to the two geomorphological subunits of the Moldovan Podish, which are contacted in the vineyard area, namely the Moldavian Plain and the Moldovan Central Podish. The Moldavian plain is characterized by a relief of hills and smooth plateaus, with an average altitude of 150m. The Central Moldavian plateau, represented by the Coast of Iasi, has an altitude of 300-350 m. participate, through the volume and quality of surface and underground waters, only with the \"satisfactory\" qualification within the wine ecosystem here. Bahia through its lower course and Prut through its middle course are the collectors of relatively short streams with reduced annual flows. Laves in the area are multipurpose anthropogenic creations, including irrigation. The groundwater, intercepted through wells or discharged through springs, is relatively low and does not correspond to an accessible quality category. The climate is tempered continental with excessive nuances, as a consequence of the position of interference between the moderate continental climate of the Central Moldavian Podish and the excessive continental climate of the Moldavian Plain. 0 The average annual temperature is 9.4 C, the sum of the temperatures of the 0 vegetation period being 3159 C, with a sunstroke of 1450 hours in the same period. The precipitation sum is 562 mm, with 366 mm during the vegetation period. The oenoclimatic aptitude index is worth 4403. Product details: The wines obtained in the Iaşi vineyard are generally supple wines, not very acidic, little extractive, not very alcoholic, the most characteristic being the Aligote obtained in Tomesti, the White Feteasca and the Ottonel Muscat in Bucium and the Black Feteasca in Uricani which seems to have appeared even in the Uricani area following popular selection of Vitis silvestrys Gmel....",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Podgoria Iaşi este situată în est-nord-estul Podişului Moldovenesc, în zona de contact a Câmpiei colinare a Moldovei cu Podişul Central Moldovenesc, contact marcat de impunătoarea ”Coastă a Iaşilor”. Administrativ, podgoria Iaşi se găseşte în judeţul cu acelaşi nume. Substratul litologic se caracterizează prin prezenţa depozitelor de loess pleistocen, precum şi a faciesului argilo-marnos şi nisipos aparţinând bessarabianului. Textura sedimentelor de solificare, rezultate din depozite litologice de mai sus este predominant argiloasă. Solurile. reprezentative pentru această podgorie sunt: cernoziomurile cambice, solurile cenuşii, regosolurile şi solurile antropice. Relieful se dispune în două trepte mari, corespondente celor două subunităţi geomorfologice ale Podişului Moldovei care se contactează în aria podgoriei, respectiv Câmpia Moldovei şi Podişul Central Moldovenesc. Câmpia Moldovei se caracterizează printr-un relief de coline şi de platouri netede, cu o altitudine medie de 150m. Podişul Central Moldovenesc, reprezentat de Coasta Iaşului, are o altitudine de 300-350 m. Hidrografia. participa, prin volumul şi calitatea apelor de suprafaţa şi subterane, doar cu calificativul ”satisfăcător” în cadrul ecosistemului viticol de aici. Bahluiul prin cursul său inferior şi Prutul prin cursul său mijlociu constituie colectorii unor pâraie relativ scurte şi cu debite anuale reduse. Lavurile din zona sunt creaţii antropice cu scopuri multiple, inclusiv pentru irigaţii. Apele freatice, interceptate prin fântâni sau descarcate prin izvoare, au debite relativ reduse şi nu corespund unei categorii de calitate accesibilă. Climatul este temperat continental cu nuanţe excesive, consecinţă a poziţiei de interferenţă între climatul moderat continental al Podişului Central Moldovenesc şi cel excesiv continental al Câmpiei Moldovei. 0 Temperatura medie anuală este de 9,4 C, suma temperaturilor din perioada de 0 vegetaţie fiind de 3159 C, cu o insolaţie de 1450 ore în aceeaşi perioadă Suma precipitaţiilor este de 562 mm, cu 366 mm în perioada de vegetaţie. Indicele de aptitudine oenoclimatică este în valoare de 4403. Detalii privind produsul: Vinurile obţinute în podgoria Iaşi sunt în general vinuri suple, nu foarte acide, puţin extractive, nu foarte alcoolice, cele mai caracteristice fiind Aligote-ul obţinut la Tomeşti, Feteasca albă şi Muscat Ottonelul din Bucium şi Feteasca neagră de la Uricani care pare-se, chiar în arealul Uricani a apărut în urma selecţiei populare din specia Vitis silvestrys Gmel. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0139",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0139_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

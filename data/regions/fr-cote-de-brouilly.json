@@ -1,0 +1,200 @@
+{
+ "id": "fr-cote-de-brouilly",
+ "name": {
+  "local": "Côte de Brouilly"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1027",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1027 — Côte de Brouilly",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2763"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cote-de-brouilly.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.66421,
+   46.11614
+  ],
+  "bbox": [
+   4.64008,
+   46.0981,
+   4.67402,
+   46.11927
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Melon",
+      "id": "melon"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5188",
+   "title": "Cahier des charges (PDO-FR-A1027, eAmbrosia attachment 5188)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 61.0,
+   "min_planting_density_vines_ha": 6000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5188",
+    "title": "Cahier des charges (PDO-FR-A1027, eAmbrosia attachment 5188)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red dry wines. The wines have a minimum natural alcoholic strength by volume of 10.5%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. At the packaging stage, the wines have a maximum malic acid content of 0.4 grams per litre. Finished wines, ready for consumption, present the following analytical standards: Analytical parameter Content Maximum content of fermentable sugars 3 (glucose and fructose) (grams per litre) Maximum content of volatile acidity 14.17 (milliequivalents per litre) The total acidity and sulphur dioxide levels are those laid down by Community legislation. Organoleptic characteristics The Côte de Brouilly is a still red wine. Young, it presents a dress of a beautiful purple red that evolves towards garnet red. On the nose, it has floral and fruity notes that evolve towards spicy notes over time. In the palate, it is fruity, full-bodied and marked by a certain minerality.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation, présentent les normes analytiques suivantes : Paramètre analytique Teneur Teneur maximale en sucres fermentescibles 3 (glucose et fructose) (grammes par litre) Teneur maximale en acidité volatile 14,17 (milliéquivalents par litre) Les teneurs en acidité totale et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le « Côte de Brouilly » est un vin rouge tranquille. Jeune, il présente une robe d’un beau rouge violacé qui évolue vers le rouge grenat. Au nez, il présente des notes florales et fruitées qui évoluent vers des notes épicées avec le temps. En bouche, il est fruité, corsé et marqué par une certaine minéralité.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1027",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1027_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area lies on the slopes of \"Mont Brouilly\", in the heart of the \"Beaujolais\" vineyard. A true lighthouse on an ocean of vineyards, Mont Brouilly is a small mountain detached from the eastern edge of the \"Monts du Beaujolais\", 40 kilometres north of Lyon and 15 kilometres from Villefranche-sur-Saône. The geographical area thus covers the territory of the municipalities of Cercié, Odenas, Quincié-en-Beaujolais and Saint-Lager, in the Rhône department. Within the \"Monts du Beaujolais\", the \"Mont Brouilly\" is characterized very clearly by its geological nature consisting of porphyres (massive metamorphic rocks), locally called \"blue stones\", and granite, on the lower part of the slopes facing west and northwest. The slope exposed to the rising, located in the territory of the commune of Saint-Lager, carries half of the vineyard. The one exposed at midday is on the territory of the commune of Odenas, setting it on the territory of the commune of Quincié-en-Beaujolais and the north slope on the territory of the commune of Cercia. On this last slope, the vineyard's location does not exceed 350 meters altitude, while it reaches 400 meters altitude everywhere else. The soils are thin, very stony and clayy on \"blue stones\", sandy and very filtering on granites. The climate is a degraded and temperate oceanic climate, subject to clear continental influences (summer storms, winter icing fogs) and especially southern (summer heat, maximum rainfall in autumn and spring). Protected from the winds coming from the west by the \"Monts du Beaujolais\", more than 80% of the vineyard is exposed to the rising and midday. From dawn, the first rays of the sun warm and illuminate the hillside. The location of the vineyard on the hillsides allows it to escape most often from spring frosts, the morning fogs of the Saône plain, to enjoy maximum sunshine and to drain quickly any excesses of rain (b) – Description of the human factors contributing to the link The name \"Brouilly\" seems to come from the name of a Roman lieutenant, BRULIUS, who, in the fourth century, would have settled on the slopes of the \"mount\" by planting there some vine feet. The development of the vine, however, is attested to in the eleventh century and makes the \"Côte de Brouilly\" one of the oldest vineyards of the \"Beaujolais\". ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique repose sur les versants du « Mont Brouilly », au coeur du vignoble du « Beaujolais ». Véritable phare sur un océan de vignes, le « Mont Brouilly » est une petite montagne détachée de la bordure orientale des « Monts du Beaujolais », à 40 kilomètres au nord de Lyon et à 15 kilomètres de Villefranche-sur-Saône. La zone géographique couvre ainsi le territoire des communes de Cercié, Odenas, Quincié-en-Beaujolais et Saint-Lager, dans le département du Rhône. Au sein des « Monts du Beaujolais », le « Mont Brouilly » se caractérise très nettement par sa nature géologique constituée de porphyres (roches métamorphiques massives), appelés localement « pierres bleues », et de granite, sur la partie basse des versants orientés vers l’ouest et le nord-ouest. Le versant exposé au levant, situé sur le territoire de la commune de Saint-Lager, porte la moitié du vignoble. Celui exposé au midi se trouve sur le territoire de la commune d’Odenas , le couchant sur le territoire de la commune de Quincié-en-Beaujolais et la pente nord sur le territoire de la commune de Cercié. Sur cette dernière pente, l’implantation du vignoble de dépasse pas l’altitude de 350 mètres, alors qu’elle atteint 400 mètres d’altitude partout ailleurs. Les sols sont maigres, très caillouteux et argileux sur les « pierres bleues », sableux et très filtrants sur les granites. Le climat est un climat océanique dégradé et tempéré, soumis à de nettes influences continentales (orages d’été, brouillards givrants l’hiver) et surtout méridionales (chaleur estivale, maximum pluviométrique à l’automne et au printemps). Protégé des vents venant de l’ouest par les « Monts du Beaujolais », plus de 80 % du vignoble est exposé au levant et au midi. Dès l’aube, les premiers rayons du soleil réchauffent et illuminent le coteau. L’implantation du vignoble sur les coteaux, lui permet d’échapper le plus souvent aux gelées printanières, aux brouillards matinaux de la plaine de la Saône, de profiter d’un maximum d’ensoleillement et de drainer rapidement les excès éventuels de pluie b) – Description des facteurs humains contribuant au lien Le nom « Brouilly » semble provenir du nom d’un lieutenant romain, BRULIUS qui, ème au IV siècle, se serait installé sur les pentes du « mont » en y plantant quelques pieds de vigne. Le développement de la vigne n’est cependant attesté ème qu’au XI siècle et fait de la « Côte de Brouilly » l’un des plus anciens vignobles du « Beaujolais ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1027",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1027_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

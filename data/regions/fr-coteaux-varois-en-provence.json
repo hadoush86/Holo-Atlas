@@ -1,0 +1,284 @@
+{
+ "id": "fr-coteaux-varois-en-provence",
+ "name": {
+  "local": "Coteaux Varois en Provence"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0725",
+  "status": "registered",
+  "year_created": {
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+     "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 26 mars 1993 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1782 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+     "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0725 — Coteaux Varois en Provence",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 142"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-varois-en-provence.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.01039,
+   43.32579
+  ],
+  "bbox": [
+   5.68664,
+   43.2532,
+   6.32633,
+   43.61668
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "monastrell",
+   "semillon",
+   "syrah",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tibouren": "Tibouren",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Tibouren N. clairette"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Ugni"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "clairette-blanche",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. RÈGLES DE PROPORTION A COULEUR DES VINS L'EXPLOITATION DISPOSITIONS GENERALES - La proportion de cépages principaux est supérieure ou égale à 80 % de l'encépagement ; - 2 cépages principaux au moins sont présents dans l'encépagement, la proportion de chacun de ces cépages est inférieure ou égale à 90 % de Vins rouges et rosés l'encépagement ; - L'encépagement des parcelles destinées à la production des vins rosés pourra en outre comporter les cépages énumérés dans la production des vins blancs dans une proportion inférieure ou égale à 20 % de l'encépagement. - La proportion du cépage vermentino B est supérieure ou égale à 30 % de l'encépagement ; - La proportion du cépage semillon B est inférieure Vins blancs ou égale à 30 % de l'encépagement ; - La proportion du cépage ugni blanc B est inférieure ou égale à 25 % de l'encépagement. DISPOSITION PARTICULIERE Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, exploitant moins de 1,5 hectare en appellation d'origine contrôlée et dont l'exploitation respecte une proportion de cépages principaux supérieure ou égale à 50 % de l'encépagement pour la couleur considérée.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+   "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+    "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 5 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+    "title": "Cahier des charges (PDO-FR-A0725, eAmbrosia attachment 5886)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Coteaux Varois en Provence\" are still wines that are available in red, rosé and white wines. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The wines have, after fermentation, a fermentable sugar content (glucose + fructose) equal to or less than : White and rosé wines : 4 g/l Red wines : 3 g/l The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. The wines have a minimum natural alcoholic strength by volume of 11%. Organoleptic characteristics The rosy, dry wines, with the dress of a frank and lively pink, make the part beautiful to the Provencal trio of grape varieties cinsaut N, grenache N and syrah N and are characterized by aromas of fresh fruits and frequently red fruits. Some spicy notes, or \"garrigue\" reminiscent of thyme, rosemary, broom, juniper,..., sometimes enrich the complexity of the aromatic profile. These wines have a nice balance between freshness and palate structure. The red wines come mainly from the harmonious assembly of the Grenache N, Syrah N and Mourvèdre N. ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Coteaux varois en Provence\" sont des vins tranquilles qui se déclinent en vins rouges, rosés et blancs. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à : Vins blancs et rosés : 4 g/l Vins rouges : 3 g/l Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins présentent un titre alcoométrique volumique naturel minimum de 11%. Caractéristiques organoleptiques Les vins rosés, secs, à la robe d’un rose franc et vif, font la part belle au trio provençal de cépages cinsaut N, grenache N et syrah N et se caractérisent par des arômes de fruits frais et fréquemment de fruits rouges. Quelques notes épicées, ou de « garrigue » rappelant le thym, le romarin, le genêt, le genévrier,…, viennent parfois enrichir la complexité du profil aromatique. Ces vins présentent un bel équilibre entre fraîcheur et structure en bouche. Les vins rouges sont issus principalement de l’assemblage harmonieux des cépages grenache N, syrah N et mourvèdre N. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0725",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0725_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area belongs to the natural region of \"Calcareous Provence\". Located in the south by the mountains of Toulonnais and Sainte-Baume, in the east, by the bar of Saint-Quinis, in the north, by the plateaux of Canjuers, in the west, by Mount Aurélien and the fall of the Sainte-Victoire, it is distinguished by marked reliefs which culminate between 600 meters and more than 1000 meters of altitude for the massif of the Sainte-Baume. It covers the territory of 28 communes in the department of Var, grouped around Brignoles. Within the geographical area, the precisely defined parcels for the collection of grapes are part of the vineyard's establishment. Its geology and topography are characterized, on the one hand, by a series of clay-calk folds oriented from east to west, alternating with areas of \"gravettes\" (local term for stony alluvials and collusions) and, on the other hand, by a high plateau consisting of triasic formations in which the main rivers of the Var come from. The altitude of the vineyard, between 350 meters and 500 meters for the highest plots, as well as the presence of limestone rock massifs that stop maritime influences, give the Mediterranean climate of the geographical area a more continental character, illustrated by the implantation of green oak in the region of Brignoles and pubescent oak further north. Annual precipitation ranges from 700 mm to 900 mm and average temperatures fluctuate around 13°C. Autumn and spring are often very mild. Summers are characterized by temperatures sometimes torrid during the day, tempered by cooler nights. Winters are very cold and harsh, more marked than in the rest of the Provençal region. The winery, nestled between the wooded limestone massifs, is established on the bottoms of decalcification clay and on the foothills of the limestone slopes covered with stony collusions. The valleys are narrow and the basins are individualized at different altitudes. It is surrounded by the geographical area of the controlled appellation of origin \"Côtes de Provence\" and that of the controlled appellation of origin \"Coteaux d'Aix-en-Provence\" but distinguishes by the nature of its soils only limestone (or argilo-calcaires) and by its cooler climate. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique appartient à la région naturelle de la « Provence calcaire ». Ceinturée au sud par les monts du Toulonnais et de la Sainte-Baume, à l’est, par la barre de Saint-Quinis, au nord, par les plateaux de Canjuers, à l’ouest, par le mont Aurélien et la retombée de la Sainte-Victoire, elle se distingue par des reliefs marqués qui culminent entre 600 mètres et plus de 1000 mètres d’altitude pour le massif de la Sainte-Baume. Elle s’étend sur le territoire de 28 communes du département du Var, regroupées autour de Brignoles. Au sein de la zone géographique, les parcelles précisément délimitées pour la récolte des raisins s’inscrivent dans les usages d’implantation du vignoble. Sa géologie et sa topographie sont caractérisées d’une part, par une série de plissements argilo-calcaires orientés d'est en ouest qui alternent avec des zones de « gravettes » (terme local désignant les alluvions et colluvions caillouteux) et de silex, d’autre part, par un haut plateau constitué de formations triasiques au sein duquel les principaux cours d'eau du Var prennent leur source. L'altitude du vignoble, comprise entre 350 mètres et 500 mètres pour les plus hautes parcelles, ainsi que la présence des massifs rocheux calcaires qui arrêtent les influences maritimes, confèrent au climat pourtant méditerranéen de la zone géographique un caractère plus continental, illustré par l’implantation du chêne vert dans la région de Brignoles et du chêne pubescent plus au nord. Les précipitations annuelles varient de 700 millimètres à 900 millimètres et les températures moyennes oscillent autour de 13°C. Les automnes et les printemps sont souvent très doux. Les étés sont caractérisés par des températures parfois torrides au cours de la journée, tempérées par des nuits plus fraîches. Les hivers sont très froids et rigoureux, plus marqués que dans le reste de la région provençale. Le territoire viticole, niché entre les massifs calcaires boisés, est établi sur les fonds d’argile de décalcification et sur le piémont des versants calcaires recouverts de colluvions caillouteux. Les vallées sont étroites et les bassins sont individualisés à des altitudes diverses. Il est entouré par la zone géographique de l’appellation d’origine contrôlée « Côtes de Provence » et celle de l’appellation d’origine contrôlée « Coteaux d’Aix-en-Provence » mais s’en distingue par la nature de ses sols uniquement calcaires (ou argilo-calcaires) et par son climat plus frais. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0725",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0725_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "it-murgia",
+ "name": {
+  "local": "Murgia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0600",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0600 — Murgia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4922"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "fiano",
+   "grillo",
+   "greco-nero",
+   "greco",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "riesling-weiss"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0600",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-murgia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.60686,
+   41.02622
+  ],
+  "bbox": [
+   15.87026,
+   40.69199,
+   17.39944,
+   41.36186
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF42 Bari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0600",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) IGP “Murgia”, White also with the specification of the vine</p> Short text description Color: straw yellow more or less intense; Odor: pleasant, delicate; Flavour: fresh, dry to dry; Total volume alcohol content minimum 10.50% vol. Extract not reducer minimum 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Sparkling wine (4) IGP “Murgia”, White sparkling also with the specification of the vine Short text description Spuma: fine and persistent; Color: straw yellow more or less intense with any golden reflections; Odore: fragrant, complex, characteristic of refermentation; Flavour: fresh, savoury, fine, harmonious, to the loving; Total volume alcohol content minimum:9,50% vol. Extract not reducer minimum 14.0 g/l. ...",
+   "original": "Vino (1) IGP “Murgia”, Bianco anche con la specificazione del vitigno</p> Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco ad abboccato; Titolo alcolometrico volumico totale minimo:10,50% vol. Estratto non riduttore minimo:15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino spumante (4) IGP “Murgia”, Bianco spumante anche con la specificazione del vitigno Breve descrizione testuale Spuma: fine e persistente; Colore: giallo paglierino più o meno intenso con eventuali riflessi dorati; Odore: fragrante, complesso, caratteristico della rifermentazione; Sapore: fresco, sapido, fine, armonico, fino all’amabile; Titolo alcolometrico volumico totale minimo:9,50% vol. Estratto non riduttore minimo:14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0600",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGP wine “Murgia”: sparkling wine; raisins; novello; Passed. The area “Murgia” has different characteristics from a historical and naturalistic point of view. The wine with the vine, has very ancient origins, a link that has always characterized together with the oil the culture and tradition of this region. Documents, historical findings, the finding of vinary amphorae proves incompetable of the connection and interaction existing between human/environmental and the quality and peculiar characteristics of the wine “Murgia”, both white, red or pink, testify how the intervention of man in the territory in question has, over the centuries, handed down before, developed then, the traditional techniques of cultivation of the vine and enological.",
+   "original": "Vino IGP “Murgia”: spumante; frizzante; uve stramature; novello; passito. L’areale “Murgia”: presenta caratteristiche differenti da un punto di vista storico e naturalistico. Il vino con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all'olio la cultura e la tradizione di questa regione. Documenti, reperti storici, il ritrovamento di anfore vinarie prova inconfutabile della connessione ed interazione esistente tra umani/ambientali e la qualità e le peculiari caratteristiche del vino “Murgia”, sia esso bianco, rosso o rosato, testimoniano come l’intervento dell’uomo nel territorio in questione abbia, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0600",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

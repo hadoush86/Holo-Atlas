@@ -1,0 +1,310 @@
+{
+ "id": "it-circeo",
+ "name": {
+  "local": "Circeo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0700",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0700 — Circeo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6169"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-circeo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.97994,
+   41.39199
+  ],
+  "bbox": [
+   12.71967,
+   41.22198,
+   13.31371,
+   41.56187
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abbuoto",
+   "aglianico",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "bellone",
+   "biancolella",
+   "bombino-bianco",
+   "bombino-nero",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "canaiolo-nero",
+   "capolongo",
+   "carignan-noir",
+   "cesanese-comune",
+   "cesanese-d-affile",
+   "cesenese-nero",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "fiano",
+   "forastera",
+   "friulano",
+   "grechetto-bianco",
+   "grechetto-rosso",
+   "greco",
+   "guarnaccia",
+   "lambrusco-maestri",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "maturano-bianco",
+   "merlot-noir",
+   "montepulciano",
+   "montonico-bianco",
+   "moscato-di-terracina",
+   "moscato-giallo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "nero-buono-di-cori",
+   "pampanaro",
+   "passerina",
+   "pecorino",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "sciascinoso",
+   "semillon",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Lecinaro N",
+    "why": "ambiguous: [23025, 24864]"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "abbuoto": "Abbuoto",
+   "aglianico": "Aglianico",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "capolongo": "Capolongo",
+   "carignan-noir": "Carignano",
+   "cesanese-comune": "Cesanese Comune",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "greco": "Greco",
+   "guarnaccia": "Guarnaccia",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "manzoni-bianco": "Manzoni Bianco",
+   "maturano-bianco": "Maturano",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-terracina": "Moscato Di Terracina",
+   "moscato-giallo": "Moscato Giallo",
+   "mostosa": "Mostosa",
+   "nero-buono-di-cori": "Nero Buono",
+   "sciascinoso": "Olivella Nera",
+   "pampanaro": "Pampanaro",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "cesenese-nero": "Cesenese Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine (also sparkling, sparkling), also with the specification of the Trebbiano grape Short text description Wine presents: Color: straw yellow more or less intense, with green reflections in the type “spumante”. Odore: fragrant, harmonious, fruity; delicately vinous, pleasant in the type “trebbiano”. Flavour: dry, fresh, harmonious; lively in the type “spumante”; savour with a typical aftertaste in the type “trebbiano” Total minimum alcoholic strength: 11% vol. Extract not reducer minimum 14 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in acid Minimum total acidity: tartaric Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine (also novello, sparkling and reserve), also with the specification of Sangiovese grape, Merlot Short text description The wine presents: Color: more or less intense ruby with violet hues in the type “novello” and with violet reflections in the monovitine “Merlot” Odore; intense, characteristic, fragant; fruity, persistent in the type “novello” Flavour: dry, full, of good body, harmonious; fresh, harmonious, balanced, round, lively in typologists ...",
+   "original": "Vino bianco (anche frizzante, spumante), anche con la specifica del vitigno Trebbiano Breve descrizione testuale Il vino presenta: Colore: giallo paglierino più o meno intenso, con riflessi verdognoli nella tipologia “spumante”. Odore: fragrante, armonico, fruttato; delicatamente vinoso, gradevole nella tipologia “trebbiano”. Sapore: secco, fresco, armonico; vivace nella tipologia “spumante”; sapido con retrogusto caratteristico nella tipologia “trebbiano” Titolo alcolometrico volumico totale minimo: 11% vol. Estratto non riduttore minimo:14 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso (anche novello, frizzante e riserva), anche con la specifica del vitigno Sangiovese, Merlot Breve descrizione testuale Il vino presenta: Colore: rubino più o meno intenso con sfumature violacee nella tipologia “novello” e con riflessi violacei nel monovitigno “Merlot” Odore;intenso, caratteristico, fragante; fruttato, persistente nella tipologia “novello” Sapore: asciutto, pieno, di buona corposità, armonico; fresco, armonico, equilibrato, rotondo, vivace nella tipologi …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0700",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0700_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Circeo DOC The flat or softly hilly orography of the production area, with soils consisting of alternations of sandy, sandy-argillosis levels known by the name of Duna Antica and the west exposure, contribute to determine an airy, luminous environment and with a soil naturally dripping from the waste waters, particularly suited for the cultivation of vineyards. The millenary wine history traceable to the ancient Greek colonies of “Amyclae” and “Anxur”, passing through the Romans, until today, is the general and fundamental proof of the close connection and interaction between human factors and the quality and the peculiar characteristics of DOC wine “Circeo”.",
+   "original": "Circeo DOC L’orografia pianeggiante o dolcemente collinare dell’areale di produzione, con terreni costituiti da alternanze di livelli sabbiosi, sabbioso-argillosi noti con il nome di Duna Antica e l’esposizione ad ovest, concorrono a determinare un ambiente arioso, luminoso e con un suolo naturalmente sgrondante dalle acque reflue, particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola riconducibile alle antiche colonie greche di “Amyclae” e “Anxur”, passando per i Romani, fino ai giorni nostri, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche del vino DOC “Circeo”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0700",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0700_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "it-asolo-prosecco",
+ "name": {
+  "local": "Asolo Prosecco",
+  "alt": [
+   "Asolo"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0514",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0514 — Asolo Prosecco / Asolo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2939"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-asolo-prosecco.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.16821,
+   45.90322
+  ],
+  "bbox": [
+   11.7427,
+   45.72341,
+   12.48636,
+   46.08256
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bela-dinka",
+   "bianchetta-trevigiana",
+   "chardonnay-blanc",
+   "glera",
+   "perera-gialla",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "verdiso"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "chardonnay-blanc": "Chardonnay",
+   "glera": "Glera",
+   "perera-gialla": "Perera",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "verdiso": "Verdiso",
+   "bela-dinka": "Glera Lunga"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Colli Asolani – Prosecco” or “Asolo – Prosecco”, also in the versions Spumante superiore e sparkling Short text description Wine of straw yellow color more or less intense, with persistent foam in the sparkling type and with evident formation of bubbles in the sparkling type; the aroma is pleasant and characteristic of fruity that can have hints of crust of bread and yeast if fermented in bottle; the taste goes from dry to sweet to sweet. Total alcoholic strength min. 10.50%; extract not reduced min. 16.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "“Colli Asolani – Prosecco” o “Asolo – Prosecco”, anche nelle versioni Spumante superiore e frizzante Breve descrizione testuale Vino di colore giallo paglierino più o meno intenso, con spuma persistente nella tipologia spumante e con evidente formazione di bollicine nella tipologia frizzante; l'aroma é gradevole e caratteristico di fruttato che può avere sentori di crosta di pane e lievito se fermentato in bottiglia; il sapore va da secco ad abboccato a seconda della categoria e può essere gradevolmente fruttato, rotondo, di corpo. Titolo alcolometrico volumico totale min. 10,50%; estratto non riduttore min. 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0514",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0514_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colli Asolani -Prosecco (it) / Asolo -Prosecco (it) The climate of the production area presents mild springs, not too hot summers - which protect in the grapes the acidic-zuccheri- and autumn ideal for ripening. The thermal waste between night and day facilitates the synthesis of the typical aromas of Glera; the fruity and floral scents give typicality to the wines that are distinguished also for their freshness. The soil and nature of the soils favours the disposal of excess water, the plant absorbs a greater share of microelements, maintains an always balanced vigory and the right acidity: a set that gives body, aroma, intensity and elegance to wines.",
+   "original": "Colli Asolani -Prosecco (it) / Asolo -Prosecco (it) Il clima della zona di produzione presenta primavere miti, estati non troppo calde -che proteggono nelle uve il rapporto acidi-zuccheri-ed autunni ideali per la maturazione. Lo scarto termico tra notte e giorno facilita la sintesi degli aromi tipici della Glera; i sentori fruttati e floreali conferiscono tipicità ai vini che si distinguono anche per la loro freschezza. La giacitura e natura dei suoli favorisce lo smaltimento dell’acqua in eccesso, la pianta assorbe una maggior quota di microelementi, mantiene una sempre equilibrata vigoria e la giusta acidità: un insieme che conferisce corpo, aroma, intensità ed eleganza ai vini.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0514",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0514_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

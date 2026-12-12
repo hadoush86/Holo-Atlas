@@ -1,0 +1,222 @@
+{
+ "id": "pt-encostas-d-aire",
+ "name": {
+  "local": "Encostas d'Aire"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1470",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1470 — Encostas d'Aire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8181"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-encostas-d-aire.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.71499,
+   39.68828
+  ],
+  "bbox": [
+   -9.14366,
+   39.38482,
+   -8.42309,
+   39.99149
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "amostrinha",
+   "arinto",
+   "baga",
+   "bical",
+   "boal-branco",
+   "cabernet-sauvignon",
+   "caladoc",
+   "castelao",
+   "cercial",
+   "chardonnay-blanc",
+   "fernao-pires",
+   "graciano",
+   "jampal",
+   "malvasia-fina",
+   "planta-fina",
+   "rabo-de-ovelha",
+   "ratinho",
+   "rufete",
+   "seara-nova",
+   "syrah",
+   "tamarez",
+   "tempranillo-tinto",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "trincadeira-branca",
+   "vital"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo N",
+    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
+   },
+   {
+    "name": "Diagalves B",
+    "why": "ambiguous: [2520, 8888]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alfrocheiro": "Alfrocheiro",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "amostrinha": "Amostrinha",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "baga": "Baga",
+   "bical": "Bical",
+   "boal-branco": "Boal Branco",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caladoc": "Caladoc",
+   "castelao": "Castelão",
+   "cercial": "Cercial",
+   "chardonnay-blanc": "Chardonnay",
+   "fernao-pires": "Fernão Pires",
+   "jampal": "Jampal",
+   "malvasia-fina": "Malvasia Fina",
+   "rabo-de-ovelha": "Rabo De Ovelha",
+   "ratinho": "Ratinho",
+   "rufete": "Rufete",
+   "seara-nova": "Seara Nova",
+   "syrah": "Syrah",
+   "tamarez": "Tamarez",
+   "graciano": "Tinta Miúda",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira-branca": "Trincadeira Branca",
+   "trincadeira": "Trincadeira",
+   "vital": "Vital"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vinhos do Encostas d'Air Analytical characteristics: DO Encostas d’Aire wines shall bear a minimum of: Red wine -11.5% vol.; White and pink wine or rosé -11% vol.; Wine entitled to the Medieval designation of Ourém -11.5% vol. For the other elements, wines must have the characteristics defined for wines in general. Organoleptic characteristics: From an organoleptic point of view, wines DO Encostas d'Aire must meet the appropriate requirements for colour, clarity, aroma and taste. The wines must be clear and as to the color, the white wine is citrus yellow and the red wine open. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. ...",
+   "original": "Vinhos DO Encostas d'Aire Características analíticas: Os vinhos DO Encostas d’Aire, devem apresentar um título alcoométrico volúmico adquirido mínimo de: Vinho tinto -11,5% vol.; Vinho branco e rosado ou rosé -11% vol.; Vinho com direito à designação Medieval de Ourém -11,5% vol. Em relação aos restantes elementos, os vinhos devem apresentar as características definidas para os vinhos em geral. Características organolépticas: Do ponto de vista organoléptico os vinhos DO Encostas d'Aire, devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor. Os vinhos devem apresentar-se límpidos e quanto à cor, o vinho branco apresenta cor amarelo citrino e o vinho tinto cor aberta. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1470",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1470_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "White, red and pink wines DO Encostas d'Aire Details of the geographical area: Located on the slopes of the Serra de Aires, this wine region, where the climate is temperate with microclimate formation and the soil is characterized by heterogeneity of types, has edafo-climatic characteristics that provide conditions for the production of white, red and pink wines of great quality, in specific sub-regions. Encostas d’Aire is an extensive region located between the coast and the mountain range, particularly the Serra de Aire that contemplates the area of Alcobaça, being south of the counterforts of Serra de Sicó, accompanying part of the River Lis and having Leiria per center, which boasts two sub-regions “Alcobaça” and “Ourem” (Mediaval d’Ourem). Vineyards intended for the production of white, red and pink wines with DO Encostas d’Aire shall be, or shall be installed, on soils with the following characteristics and with the recommended exposure for the production of quality wines: normal brown or red limestone soils or thin margas and sandstone parabars; normal brown or red Mediterranean soils or thin sandstone parabars, clays and claystones; Non-humic litholic soils and sandstone podzols. Vineyards intended for the production of wines of white, red and pink wines entitled to be marketed under the name of a sub-region shall be, or shall be installed, on soils with the following characteristics and with the recommended exposure for the production of quality wines: Alcobaça: normal brown or red limestone soils or thin margas and sandstone parabars; Normal brown or red Mediterranean soils or thin sandstone parabars, clays and claystones. Ourém: to the north of the county - non-humic litholic soils and light alluvion soils; to the south and east of the municipality -calcareous red soils, non-humic litholic soils and light alluvion soils; to the south and east of the municipality -mediterranean red soils of limestone materials normally in a thin phase and with high rock. Product data: The red wines have an open ruby color, they are light sometimes denoting fruity and jamy but balanced aromas and with some astringence that strikes with aging; they have smooth quality tannins that ensure good evolution in bottle. The pink wines look clear and pinkish, balanced, with fruity aromas and some freshness. ...",
+   "original": "Vinhos brancos, tintos e rosados DO Encostas d'Aire Elementos relativos à área geográfica: Localizada nas encostas da Serra de Aires, esta região vitícola, onde o clima é temperado com formação de microclimas e o solo se caracteriza pela heterogeneidade de tipos, apresenta características edafo-climáticas que propiciam condições para a produção de vinhos brancos, tintos e rosados de grande qualidade, em sub-regiões específicas. Encostas d’Aire é uma extensa região situada entre o litoral e o maciço calcário estremenho, particularmente a Serra de Aire que contempla a área de Alcobaça, ficando a Sul dos contrafortes da Serra de Sicó, acompanhando parte do Rio Lis e tendo Leiria por centro, que ostenta duas sub-regiões “Alcobaça” e “Ourém” (Medieval d’Ourém). As vinhas destinadas à produção dos vinhos brancos, tintos e rosados com DO Encostas d’Aire devem estar, ou ser instaladas, em solos com as características a seguir indicadas e com a exposição aconselhável para a produção de vinhos de qualidade: Solos calcários pardos ou vermelhos normais ou parabarros de margas e arenitos finos; Solos mediterrânicos pardos ou vermelhos normais ou parabarros de arenitos finos, argilas e argilitos; Solos litólicos não húmicos e podzóis de arenitos. As vinhas destinadas à produção de vinhos dos vinhos brancos, tintos e rosados com direito a serem comercializados com o nome de uma sub-região devem estar, ou ser instaladas, em solos com as características a seguir indicadas e com a exposição aconselhável para a produção de vinhos de qualidade: Alcobaça: Solos calcários pardos ou vermelhos normais ou parabarros de margas e arenitos finos; Solos mediterrânicos pardos ou vermelhos normais ou parabarros de arenitos finos, argilas e argilitos. Ourém: a Norte do concelho -solos litólicos não húmicos e solos de aluvião ligeiros; no Centro do concelho -solos calcários, solos litólicos não húmicos e solos de aluvião ligeiros; a Sul e Este do concelho -solos vermelhos mediterrâneos de materiais calcários normalmente em fase delgada e com elevada pedregosidade. Dados sobre o produto: Os vinhos tintos apresentam uma cor rubi aberta, são ligeiros denotando por vezes aromas frutados e compotados mas equilibrados e com alguma adstringência que se esbate com o envelhecimento; apresentam taninos suaves de qualidade que garantem boa evolução em garrafa. Os vinhos rosados apresentam um aspeto límpido e cor rosada, são equilibrados, com aromas frutados e alguma frescura. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1470",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1470_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

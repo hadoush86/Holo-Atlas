@@ -1,0 +1,183 @@
+{
+ "id": "si-prekmurje",
+ "name": {
+  "local": "Prekmurje"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A0769",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A0769 — Prekmurje",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4923"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-prekmurje.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.30576,
+   46.67289
+  ],
+  "bbox": [
+   15.98475,
+   46.47137,
+   16.59678,
+   46.87658
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "bouvier",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "furmint",
+   "gewuerztraminer",
+   "kerner",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chasselas-blanc": "Bela Zlahtnina",
+   "pinot-blanc": "Beli Pinot",
+   "chardonnay-blanc": "Chardonnay",
+   "gewuerztraminer": "Dišeci Traminec",
+   "kerner": "Kerner",
+   "welschriesling": "Laški Rizling",
+   "blaufraenkisch": "Modra Frankinja",
+   "pinot-noir": "Modri Pinot",
+   "muscat-ottonel": "Muškat Ottonel",
+   "bouvier": "Radgonska Ranina",
+   "chasselas-rose": "Rdeca Zlahtnina",
+   "riesling-weiss": "Renski Rizling",
+   "mueller-thurgau-weiss": "Rizvanec",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "silvaner-gruen": "Zeleni Silvanec",
+   "zweigeltrebe-blau": "Zweigelt",
+   "furmint": "Šipon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The content of the substance in wine must comply with Annexes 1A, 1B and 1C of Commission Regulation 606/2009. The sugar free extract must be at least 17 g/l for white and rosé wines and 20 g/l for red wines. The glycerol content shall be at least 5 g/l. The ash content shall be at least 1,2 g/l for white, 1,4 g/l for rosé and 1,6 g/l for red wines. Organoleptic characteristics: Wines are distinguished by their lovely yellowish green colour, expressive varietal flowers, distinctive aromas, pleasant acid and rich extract. They are distinguished by their distinctive freshness and harmony, which is highly appreciated and achieved by wines when they contain 11.0 to 13.0 % vol. of alcohol and 5.0 to 7.0 g/l of common acids, depending of course on the variety and year Due to the favorable Pannonian climate, excellent wines of special quality are produced in this area, especially late harvests and selection, and with a suitable climate they can also produce exceptional ice wines and dry strawberry wines. Thus, the wines sparkle in an intense golden yellow colour, and the flowers and aroma are enriched with the noble character of the noble rot. The taste of wines produced from overripe grapes is naturally full, extractively rich, elegantly rounded and succulent.",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 17 g/l za bela in rose vina ter 20 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 5 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Vina se odlikujejo po prikupni rumenkasto zeleni barvi, izraženi sortni cvetici, prepoznavni aromi, prijetni kislini in bogatem ekstraktu. Odlikuje jih značilna svežina in harmonija, ki je zelo cenjena in jo vina dosegajo, kadar vsebujejo od 11,0 do 13,0 vol.% alkohola in 5,0 do 7,0 g/l skupnih kislin, odvisno seveda od sorte in letnika Zaradi ugodnega panonskega podnebja se v tem območju pridelujejo odlična vina posebnih kakovosti, zlasti pozne trgatve in izbori, ob primerni klimi pa tukaj lahko pridelajo tudi izjemna ledena vina in suhe jagodne izbore. Tako vina zažarijo v intenzivni zlato rumeni barvi, cvetica in aroma pa se obogatita s plemenitim značajem žlahtne gnilobe. Okus vin pridelanih iz prezrelega grozdja je seveda značilno poln, ekstraktno bogat, elegantno zaokrožen in jedernat.",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0769",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0769_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area of the floor characteristics of the wine-growing region of Prekmurje a) Surface geomorphology of Gričevje Lendava hills and Goričko reaches with the highest peaks of about 300 m above sea level, but the backs of hills are mostly up to 260 m high. Relief gorice is calm. The slopes and rounded peaks dominate, only the southwest slopes rising above the plains of Lendava are steeper. The vineyards are located on a large part of the hills, most concentrated on the south-western slopes between the Long Village and the Pincams. b) Parent base The large part of the Lendava hills are built by lapors, among which we also find deposits of carbonate and silica sand. Lapors are highly carbonated and constitute the main substrate for the vineyard soil. A completely different basis in the northern part of the mountains. Non-carbonate clays and clays are spread here, which are very poorly permeable. There are no vineyards on them, but only the forest. c) The ground are mostly rigolana (rigosols). The natural stratigraphy of the profile is completely altered. Typical of this soil is that man's rigoring stopped the process of decarbonisation of the soil because the surface horizon is enriched with carbonate material of the lower layers. The floor profile of these floors is poorly differentiated. It is built by P horizons, which are quite uniform and C horizon of the base. More important features of such soils are: • neutral reaction (pH about 7.0); • high saturation of the exchangeable part of the soil (in values above 80%); • medium-sized exchange capacity (T values from 22-26 me/100 g of soil); •Glynastic and clay-like texture; •Resistible lumpy and subpolyedric structure; •harder but brittle and water-permeable soil, retain water well; • Small amounts of organic matter in soil (2-3%), which are distributed throughout the profile. Wine-growing areas In the wine-growing district of Prekmurje, vineyards can only be planted on absolute wine-growing areas. These are the positions • which lie above 220 m above sea level;•which do not have a northern expression;•and whose soil allows normal vine growth and achieving quantitative and qualitative optimal crops by geological formation and soil type. The majority of vineyards in Prekmurje appear on prerigola laporana soils, which contain quite a bit of carbonates. It is a completely different base in the northern part of the mountains, where non-carbonate clays and clays are dominated, which are very poorly permeable. Because such soils for vine growth are inappropriate on them, there are no vineyards, but mostly forests. Especially late dawns of wine variety (e.g. ...",
+   "original": "Podrobnosti o geografskem območju Talne značilnosti vinorodnega okoliša Prekmurje a) Površinska geomorfologija Gričevje Lendavskih goric in Goričkega dosega z najvišjimi vrhovi nadmorsko višino okrog 300 m, vendar so hrbti gričev večinoma visoki do 260 m. Relief goric je umirjen. Prevladujejo položna pobočja in zaokroženi vrhovi, le jugozahodna pobočja, ki se dvigajo iznad ravnine ob Lendavi, so strmejša. Vinogradi so na večjem delu goric, najbolj strnjeno na jugozahodnih pobočjih med Dolgo vasjo in Pincami. b) Matična podlaga Velik del Lendavskih goric gradijo laporji, med katerimi pa zasledimo tudi vložke karbonatnega in silikatnega peska. Laporji so močno karbonatni in predstavljajo glavni substrat za tla vinogradov. Povsem drugačna je podlaga v severnem delu goric. Tu so razširjene nekarbonatne ilovice in gline, ki so zelo slabo propustne. Na njih ni vinogradov, temveč samo gozd. c) Tla Tla so večinoma rigolana (rigosols). Naravna stratigrafija profila je popolnoma spremenjena. Značilno za ta tla je, da je človek z rigolanjem zaustavil proces dekarbonatizacije tla, ker se površinski horizont pri rigolanju bogati s karbonatnim materialom spodnjih plasti. Talni profil teh tal je slabo diferenciran. Gradijo ga P horizonti, ki so dokaj enotni ter C horizont matične podlage. Pomembnejše značilnosti takih tal so: •nevtralna reakcija (pH okoli 7,0); •velika nasičenost izmenljivega dela tal (V vrednosti nad 80%); •srednje velika izmenjalna kapaciteta (T vrednosti od 22-26 me/100 g tal); •glinasto-ilovnata in ilovnato-glinasta tekstura; •obstojna grudičasta in subpoliedrična struktura; •težja, vendar drobljiva in za vodo propustna tla, dobro zadržujejo vodo; •majhna količina organske snovi v tleh (2-3 %), ki pa je porazdeljena po vsem profilu. Vinogradniške površine V vinorodnem okolišu Prekmurje se vinogradi lahko sadijo le na absolutne vinogradniške površine. To so lege, •ki ležijo nad 220 m nadmorske višine; •ki nimajo severne ekspozicije; •in ki njihova tla po geološkem nastanku in talnem tipu omogočajo normalno rast vinske trte ter doseganje količinsko in kakovostno optimalnih pridelkov. Glavnina vinogradov se v Prekmurju pojavlja na prerigolanih lapornatih tleh, ki vsebujejo precej karbonatov. Povsem drugačna je podlaga v severnem delu goric, kjer prevladujejo nekarbonatne ilovice in gline, ki so zelo slabo propustne. Ker so taka tla za rast vinske trte neprimerna na njih ni vinogradov, temveč večinoma gozd. Predvsem pozno zoreče vinske sorte (npr. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0769",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0769_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

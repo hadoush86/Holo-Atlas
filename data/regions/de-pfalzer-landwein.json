@@ -1,0 +1,251 @@
+{
+ "id": "de-pfalzer-landwein",
+ "name": {
+  "local": "Pfälzer Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1294",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09",
+  "other_register_ids": [
+   "PGI-DE-A1294-AM02"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1294 — Pfälzer Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4698"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1294-AM02 — Pfälzer Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22707"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "cabernet-dorsa",
+   "veltliner-gruen",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "elbling-rot",
+   "merlot-noir",
+   "ortega",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "siegerrebe",
+   "sauvignon-blanc",
+   "orion",
+   "malingre-precoce",
+   "dunkelfelder",
+   "saint-laurent",
+   "pinot-meunier",
+   "accent",
+   "allegro",
+   "bolero",
+   "cabernet-franc",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Schwarzriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Muskat Hamburg",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Färbertraube",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Traminer",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Früher Roter Malvasier",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1294",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-pfalzer-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.26565,
+   49.95425
+  ],
+  "bbox": [
+   6.11689,
+   48.96657,
+   8.50334,
+   50.93991
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEB Rheinland-Pfalz). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1294",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values which must be reached for the wine varieties indicated in order to be able to use the designation: • Existing alcohol content of at least 4.5% vol • Total alcohol content after enrichment max. 11,5 % vol. for white and rosé wines and 12 % vol. for red wine • total sugar content in accordance with Part B of Annex XIV to Regulation (EC) No 607/2009 Without prejudice to the conditions of use mentioned above in Part B of Annex XIV, the sugar content may not differ by more than 1g/l from the indication on the label of the product. Flavour indication sugar content: if the sugar content does not exceed the following values: dry -4g/l or 9g/l, if the total acidity expressed in g/l of tartaric acid is not more than 2 g/l lower than the residual sugar content If the sugar content exceeds the abovementioned maximum but does not exceed the following values: semi-dry -12 g/l or -18 g/l, if the total acidity expressed in g/l of tartaric acid is not more than 10 g/l lower than the residual sugar content. ...",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 4,5%vol •· Gesamtalkoholgehalt nach Anreicherung max. 11,5 % vol bei Weiß-und Roséwein sowie 12 % vol bei Rotwein •· Gesamtzuckergehalt gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil B darf der Zuckergehalt um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnis-ses abweichen. Geschmacksangabe Zuckergehalt: Wenn der Zuckergehalt folgende Werte nicht überschreitet: trocken -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: halbtrocken -12g/l oder -18g/l, sofern der in g/Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1294",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology Structural geologically, the Haardtrand and the Vorderpfälzer lowland belong to the Upper Rhine Trench, a tectonic trench quarry laid out in the NNE-SSW direction. The viticulture in the wine-growing region is limited to the foreland Palatinate or Rhine Palatinate; i.e. from the mountain edge of the Palatinate Forest in the west via the Haardtrand to the Vorderpfälzer Tiefland, which occupies the central and eastern part. The average altitude of the vineyard is about 170 meters above NN. The viticulture dominates in the area of the Haardtrand and on the lössbe Covered Riedels and plates. 8.1.2. Geology To the east, the Palatinate Forest passes into the hillside of the Haardtrand, which represents the actual breaking zone of the Upper Rhine Trench. This zone, which is only a few kilometres wide, shows a very heterogeneous geological structure. In addition to tertiary sediments, Mesozoic rocks are also found here in places. These rocks, in turn, are often overlaid in their entirety by more or less powerful quaternary deck sediments. A large part of the vines in the wine-growing region is stocked on loess or loess loam. Also on the quaternary fluviatile clays, sands and gravel one finds the vine. In third place are the tertiary lime and marl. Growing areas on sandstones of the Rotlegend and Buntsandstein are of low overall distribution. Almost exotic rocks represent the limestones, marls and dolomites of mussel lime, Keupers and Juras. As absolute individual occurrences also appear volcanites of the Rotlegend and Tertiary as well as rocks of the Old Paleozoic. For soil formation, the loess or loess loam is the most important sediment. In it, parabrown earths, chernosems or pararendzines have developed. On the fluviatile sediments you find mainly regosols and brown earths, in alluvial areas also Vegen and Gley vegen. On pending tertiary sediments, a variety of soil types emerged, with special features being the Ferrallite, Fersiallite and Terrae calcis. 8.2.Natural influences Climatically, the area used for wine cultivation in the winegrowing region can be summarized as follows: the annual average temperature is about 10 °C. The average temperature in the growing season is 14.7 °C. In principle, the temperature values increase from West (Haardtrand) to East (Rhine Plain). On average, annual precipitation is about 655 mm. ...",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Strukturgeologisch gehören der Haardtrand und das Vorderpfälzer Tiefland zum Oberrheingraben, einem in NNE-SSW-Richtung angelegten tektonischen Grabenbruch. Der Weinbau im Weinbaugebiet beschränkt sich auf die Vorderpfalz bzw. Rheinpfalz; d.h. vom Gebirgsrand des Pfälzerwaldes im Westen über den Haardtrand zum Vorderpfälzer Tiefland, welches den zentralen und östlichen Teil einnimmt. Die durchschnittliche Höhenlage der Rebfläche beträgt etwa 170 Meter über NN. Der Weinbau dominiert im Bereich des Haardtrandes und auf den lössbedeckten Riedeln und Platten. 8.1.2. Geologie Nach Osten geht der Pfälzerwald in den Hügelsaum des Haardtrandes über, der die eigentliche Bruchzone des Oberrheingrabens darstellt. Diese nur wenige Kilometer breite Zone zeigt einen sehr heterogenen geologischen Aufbau. Neben tertiären Sedimenten findet man hier auch stellenweise mesozoische Gesteine. Diese Gesteine wiederum sind in ihrer Gesamtheit häufig durch mehr oder weniger mächtige quartäre Decksedimente überlagert. Ein großer Teil der Reben im Weinbaugebiet stockt auf Löss bzw. Lößlehm. Auch auf den quartären fluviatilen Lehmen, Sanden und Kiesen findet man die Weinrebe. Flächenmäßig an dritter Stelle sind die tertiären Kalke und Mergel zu nennen. Von insgesamt geringer Verbreitung sind Anbauflächen auf Sandsteinen des Rotliegend und Buntsandstein. Fast schon exotische Gesteine stellen die Kalke, Mergel und Dolomite des Muschelkalkes, Keupers und Juras dar. Als absolute Einzelvorkommen tauchen zudem Vulkanite des Rotliegend und Tertiärs sowie Gesteine des Altpaläozoikums auf. Für die Bodenbildung stellt der Löss bzw. Lösslehm das wichtigste Sediment dar. In ihm haben sich Parabraunerden, Tschernoseme oder Pararendzinen entwickelt. Auf den fluviatilen Sedimenten findet man überwiegend Regosole und Braunerden, in Auenbereichen auch Vegen und Gley-Vegen. Auf anstehenden tertiären Sedimenten entstanden eine Vielzahl von Bodentypen, wobei als Besonderheiten die Ferrallite, Fersiallite und Terrae calcis hervorstechen. 8.2. Natürliche Einflüsse Klimatisch lässt sich die weinbaulich genutzte Fläche im Weinbaugebiet wie folgt fassen: die Jahresdurchschnittstemperatur beträgt ca. 10 °C. Die Durch-schnittstemperatur in der Vegetationsperiode liegt bei 14,7 °C. Prinzipiell gilt hierbei, dass die Temperaturwerte von West (Haardtrand) nach Ost (Rheinebene) zunehmen. Im Jahresdurchschnitt fällt ein Niederschlag von etwa 655 mm. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1294",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

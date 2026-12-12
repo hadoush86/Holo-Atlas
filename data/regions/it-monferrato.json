@@ -1,0 +1,296 @@
+{
+ "id": "it-monferrato",
+ "name": {
+  "local": "Monferrato"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1210",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1210 — Monferrato",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6488"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-monferrato.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.26505,
+   44.82311
+  ],
+  "bbox": [
+   7.89167,
+   44.46492,
+   11.14804,
+   45.97539
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "ancellotta",
+   "arneis",
+   "avana",
+   "avarengo",
+   "baratuciat",
+   "barbera-bianca",
+   "barbera-nera",
+   "brachetto",
+   "bragat-rosa",
+   "bussanello",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cellerina",
+   "chatus",
+   "ciliegiolo",
+   "cornarea",
+   "cortese",
+   "croatina",
+   "dolcetto",
+   "doux-d-henri",
+   "durasa",
+   "erbaluce-bianca",
+   "favorita",
+   "freisa",
+   "gamay-noir",
+   "gamba-rossa",
+   "grignolino",
+   "lambrusca-di-alessandria",
+   "malvasia-di-casorzo",
+   "malvasia-di-schierano",
+   "malvasia-moscata",
+   "malvasia-nera-lunga",
+   "manzoni-bianco",
+   "merlot-noir",
+   "montanera",
+   "moscato-nero-di-acqui",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nascetta",
+   "nebbiolo",
+   "ner-d-ala",
+   "neretta-cuneese",
+   "neretto-di-bairo",
+   "passau",
+   "pelaverga",
+   "pelaverga-piccolo",
+   "persan",
+   "pinot-blanc",
+   "pinot-noir",
+   "plassa",
+   "quagliano",
+   "riesling-weiss",
+   "rossese-bianco",
+   "ruche",
+   "sangiovese",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "teroldego",
+   "timorasso",
+   "uva-rara",
+   "uvalino",
+   "verdot-petit",
+   "vespolina",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda N",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "arneis": "Arneis",
+   "avarengo": "Avarengo",
+   "baratuciat": "Baratuciat",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "cortese": "Cortese",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "erbaluce-bianca": "Erbaluce",
+   "favorita": "Favorita",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nascetta": "Nascetta",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rossese-bianco": "Rossese Bianco",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "cellerina": "Slarina",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "timorasso": "Timorasso",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "viognier": "Viognier",
+   "avana": "Avana'",
+   "bragat-rosa": "Bragat Rosa",
+   "malvasia-moscata": "Malvasia Moscata",
+   "montanera": "Montanera",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Monferrato Rosso Short description of textual color: red; smell: vinous, pleasing; taste: fresh, dry, sometimes lively. Total alcoholic strength minimum 11,00% vol extract not reducer minimum 20g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Monferrato Bianco Short description textual color: straw yellow; smell: characteristic, intense, pleasing; taste: fresh, dry, sometimes lively. ...",
+   "original": "Monferrato Rosso Breve descrizione testuale colore: rosso; odore: vinoso, gradevole; sapore: fresco, asciutto, talvolta vivace. Titolo alcolometrico volumico totale minimo 11,00% vol estratto non riduttore minimo 20g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Monferrato Bianco Breve descrizione testuale colore: giallo paglierino; odore: caratteristico, intenso, gradevole; sapore: fresco, secco, talvolta vivace. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1210",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1210_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Monferrato Monferrato is a historical region of Piedmont, including in the provinces of Alessandria and Asti. The hilly nature of the territory makes it particularly suitable for viticulture, which is expressed through various qualities of grapes, from which numerous white and red wines are derived. The alkaline limestone matrix rather poor of nutrients, typical of the soils of the area transmits its characteristics to the wines of this DOC, rich in structure and fruity notes. This DOC offers the possibility to use grapes in the best way, without excessive rigidity, thus opening the way to new wines, also obtained by assembling grapes from autochthonous vines and international vines",
+   "original": "DOC Monferrato Il Monferrato è una regione storica del Piemonte compresa all’interno delle province di Alessandria e Asti. La natura collinare del territorio, lo rende particolarmente vocato per la viticoltura, che si esprime attraverso svariate qualità di uve, da cui derivano numerosi vini bianchi e rossi. La matrice calcarea alcalina piuttosto povera di nutrienti, tipica dei suoli della zona trasmette le sue caratteristiche ai vini di questa DOC, ricchi di struttura e note fruttate.Questa DOC offre la possibilità di utilizzare le uve nel modo migliore, senza rigidità eccessive, aprendo cosi la via a nuovi vini, anche ottenuti assemblando uve provenienti da vitigni autoctoni e da vitigni internazionali",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1210",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1210_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

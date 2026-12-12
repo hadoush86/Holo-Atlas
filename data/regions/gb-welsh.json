@@ -1,0 +1,318 @@
+{
+ "id": "gb-welsh",
+ "name": {
+  "local": "Welsh"
+ },
+ "country": "GB",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GB-A1587",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-29"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GB-A1587 — Welsh",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6911"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gb/gb-welsh.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -3.60726,
+   52.36965
+  ],
+  "bbox": [
+   -5.67025,
+   51.37456,
+   -2.64987,
+   53.4358
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "albalonga",
+   "alvarinho",
+   "arbane",
+   "auxerrois",
+   "bacchus-weiss",
+   "blauburger",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-blanc",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cascade",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "comtessa",
+   "dalkauer",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenfelser",
+   "elbling-weiss",
+   "faberrebe",
+   "felicia",
+   "fruehgipfler",
+   "gamaret",
+   "gamay-noir",
+   "garanoir",
+   "gewuerztraminer",
+   "gutenborner",
+   "heroldrebe",
+   "huxelrebe",
+   "johanniter",
+   "jubilaeumsrebe",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "lambrusco-a-foglia-frastagliata",
+   "madeleine-angevine",
+   "madeleine-sylvaner",
+   "marechal-foch",
+   "merlot-noir",
+   "merzling",
+   "meslier-petit",
+   "monarch",
+   "mueller-thurgau-weiss",
+   "muscat-noir",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "perle",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "riesling-weiss",
+   "rondo",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "savagnin-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "siegerrebe",
+   "sirius",
+   "solaris",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "villaris",
+   "wuerzer",
+   "zala-gyoengye",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Gagarin Blue",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Malbec N",
+    "why": "ambiguous: [2889, 5073]"
+   },
+   {
+    "name": "Phoenix N",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Refosco N",
+    "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "alvarinho": "Albariño",
+   "arbane": "Arbane",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blauburger": "Blauburger",
+   "portugieser-blau": "Blauer Portugieser",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "blaufraenkisch": "Blaufrankisch",
+   "bolero": "Bolero",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cascade": "Cascade",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "comtessa": "Comtessa",
+   "dalkauer": "Dalkauer",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenfelser": "Ehrenfelser",
+   "lambrusco-a-foglia-frastagliata": "Enantio",
+   "faberrebe": "Faberrebe",
+   "felicia": "Felicia",
+   "bouvier": "Findling",
+   "gamaret": "Gamaret",
+   "gamay-noir": "Gamay",
+   "garanoir": "Garanoir",
+   "gewuerztraminer": "Gewürztraminer",
+   "veltliner-gruen": "Grüner Veltliner",
+   "gutenborner": "Gutenborner",
+   "heroldrebe": "Heroldrebe",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "madeleine-angevine": "Madeleine Angevine",
+   "madeleine-sylvaner": "Madeleine Sylvaner",
+   "marechal-foch": "Maréchal Foch",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "muscat-noir": "Muscat",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nobling": "Nobling",
+   "optima": "Optima",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "perle": "Perle",
+   "meslier-petit": "Petit Meslier",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-meunier": "Pinot Meunier",
+   "pinot-noir": "Pinot Noir",
+   "pinot-precoce-noir": "Pinot Noir Precoce",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "riesling-weiss": "Riesling",
+   "rondo": "Rondo",
+   "veltliner-rot": "Roter Veltliner",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "sauvignon-gris": "Sauvignon Gris",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "fruehgipfler": "Senator",
+   "siegerrebe": "Siegerrebe",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "savagnin-blanc": "Traminer",
+   "villaris": "Villaris",
+   "elbling-weiss": "Weißer Elbling",
+   "wuerzer": "Würzer",
+   "zala-gyoengye": "Zalagyöngye"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "PDO Still Wine Analytic characteristics: 1. Actual and Total Alcoholic Strengths: A minimum of 8.5% actual alcoholic strength and 9% for enriched wines. Total alcoholic strength must not exceed 15%. 2. Reducing Sugars: No parameters set: for information only. 3. pH: No parameters set: for information only. 4. Total Acidity: A minimum of 4g/l expressed as tartaric acid. 5. Volatile Acidity: A maximum of: 1.08mg per litre in white and rosé wines 1.2mg per litre in red wine 6. Total Sulphur Dioxide: The maximum Total Sulphur Dioxide is: For wines with sugar levels below 5g per litre; 150mg per litre for red wine 200mg per litre for white and rosé wines For wines with sugar levels above 5g per litre; 200mg per litre for red wines 250mg per litre for white and rosé wines For wines with sugar levels above 45g per litre; 300mg per litre 7. Free Sulphur Dioxide: A maximum of 45mg/l for dry wines as defined in Part B, Annex XIV, of Regulation 607/2009. A maximum of 60mg/l for other wines. …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GB-A1587",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GB-A1587_sd0.txt. Official text in English"
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Welsh Wine is made from grapes grown close to the limit for viticulture. All vineyards are positioned at above 49.9 degrees north leading to long daylight hours in the growing season. The climate is temperate with few summer days above 30°C. The diurnal temperature range is high Details of the product: These wines are made from a wide range of grape varieties including lesser known varieties, many of which are highly aromatic. These wines are typified by high acidity for the styles of wine produced. Causal interaction: The northerly latitude of the vineyards in this PDO creates the long growing season and long daylight hours that are key to the development of strong aromatic flavours. It permits the use of a broad range of grape varieties whilst maintaining the fundamental characteristics that arise from Wales’s extreme latitude. The moderate temperatures lead to crisp acidity.",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GB-A1587",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GB-A1587_sd0.txt. Official text in English"
+    }
+   ]
+  }
+ }
+}

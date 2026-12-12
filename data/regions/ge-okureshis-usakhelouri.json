@@ -1,0 +1,161 @@
+{
+ "id": "ge-okureshis-usakhelouri",
+ "name": {
+  "local": "ოყურეშის უსახელოური",
+  "translit": "Okureshis Usakhelouri"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 983",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/1028",
+     "title": "National Wine Agency of Georgia: Okureshis Usakhelouri",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1028"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 30/08/2022."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/1028",
+   "title": "National Wine Agency of Georgia: Okureshis Usakhelouri",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/1028"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "usakheluri"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Okureshis Usakhelouri shall be produced only with the grapes of vine Usakhelouri cultivated in the micro-zone Okureshis Usakhelouri, usage of other varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1028",
+    "title": "National Wine Agency of Georgia: product specification of Okureshis Usakhelouri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-okureshis-usakhelouri.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   42.55686,
+   42.54986
+  ],
+  "bbox": [
+   42.14203,
+   42.49501,
+   42.69389,
+   42.61853
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1028",
+    "title": "National Wine Agency of Georgia: product specification of Okureshis Usakhelouri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Zubi, Isunderi, Okureshi, Opitara, Makhura). Outline: hull of the 5 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 650,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1028",
+    "title": "National Wine Agency of Georgia: product specification of Okureshis Usakhelouri (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "naturally semi-dry",
+    "sugar": "4–18 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "naturally semi-sweet",
+    "sugar": "18–45 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "dry 13.5%, semi-dry and semi-sweet 11%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1028",
+    "title": "Appellation of origin specification: Okureshis Usakhelouri",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
+ }
+}

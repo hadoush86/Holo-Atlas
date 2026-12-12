@@ -1,0 +1,264 @@
+{
+ "id": "it-falerno-del-massico",
+ "name": {
+  "local": "Falerno del Massico"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0249",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0249 — Falerno del Massico",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4847"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-falerno-del-massico.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.92303,
+   41.18513
+  ],
+  "bbox": [
+   13.7608,
+   41.04645,
+   14.04106,
+   41.32345
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "bellone",
+   "biancolella",
+   "bombino-bianco",
+   "cabernet-sauvignon",
+   "caprettone",
+   "casavecchia",
+   "catalanesca",
+   "cesanese-comune",
+   "ciliegiolo",
+   "coda-di-volpe-bianca",
+   "fenile",
+   "fiano",
+   "forastera",
+   "ginestra",
+   "greco",
+   "lagorthi",
+   "lambrusco-maestri",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "merlot-noir",
+   "montepulciano",
+   "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
+   "pallagrello-bianco",
+   "pallagrello-nero",
+   "pepella",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "riesling-weiss",
+   "ripolo",
+   "rovello-bianco",
+   "san-lunardo",
+   "sangiovese",
+   "sciascinoso",
+   "silvaner-gruen",
+   "tintore",
+   "trebbiano-toscano",
+   "tronto",
+   "uva-di-troia",
+   "veltliner-gruen",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "casavecchia": "Casavecchia",
+   "cesanese-comune": "Cesanese Comune",
+   "ciliegiolo": "Ciliegiolo",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fenile": "Fenile",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "ginestra": "Ginestra",
+   "greco": "Greco",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "sciascinoso": "Olivella Nera",
+   "pallagrello-bianco": "Pallagrello Bianco",
+   "pallagrello-nero": "Pallagrello Nero",
+   "pepella": "Pepella",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "ripolo": "Ripolo",
+   "rovello-bianco": "Roviello",
+   "sangiovese": "Sangiovese",
+   "silvaner-gruen": "Sylvaner Verde",
+   "tintore": "Tintore",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "tronto": "Tronto",
+   "uva-di-troia": "Uva Di Troia",
+   "veltliner-gruen": "Veltliner",
+   "lagorthi": "Verdeca",
+   "caprettone": "Caprettone",
+   "catalanesca": "Catalanesca",
+   "san-lunardo": "S. Lunardo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Falerno del Massico” Bianco Short description of the textual color: straw white with green reflections; odor: vinous, agreeable; taste: dry, savoury; alcoholic strength total minimum: 12,00% vol; total acidity minimum: 5,0 g/l; extract not reduced minimum: 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Falerno del Massico” Primitivo e Primitivo Riserva o Vecchio: Short description textual color: intense ruby red, tending to garnet for aging; odor: characteristic, intense and persistent fragrance; taste: dry or compressed, warm, robust and harmonious; for the version reserve taste: dry, warm, robust and harmonious; alcoholic strength total minimum : 13,00% vol; minimum total acidity: 4,5 g/l; extract not reducer minimum: 23.0 g/l General analytical characteristics Total maximum alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Falerno del Massico” Red and Red reserve or Old Breve descr ...",
+   "original": "“Falerno del Massico” Bianco Breve descrizione testuale colore: bianco paglierino con riflessi verdognoli; odore: vinoso, gradevole; sapore: asciutto, sapido; titolo alcolometrico volumico totale minimo: 12,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Falerno del Massico” Primitivo e Primitivo riserva o Vecchio: Breve descrizione testuale colore: rosso rubino intenso, tendente al granato per invecchiamento; odore: profumo caratteristico, intenso e persistente; sapore: asciutto o abboccato, caldo, robusto ed armonico; per la versione riserva sapore: asciutto, caldo, robusto ed armonico; titolo alcolometrico volumico totale minimo : 13,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 23,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Falerno del Massico” Rosso e Rosso riserva o Vecchio Breve descr …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0249",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0249_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Viticulture in the production area of the Falerno del Massico has very ancient origins that date back to the Greek colonizers Mycenaeans who gave first impulse to the millenary cultivation of the vine in the ancient Ager Falernus, then resumed by the Etruscans and finally developed in Roman times. Still today they are visible in the territory bordered by the current perimeter of the Dop area, archaeological remains of ancient “Ville Rustiche” of production, as well as ancient furnaces for realization of the notes amphorae to contain the product that from the nearby ports of Sinuessa and Gianola, reached to the ends of the Empire.",
+   "original": "La viticoltura nell’area di produzione del Falerno del Massico ha origini antichissime che risalgono ai colonizzatori greco micenei i quali diedero primo impulso alla millenaria coltivazione della vite nell’antico Ager Falernus, poi ripresa dagli etruschi ed infine ulteriormente sviluppata in epoca romana. Ancora oggi sono visibili nel territorio delimitato dall’ attuale perimetrazione della area Dop, resti archeologici di antiche “Ville Rustiche” di produzione, nonché antiche fornaci per realizzazione delle note anfore per contenere il prodotto che da i vicini porti di Sinuessa e Gianola, giungeva fino agli estremi dell’Impero.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0249",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0249_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

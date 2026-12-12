@@ -1,0 +1,148 @@
+{
+ "id": "fr-coteaux-de-l-aubance",
+ "name": {
+  "local": "Coteaux de l'Aubance"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0149",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de sélection de grains nobles, Vin de triees successives"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0149 — Coteaux de l'Aubance",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 284"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-de-l-aubance.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.57829,
+   47.38322
+  ],
+  "bbox": [
+   -0.62729,
+   47.32216,
+   -0.43174,
+   47.40578
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chenin-blanc": "Chenin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description Still white wines with rest of sugars, raisins with natural concentration on feet.Harmonious, they develop aromas of white fruit, citrus fruit, floral smells and aromas of overmaturity - even harmony in the mouth (rich sugar, acidity, structure). Their aging in fine exalt and complexity.TAVNM14%.Feature in fermentable sugars >or= 34g/l. General analytical characteristics Total alcoholic strength 18 maximum (% of volume) Alcoholometric Title 10 minimum actual (% of volume) Minimum total acidity Maximum volatile acidity 25 (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre)",
+   "original": "Description textuelle concise Vins blancs tranquilles avec reste de sucres,issus de raisins présentant une concentration naturelle sur pieds.Harmonieux, ils développent des arômes de fruits blancs, d’agrumes, des odeurs florales et des arômes de surmaturité -même harmonie en bouche (richesse en sucre, acidité, structure). Leur vieillissement en exalte finesse et complexité.TAVNM14%.Teneur en sucres fermentescibles >ou= 34g/l. Caractéristiques analytiques générales Titre alcoométrique total 18 maximal (en % du volume) Titre alcoométrique 10 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 25 (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre)",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0149",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0149_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "It is thanks to a particular geographical location, close to the Aubance at the top of small rumps, on superficial soils developed on shale that the chenin grape B has been implanted. Benefiting from an ideal mesoclimate, the berries successively benefit from morning mist, sun and wind, essential elements for the development of noble rot. Men were able to take advantage of this ability of the grape to overmaturate by controlling the load of the stocks and adopting a late harvest in several passages. This combination between unique natural environment and specific practices allows to obtain overmuria berries giving an aromatic and harmonious wine.",
+   "original": "C’est grâce à une situation géographique particulière, à proximité immédiate de l’Aubance en haut de petites croupes, sur des sols superficiels développés sur schistes que le cépage chenin B s’est implanté. Bénéficiant d’un mésoclimat idéal, les baies profitent successivement de brumes matinales, de soleil et de vent, éléments indispensables au développement de la pourriture noble. Les hommes ont su tirer profit de cette aptitude du raisin à surmaturer en maitrisant la charge des ceps et en adoptant une récolte tardive en plusieurs passages. Cette conjonction entre milieu naturel singulier et pratiques spécifiques permet d’obtenir des baies surmuries donnant un vin aromatique et harmonieux.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0149",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0149_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

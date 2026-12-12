@@ -1,0 +1,147 @@
+{
+ "id": "gr-kissamos",
+ "name": {
+  "local": "Κίσσαμος",
+  "translit": "Kissamos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0422",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0422 — Κίσσαμος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5346"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "syrah",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "vilana"
+  ],
+  "unresolved": [
+   {
+    "name": "Thrapsathiri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Romeiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0422",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0422_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kissamos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.91144,
+   35.44004
+  ],
+  "bbox": [
+   23.52031,
+   34.80264,
+   24.33098,
+   35.6907
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR434 Chania). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0422",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0422_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Minimum alcoholic strength: 11.0% vol. - Total alcoholic strength: Minimum 11,0 % Vol. - Minimum natural alcoholic strength: 10,0 % Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 -Maximum content of wines in total sulphur dioxide (mg/l): 200 * where the sugar content exceeds 4g/l the conditions of Annex XIV to Regulation (EC) 607/2009 apply Color yellow to brighter yellow. Flavor of citrus fruits and other white-skinned fruits in a floral background depending on the varietal composition. Body medium to rich, good structure and satisfactory acidity. Red dry wine Analytical characteristics: - Minimum alcoholic strength: 11,5 % Vol — Total alcoholic strength: Minimum 11,5 % vol. - Minimum natural alcoholic strength: 10,5 % Vol. ...",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα υποκίτρινο έως πιο ζωηρό κίτρινο. Άρωμα εσπεριδοειδών και άλλων λευκόσαρκων φρούτων σε λουλουδάτο υπόβαθρο ανάλογα με την ποικιλιακή σύνθεση. Σώμα μέτριο έως πλούσιο, καλή δομή και ικανοποιητική οξύτητα. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0422",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0422_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. Wines have been produced in Crete since antiquity. In excavations on the island of Crete, vases were found with traces of wine (2000 BC). Later, a complete grape-pressing and must-received complex was found. It is the oldest wine press that is preserved in the world, part of the great Greek tradition in the construction of linens (patteries), many of which were carved into rocks. In the palaces of the king of Crete Minos, who gave his name to the eponymous period and its culture (with flourishing around 1700 BC), there were large pithars for wine, which produced and traded then. Minoan culture and wine were inextricably bound, as shown by written inscription testimonies (1450 BC). Although some are written in unencrypted linear A, reports of quantities of wine were identified. About half a century before the birth of Christ (about 67 BC), wine growing and wine production grow rapidly in Crete, which now belongs to the Roman Empire, so Cretan wine conquers Rome. After all, Crete is on the sea road between Rome, Egypt and the East. This begins the golden era of Crete for the production and export of wines throughout the Mediterranean and Europe (Italy, France, Switzerland etc.) and the flourishing of the craft manufacture of amphorae. In the Roman period, in the large wine production centers, Crete, which from 1 to 3th century AD, in the golden age of the Cretan vineyard, sends its wines not only to the Aegean but also to Egypt, mainland Greece and throughout Europe. Cretan amphorae have been found in Pompeii and Ostia, Italy, Lyon, France, and even Switzerland. At the same time we also have trade in vine cuttings, so many varieties begin to travel from Greece to western destinations. After all, since the second half of the last century BC, Cretan wine has conquered Rome. Thus, the return of Greek wines (about 1300) brings to the fore Thrace, Halkidiki, Evia, Peloponnese and Crete, with the already famous variety of thiri. From around 1400, two are the sea wine roads for the Greek wine trade. One of Crete, Rhodes, Peloponnese, Ionia, Cyprus, heads towards western Europe and the other, through Crete, Peloponnese, Macedonia and Thrace, heads towards Constantinople and the Black Sea. ...",
+   "original": "Ιστορικός,πολιστικός,κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Στην Κρήτη παράγονταν οίνοι από την αρχαιότητα. Σε ανασκαφές στο νησί της Κρήτης, βρέθηκαν αγγεία με ίχνη κρασιού (2000 π.Χ.). Μεταγενέστερα, βρέθηκε ολοκληρωμένο συγκρότημα έκθλιψης σταφυλιού και παραλαβής μούστου. Είναι το αρχαιότερο πατητήρι που σώζεται στον κόσμο, κομμάτι της μεγάλης ελληνικής παράδοσης στην κατασκευή ληνών (πατητηριών), που πολλά ήταν λαξευμένα σε βράχους. Στα ανάκτορα του βασιλιά της Κρήτης Μίνωα, που έδωσε το όνομά του στην ομώνυμη περίοδο και τον πολιτισμό της (με ακμή γύρω στο 1700 π.Χ.), υπήρχαν μεγάλα πιθάρια για το κρασί, που παρήγαγαν και εμπορεύονταν τότε. Μινωικός πολιτισμός και κρασί ήταν άρρηκτα δεμένα, όπως φαίνεται από γραπτές μαρτυρίες επιγραφών (1450 π.Χ.). Παρόλο που κάποιες είναι γραμμένες στη μη αποκρυπτογραφημένη γραμμική Α, αναγνωρίστηκαν αναφορές για ποσότητες κρασιού. Μισό περίπου αιώνα πριν από τη γέννηση του Χριστού (περί το 67 π.Χ.), η αμπελοκαλλιέργεια και η οινοπαραγωγή αναπτύσσονται ραγδαία στην Κρήτη, που ανήκει πια στη Ρωμαϊκή αυτοκρατορία, οπότε το κρητικό κρασί κατακτά τη Ρώμη. Άλλωστε, η Κρήτη βρίσκεται στο θαλάσσιο δρόμο μεταξύ Ρώμης, Αιγύπτου και Ανατολής. Αρχίζει έτσι η χρυσή εποχή της Κρήτης για την παραγωγή και την εξαγωγή οίνων σε όλη τη Μεσόγειο και την Ευρώπη (Ιταλία, Γαλλία, Ελβετία κ.ά.) και η άνθηση της βιοτεχνίας κατασκευής αμφορέων. ο ο Στη Ρωμαϊκή περίοδο, στα μεγάλα κέντρα οινοπαραγωγής επανέρχεται δυναμικά η Κρήτη, η οποία από τον 1 έως τον 3 αι. μ.Χ., στη χρυσή εποχή του κρητικού αμπελώνα, στέλνει τα κρασιά της όχι μόνο στο Αιγαίο, αλλά και στην Αίγυπτο, την ηπειρωτική Ελλάδα και σ’ όλη την Ευρώπη. Κρητικοί αμφορείς έχουν βρεθεί στην Πομπηία και στην Όστια της Ιταλίας, στη Λυών της Γαλλίας, ακόμη και στην Ελβετία. Την ίδια εποχή έχουμε και εμπόριο μοσχευμάτων αμπέλου, οπότε πολλές ποικιλίες αρχίζουν να ταξιδεύουν από την Ελλάδα προς δυτικούς κυρίως προορισμούς. Άλλωστε, από το δεύτερο μισό του τελευταίου π.Χ. αιώνα, το κρητικό κρασί κατακτά τη Ρώμη. Έτσι, η επάνοδος των ελληνικών κρασιών (περί το 1300) ξαναφέρνει στο προσκήνιο τη Θράκη, τη Χαλκιδική, την Εύβοια, την Πελοπόννησο και την Κρήτη, με την ήδη ονομαστή ποικιλία της θήρι. Από το 1400 περίπου, δύο είναι οι θαλάσσιοι οινικοί δρόμοι για το εμπόριο ελληνικού κρασιού. Ο ένας από Κρήτη, Ρόδο, Πελοπόννησο, Ιωνία, Κύπρο, κατευθύνεται προς τη δυτική Ευρώπη και ο άλλος, μέσω Κρήτης, Πελοποννήσου, Μακεδονίας και Θράκης κατευθύνεται προς την Κωνσταντινούπολη και τον Εύξεινο Πόντο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0422",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0422_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

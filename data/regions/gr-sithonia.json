@@ -1,0 +1,185 @@
+{
+ "id": "gr-sithonia",
+ "name": {
+  "local": "Σιθωνία",
+  "translit": "Sithonia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0989",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0989 — Σιθωνία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6282"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "cinsaut",
+   "trebbiano-toscano",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Batiki",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Zoumiatiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moschato Alexandrias",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moschomavro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Fokiano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moschato Amvourgou",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pamidi",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sefka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Razaki",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0989",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0989_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-sithonia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.39539,
+   40.29699
+  ],
+  "bbox": [
+   23.00526,
+   39.91598,
+   24.02107,
+   40.64261
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR127 Chalkidiki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0989",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0989_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Minimum alcoholic strength: 11,5 % vol. Minimum 11.5% Vol. - Content in total sugars (g/l): Maximum 9.0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 -maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 - Maximum content of wines in total sulphur dioxide: 200 mg/L * where the sugar content exceeds 4g/l, the conditions set out in Annex XIV to Regulation (EC) No 607/2009 shall apply. Color: shiny white yellow. Aromatic nose of flowers and fruits. Balanced taste, full body and aromatic aftertaste Red Dry Wine Analytical characteristics: - Minimum alcoholic strength: 11,5 % vol. Minimum 11.5% Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 - Maximum 7,0 - Acidity expressed in acetic acid (g/l): Maximum 1,2 - Content of sulphur dioxide wines (total): 150 mg/L * where the sugar content exceeds 4g/l the conditions laid down in Annex XIV to Regulation (EC) No 607/2009 apply. Color: deep purple. Clean and complex scented nose. Flesh body with long aromatic aftertaste",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 200 mg/L * όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα: λαμπερό λευκοκίτρινο. Αρωματική μύτη άνθεων και φρούτων. Ισορροπημένη γεύση, γεμάτο σώμα και αρωματική επίγευση Οίνος ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,2 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L * όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα: βαθύ πορφυρό. Καθαρή και σύνθετη αρωματική μύτη. Σαρκώδες σώμα με μακρά αρωματική επίγευση",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0989",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0989_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical cultural, social and geographical environment Details of the geographical area: A. Historical link. Her famous wines in the then known world, with the toponymia Toronis, Akanthos, and Olympus, mentioned in many texts of that time, were the ancestors of today, derived from the now-legislative PGI Sithonia. The first plantings of vineyards in systematic cultivation began early 1965 on the west side of Sithonia Halkidiki, in Porto Carras Estate to create a true revolution in the winery image of Greece. The hilly areas of the area, the seaside and semi-mountain vineyards create excellent ecological conditions for the cultivation of fine grape varieties, foreign and native to produce high quality wines. Notable was the adaptation of the foreign variety Syrah, as the area benefited from the direct effect of the sea (paralytic vineyards), but also a rare white variety of central Greece, Malagouzia, which has since developed into one of the most dynamic native varieties. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The wine-growing zone within which PGI Sithonia can be produced is located at the administrative boundaries of the Municipality of Sithonia, Central Macedonia Region. The climate of the Sithonia Peninsula is typical Mediterranean, usually atrium with a few rainfall, atrium winters and cool summers with a lot of sun. Weather changes are more pronounced than south to north The Mediterranean climate of coastal areas contributes to the absence of glaciers or too high temperatures. The hottest months are July and August with average maximum daily temperatures around o 26 C. The coldest months are February and March without creating problems since the average minimum temperatures are above 0 C. The average annual rainfall, ranging from 500-600 mm, is within the limits of the parameters given for the area The largest rate of rain falls during the period from October to April. ...",
+   "original": "Ιστορικός πολιτιστικός, κοινωνικός δεσμός και γεωγραφικο περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Τα φημισμένα κρασιά της στον τότε γνωστό κόσμο, με τα τοπωνυμία Τορώνη, Άκανθος, και Όλυμπος, που αναφέρονται σε πολλά κείμενα της εποχής εκείνης, ήταν οι πρόγονοι των σημερινών, που προέρχονται από την νομοθετημένη πλέον ΠΓΕ Σιθωνία. Οι πρώτες φυτεύσεις αμπελιών σε συστηματική καλλιέργεια ξεκίνησαν αρχές του 1965 στη δυτική πλευρά της Σιθωνίας Χαλκιδικής, στο Κτήμα Πόρτο Καρράς για να δημιουργήσουν μια αληθινή επανάσταση στην Οινοποιητική εικόνα της τότε Ελλάδος. Οι λοφώδεις εκτάσεις της περιοχής, τα παραθαλάσσια και ημιορεινά αμπελοτόπια δημιουργούν άριστες οικολογικές συνθήκες για τη καλλιέργεια εκλεκτών ποικιλιών αμπέλου, ξένων και γηγενών για την παραγωγή οίνων υψηλής ποιότητας. Αξιοσημείωτη ήταν η προσαρμογή της ξενικής ποικιλίας Syrah, καθώς η περιοχή επωφελείτο από την άμεση επίδραση της θάλασσας (παραθαλάσσια αμπελοτόπια), αλλά και μιας σπάνιας λευκής ποικιλίας της κεντρικής Ελλάδας, της Mαλαγουζιάς, που έκτοτε έχει εξελιχθεί σε μια από τις δυναμικότερες γηγενείς ποικιλίες. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ Σιθωνία βρίσκεται στα διοικητικά όρια του Δήμου Σιθωνία της Περιφέρειας Κεντρικής Μακεδονίας. Το κλίμα της Χερσονήσου του Σιθωνία είναι τυπικό Μεσογειακό, συνήθως αίθριο με λίγες βροχοπτώσεις, αίθριους χειμώνες και δροσερά καλοκαίρια με πολύ ήλιο. Οι αλλαγές καιρού είναι πιο έντονες από τα νότια στα βόρεια Το μεσογειακό κλίμα των παραθαλάσσιων περιοχών συμβάλλει στις απουσία παγετών ή υπερβολικά υψηλών θερμοκρασιών. Οι πιο θερμοί μήνες είναι ο Ιούλιος και ο Αύγουστος με μέσες μέγιστες ημερήσιες θερμοκρασίες γύρω στους o 26 C. Οι ψυχρότεροι μήνες είναι ο Φεβρουάριος και ο Μάρτιος χωρίς όμως να δημιουργούν προβλήματα εφόσον οι μέσες o ελάχιστες θερμοκρασίες είναι πάνω από τους 0 C. Η μέση ετήσια βροχόπτωση, η οποία κυμαίνεται από 500-600 χιλιοστά, είναι μέσα στα όρια των παραμέτρων που δίνονται για την περιοχή Το μεγαλύτερο ποσοστό βροχής πέφτει κατά την περίοδο από Οκτώβρη μέχρι Απρίλη. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0989",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0989_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

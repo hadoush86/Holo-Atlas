@@ -1,0 +1,148 @@
+{
+ "id": "fr-muscadet-cotes-de-grandlieu",
+ "name": {
+  "local": "Muscadet Côtes de Grandlieu"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0496",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin sur lie, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0496 — Muscadet Côtes de Grandlieu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2505"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscadet-cotes-de-grandlieu.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.66146,
+   47.02906
+  ],
+  "bbox": [
+   -1.8233,
+   46.88738,
+   -1.41618,
+   47.17888
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 6500.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are white, dry and quiet. The wines have: -a minimum natural alcoholic strength by volume of 10%; -a maximum content of fermentable sugars (glucose and fructose) of 3 grams per litre; -a maximum volatile acidity content of 10 milliequivalents per litre; -a maximum total alcoholic strength by volume after enrichment of 12%. The total acidity, total sulphur dioxide content of the wines and the actual total alcoholic strength shall comply with the thresholds laid down by Community legislation. Organoleptic characteristics The wines are white, dry and quiet. They have intense to dominant fruity aromas, sometimes embellished with iodized notes and a taste balance generally oriented towards freshness. Prolonged breeding can give them more richness in the mouth and a good aging ability. They are carefully packed in bottles to preserve and amplify the expression of their aromatic richness.",
+   "original": "Caractéristiques analytiques Les vins sont blancs, secs et tranquilles. Les vins présentent : -un titre alcoométrique volumique naturel minimum de 10 % ; -une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre ; -une teneur maximale en acidité volatile de 10 milliéquivalents par litre ; -un titre alcoométrique volumique total maximal, après enrichissement, de 12 %. Les teneurs en acidité totale, en anhydride sulfureux total des vins et le titre alcoométrique total acquis respectent les seuils fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs, secs et tranquilles. Ils présentent des arômes intenses à dominante fruitée, agrémentés parfois de notes iodées et un équilibre gustatif globalement orienté vers la fraîcheur. Un élevage prolongé peut leur conférer davantage de richesse en bouche et une bonne aptitude au vieillissement. Ils sont conditionnés soigneusement en bouteilles pour préserver et amplifier l’expression de leur richesse aromatique.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0496",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0496_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The vineyard of the controlled appellation of origin \"Muscadet Côtes de Grandlieu\" is mainly located on the hillsides that belt the lake of Grandlieu and on the sides of the streams that feed it, including the rivers Logne, Boulogne and Ognon, as well as on the slopes of the Acheneau which serves it as an outlet and joins the estuary of the Loire between Nantes and Saint-Nazaire. The geographical area extends over the territory of 19 communes of the Loire-Atlantique and Vendée departments, south of the city of Nantes, not far from the shores of the Atlantic Ocean. It is the westernmost part of the geographical area of the controlled designation of origin \"Muscadet\". The vineyard is located within islets positioned on the best situations, often isolated in a landscape dedicated, moreover, mainly to livestock and crops. The geographical area enjoys a particularly temperate ocean climate, with very small thermal amplitudes over the year given the proximity of the coastline. In winter, Lake Grandlieu is the largest stretch of freshwater in metropolitan France and helps to increase the softness of the air, greatly reducing the frequency of frosts. The absence of any significant terrain between the coast and the vineyard favours rapid circulation of cloud-bearing sea entrances, resulting in low rainfall within the geographical area and more sunshine than within the land. In the summer, temperatures generally remain mild and the humidity induced by Lake Grandlieu mitigates rare canicular episodes. The geological structure of the geographical area is mainly composed of metamorphic rocks, micaschists and gneiss mainly, as well as large sills of basic rocks, amphibolites, eclogites and prasinites. In low areas around Lake Grandlieu, the primary basement is sometimes covered with tertiary sediments, composed mainly of sands with a variable proportion of clays and pebbles. Soils that develop on these different formations are usually healthy brown, carrying and filtering soils. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Le vignoble de l’appellation d’origine contrôlée « Muscadet Côtes de Grandlieu » est essentiellement localisé sur les coteaux qui ceinturent le lac de Grandlieu et sur les flancs des cours d’eau qui l’alimentent, dont les rivières Logne, Boulogne et Ognon, ainsi que sur les versants de l’Acheneau qui lui sert d’exutoire et rejoint l’estuaire de la Loire entre Nantes et Saint-Nazaire. La zone géographique s’étend sur le territoire de 19 communes des départements de la Loire-Atlantique et de la Vendée, au sud de la ville de Nantes, non loin des rives de l’océan Atlantique. Elle constitue la partie la plus occidentale de la zone géographique de l’appellation d’origine contrôlée « Muscadet ». Le vignoble est implanté au sein d’îlots positionnés sur les meilleures situations, souvent isolés dans un paysage voué, par ailleurs et principalement, aux activités d’élevage et aux cultures. La zone géographique bénéficie d’un climat océanique particulièrement tempéré, avec des amplitudes thermiques très réduites sur l’année compte tenu de la proximité du littoral. En hiver, le lac de Grandlieu constitue la plus vaste étendue d’eau douce de France métropolitaine et contribue à accentuer la douceur de l’air, réduisant fortement la fréquence des gelées. L’absence de tout relief significatif entre la côte et le vignoble favorise une circulation rapide des entrées maritimes porteuses de nuages, induisant alors une faible pluviométrie au sein de la zone géographique et un ensoleillement plus important qu’à l’intérieur des terres. En été, les températures restent généralement douces et l’humidité induite par le lac de Grandlieu atténue les rares épisodes caniculaires. L’ossature géologique de la zone géographique est composée surtout de roches métamorphiques, micaschistes et gneiss principalement, ainsi que de larges filons de roches basiques, amphibolites, éclogites et prasinites. Dans les zones basses, situées au pourtour du lac de Grandlieu, le socle primaire est parfois recouvert de sédiments tertiaires, composés surtout de sables avec une proportion variable d’argiles et de galets. Les sols qui se développent sur ces différentes formations sont en général des sols bruns sains, portants et filtrants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0496",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0496_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

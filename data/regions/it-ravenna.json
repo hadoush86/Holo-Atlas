@@ -1,0 +1,162 @@
+{
+ "id": "it-ravenna",
+ "name": {
+  "local": "Ravenna"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0523",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0523 — Ravenna",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4657"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "fortana-nera",
+   "famoso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "negretto",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-bianca",
+   "malbo-gentile",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-romagnolo",
+   "terrano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "BONARDA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0523",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-ravenna.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.05697,
+   44.36196
+  ],
+  "bbox": [
+   11.52495,
+   44.0991,
+   12.38354,
+   44.63044
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD57 Ravenna). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0523",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Ravenna white wine also with specification of vine also lively Short text description The white Ravenna wines have a straw yellow color, sometimes even intense, a smell of as much good intensity, with floral and/or fruity scents prevalent depending on the varietal composition and the cultivation environment. The taste is generally savory, more or less fresh and varies from dry to sweet. Total alcoholic strength minimum 10.00 % vol extract not reduced minimum 12.0 g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Ravenna red wine also with specification of vine also novello and lively Short text description The red Ravenna wines have a more or less intense ruby color, a vinous smell, with more or less mature fruity notes sometimes combined with floral notes, purple in prevalence but also pink as well as spicy notes derived from the varietal composition and the cultivation environment. The taste is generally full, of good sapidity, of right acidity and varies from dry to sweet. ...",
+   "original": "Ravenna vino bianco anche con specificazione di vitigno anche vivace Breve descrizione testuale I vini Ravenna bianchi presentano un color giallo paglierino, a volte anche intenso, un odore di altrettanta buona intensità, con sentori floreali e/o fruttati prevalenti a seconda della composizione varietale e dell’ambiente di coltivazione. Il sapore è generalmente sapido, più o meno fresco e varia da secco a dolce. titolo alcolometrico volumico totale minimo 10.00 % vol estratto non riduttore minimo 12,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Ravenna vino rosso anche con specificazione di vitigno anche novello e vivace Breve descrizione testuale I vini Ravenna rossi presentano un color rubino più o meno intenso, un odore vinoso, con note fruttate più o meno mature abbinate talvolta a note floreali, di viola in prevalenza ma anche di rosa nonché a note speziate derivate dalla composizione varietale e dall’ambiente di coltivazione. Il sapore è generalmente pieno, di buona sapidità, di giusta acidità e varia da secco a dolce. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0523",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Ravenna In the Province of Ravenna the most clayey soils, prone to the containment of the vigory, are reserved to the vine. Already in the 1st century BC. Strabo reported the cultivation of the vine in the ravennate. Varrone recalled that in the faentine countryside “the vines are called “trecenarie” because every iugero makes 300 amphoras of wine. For the Romans the Faventinum was one of the Italian wines called, a consolidated production and a certain value. In Ravennate, characterized by small pods with rows of married vines with fruit or leaf trees and lumber where the farmer vinified for its needs, cooperation, a strong element of growth of viticulture.",
+   "original": "Ravenna In Provincia di Ravenna i terreni più argillosi, inclini al contenimento della vigoria, sono riservati alla vite. Già nel I° secolo a.C. Strabone riferiva della coltivazione della vite nel ravennate. Varrone ricordava che nella campagna faentina “le viti sono chiamate “trecenarie” perché ogni iugero rende 300 anfore di vino. Per i Romani il Faventinum era uno dei vini italiani denominati, una produzione consolidata e di un certo pregio. Nel Ravennate, caratterizzato da piccoli poderi con filari di viti maritate ad alberi da frutto o foglia e legname dove l'agricoltore vinificava per il suo fabbisogno, si è poi sviluppata la Cooperazione, un forte elemento di crescita della vitivinicoltura.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0523",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

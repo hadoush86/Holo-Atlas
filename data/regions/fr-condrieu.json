@@ -1,0 +1,163 @@
+{
+ "id": "fr-condrieu",
+ "name": {
+  "local": "Condrieu"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0685",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0685 — Condrieu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7989"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-condrieu.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.75519,
+   45.45983
+  ],
+  "bbox": [
+   4.71601,
+   45.34221,
+   4.77327,
+   45.47624
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 46.0,
+   "min_planting_density_vines_ha": 6500.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 41.0,
+     "ceiling_hl_ha": 46.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15439",
+    "title": "Cahier des charges (PDO-FR-A0685, eAmbrosia attachment 15439)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description The designation of origin \"Condrieu\" is reserved for still white wines. The wines have a minimum natural alcoholic strength by volume of 11.5%. Wines with a fermentable sugar content (glucose and fructose) greater than or equal to 45 grams per litre shall, by way of derogation, have a volatile acidity content fixed by joint decree of the Minister responsible for consumption and the Minister responsible for agriculture. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 14%. Wines with a fermentable sugar content (glucose and fructose) of 45 grams or more per litre have a total alcoholic strength by volume of 13% or more. The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. The controlled label of origin \"Condrieu\" is recognized only for still white wines. In 2010, it is, in most cases, \"dry\", sometimes \"half-dry\". Where natural conditions permit, confidential production of \"soft\" or \"soft\" wines is made from overripe grapes. It is characterized by a gold dress with intense golden reflections. ...",
+   "original": "Description textuelle concise L’appellation d’origine « Condrieu » est réservée aux vins tranquilles blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de 11.5 %. Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %. Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre ont un titre alcoométrique volumique total supérieur ou égal à 13 %. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. L’appellation d’origine contrôlée « Condrieu » n’est reconnue que pour les vins blancs tranquilles. En 2010, il est, dans la plupart des cas, « sec », parfois « demi-sec ». Lorsque les conditions naturelles le permettent, une production confidentielle de vins « moelleux » ou « doux » est élaborée à partir de raisins surmûris. Il se caractérise par une robe or aux reflets dorés intenses. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0685",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0685_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "1°– Information on the geographical area a)-Description of the natural factors contributing to the link Located about forty kilometers south of Lyon, on the eastern edge of the Central Massif, the vineyard of the controlled label of origin \"Condrieu\" is inserted between those of the appellations of origin controlled \"Cote Rôtie\", to the north, and \"Saint-Joseph\", to the south. The geographical area is thus defined in seven communes spread over the departments of Rhône, Loire and Ardèche. In the organization of the controlled appellations of origin of the Rhône Valley, the controlled appellation of origin \"Condrieu\" is part of the \"Crus des Côtes du Rhône\" The landscape is dominated by steep hills overlooking abruptly the right bank of the Rhone. The alteration of primary magmatic and metamorphic rocks, dominated by granites, is responsible for most of the sandy, poor and friable soils that characterize this territory. Nevertheless, some wind deposits from the glacial era (loess) exist as highly localized \"lenses\". In the majority of cases, the steep slope, fragility and instability of the soil require significant development. The feet led to the echalas are thus implanted on narrow terraces, locally called \"challed\", where the ground is held by walls or \"cheys\". The northern wind locally known as \"Bise\" is most common. Cold and dry, it allows to dry the foliage and limit the development of cryptogamic diseases. This windy context implies the choice of relatively sheltered and sunny situations, offered by the general orientation south and south-east of the slopes on which the vineyard is located. b) - Description of Human Factors Contributing to the Link The vines of \"Condrieu\" were planted by Emperor Probus from plants brought back from Dalmatia in the third century after Jesus Christ. If this version of the origin of the vineyard remains hypothetical, the evidence of the anteriority of the settlement and the resulting wine culture abounds, especially on the archaeological site of Saint-Roman-en-Gal, located a dozen kilometers away, and renowned for its numerous mosaics exhumed among the remains of Roman villas. Among these pictorial works, one depicts a scene of grape harvest and milling as well as spraying of a jar (mosaic of the agricultural calendar-beginning of the third century, museum of Saint-Germain-en-Laye -Provenance: Saint-Romain-en-Gal). ...",
+   "original": "1°– Informations sur la zone géographique a)-Description des facteurs naturels contribuant au lien Situé à une quarantaine de kilomètres au sud de Lyon, en bordure orientale du Massif central, le vignoble de l’appellation d’origine contrôlée « Condrieu » est inséré entre ceux des appellations d’origine contrôlées « Côte Rôtie », au nord, et « Saint-Joseph », au sud. La zone géographique est ainsi délimitée sur sept communes réparties sur les départements du Rhône, de la Loire et de l’Ardèche. Dans l’organisation des appellations d’origine contrôlées de la Vallée du Rhône, l’appellation d’origine contrôlée « Condrieu » fait partie des « Crus des Côtes du Rhône » Le paysage est dominé par les coteaux escarpés surplombant abruptement la rive droite du Rhône. L’altération de roches primaires magmatiques et métamorphiques, où dominent les granites, est à l’origine de la plupart des sols, sablo-argileux, pauvres et friables qui caractérisent ce territoire. Néanmoins, quelques dépôts éoliens issus de l’ère glaciaire (loess) existent sous forme de « lentilles » très localisées. Dans la majorité des cas, la forte pente, la fragilité et l’instabilité des sols nécessitent des aménagements importants. Les pieds conduits sur échalas sont ainsi implantés sur d’étroites terrasses, localement appelées « chaillées », où le sol est retenu par des murets ou «cheys». Le vent du nord localement dénommé « Bise » est le plus fréquent. Froid et sec, il permet de sécher le feuillage et de limiter le développement des maladies cryptogamiques. Ce contexte venté implique le choix de situations relativement abritées et ensoleillées, offertes par l’orientation générale sud et sud-est des pentes sur lesquelles est implanté le vignoble. b) -Description des facteurs humains contribuant au lien Les vignes de « Condrieu » auraient été plantées par l’empereur Probus à partir de plants ramenés de Dalmatie, au IIIème siècle après Jésus-Christ. Si cette version de l’origine du vignoble reste hypothétique, les preuves d’antériorité de l’implantation et de la culture vinicole qui en découle abondent, notamment sur le site archéologique de Saint-Roman-en-Gal, situé à une douzaine de kilomètres, et réputé pour ses nombreuses mosaïques exhumées parmi les vestiges de villas romaines. Parmi ces œuvres picturales, l’une représente une scène de vendanges et de foulage du raisin ainsi que l’empoissage d’une jarre (mosaïque du calendrier agricole-début du IIIème siècle, musée de Saint-Germain-en-Laye -Provenance : Saint-Romain-en-Gal). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0685",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0685_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

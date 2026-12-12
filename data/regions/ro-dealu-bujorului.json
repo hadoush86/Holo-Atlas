@@ -1,0 +1,170 @@
+{
+ "id": "ro-dealu-bujorului",
+ "name": {
+  "local": "Dealu Bujorului"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0132",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0132 — Dealu Bujorului",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3221"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealu-bujorului.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.80424,
+   45.93589
+  ],
+  "bbox": [
+   27.6643,
+   45.73519,
+   28.13244,
+   46.13646
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"DEALU BUJOR\" shall have the following composition characteristics: -acquired alcoholic strength: minimum 11% by volume - total acidity (tartaric acid): minimum 5.5 g / l in white varieties and minimum 4,5 g / l in volatile red acidity (acetic acid): * 18 milliequivalents per litre or 1,08 g / l for white wines and rosses; * 20 milliequivalents per litre or 1,2 g / l for red wines. - 25 and 30 milliequivalents per litre respectively, depending on the use of the traditional terms, non-reducing dry extract: at least 17 g / l in white and rosé wines and at least 19 g / l in red wines; - total sulphur dioxide, maximum: - 150 mg / l for dry red wines; - 200 mg / l for dry white and rosé wines; - 200 mg / l for red wines, whose sugar content, expressed as glucose and fructose, expressed as glucose and fructose, is greater than or equal to 5 g / l / l; - 30 mg for white and rosary wines, expressed as sucrose, expressed as glucose and fructose, expressed as sucrose, expressed as glucose or as glucose and as sucrose, as a maximum of 5 mg / g, as a maximum of 20 mg / l / 100 mg;",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. ”DEALU BUJORULUI” trebuie să prezinte următoarele caracteristici de compoziţie : -tărie alcoolică dobândită: minim 11 % în volume -aciditate totala (acid tartric): minim 5,5 g/l la soiurile albe şi minim 4,5 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii. * 25, respectiv 30 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale, -extract sec nereducător: minim 17 g/l la vinurile albe şi roze şi minim 19 g/l la vinurile roşii; -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri, exprimat ca glucoză şi fructoză, este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri , exprimat ca glucoză şi fructoză, este mai mare sau egal cu 5 g/l; -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l -la vinurile cu rest de zahăr, 50-60 mg/l ; -microelemente: aluminiul, maxim 8 mg/l; arsenul, maxim 0,2 mg/l; borul, exprimat în acid boric, maxim 80 mg/l; bromul, maxim 1 mg/l; cadmi …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0132",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0132_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with geographical area Details of geographical area: The ecoclimatic conditions are more continental temperate than in the vineyards of Zeletine and the hills of Tutova. They are distinguished by the richer thermal resources, which are very favourable to the culture of varieties producing red wines. To this also contribute soils such as carbonated cernosiomas, those that are levitated (relatively poor in nutrients), as well as the orography of the land, mixed with steep hills with steep slopes, alternating with slopes, plateaus and valleys. The characteristic natural factor is the carolinary area where the vineyards cover the quiet slopes of the hills that break the Covure Plain from north to south. The predominant exhibitions are the South-Eastern and South-Western ones an Ecoclmatic data: average annual temperature 9,8-10,1 C, the sum of precipitation an annual 516-531 mm, the sum of active temperatures 3192-3304 C, the sum of insolation hours 1469- 1511 and the sum of active precipitation 300- 341 mm. The relative humidity of the air is around 72- 78%, the average over 10 years. Product details: The quality and characteristics of wines produced in the area defined for the controlled designation of origin \"DEALU BUJOR\" are essentially due to the geographical environment with its natural and human factors. The amount of anthocyanical pigments in the Merlot variety is 30% higher on the slope than on the base of the slope. The content of anthocyanis may reach 1300 mg / kg grapes in the Merlot variety. The sugar sash is 10% higher on the slope and 15% higher on the set or terrace than on the low sites. There are also variations in total acidity, which is lower on slopes due to the decrease in the proportion of malic acid in grapes. The wines obtained on the soils of charred, levitated cernosioma have a bright red colour, with dark rubies and are very generous, expressive. Causal interaction: The oenoclimatic capacity of the wine-growing region (the thermohelium index of 4596-4765) falling within the area defined for D.O.C. \"BUJOR DEAL\" is particularly favourable for the production of high quality red wines. The terraced slopes for the cultivation of the vine fragment and restrain the strength of cold winds and currents. In calm time, the heating of the slopes ensures a smooth circulation of air, favourable to the physiological processes of plants and qualitative accumulation in grape grains....",
+   "original": "Legatura cu aria geografica Detalii privind zona geografică: Condiţiile ecoclimatice au un caracter temperat continental mai pregnant decât în podgoriile Zeletin şi Colinele Tutovei. Se deosebesc prin resursele termice mai bogate, care sunt foarte favorabile pentru cultura soiurilor producătoare de vinuri roşii .La aceasta contribuie, de asemenea, şi solurile de tipul cernoziomurilor carbonatate, cele levigate (relativ sărace în substanţe nutritive), precum şi orografia terenurilor, frământată cu dealuri având pante abrupte, ce alternează cu versanţi, platouri şi văi. Factorul natural caracteristic este zona colinară unde plantaţiile viticole îmbracă versanţii lini ai dealurilor care brăzdează Câmpia Covurlui de la nord la sud. Expoziţiile predominante sunt cele sud-estice şi sud-vestice o Date ecoclimatice : temperatura medie anuală 9,8 -10,1 C, suma precipitaţiilor o anuale 516-531 mm, suma temperaturilor active 3192-3304 C, suma orelor de insolaţie 1469-1511 şi suma precipitaţiilor active 300-341 mm. Umiditatea relativă a aerului este de circa72-78 %, media pe 10 ani. Detalii privind produsul: Calitatea şi caracteristicile vinurilor produse în arealul delimitat pentru denumirea de origine controlată “ DEALU BUJORULUI” se datorează în mod esenţial mediului geografic, cu factorii săi naturali şi umani. Cantitatea de pigmenţi antocianici la soiul Merlot este cu 30% mai mare pe pantă, decât pe amplasamentul de la baza pantei. Conţinutul de antociani poate ajunge la 1300 mg/kg struguri, la soiul Merlot. Sporul de zaharuri este mai mare cu 10% pe pantă şi cu 15 % pe platou sau terasă, decât pe amplasamentele joase. De asemenea, se înregistrează variaţii ale acidităţii totale, care este mai scăzută pe pante, datorită scăderii proporţiei de acid malic din struguri. Vinurile obţinute pe solurile cernoziomurilor carbonatate, levigate, au o culoare roşie strălucitoare, cu reflexe rubiniu-închis şi sunt foarte generoase, expresive. Interacţiune cauzală: Aptitudinea oenoclimatică a regiunii viticole (indicele termoheliohidric cuprins între 4596 -4765) în care se încadrează arealul delimitat pentru D.O.C. ”DEALU BUJORULUI” , este pregnant favorabilă pentru producerea vinurilor roşii de înaltă calitate. Pantele terasate pentru cultivarea viţei de vie fragmentează şi frânează forţa vânturilor şi curenţilor reci. Pe timp calm, prin încălzirea versanţilor, se asigură o circulaţie domoală a aerului, favorabilă desfăşurării proceselor fiziologice ale plantelor şi acumulărilor calitative în boabele de struguri. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0132",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0132_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

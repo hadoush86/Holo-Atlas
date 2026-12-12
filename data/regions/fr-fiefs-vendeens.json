@@ -1,0 +1,310 @@
+{
+ "id": "fr-fiefs-vendeens",
+ "name": {
+  "local": "Fiefs Vendéens"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0733",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1094 of 9 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4518",
+     "title": "Cahier des charges (PDO-FR-A0733, eAmbrosia attachment 4518)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0733 — Fiefs Vendéens",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2009"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-fiefs-vendeens.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.83997,
+   46.59934
+  ],
+  "bbox": [
+   -1.86658,
+   46.361,
+   -0.79834,
+   46.67071
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "gamay-noir",
+   "grolleau-gris",
+   "negrette",
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "gamay-noir": "Gamay",
+   "grolleau-gris": "Grolleau Gris",
+   "negrette": "Négrette",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Chenin B ; « Brem » - cépages complémentaires : chardonnay"
+     },
+     {
+      "name": "Grolleau gris",
+      "id": "grolleau-gris"
+     },
+     {
+      "name": "Chenin B ; « Chantonnay »"
+     },
+     {
+      "name": "« Mareuil »"
+     },
+     {
+      "name": "« Pissotte »"
+     },
+     {
+      "name": "Chenin B ; « Vix » - cépages complémentaires : chardonnay"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Négrette « Brem »"
+     },
+     {
+      "name": "« Chantonnay »"
+     },
+     {
+      "name": "« Mareuil »"
+     },
+     {
+      "name": "N"
+     },
+     {
+      "name": "Pinot noir N ; « Pissotte »"
+     },
+     {
+      "name": "« Vix » - cépages accessoires : cabernet-sauvignon"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir N ; « Chantonnay »"
+     },
+     {
+      "name": "« Mareuil »"
+     },
+     {
+      "name": "« Pissotte »"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "« Brem » cabernet-sauvignon"
+     },
+     {
+      "name": "Grolleau gris",
+      "id": "grolleau-gris"
+     },
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "« Vix » cabernet-sauvignon"
+     },
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cabernet-sauvignon",
+   "chenin-blanc"
+  ],
+  "roles_version": "9 septembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4518",
+   "title": "Cahier des charges (PDO-FR-A0733, eAmbrosia attachment 4518)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4518",
+    "title": "Cahier des charges (PDO-FR-A0733, eAmbrosia attachment 4518)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, rosé and red wines. The wines have the following analytical characteristics: -Minimum natural voluminal alcoholometric titre: white wines 10%, rosé wines 10.5%, red wines 10.5% -Maximum total voluminal alcoholometric titre after enrichment: white wines 12%, rosé wines 12%, red wines 12.5% -Maximum volatile acidity: white wines 11 milliequivalents per liter, rosé wines 11 milliequivalents per liter, red wines 13 milliequivalents per liter -Maximum fermentable sugar content (glucose and fructose): white wines 3 grams per liter, rosé wines 3 grams per liter, red wines 2.5 grams per liter -Maximum malic acid content: 0.4 grams per liter or less for red wines. The total acidity, total sulphur dioxide and actual total alcoholic strength shall comply with the rules laid down in the Community Regulation. Organoleptic characteristics White wines have a balance dominated by freshness. Fine and delicate, they usually have a beautiful minerality and offer a wide range of floral and fruity notes. The rosé wines present a dress offering shades ranging from pale pink to salmon pink. Slightly acidic, marked by freshness and fat, they most often offer fruity aromas. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rosés et rouges. Les vins présentent les caractéristiques analytiques suivantes : -Titre alcoométrique volumique naturel minimum : vins blancs 10 %, vins rosés 10,5 %, vins rouges 10,5 % -Titre alcoométrique volumique total maximum après enrichissement : vins blancs 12 %, vins rosés 12 %, vins rouges 12,5 % -Teneur maximale en acidité volatile : vins blancs 11 milliéquivalents par litre, vins rosés 11 milliéquivalents par litre, vins rouges 13 milliéquivalents par litre -Teneur maximale en sucres fermentescibles (glucose et fructose) : vins blancs 3 grammes par litre, vins rosés 3 grammes par litre, vins rouges 2,5 grammes par litres -Teneur maximale en acide malique : inférieure ou égale à 0,4 gramme par litre pour les vins rouges. Les teneurs en acidité totale, en anhydride sulfureux total et le titre alcoométrique total acquis respectent les règles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins blancs présentent un équilibre dominé par la fraîcheur. Fins et délicats, ils présentent généralement une belle minéralité et offrent une large gamme de notes florales et fruitées. Les vins rosés présentent une robe offrant des nuances allant du rose pâle au rose saumon. Légèrement acidulés, marqués par la fraîcheur et le gras, ils offrent le plus souvent des arômes fruités. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0733",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0733_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of natural factors contributing to the link The geographical area is positioned between, to the north, the Vendéen bocage, and to the south, the Luçon grain plain. The border of the Armenian Massif stretches west in the east, from Les Sables-d'Olonne on the Atlantic coast to Fontenay-le-Comte. The vineyard is located in areas where this border is intersected by the structural hydrographic network, on slopes often between 3% and 5% and oriented mainly south/southwest. The geographical entities of \"Brem\" on the outskirts of the marsh of Olonne, \"Mareuil\" and \"Chantonnay\" along the valleys of Lay and Yon, \"Vix\" and \"Pissotte\" on the hillsides of the Vendée River. This geographical area consists of the territory of 19 communes in the southern part of the Vendée department. Geologically, the geographical area is relatively homogeneous, implanted on the edge of the crystalline Armo-American base in contact with limestone Jurassic formations. The geological substrate is composed mainly of schists and rhyolites, sometimes gneiss and amphibolites, and even limestone for the geographical name \"Vix\". However, these limestones are most often covered with fluviatile sandy-grave deposits of the Tertiary era. As a result, precisely defined parcels for grape harvesting generally have acid brown soils with a high proportion of coarse elements. They differ fundamentally from the deep silt lands of the bocage, to the north, as fertile clay soils of the plain further south. The temperate ocean climate of the southern Vendean is significantly warmer than that of the northern bocage. It is mostly less rainy and sunny, with a summer rainfall deficit (the Olonne and La Rochelle regions are the sunniest on the Atlantic coast, with an average of 1430 hours of sunshine over 6 months from June to September). The average annual temperature varies between 12°C and 12.5°C, with greater thermal amplitudes from west to east as altitude increases and maritime influence fades. Description of Human Factors Contributing to Linkage Numerous documents, mentioning tithes on the produce of the vines paid to the abbeys and priories of the region, attest to the development of viticulture in Vendée in the Middle Ages. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique est positionnée entre, au nord, le bocage Vendéen, et au sud la plaine céréalière de Luçon. La bordure du Massif Armoricain s’étire d’ouest en est, depuis Les Sables-d’Olonne sur la côte Atlantique jusqu’à Fontenay-le-Comte. Le vignoble est implanté dans les secteurs où cette bordure est recoupée par le réseau hydrographique structurant, sur des pentes souvent comprises entre 3% et 5 % et orientées essentiellement sud/sud-ouest. Se succèdent les entités géographiques de « Brem » sur les alentours du marais d’Olonne, « Mareuil » et « Chantonnay » le long des vallées du Lay et de l’Yon, « Vix » et « Pissotte » sur les coteaux de la rivière Vendée. Cette zone géographique est constituée du territoire de 19 communes du sud du département de la Vendée. Sur le plan géologique, la zone géographique est relativement homogène, implantée sur le rebord du socle armoricain cristallin au contact de formations jurassiques calcaires. Le substratum géologique est composé surtout de schistes et de rhyolites, parfois de gneiss et d’amphibolites, voire de calcaires pour la dénomination géographique « Vix ». Cependant, ces calcaires sont le plus souvent recouverts de dépôts sablo-graveleux fluviatiles de l’ère Tertiaire. Par conséquent, les parcelles précisément délimitées pour la récolte des raisins présentent généralement des sols bruns acides comportant une forte proportion d’éléments grossiers. Ils se distinguent fondamentalement des terres limoneuses profondes du bocage, au nord, comme des sols argileux fertiles de la plaine plus au sud. Le climat du sud vendéen, océanique tempéré, est significativement plus chaud que celui du bocage situé plus au nord. Il est surtout moins pluvieux et plus ensoleillé, avec un déficit de pluviosité durant l’été (les régions d’Olonne et de La Rochelle sont les plus ensoleillées dela côte Atlantique, avec 1430 heures de soleil en moyenne sur 6 mois de juin à septembre). La moyenne annuelle des températures varie entre 12°C et 12,5°C, avec des amplitudes thermiques plus marquées d'ouest en est, au fur et à mesure que l'altitude augmente et que l'influence maritime s'estompe. Description des facteurs humains contribuant au lien De nombreux documents, faisant état des dîmes sur le produit des vignes versées aux abbayes et prieurés de la région, attestent du développement de la viticulture ème en Vendée au Moyen-Âge. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0733",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0733_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

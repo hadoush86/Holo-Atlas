@@ -1,0 +1,187 @@
+{
+ "id": "fr-chateau-chalon",
+ "name": {
+  "local": "Château-Chalon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0187",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2230",
+     "title": "Cahier des charges (PDO-FR-A0187, eAmbrosia attachment 2230)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 29 mai 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin jaune",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1187 of 23 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2230",
+     "title": "Cahier des charges (PDO-FR-A0187, eAmbrosia attachment 2230)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0187 — Château-Chalon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1102"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chateau-chalon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.62578,
+   46.76448
+  ],
+  "bbox": [
+   5.61257,
+   46.74851,
+   5.63251,
+   46.76859
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "savagnin-blanc"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "savagnin-blanc": "Savagnin Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 30.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2230",
+    "title": "Cahier des charges (PDO-FR-A0187, eAmbrosia attachment 2230)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics Wine is a quiet dry white wine that benefits from the traditional mention \"yellow wine\". Wines have a minimum natural alcoholic strength by volume of 12 %. Wines may not produce fermentable sugars (glucose + fructose) in excess of 3 grams per litre at the stage of packaging and marketing to the consumer. The levels of volatile acidity, sulphur dioxide and total acidity are those laid down by Community legislation. Organoleptic characteristics The \"yellow wine\" with the designation of origin \"Château-Chalon\" is a white wine of \"long guard\", dry and generous. His dress usually shoots a pronounced golden yellow. Characterized by its \"yellow taste\", the wine has aromas reminiscent of dried fruits, nuts in particular, very ripe apple, candied fruits and spices (curry, cinnamon, vanilla, nutmeg, ...). The intensity is impressive in the nose and mouth. It is a powerful wine, very complex and long in the mouth.",
+   "original": "Caractéristiques analytiques Le vin est un vin blanc sec tranquille qui bénéficie de la mention traditionnelle \"vin jaune\". Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. Les vins ne peuvent présenter, au stade du conditionnement et de la mise en marché à destination du consommateur, une teneur en sucres fermentescibles (glucose + fructose) supérieure à 3 grammes par litre. Les teneurs en acidité volatile, anhydride sulfureux, acidité totale, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le « vin jaune » bénéficiant de l’appellation d’origine « Château-Chalon » est un vin blanc de « longue garde », sec et généreux. Sa robe tire généralement sur un jaune doré prononcé. Caractérisé par son « goût de jaune », le vin possède des arômes rappelant les fruits secs, la noix en particulier, de pomme très mûre, de fruits confits et d’épices (curry, cannelle, vanille, muscade, …). L’intensité est impressionnante au nez et en bouche. Il s’agit d’un vin puissant, très complexe et d’une grande longueur en bouche.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0187",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0187_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The vineyard of the controlled appellation of origin \"Château-Chalon\" belongs to the natural region of Revermont, constituting the western border of the Jurassian massif. It is limited: -to the east, by the first limestone plateau, with an average altitude of 550 meters, -to the west, by the plain, eastern border of the Bressan ditch. Located on the edge of the first Jurassian plateau, at the outlet of the remote Baume-les-Messieurs (valley very cashed characteristic of Jurassian morphology), the vineyard is dominated by the medieval village, installed on a very fawned limestone promontory and which gave its name to the controlled label of origin. The parcels for grape harvest are located on the slopes of the lower Jurassic grey marnes (clay limestone), dominated by the powerful yellowish limestone cornice of the middle Jurassic. This cliff is prodigal in limestone scabs that nourish and lighten the underlying marnes. The vineyard is located at an altitude of between 250 meters and 400 meters. The south-southwest orientation of the slopes allows for privileged insolation and optimal protection of the vines vis-à-vis the cold winds of the north or north-east. The cliffs that dominate the vineyard store heat and help protect against cold winds. Scrubs that cover marnes also contribute to the warming of the soils of this particular vineyard. The region enjoys a cool and heavily watered ocean climate, marked by continental influences: an average annual temperature of 10.5°C, high annual temperature amplitude, warm and humid summers. The annual rainfall exceeds 1000 mm and is well distributed over the year. Local climatic conditions, depending on the characteristics of the site (sheltered slopes, natural drainage of excess water, maximum insolation) are crucial for the establishment of the vineyard in this difficult regional climate. The geographical area extends over the territory of the communes of Château-Chalon, Domblans, Menétru-le-Vignoble and Nevy-sur-Seille. These 4 communes of the Jura department are located about 15 kilometers north of the city of Lons-le-Saunier. b) - Description of Human Factors Contributing to the Link The history of the vineyard and the wine of \"Château-Chalon\", formerly called \"jelly wine\" or \"garde wine\", is inseparable from that of the Abbey of the Abbesses of Château-Chalon. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Le vignoble de l’appellation d’origine contrôlée « Château-Chalon » appartient à la région naturelle du Revermont, constituant la bordure ouest du massif jurassien. Il est limité : -à l’est, par le premier plateau calcaire, d’une altitude moyenne de 550 mètres, -à l’ouest, par la plaine, bordure orientale du fossé bressan. Situé sur le rebord du premier plateau jurassien, au débouché de la reculée de Baume-les-Messieurs (vallée très encaissée caractéristique de la morphologie jurassienne), le vignoble est dominé par le village médiéval, installé sur un promontoire calcaire très faillé et qui a donné son nom à l'appellation d’origine contrôlée. Les parcelles délimitées pour la récolte du raisin sont implantées sur les pentes de marnes grises (calcaire argileux) du Jurassique inférieur, dominées par la puissante corniche de calcaire jaunâtre du Jurassique moyen. Cette falaise est prodigue en éboulis calcaires qui nourrissent et allègent les marnes sous-jacentes. Le vignoble est installé à une altitude comprise entre 250 mètres et 400 mètres. L'orientation sud à sud-ouest des pentes autorise une insolation privilégiée et une protection optimale des vignes vis-à-vis des vents froids du nord ou du nord-est. Les falaises qui dominent le vignoble emmagasinent la chaleur et participent à la protection contre les vents froids. Les éboulis qui recouvrent les marnes participent également au réchauffement des sols de ce vignoble particulier. La région bénéficie d’un climat océanique frais et fortement arrosé, marqué par des influences continentales : température moyenne annuelle de 10,5°C, forte amplitude des températures annuelles, étés chauds et humides. La pluviométrie annuelle dépasse 1000 millimètres et est bien répartie sur l'année. Les conditions climatiques locales, dépendant des caractéristiques du site (pentes abritées, drainage naturel des excès hydriques, insolation maximale) sont primordiales pour l'implantation du vignoble dans ce climat régional difficile. La zone géographique s’étend sur le territoire des communes de Château-Chalon, Domblans, Menétru-le-Vignoble et Nevy-sur-Seille. Ces 4 communes du département du Jura se situent à environ 15 kilomètres au nord de la ville de Lons-le-Saunier. b) -Description des facteurs humains contribuant au lien L'histoire du vignoble et du vin de « Château-Chalon », appelé autrefois « vin de gelée » ou « vin de garde », est indissociable de celle de l'abbaye des Abbesses de Château-Chalon. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0187",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0187_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

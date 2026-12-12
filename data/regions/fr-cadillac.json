@@ -1,0 +1,153 @@
+{
+ "id": "fr-cadillac",
+ "name": {
+  "local": "Cadillac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0686",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de triees successives"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0686 — Cadillac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1606"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cadillac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.28148,
+   44.65043
+  ],
+  "bbox": [
+   -0.45585,
+   44.56551,
+   -0.19601,
+   44.75809
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Concise text description Still white wine with residual sugars (content > or =51g/l) from overmaturity harvested grapes. Balanced, smooth, elegant, with a great aromatic persistence (aromas of white fruit and flowers, then of candied fruit and citrus fruit as they age) TAVNM 15% General analytical characteristics Total alcoholic strength 19 maximum (% of volume) Alcoholometric Title 12 minimum actual (% of volume) Minimum total acidity Maximum volatile acidity 25 (in milliequivalents per litre) Maximum total sulphur dioxide content (in milligrams per litre)",
+   "original": "Description textuelle concise Vin tranquille blanc avec sucres résiduels (teneur > ou =51g/l) issus de raisins récoltés à surmaturité. Equilibré, doux, élégant, avec une grande persistance aromatique (arômes de fruits blancs et de fleurs puis de fruits confits et d’agrumes en vieillissant) TAVNM 15% Caractéristiques analytiques générales Titre alcoométrique total 19 maximal (en % du volume) Titre alcoométrique 12 acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale 25 (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre)",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0686",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0686_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine-growing activity in the Cadillac region is constrained by a relatively rugged terrain. The particular mesoclimate favours the development of \"noble rot\" (Botrytis cinerea) on well-exposed hillsides. Low-yield production conditions allow for harvests whose musts have a great natural wealth of sugars. The number of clusters per foot is limited. Planting density is quite high and the maximum load at the plot is limited before over-maturation. The wines, characterized by their sweetness, roundness and aromatic expression are obtained from these grapes on-mûris.",
+   "original": "L’activité viticole dans la région de Cadillac est contrainte par un relief relativement accidenté. Le méso-climat particulier favorise, sur les coteaux bien exposés, le développement de la « pourriture noble » (Botrytis cinerea). Les conditions de production à faibles rendements permettent d’obtenir des vendanges dont les moûts présentent une grande richesse naturelle en sucres. Le nombre de grappes par pied est limité. La densité de plantation est assez élevée et la charge maximale à la parcelle est limitée avant sur-maturation. Les vins, caractérisés par leur douceur, leur rondeur et leur expression aromatique sont obtenus à partir de ces raisins sur-mûris.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0686",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0686_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

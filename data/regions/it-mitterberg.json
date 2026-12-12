@@ -1,0 +1,168 @@
+{
+ "id": "it-mitterberg",
+ "name": {
+  "local": "Mitterberg"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0295",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0295 — Mitterberg",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8165"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "diolinoir",
+   "kerner",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "merlot-noir",
+   "malvasia-22968",
+   "lagrein",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "veltliner-gruen",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "welschriesling",
+   "riesling-weiss",
+   "portugieser-blau",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-mitterberg.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.23065,
+   46.65699
+  ],
+  "bbox": [
+   10.38241,
+   46.2187,
+   12.47872,
+   47.093
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD1 Provincia Autonoma Bolzano/Bozen). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White mitterberg with or without indication of the vine Short text description Color: straw yellow Odour: pleasant, fruity, sometimes even aromatic Flavor: full, harmonious, agreeable General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.50 grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Mitterberg red or rosé with or without indication of the vine Short text description Color: from light ruby to intense ruby up to load grenade, characteristic of the vine of provence Odore: pleasant, delicate characteristic of the vine of Provence Flavor: soft, pleasant, full, harmonious, characteristic of the or of the vines of origin General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.50 grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Sparkling Mitterberg Short text description Spuma: thin, persistent Color: characteristic of the vine of origin Odore: delicate, pleasing, fruity, ta...",
+   "original": "Mitterberg bianco con o senza indicazione del vitigno Breve descrizione testuale Colore: giallo paglierino Odore: gradevole, fruttato, talvolta anche aromatico Sapore: pieno, armonico, gradevole Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Mitterberg rosso o rosato con o senza indicazione del vitigno Breve descrizione testuale Colore: da rosso rubino chiaro a intenso fino a granato carico, caratteristico del vitigno di provenzienza Odore: gradevole, delicato caratteristico del vitigno di provenzienza Sapore: morbido, gradevole, pieno, armonico, caratteristico del o dei vitigni di provenienza Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Mitterberg frizzante Breve descrizione testuale Spuma: sottile, persistente Colore: caratteristico del vitigno di provenienza Odore: delicato, gradevole, fruttato, ta …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0295",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Mitterberg The production area for the IGP Mitterberg wine is privileged by the vast hillside areas admirably exposed and by the characteristics of the soil that contribute to a very high quality production. The extremely varied morphological characteristics of the production territory create a variety of micro-ambients, which allow the cultivation of numerous vines, autochthonous and alloctoni. Protected north from the Alpine chain by the winds and the Atlantic cold climate, the production area opens south to the influence of the beneficial heat coming from the Meditteraneo, which goes up to the Val Venosta and Valle Isarco.",
+   "original": "Mitterberg La zona di produzione per il vino IGP Mitterberg è privilegiata dalle vaste zone collinari mirabilmente esposte e dalle caratteristiche del suolo che favoriscono in modo determinante una produzione di livello qualitativo molto alto. Le caratteristiche morfologiche estremamente varie del territorio di produzione creano una molteplicità di microambienti, che permettono la coltivazione di numerosi vitigni, autoctoni e alloctoni. Protetto a nord dalla catena alpina dai venti artici e dal clima freddo atlantico, la zona di produzione si apre a sud all’influsso del caldo benefico proveniente dal Meditteraneo, che si spinge fino all’interno della Val Venosta e della Valle Isarco.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0295",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

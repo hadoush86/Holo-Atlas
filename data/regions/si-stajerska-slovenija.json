@@ -1,0 +1,190 @@
+{
+ "id": "si-stajerska-slovenija",
+ "name": {
+  "local": "Štajerska Slovenija"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A0639",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A0639 — Štajerska Slovenija",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1921"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-stajerska-slovenija.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.409,
+   46.27174
+  ],
+  "bbox": [
+   14.88161,
+   45.82083,
+   16.31481,
+   46.72233
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "bouvier",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "furmint",
+   "gewuerztraminer",
+   "kerner",
+   "kraljevina",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Zametovka N",
+    "why": "ambiguous homonym in VIVC: KOELNER BLAU (6344); KAVCINA CRNA (6047)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chasselas-blanc": "Bela Zlahtnina",
+   "pinot-blanc": "Beli Pinot",
+   "chardonnay-blanc": "Chardonnay",
+   "gewuerztraminer": "Dišeci Traminec",
+   "kerner": "Kerner",
+   "kraljevina": "Kraljevina",
+   "welschriesling": "Laški Rizling",
+   "blaufraenkisch": "Modra Frankinja",
+   "pinot-noir": "Modri Pinot",
+   "muscat-ottonel": "Muškat Ottonel",
+   "bouvier": "Radgonska Ranina",
+   "chasselas-rose": "Rdeca Zlahtnina",
+   "riesling-weiss": "Renski Rizling",
+   "mueller-thurgau-weiss": "Rizvanec",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "silvaner-gruen": "Zeleni Silvanec",
+   "zweigeltrebe-blau": "Zweigelt",
+   "furmint": "Šipon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The content of the substance in wine must comply with Annexes 1A, 1B and 1C of Commission Regulation 606/2009. The sugar free extract must be at least 17 g/l for white and rosé wines and 20 g/l for red wines. The glycerol content shall be at least 5 g/l. The ash content shall be at least 1,2 g/l for white, 1,4 g/l for rosé and 1,6 g/l for red wines. Organoleptic characteristics: The wine-growing district Štajerska Slovenia is famous for its elegant, varietal white wines and genres, highlighted by the Pannonian climate, characterised by greater temperature differences between day and night, relatively dry summer and real winter. Thus, the wines are distinguished by their seductive appearance – shiny, varietal colours that reflect green yellowish to yellow greenishish shades. In the scent, the wines express the emphatic fragrance that is expressed in the luxuries of fruit, flower and plant scents in individual varieties. In taste, the wines are lively, enriched with an appropriate alcohol content, full, extractive, harmonious and pleasantly drinking. Under the influence of the warm and dry Pannonian climate, in addition to good dry and semi-dry varietal wines and genres, we get especially excellent semi-sweet and sweet wines of special quality such as late harvest, selection, strawberry selection, ice wine and dry strawberry selection. ...",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 17 g/l za bela in rose vina ter 20 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 5 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Vinorodni okoliš Štajerska Slovenija slovi po elegantnih, sortno značilnih belih vinih in zvrsteh, ki jih poudari panonsko podnebje, za katerega so značilne večje temperaturne razlike med dnevom in nočjo, razmeroma suha poletja in prave zime. Tako vina odlikuje zapeljivi videz – sijoče, sortno značilne barve, ki odsevajo zeleno rumenkaste do rumeno zelenkaste odtenke. V vonju pa vina izražajo poudarjeno dišavnost, ki se pri posameznih sortah izraža v razkošju sadnih, cvetnih in rastlinskih vonjav. V okusu pa so vina živahna, zaradi osvežilne kisline, obogatena s primerno vsebnostjo alkohola, polna, ekstraktno bogata, harmonična in prijetno pitna. Pod vplivom toplega in suhega panonskega podnebja dobimo poleg dobrih suhih in polsuhih sortnih vin in zvrsti še zlasti izredna vrhunska polsladka in sladka vina posebnih kakovosti, kot so pozna trgatev, izbor, jagodni izbor, ledeno vino in suhi jagodni izbor. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0639",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0639_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area of the floor characteristics of the wine-growing district Štajerska Slovenija a) Surface geomorphology In the wine-growing area of Štajerska Slovenia the vineyards are represented mainly in the area of Slovenske gorice and to a lesser extent on the eastern slopes of Pohorje. Slovenske gorice consists of a highly diverse, medium-low hilly world, divided by numerous watercourses into elongated reefs. Peaks average 250-350 m high. The slopes are generally quite steep and in some places even have 50 to 60% tilt. There is a risk of strong water erosion occurring on sand mares and even landslides on clay marlins everywhere. The Slovenian hills represent a relatively densely populated agricultural area, where all agricultural sectors are well developed, while fruit and viticulture are at the forefront. In the Pohorje area, vineyards are only in the narrow lane on the southern slopes, which descend steeply towards the Drava plain. The watercourses have been carved into the Pohorje mass of the deep riverbed and have been broken down into numerous reefs, which have wide and more flattened backs, but are rapidly and sharply ending in the valleys. b) Parent geological basis The main geological basis of Slovenian hills is tertiary and quartar deposits. The youngest, Pleistocene and Pliocene deposits, made up of clay or clay mixed with quartz pebbles, are less suitable for viticulture. More important are myocene (torton) sediments made up of clay and sand marquee, which are mainly represented in the quadrilateral between Kamnik, Svečina, View and Metavo. In mineralogical terms, clay and sand lapor are quite uniform. They contain 60-70% clay minerals, 20-30% calcite, 5-7% quartz and about 1% mica. They differ in hardness and speed of weathering. The clay lapor is harder and more resistant to weathering, while the sand lapor is quite soft and decaying faster. The lapor component is characterised by chemical and physical washing. Carbonates do not wash out completely in the process of washing, but remain in the perry and in the soil that develops from it. A completely different stone is the basis of the vineyard floor on the outskirts of Pohorje. Their reaction is acidic, so the soil they produce is even more acidic and poorer than those formed on the marlin. Metamorphised limestones and sandstones are represented in the baker’s area, while Fram, Radizlo, Ritoznoj, Gabernik and Bukovec have expanded the metamorphic rocks (grey, glacials, slates). ...",
+   "original": "Podrobnosti o geografskem območju Talne značilnosti vinorodnega okoliša Štajerska Slovenija a) Površinska geomorfologija V vinorodnem okolišu Štajerska Slovenija so vinogradi zastopani predvsem na območju Slovenskih goric in v manjši meri na vzhodnih obronkih Pohorja. Slovenske gorice sestavlja močno razgiban, srednje nizek gričevnat svet, ki ga številni vodotoki delijo v podolgovate grebene. Vrhovi so povprečno 250-350 m visoki. Pobočja so na splošno precej strma in imajo ponekod celo 50 do 60 % nagiba. Povsod obstaja nevarnost močnega delovanja vodne erozije, ki se na peščenih laporjih pojavlja v obliki brazd, na glinastih laporjih pa celo v obliki plazov. Slovenske gorice predstavljajo relativno gosto naseljen kmetijski prostor, na katerem so vse kmetijske panoge dobro razvite, prednjačita pa sadjarstvo in vinogradništvo. Na območju Pohorja so vinogradi samo v ozkem pasu na južnih pobočjih, ki se strmo spuščajo proti Dravskemu polju. Vodotoki so vrezali v pohorski masiv globoke struge in ga razčlenili v številne grebene, ki imajo sicer široke in položnejše hrbte, se pa naglo in strmo končujejo v dolinah. b) Matična geološka podlaga Matična geološka podlaga Slovenskih goric so terciarne in kvartarne usedline. Najmlajše, pleistocenske in pliocenske usedline, sestavljene iz ilovice oziroma ilovice pomešane s kremenovimi prodniki, so za vinogradništvo manj primerne. Pomembnejši so miocenski (tortonski) sedimenti, ki jih sestavljajo glinasti in peščeni laporji in so v glavnem zastopani v četverokotu med Kamnico, Svečino, Pogledom in Metavo. V mineraloškem pogledu sta glinasti in peščeni lapor dokaj enotna. Vsebujeta 60-70% glinenih mineralov, 20-30% kalcita, 5-7% kremena in okoli 1% sljude. Razlikujeta pa se v trdoti in hitrosti preperevanja. Glinasti lapor je trši in odpornejši proti preperevanju, medtem ko je peščen lapor dokaj mehak in hitreje razpada. Za lapornato komponento je značilno, da prepereva kemično in fizikalno. Karbonati se v procesu preperevanja ne sperejo popolnoma, temveč ostanejo še nadalje v preperini in v tleh, ki se iz nje razvijejo. Povsem drugačne kamenine pa so podlaga vinogradniškim tlom na obrobju Pohorja. Njihova reakcija je kisla, zato so tudi tla, ki na njih nastajajo, bolj kisla in siromašnejša od onih, ki nastajajo na laporju. Na pekrskem območju so zastopani metamorfizirani apnenci in peščenjaki, medtem ko so pri Framu, Radizlu, Ritoznoju, Gaberniku in Bukovcu razširjene metamorfne kamenine (gnajsi, blestniki, skrilavci). …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0639",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0639_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

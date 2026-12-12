@@ -1,0 +1,204 @@
+{
+ "id": "it-casavecchia-di-pontelatone",
+ "name": {
+  "local": "Casavecchia di Pontelatone"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0241",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-05",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0241 — Casavecchia di Pontelatone",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5486"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-casavecchia-di-pontelatone.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.33673,
+   41.19426
+  ],
+  "bbox": [
+   14.19373,
+   41.13307,
+   14.46827,
+   41.25599
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "alicante-42205",
+   "ancellotta",
+   "barbera-nera",
+   "cabernet-sauvignon",
+   "casavecchia",
+   "cesanese-comune",
+   "ciliegiolo",
+   "lambrusco-maestri",
+   "merlot-noir",
+   "montepulciano",
+   "pallagrello-nero",
+   "piedirosso",
+   "pinot-noir",
+   "primitivo",
+   "sangiovese",
+   "sciascinoso",
+   "tintore",
+   "tronto",
+   "uva-di-troia"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "casavecchia": "Casavecchia",
+   "cesanese-comune": "Cesanese Comune",
+   "ciliegiolo": "Ciliegiolo",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "sciascinoso": "Olivella Nera",
+   "pallagrello-nero": "Pallagrello Nero",
+   "piedirosso": "Piedirosso",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "sangiovese": "Sangiovese",
+   "tintore": "Tintore",
+   "tronto": "Tronto",
+   "uva-di-troia": "Uva Di Troia"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Casavecchia di Pontelatone Rosso e Riserva Short description of textual color: ruby red more or less intense, tending to garnet with ageing; odor: intense, persistent, characteristic; taste: dry, wise, rightly tannic, soft and body; alcoholic title volume minimum total: red 12.50% Vol; for reserve 13,00%Vol. minimum total acidity: 5.0 g/l; extract not reduced minimum: 26,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Casavecchia di Pontelatone Rosso e Riserva Breve descrizione testuale colore: rosso rubino più o meno intenso, tendente al granato con l’invecchiamento; odore: intenso, persistente, caratteristico; sapore: secco, sapido, giustamente tannico, morbido e di corpo; titolo alcolometrico volumico minimo totale: rosso 12,50% Vol; per il riserva 13,00%Vol. acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 26,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0241",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0241_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Casavecchia di Pontelatone The popular history, widespread in the people of the place, wants the Casavecchia to have originated from seed, near an ancient ruins of which still exist today the perimeter walls, located near the old farm called “Ciesi”, in the municipality of Pontelatone. The territory in study is between the Monte Maggiore massif and the Tifatini Mountains. The average annual temperature is 15.6°C, the annual average of the minimum is 10.93°C, while the annual average of the maximum is 20.21°C. The average annual precipitation is 970 mm; in the autumn-invernal-spring months the maximum concentration of rainfall is highest.",
+   "original": "Casavecchia di Pontelatone La storia popolare, molto diffusa nelle persone del luogo, vuole che il Casavecchia abbia avuto origine da seme, nei pressi di un antico rudere del quale esistono ancora oggi i muri perimetrali, sito nei pressi della vecchia masseria denominata “Ciesi”, nel comune di Pontelatone. Il territorio in studio è compreso proprio tra il massiccio del Monte Maggiore e i Monti Tifatini. La temperatura media annua è di 15,6°C, la media annua delle minime è di 10,93°C, mentre la media annua delle massime è di 20,21°C. La precipitazione media annua è di 970 mm; nei mesi autunno-invernali-primaverili si ha la massima concentrazione delle piogge.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0241",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0241_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

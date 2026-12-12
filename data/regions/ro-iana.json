@@ -1,0 +1,176 @@
+{
+ "id": "ro-iana",
+ "name": {
+  "local": "Iana"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0136",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0136 — Iana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8045"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-iana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.61308,
+   46.31383
+  ],
+  "bbox": [
+   27.48887,
+   46.17167,
+   27.73362,
+   46.45485
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "muscat-a-petits-grains-rouges": "Busuioacă De Bohotin",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: Analytical characteristics: Wines with D.O.C. \"IANA\" must have the following composition characteristics: -acquired alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): not less than 4,5 g / l; -total sugars, glucose + fructose, g / l: depending on the type of wine; -volatile acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; - 20 milliequivalents per litre or 1.2 g / l, for red wines; - 25 milliequivalents per litre, depending on the use of traditional terms; -non-reducing second extract: not less than 17 g / l for white wines or rosé and 18g / l for red wines. -total sulphur dioxide, maximum: - 150 mg / l for dry red wines; - 200 mg / l for white wine and dry rosé; - - 200 mg / l for red wines, the sugar content of which is 5 g / l or less; - 250 mg / l for white wine and rosé, the sugar content of which is 5 g / l or less. Organoleptic characteristics: 1. Muscat Ottonel: * Appearance: clear, bright * Color: yellow-straw or intense yellow, without traces of oxidation * Smell: typical muscat flavor, more faded during prolonged drought periods * Taste: typical bite, fine, long posttaste 2....",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Caracteristicile analitice : Vinurile cu D.O.C. „IANA” trebuie să prezinte următoarele caracteristici de compoziţie : -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l ; -zaharuri totale, glucoză+fructoză, g/l: în funcţie de tipul vinului; -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; * 25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale; -extract sec nereducător: minim 17 g/l pentru vinuri albe sau roze şi 18g/l pentru vinuri roşii. -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l. Caracteristici organoleptice: 1. Muscat Ottonel: * Aspect: limpede, stralucitor * Culoare: galben-pai sau galben intens, fără urme de oxidare * Miros: aroma tipică de muscat, mai estompată în perioadele de secetă prelungită * Gust: tipic de muscat, fin, postgust lung 2. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0136",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0136_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with area delimited Geographical detail: a). DESCRIPTION OF NATURAL FACTORS CONTRIBUTING TO CONTRIBUTION The lithological substrate is characterized by the presence of clay, sand and marn clay, daciene, pontiene, meotian and kersonian, as well as by pleistocene loessoid deposits, which have a higher frequency on the relatively flat surfaces of the Boradului plateau. The texture of the solidification sediment is clay-sandy-glossy in most situations. The soils representative of this vineyard are: grey soils, cambic cernosiomas, regosos and anthropogenic soils. Relief is typically deluros- cholinar and is characterized by prolonged interfluvii in the direction NNV-SSE, with narrow mane on the north side. Versants often manifest obvious secondary asymmetries, in the sense that those with west exposure are 0 shorter and more strongly inclined (5-15) than those with longer Eastern exposure 0-0 and with slower slopes (3-7). The hydrography is represented by the streams, the exclusive collector being the Bârlad River. The few lakes of accumulation have the role of regularizing the leakage and supplying drinking, industrial and irrigable water. The groundwater has low flow rates to extinction in the summer thermal optimal. Wider is the freatic of the months, but it does not meet the quality standard. In general, this vineyard is deficient in surface or deep water resources. The continental temperate climate, with a clear character of East European excessiveness, is reflected in harsh winters and hot summers. 2, The global solar radiation is 115 Kcal / cm the duration of sun shine 0 ranging from 2000-2150 hours / year. The sum of daily temperatures above 0 ° C is 0 ° 0 about 3800. The annual average air temperature is 9.5 ° C, being 1 ° C lower on the river peaks above 250 m altitude. The atmospheric precipitation has an annual average of around 500 mm, which correlates with the evaporation of 650- 675 mm, can lead to a potential annual deficit of more than 100- 200 mm, almost entirely placed during the July-September period. b) THE HUMAN FACTOR CONTRIBUTING TO THE GEOGRAPHICAL ARIA VITBICULTURE IS AN OLD CONCERNESS OF THE LOCATIONS IN THIS AREA. The proof is the vessels and tools specific to this work, such as the quirk and the tropics, located not only at the viet-winery museums, but also in the current inventory and use of the locals....",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: a). DESCRIEREA FACTORILOR NATURALI CARE CONTRIBUIE LA LEGĂTURĂ Substratul litologic se caracterizează prin prezenţa argilelor, nisipurilor şi marnelor argiloase levantine, daciene, pontiene, meotiene şi kersoniene, precum şi prin depozite loessoide pleistocene, care prezintă o frecvenţă mai mare pe suprafeţele relativ plane ale podişului Bârladului. Textura sedimentelor de solificare este luto-nisipoasă-lutoasă în majoritatea situaţiilor. Solurile reprezentative pentru această podgorie sunt: solurile cenuşii, cernoziomurile cambice, regosolurile şi solurile antropice. Relieful este tipic deluros-colinar şi este caracterizat prin interfluvii prelungi pe direcţia NNV-SSE, cu coame înguste în partea nordică . Versanţii manifestă adesea evidente asimetrii secundare, în sensul că cei cu expunere vestică sunt 0 0 mai scurţi şi mai puternic înclinaţi (5 -15 ) faţă de cei cu expunere estică mai lungi 0 0 şi cu pante mai domoale (3 -7 ). Hidrografia este reprezentată prin pâraie, colectorul exclusiv fiind raul Bârlad. Cele câteva lacuri de acumulare au rolul de regularizare a scurgerii şi de aprovizionare cu apă potabilă, industrială şi irigabilă. Apele freatice au debite mici, până la dispariţie în optimul termic estival. Mai bogat este freaticul luncilor, însă el nu corespunde standardului de calitate. In general, această podgorie este deficitară în resurse hidrice de suprafaţă sau de adâncime. Climatul temperat continental, cu vădit caracter de excesivitate est-europeană, se reflectă în ierni aspre şi veri toride. 2, Radiaţia solară globală este de 115 Kcal/cm durata de strălucire a soarelui 0 variind între 2000-2150 ore/an. Suma temperaturilor zilnice mai mari de 0 C este 0 0 0 de aproape 3800 . Media anuală a temperaturii aerului este de 9,5 C, fiind cu 1 C mai scăzută pe culmile interfluviale de peste 250 m altitudine. Precipitaţiile atmosferice au o medie anuală în jur de 500 mm, care corelată cu evapotranspiraţia de 650-675 mm, pot duce la un deficit potenţial anual de peste 100-200 mm, plasat aproape în întregime în perioada iulie-septembrie. b) FACTORUL UMAN CARE CONTRIBUIE LA LEGĂTURA CU ARIA GEOGRAFICĂViticultura reprezintă o preocupare din vechime a localnicilor din această zonă. Dovada o reprezintă vasele şi uneltele specifice acestei îndeletniciri, cum ar fi ciubarul şi trocul, aflate nu numai la muzeele viti-vinicole, dar şi în inventarul actual şi folosinţa localnicilor. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0136",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0136_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

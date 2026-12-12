@@ -1,0 +1,151 @@
+{
+ "id": "gr-paros",
+ "name": {
+  "local": "Πάρος",
+  "translit": "Paros"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1570",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-02-20"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1570 — Πάρος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7424"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-paros.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.19182,
+   37.06488
+  ],
+  "bbox": [
+   24.95345,
+   36.93834,
+   25.29941,
+   37.16002
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "mandilaria",
+   "monemvassia"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "mandilaria": "Mandilaria",
+   "monemvassia": "Monemvassia"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Minimum natural alcoholic strength: 11,0 % vol. - Total alcoholic strength: Minimum 11,0 %vol. 11.0 %vol. - Total sugar content: 0-4 gr/l - Total acidity expression in tartaric acid(g/l): Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,08-Content of wines in sulphur dioxide (total): 200 mg/l Organoleptic characteristics: View: Bright green yellow color with greenish shades. Smell: Intense and developed aromas of citrus fruits and exotic fruits, especially that of citrus and pineapple, typical of wines derived from the Monemvasia variety. Taste: intense mineral flavor with rich body, high acidity and long aromatic aftertaste. Red dry wine Analytical characteristics: - Minimum natural alcoholic strength: 11,5 % vol. - Total alcoholic strength: Minimum 11,5 % vol. 11,5 % vol. ...",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 %vol. -Αποκτημένος αλκοολικός τίτλος: 11,0 %vol. -Περιεκτικότητα σε ολικά σάκχαρα : 0-4 gr/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l): Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: Όψη: Φωτεινό πρασινοκίτρινο χρώμα με πρασινωπές αποχρώσεις. Οσμή: Έντονο και ανεπτυγμένο άρωμα εσπεριδοειδών και εξωτικών φρούτων, ειδικότερα αυτό του κίτρου και του ανανά, τυπικό των οίνων που προέρχονται από την ποικιλία Μονεμβασιά. Γεύση: Έντονη ορυκτώδη γεύση με πλούσιο σώμα, υψηλή οξύτητα και μεγάλης διάρκειας αρωματική επίγευση. Οίνος ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,5 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1570",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1570_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: a. Quality The island has for centuries been a centre of viticulture and winemaking in the Aegean Sea, and a refuge of rare indigenous varieties. Indicative of the quality of Parian wine, is that after the destruction of French vineyards by phylloxera, the islands became an important source of wine blending for France. b. Historical link Vine growing and wine production and marketing are concepts identified with Paros from ancient times to today. CYCLADIAN CULTURE : 3200 BC – 2000 BC: The first findings testifying to the Cycladic culture were found on the island of Saliago between Paros and Antiparos. During this period from findings that have been found the cultivation of the vine and the drinking of wine ( marble wine stand, clay vases) . MYKINAIKOS CULTURE : 2000 BC – 1100 BC: From the excavation of the palace in Koukounaries area of Naoussa, finds of large pythos were found in demolished warehouses of the acropolis of the island, where wine was stored, as in other Mycenaean palaces. ANCIENT PERIOD : 800 BC – 480 BC: During this period, there are too many testimonies that exist for both wine consumption and wine growing on the island. The bearded form of Dionysus depicted in a parian amphora of the 7th century BC, at the British School of Athens, is the oldest known to date depiction of the god. The urchin holding in his right hand should be understood to contain wine. There are also many written testimonies from the poet Archilochos who lived in Paros at that time: \"Others, plus a box of domes, through saddles of the island of foitas and hollow pomatos, a bottle of red wine from the harvest, and we do not need to be in prison. We are not allowed to go through this shift.\" CLASSIC TIMES : 480 BC – 300 BC:In this period the first coins of the island meet with depictions of Dionysus Kissostefos (AR silver tetradrachmos of the 3rd century BC), and Demeter sitting for a measure of wheat, as well as coins with grapes. Also from the trade of that time, we have testimonies from Parian amphorae, found in Alexandria and the Agora of Athens, bearing the seal of Paros at that time. ENGLISH PERIOD: 300 BC ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Το νησί αποτελεί εδώ και αιώνες κέντρο αμπελουργίας και οινοποιίας στο Αιγαίο, και ”καταφύγιο” σπάνιων γηγενών ποικιλιών. Ενδεικτικό της ποιότητας του Παριανού οίνου, είναι ότι μετά την καταστροφή των γαλλικών αμπελώνων από φυλλοξήρα, τα νησιά έγιναν μια σημαντική πηγή της ανάμειξης κρασιού για τη Γαλλία. β. Ιστορικός δεσμός Η αμπελοκαλλιέργεια και η παραγωγή και εμπορία του κρασιού είναι έννοιες ταυτισμένες με την Πάρο από τα αρχαία χρόνια ως σήμερα. ΚΥΚΛΑΔΙΚΟΣ ΠΟΛΙΤΙΣΜΟΣ : 3200 π.Χ. – 2000 π.Χ.: Τα πρώτα ευρήματα που μαρτυρούν τον κυκλαδικό πολιτισμό βρέθηκαν στην νησίδα Σάλιαγκο μεταξύ Πάρου και Αντιπάρου. Την περίοδο αυτή από ευρήματα που έχουν βρεθεί διαπιστώνεται η καλλιέργεια της αμπέλου και η πόση του κρασιού ( μαρμάρινο εδώλιο πότη, πήλινα αγγεία κρασιού ) . ΜΥΚΗΝΑΪΚΟΣ ΠΟΛΙΤΙΣΜΟΣ : 2000 π.Χ. – 1100 π.Χ.: Από την ανασκαφή του ανακτόρου στην περιοχή Κουκουναριές της Νάουσας Πάρου, βρέθηκαν ευρήματα από μεγάλους πύθους σε γκρεμισμένες αποθήκες της ακρόπολης του νησιού, όπου αποθηκεύετο κρασί, όπως και σε άλλα μυκηναϊκά ανάκτορα. ΑΡΧΑΪΚΗ ΠΕΡΙΟΔΟΣ : 800 π.Χ. – 480 π.Χ.: Κατά την περίοδο αυτή, είναι πάρα πολλές οι μαρτυρίες που υπάρχουν τόσο για την κατανάλωση κρασιού, όσο και για την αμπελοκαλλιέργεια στο νησί. Η γενειοφόρος μορφή του Διονύσου που απεικονίζεται σε παριανό αμφορέα του 7ου π.Χ. αιώνα, στην Βρετανική Σχολή της Αθήνας, είναι η παλαιότερη γνωστή μέχρι σήμερα απεικόνιση του θεού. Ο κάνθαρος που κρατάει στο δεξί του χέρι θα πρέπει να νοηθεί ότι περιέχει κρασί. Ακόμα πολλές γραπτές μαρτυρίες υπάρχουν και από τον ποιητή Αρχίλοχο που έζησε την εποχή εκείνη στην Πάρο : «Αλλ’ άγε συν κώθωνι θοης δια σέλματα νηός φοίτα και κοίλων πώματ’ άφελκε κάδων, άγρει δ’ οίνον ερυθρόν από τρυγός ּ ούδε γαρ ημείς νήφειν εν φυλακή τήδε δυνη σύμεθα» -«Μπες με την καραβάνα στου γοργού πλοίου τ’ αμπάρι, τράβα τις τάπες απ’ τα βαθουλά βαρέλια, τρύγα από κάτω κοκκινέλι να’ ναι μούστος δίχως κρασί τη βάρδια αυτή πώς να περάσουμε;». ΚΛΑΣΣΙΚΟΙ ΧΡΟΝΟΙ : 480 π.Χ. – 300 π.Χ.:Σε αυτήν την περίοδο συναντώνται τα πρώτα νομίσματα του νησιού με απεικονίσεις του Διονύσου Κισσοστεφούς ( ΑR αργυρό τετράδραχμο του 3ου π.Χ. αιώνα ), και της Δήμητρας καθήμενης επί μέτρο σίτου, καθώς και νομίσματα με σταφύλια. Επίσης από το εμπόριο της εποχής εκείνης, έχουμε μαρτυρίες από παριανούς αμφορείς, που έχουν βρεθεί στην Αλεξάνδρεια και στην Αγορά των Αθηνών, και φέρουν την σφραγίδα της Πάρου της εποχής εκείνης. ΕΛΛΗΝΙΣΤΙΚΗ ΠΕΡΙΟΔΟΣ: 300 π.Χ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1570",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1570_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

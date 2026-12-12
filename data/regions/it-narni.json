@@ -1,0 +1,226 @@
+{
+ "id": "it-narni",
+ "name": {
+  "local": "Narni"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0855",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0855 — Narni",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5925"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-nera",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "VERDELLO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "BIANCAME",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0855",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0855_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-narni.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.44119,
+   42.65317
+  ],
+  "bbox": [
+   11.89189,
+   42.36497,
+   12.89536,
+   42.94308
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE22 Terni). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0855",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0855_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with specification of the vine Short description of the textual color: straw yellow; smell: pleasing, characteristic; taste: from dry to sweet, fresh, taste slightly fruity; All white wines have chemical-physical characteristics balanced in all types, while the flavor and smell are typical of the vines. Minimum total volume alcoholic strength: 10,00% vol. Minimum non-reducer extract: 13.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine anhe with specification of the vine Short description of the textual color: ruby red more or less intense; smell: vinous, delicate, with characteristic perfume; taste: from dry to sweet, savory, of good body; All red wines have chemical-physical characteristics balanced in all types, while the flavor and smell are typical of the vines. Minimum total volume alcoholic strength: 10,00% vol. Minimum non-reducer extract: 17.0 g/l. ...",
+   "original": "Vino Bianco anche con specificazione del vitigno Breve descrizione testuale colore: giallo paglierino; odore: gradevole, caratteristico; sapore: dall’asciutto al dolce , fresco, di gusto leggermente fruttato; Tutti i vini bianchi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. Titolo alcolometrico volumico totale minimo: 10,00% vol. Estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anhe con specificazione del vitigno Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: vinoso, delicato, con profumo caratteristico; sapore: dall’asciutto al dolce, sapido, di buon corpo; Tutti i vini rossi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. Titolo alcolometrico volumico totale minimo: 10,00% vol. Estratto non riduttore minimo: 17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0855",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0855_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "NARNI Igt The production range is located in the south-western part of the Umbria region; the geological nature is mainly represented by pliocene marine clays with medium depth soils. The orography is characterized by mild to accentuated slopes. The last decade has recorded an average increase in winter rainfall. The cultivation of the vine was here widespread since the time of the Etruscans. A millenary tradition that has created original technical aspects of production that constitute an integral part of the disciplinary vigor of production: the ampelographic base of the vineyards, the forms of breeding, the sesti of planting.",
+   "original": "NARNI Igt L’ areale di produzione è ubicato nella parte sud-occidentale della regione Umbria; la natura geologica è rappresentata prevalentemente da argille marine plioceniche con terreni di media profondità. L’ orografia è caratterizzata da pendenze da lievi ad accentuate. L’ultimo decennio ha fatto registrare un aumento medio delle precipitazioni invernali. La coltivazione della vite era qui molto diffusa fin dal tempo degli Etruschi. Una tradizione millenaria che ha generato aspetti tecnico produttivi originali che costituiscono parte integrante del vigente disciplinare di produzione: la base ampelografica dei vigneti, le forme di allevamento, i sesti d’impianto.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0855",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0855_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "it-valle-d-aosta",
+ "name": {
+  "local": "Valle d'Aosta",
+  "alt": [
+   "Vallée d'Aoste"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0296",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0296 — Valle d'Aosta / Vallée d'Aoste",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3121"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valle-d-aosta.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.33692,
+   45.71492
+  ],
+  "bbox": [
+   6.97345,
+   45.55033,
+   7.8623,
+   45.87929
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "agostenga",
+   "bonda",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cornalin-d-aoste",
+   "crovassa",
+   "diolinoir",
+   "dolcetto",
+   "erbaluce-bianca",
+   "freisa",
+   "fumin",
+   "gamaret",
+   "gamay-noir",
+   "garanoir",
+   "gewuerztraminer",
+   "manzoni-bianco",
+   "marsanne",
+   "mayolet",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "ner-d-ala",
+   "neyret",
+   "petit-rouge",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "premetta",
+   "roussanne",
+   "roussin",
+   "sauvignon-blanc",
+   "syrah",
+   "verdot-petit",
+   "vien-de-nus",
+   "viognier",
+   "vuillermin"
+  ],
+  "unresolved": [
+   {
+    "name": "Cornallin Rs",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Petite Arvine B",
+    "why": "ambiguous: [664, 11805]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bonda": "Bonda",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "crovassa": "Crovassa",
+   "diolinoir": "Diolinoir",
+   "dolcetto": "Dolcetto",
+   "erbaluce-bianca": "Erbaluce",
+   "freisa": "Freisa",
+   "fumin": "Fumin",
+   "gamaret": "Gamaret",
+   "gamay-noir": "Gamay",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mayolet": "Mayolet",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neyret": "Neyret",
+   "petit-rouge": "Petit Rouge",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "premetta": "Prié Rouge",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "gewuerztraminer": "Traminer Aromatico",
+   "vien-de-nus": "Vien De Nus",
+   "viognier": "Viognier",
+   "vuillermin": "Vuillermin",
+   "cornalin-d-aoste": "Cornallin",
+   "garanoir": "Garanoir",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "agostenga": "Prie Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Valle d'Aosta\" or \"Vallée d'Aoste\" Müller Thurgau Quick description Vitigno suitable for cold climates, finds its best location between 600 and 800 m s.l.m. where the thermal changes that characterize the period of ripening of the grapes, promote the formation of elegant typical aromas. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,00 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Valle d'Aosta\" or \"Vallée d'Aoste\" Gamay Quick description Wine of good balance and pleasant fruity and intense aromas. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): \"Valle d'Aosta\" or \"Vallée d'Aoste\" Pinot nero or Pinot noir vinified in red Short text description Wine of good body and balance has slightly tannic vinous flavors, with similar aftertaste. ...",
+   "original": "\"Valle d'Aosta\" o \"Vallée d'Aoste\" Müller Thurgau Breve descrizione testuale Vitigno adatto a climi freddi, trova la sua collocazione migliore tra i 600 e gli 800 m s.l.m. dove gli sbalzi termici che caratterizzano il periodo di maturazione delle uve, favoriscono la formazione di eleganti profumi tipici. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,00 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Valle d'Aosta\" o \"Vallée d'Aoste\" Gamay Breve descrizione testuale Vino di buon equilibrio e di piacevoli profumi fruttati e intensi. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Valle d'Aosta\" o \"Vallée d'Aoste\" Pinot nero o Pinot noir vinificato in rosso Breve descrizione testuale Vino di buon corpo e equilibrio ha sapori vinosi lievemente tannici, con retrogusto analogo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Valle d'Aosta or Vallée d'Aoste The area is identified with the Dora Baltea river basin and its orientation determines the exposure of the slopes of the main valley, “adret” (S) and “envers” (N). The continental climate with strong thermal excursions during the ripening of grapes. The terraces that characterize the landscape are not born as landscape elements but were originated by the collective effort of those who had to solve the problem of subsistence and rooting in unfavorable environments. Also for the new plants are maintained traditional forms of breeding and pruning systems so that they can pursue the best and rational provisions on the areas of the Valley.",
+   "original": "Valle d'Aosta o Vallée d'Aoste L’area vitata si identifica con il bacino del fiume Dora Baltea e il suo orientamento determina l’esposizione dei versanti della valle principale, “adret” (S) e “envers” (N). Il clima continentale con forti escursioni termiche durante la maturazione dell’uva. I terrazzamenti che caratterizzano il paesaggio non nascono come elementi paesaggistici ma sono stati originati dallo sforzo collettivo di chi ha dovuto risolvere il problema della sussistenza e della radicazione in ambienti sfavorevoli. Anche per i nuovi impianti vengono mantenute forme tradizionali di allevamento e sistemi di potatura tali da poter perseguire le migliori e razionali disposizioni sulle superfici della Valle.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

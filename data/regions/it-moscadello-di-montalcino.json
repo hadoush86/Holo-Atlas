@@ -1,0 +1,233 @@
+{
+ "id": "it-moscadello-di-montalcino",
+ "name": {
+  "local": "Moscadello di Montalcino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1440",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1440 — Moscadello di Montalcino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6443"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-moscadello-di-montalcino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.46208,
+   43.06839
+  ],
+  "bbox": [
+   11.35042,
+   42.95733,
+   11.68696,
+   43.17753
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "albarola",
+   "ansonica",
+   "biancone",
+   "bruni-54",
+   "clairette-blanche",
+   "durella",
+   "fiano",
+   "grechetto-bianco",
+   "greco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "ansonica": "Ansonica",
+   "biancone": "Biancone",
+   "clairette-blanche": "Clairette",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "bruni-54": "Incrocio Bruni 54",
+   "rollo": "Livornese Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "MOSCADELLO DI MONTALCINO -Electric characteristics Short text description The view shows a soft straw yellow in the Frizzante type, which tends to become more dark in the Tranquil type and to take on the appearance of yellow tending to golden in the type Vendemmia Tardiva. Olfact: balanced and fresh Muscat aroma, with floral nuances for the type with drying. The Tranquil and Frizzante type is to be consumed young, while the type Vendemmia Tardiva can be preserved over the years. Great to accompany pastries and dry desserts or cheeses. In the kitchen it is used as a base for some sweet sauces to be combined with delicate dishes. It must be served in medium capacity glasses and at a temperature of 10 -12°C. ...",
+   "original": "MOSCADELLO DI MONTALCINO -Caratteristiche organolettiche Breve descrizione testuale Alla vista si presenta giallo paglierino tenue nel tipo Frizzante, che tende a divenire più cupo nel tipo Tranquillo e ad assumere l'aspetto del giallo tendente al dorato nella tipologia Vendemmia Tardiva. Olfatto: aroma di moscato equilibrato e fresco, con sfumature floreali per il tipo con appassimento. La tipologia Tranquillo e Frizzante è da consumarsi giovane, mentre il tipo Vendemmia Tardiva può essere conservato negli anni.Ottimo per accompagnare pasticceria e dolci secchi o formaggi erborinati.In cucina viene usato come base per alcune salse dolci da abbinare a piatti delicati. Deve essere servito in calici di media capacità e a una temperatura di 10 -12°C. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1440",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1440_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Moscadello di Montalcino The soils tendingly poor of organic substance, limestone and with relative water shortage, allow the Moscato Bianco vine and the other vineyards authorized to develop with rather contained vigory and consequently limited production. The characteristics of the grapes that are obtained in the territory are the direct consequence of the behaviour of the Moscato Bianco vine and the other grapes authorized during the vegetative phase. The water poverty of the soils, ventilation and the degree of insolation, allow to obtain grapes to a perfect state of maturation and healthy from the phytosanitary point of view.",
+   "original": "Moscadello di Montalcino I terreni tendenzialmente poveri di sostanza organica, calcarei e con relativa carenza di acqua, consentono al vitigno Moscato Bianco e agli altri vitigni autorizzati di svilupparsi con vigoria piuttosto contenuta e con conseguente limitata produzione. Le caratteristiche delle uve che si ottengono nel territorio sono la diretta conseguenza del comportamento del vitigno Moscato Bianco e degli altri vitigni autorizzati durante la fase vegetativa. La povertà idrica dei terreni, la ventilazione e il grado di insolazione, consentono di ottenere uve ad un perfetto stato di maturazione e sane dal punto di vista fitosanitario.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1440",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1440_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

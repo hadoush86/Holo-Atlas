@@ -1,0 +1,174 @@
+{
+ "id": "fr-cotes-de-gascogne",
+ "name": {
+  "local": "Côtes de Gascogne"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1162",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1162 — Côtes de Gascogne",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1619"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "perdea",
+   "courbu-noir",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "jurancon-noir",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "folle-blanche",
+   "gamay-teinturier-de-bouze",
+   "clairette-blanche",
+   "clairette-rose",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "marselan",
+   "egiodola",
+   "pinot-gris",
+   "mauzac-blanc",
+   "tannat",
+   "mauzac-rose",
+   "arrufiac",
+   "manseng-noir",
+   "raffiat-de-moncade"
+  ],
+  "unresolved": [
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1162",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-gascogne.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.29053,
+   44.03429
+  ],
+  "bbox": [
+   -1.52487,
+   43.31088,
+   1.20144,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR624 Gers, FR614 Lot-et-Garonne, FR613 Landes). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1162",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Côtes de Gascogne\" is reserved for still white, red and rosé wines and white overmature grape wines. The wines have the following characteristics: •a minimum actual alcoholic strength by volume of 10.0% vol. for fortified wines and 9.0% vol. for unenriched wines. •a maximum volatile acidity content of : -15.30 meq/l (0.75 g/l H SO ) for red wines 2 4 -12.24 meq/l (0.60 g/l H SO ) for white and rosé wines, containing less than 2 4 of 20 g/l fermentable sugars (Glucose + Fructose), -14.28 meq/l (0.70 g/l H SO ) for white and rosé wines containing 20 g/l 2 4 and more fermentable sugars (Glucose + Fructose). • a maximum sulphur dioxide content of: -150 mg/l for red wines, with a fermentable sugar content of 5 g/l or more (Glucose + Fructose), -175 mg/l for white and rosé wines with a fermentable sugar content of less than 5 g/l (Glucose + Fructose), -200 mg/l for white and rosé wines, with a fermentable sugar content of 5 g/l or more (Glucose + Fructose). ...",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Côtes de Gascogne » est réservée aux vins tranquilles blancs, rouges et rosés et aux vins de raisins surmûris blancs. Les vins présentent les caractéristiques suivantes : •un titre alcoométrique volumique acquis minimum de 10,0 % vol. pour les vins enrichis et de 9,0 % vol. pour les vins non enrichis. •une teneur en acidité volatile maximale de : -15,30 meq/l (0,75 g/l H SO ) pour les vins rouges 2 4 -12,24 meq/l (0,60 g/l H SO ) pour les vins blancs et rosés, contenant moins 2 4 de 20 g/l de sucres fermentescibles (Glucose + Fructose), -14,28 meq/l (0,70 g/l H SO ) pour les vins blancs et rosés contenant 20 g/l 2 4 et plus de sucres fermentescibles (Glucose + Fructose). • une teneur en anhydride sulfureux maximale de : -150 mg/l pour les vins rouges, ayant une teneur en sucres fermentescibles supérieure ou égal à 5 g/l (Glucose + Fructose), -175 mg/l pour les vins blancs et rosés ayant une teneur en sucres fermentescibles inférieure à 5 g/l (Glucose + Fructose), -200 mg/l pour les vins blancs et rosés, ayant une teneur en sucres fermentescibles supérieure ou égal à 5 g/l (Glucose + Fructose). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1162",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area is located in Gascogne, a historical province in southwestern France, located between the Garonne in the north, the Landes forest in the west and the Pyrenees in the south. It is located in the Aquitaine and Midi-Pyrénées regions and extends over the Gers department and partly over the Landes and Lot and Garonne departments. Its climate is temperate oceanic with a very progressive gradient from west to east, moving from a strong oceanic influence to a more continental climate. Rainfall is regular and abundant in the western part of the area, with no really dry period in summer. On the other hand, the eastern part of the area is marked by summer drought to late summer storms. The geological substrate is also contrasted. In the west, the wild sands dominate. It is a marine formation, usually covered by loessic silts. They carry limonous to limono-sableous, leached and acidic soils called locally burbenes. The fawn sands are gradually replaced eastward by molasses, a clayy continental formation, including hard limestone banks that mark the relief. The associated soils are either clay and deep (terrestrial), or superficial, stony and limestone (peyrusquets). The passage from fawn sands to molasses is progressive with the presence of these two formations in the centre of the zone. The capacity of soils to retain water, depending on their clay content, is increasing from west to east. Thus, it is in the eastern sector, where rainfall is the lowest in summer, that the soil is found, the most suitable soil to retain water. The relief consists of soft hills to the west and valleys more cut and underlined by limestone banks to the east. Wood is an important part of the landscape, alongside diversified agriculture based on wine production in PDO and PGI (Armagnac, Floc de Gascogne) or poultry farming and greasy palmipedes. The Condomois corresponds to a small area around the town of Condom, on both sides of the Bay. It is the hottest and driest area in the geographical area of the Côtes de Gascogne. The soils are mainly clay-calcareous, developed on the molasses and limestone banks. Its geographical area covers mainly the canton of Condom and the territory of a few neighbouring communes, Gers and Lot-et-Garonne. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique se situe en Gascogne, une province historique du sud-ouest de la France, située entre la Garonne au nord, la forêt des Landes à l’ouest et les Pyrénées au sud. Elle se situe dans les régions Aquitaine et Midi-Pyrénées et s’étend sur le département du Gers et en partie sur les départements des Landes et du Lot et Garonne. Son climat est de type océanique tempéré avec un gradient très progressif d’ouest en est, passant d’une forte influence océanique à un climat plus continental. La pluviométrie est régulière et abondante dans la partie ouest de la zone, sans période vraiment sèche en été. Par contre, l’est de la zone est marquée par une sécheresse estivale jusqu’aux orages de fin d’été. Le substratum géologique est lui aussi contrasté. A l’ouest, les sables fauves dominent. Il s’agit d’une formation marine, généralement recouverte par des limons loëssiques. Ils portent des sols limoneux à limono-sableux lessivés et acides appelés localement boulbènes. Les sables fauves sont progressivement remplacés vers l’est par de la molasse, formation continentale argileuse, comprenant des bancs calcaires durs qui marquent le relief. Les sols associés sont soit argileux et profonds (terreforts), soit superficiels, caillouteux et calcaires (peyrusquets). Le passage des sables fauves à la molasse est progressif avec présence de ces deux formations dans le centre de la zone. La capacité des sols à retenir l’eau, fonction de leur teneur en argile, augmente donc d’ouest en est. Ainsi, c’est dans le secteur est, où la pluviométrie est la plus réduite en été, que l’on trouve les terreforts, sols les plus aptes à retenir l’eau. Le relief est constitué de collines molles à l’ouest et de vallées plus découpées et soulignées par les bancs calcaires à l’est. Les bois occupent une place importante dans le paysage, à coté d’une agriculture diversifiée basée notamment sur des productions viticoles en AOP et en IGP (Armagnac, Floc de Gascogne) ou l’élevage avicole et des palmipèdes gras. Le Condomois correspond à une petite région située autour de la ville de Condom, de part et d’autre de la Baïse. C’est le secteur le plus chaud et sec de la zone géographique des Côtes de Gascogne. Les sols sont principalement argilo-calcaires, développés sur la molasse et les bancs calcaires. Sa zone géographique s’étend essentiellement sur le canton de Condom et sur le territoire de quelques communes voisines, du Gers et du Lot-et-Garonne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1162",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

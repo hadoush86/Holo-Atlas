@@ -1,0 +1,191 @@
+{
+ "id": "fr-cotes-du-rhone",
+ "name": {
+  "local": "Côtes du Rhône"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0325",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0325 — Côtes du Rhône",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7981"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-rhone.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.54655,
+   44.14221
+  ],
+  "bbox": [
+   4.46216,
+   43.83812,
+   5.18253,
+   45.52127
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "caladoc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "plant-de-couston",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "caladoc": "Caladoc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "plant-de-couston": "Couston",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "marselan": "Marselan",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "trebbiano-toscano": "Ugni Blanc",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines of the appellation \"Côtes du Rhône\" are still wines which are available in red, rosé and white wines. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. KEEP IN SUGRES COLOR OF FERMENT SCIACIDITY WINE, COLORANT BLES INDEX (VOLATILE AND PERIOD glucosis AND POLYPHENOL + fructose MODIFIED) AND STADE WORD (DO 420 nm + S STADE TOTALS SUPPLEMENTED DO 520 nm + (DO 280 nm) WHERE THE APPLICABLE AIRE DO 620 nm) APPLICABLE THE VALUE THE VALUE Wines Less than or capable of equal to 10.2 benefit from the milliequivalent mention \"per liter (non-early lot) or \"packaged\" new\" Red wines less than 2 benefit from the grams by mentioning \"litre (early lot) or \"packaged\" new\" White, Lesser or red or rosé wines equal to 3 (with titre grams per alcoholometric litre (at natural volume) less than or equal to 14 %) White, red or rosé wineInferior or (with a strength equal to 4 alcoholometric grams per litre (naturally conditions greater than 14 tonnes) %) White, Lesser or red or rosé wine equal to 14.28 (until 1 milliequivalent December of per litre (at the following year conditionnemen 1 year of t) harvest) White, red or rosé wines Lower or high ...",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Côtes du Rhône\" sont des vins tranquilles qui se déclinent en vins rouges, rosés et blancs. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. TENEUR EN SUCRES TENEUR EN COULEUR DES INTENSITÉ FERMENTESCIACIDITE VINS, COLORANTE INDICE DE BLES (glucose VOLATILE ET PERIODE ET MODIFIEE POLYPHENOL + fructose) ET STADE MENTION (DO 420 nm + S TOTAUX STADE AUQUEL COMPLEMENT DO 520 nm + (DO 280 nm) AUQUEL S’APPLIQUE AIRE DO 620 nm) S’APPLIQUE LA VALEUR LA VALEUR Vins Inférieure ou susceptibles de égale à 10,2 bénéficier de la milliéquivalents mention « par litre (lot non primeur » ou « conditionné) nouveau » Vins rouges susceptibles de Inférieure à 2 bénéficier de la grammes par mention « litre (lot primeur » ou « conditionné) nouveau » Vins blancs, Inférieure ou rouges ou rosés égale à 3 (avec titre grammes par alcoométrique litre (au volumique conditionnemen naturel inférieur t) ou égal à 14 %) Vins blancs, rouges ou rosésInférieure ou (avec titre égale à 4 alcoométrique grammes par volumique litre (au naturel conditionnemen supérieur à 14 t) %) Vins blancs, Inférieure ou rouges ou rosés er égale à 14,28 (jusqu’au 1 milliéquivalents décembre de par litre (au l’année qui suit conditionnemen l’année de la t) récolte) Vins blancs, rouges ou rosés Inférieure ou élevé …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0325",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0325_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area corresponds to the natural region of the Rhône valley. The river is the heart of it and has opened this important channel of communication. The geographical area extends between Vienna and Avignon on the territory of 6 departments bordering the Rhone on its west bank and east bank. During the Tertiary era, the Rhône Valley is a Mediterranean fjord that extends to Vienna. This period saw the establishment of a series of sedimentary basins open to the south and framed by the reliefs of the Secondary Age. After the withdrawal of the sea, during the Quaternary era, under the action of erosion phenomena (rains, winds, fluvial erosion), the current features of landscape morphology developed. The landscape is dominated by hillsides and terraces. The soils encountered are in fact very different in nature: -soils developed on fluvial terraces; -lands developed on soft marnes and limestone; -or soil from erosion (marnes, sands, sandstones or molasses). The Rhodanian climate is, for the southern part, Mediterranean with hot and dry summers and a low annual rainfall, for the northern part, continental temperate, with a rainfall equivalent to that seen in the southern part. Precipitation occurs mainly in autumn and late winter. Thus, during the vegetative period of the vine, the evapotranspiration is compensated only by rare precipitation, in stormy form in summer. This water deficit gradually drains the soil's water reserves, which slows down and then stops vegetative growth. The climate is also marked by the action of the Mistral, a wind from the north that is often violent and always dry. This wind blows an average of 120 days a year, clearing the sky and promoting a strong insolation that always exceeds 2500 hours a year. The presence of mountains and hills, surrounding the valley, creates a corridor effect (venturi effect of the Rhodanian corridor) strengthening the force of the wind. Description of Human Factors Contributing to Linkage The first vine plants in the Rhône Valley are probably brought by Greek settlers, 600 years before Jesus Christ. At the request of the Greek merchants, the Romans landed in the country to secure it. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique correspond à la région naturelle de la vallée du Rhône. Le fleuve en constitue le cœur et a permis l’ouverture de cette importante voie de communication. La zone géographique s’étend, entre Vienne et Avignon, sur le territoire de 6 départements bordant le Rhône sur sa rive occidentale et sa rive orientale. Durant l’ère Tertiaire, la vallée du Rhône est un fjord méditerranéen qui s’allonge jusqu’à Vienne. Cette période a connu la mise en place d’une succession de bassins sédimentaires ouverts vers le sud et encadrés par les reliefs de l’ère Secondaire. Après le retrait de la mer, au cours de l’ère Quaternaire, sous l’action des phénomènes d’érosion (pluies, vents, érosion fluviatile), les traits actuels de la morphologie du paysage se sont mis en place. Le paysage est ainsi dominé par les coteaux et les terrasses. Les sols rencontrés sont de fait de natures très différentes : -sols développés sur terrasses fluviatiles ; -sols développés sur marnes et calcaires tendres ; -ou encore sols issus de l’érosion (marnes, sables, grès ou molasses). Le climat rhodanien est, pour la partie méridionale, méditerranéen avec des étés chauds et secs et une faible pluviométrie annuelle, pour la partie septentrionale, continental tempéré, avec une pluviométrie équivalente à celle constatée dans la partie sud. Les précipitations surviennent principalement en automne et à la fin de l’hiver. Ainsi, pendant la période végétative de la vigne, l’évapotranspiration n’est compensée que par de rares précipitations, sous forme orageuses en été. Ce déficit hydrique épuise progressivement les réserves en eau du sol entraînant un ralentissement puis un arrêt de la croissance végétative. Le climat est également marqué par l’action du Mistral, vent du nord souvent violent et toujours asséchant. Ce vent souffle en moyenne 120 jours par an dégageant le ciel et favorisant une forte insolation dépassant toujours 2500 heures par an. La présence de montagnes et collines, encadrant la vallée, crée un effet de couloir (effet venturi du couloir rhodanien) renforçant la force du vent. Description des facteurs humains contribuant au lien Les premiers plants de vigne en Vallée du Rhône sont probablement apportés par des colons grecs, 600 ans avant Jésus-Christ. A la demande des marchands grecs, les Romains débarquent dans le pays afin de le sécuriser. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0325",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0325_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

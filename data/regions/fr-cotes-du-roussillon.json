@@ -1,0 +1,314 @@
+{
+ "id": "fr-cotes-du-roussillon",
+ "name": {
+  "local": "Côtes du Roussillon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0919",
+  "status": "registered",
+  "year_created": {
+   "value": 1977,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6399",
+     "title": "Cahier des charges (PDO-FR-A0919, eAmbrosia attachment 6399)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 mars 1977 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1817 of 7 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6399",
+     "title": "Cahier des charges (PDO-FR-A0919, eAmbrosia attachment 6399)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0919 — Côtes du Roussillon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 441"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-roussillon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.76152,
+   42.74129
+  ],
+  "bbox": [
+   2.35116,
+   42.46931,
+   3.0752,
+   42.89137
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "cinsaut",
+   "garnacha-blanca",
+   "garnacha-peluda",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "roussanne",
+   "syrah",
+   "tourbat",
+   "vermentino",
+   "viura"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "garnacha-peluda": "Lledoner Pelut",
+   "viura": "Macabeu",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "tourbat": "Tourbat",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Tourbat B (dénommé localement"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "tourbat"
+  ],
+  "roles_version": "7 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6399",
+   "title": "Cahier des charges (PDO-FR-A0919, eAmbrosia attachment 6399)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 58.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6399",
+    "title": "Cahier des charges (PDO-FR-A0919, eAmbrosia attachment 6399)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The controlled label of origin \"Côtes du Roussillon\" is reserved for dry white, rosé and red wines. The minimum natural alcoholic strength by volume of wines is 12% for red and rosé wines and 11.5% for white wines. The red wines likely to benefit from the controlled label of origin \"Coasts of Roussillon\", ready to be marketed in bulk or conditioned, have a level of malic acid less than or equal to 0.4 grams per litre. Lots of wine ready to be marketed in bulk or packaged shall have a fermentable sugar content (glucose and fructose) not exceeding the following values: -Red wines (with a natural alcoholic strength by volume of less than or equal to 14%): 3 grams per litre -Red wines (with a natural alcoholic strength by volume of more than 14%): 4 grams per litre -Rose wines and white wines: 4 grams per litre. The levels of volatile acidity, total acidity, sulphur dioxide are those laid down by Community legislation. ...",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Côtes du Roussillon » est réservée aux vins secs tranquilles blancs, rosés et rouges. Le titre alcoométrique volumique naturel minimum des vins est de 12% pour les vins rouges et rosés et de 11,5% pour les vins blancs. Les vins rouges susceptibles de bénéficier de l’appellation d’origine contrôlée « Côtes du Roussillon », prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les lots de vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale aux valeurs suivantes : -Vins rouges (avec titre alcoométrique volumique naturel inférieur ou égal à 14 %) : 3 grammes par litre -Vins rouges (avec titre alcoométrique volumique naturel supérieur à 14 %): 4 gramme par litre -Vins rosé et vins blancs: 4 grammes par litre. Les teneurs en acidité volatile, acidité totale, anhydride sulfureux sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0919",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0919_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of natural factors contributing to the link The geographical area lies within a vast amphitheatre, which is widely open to the east towards the Mediterranean Sea and is bounded by a set of high reliefs: -to the west, the Canigou massif (Pic du Canigou at an altitude of 2,780 meters); -in the south, the Albères massif (Roc de France at an altitude of 1,450 metres); -in the north, the Corbières massif (Mont Tauch at an altitude of 878 meters). The geographical area is crossed, from west to east, by three short-distance rivers and often dry rivers that have over the ages, transported the elements torn from the mountain formations to build many terraces. It covers 118 communes in the Pyrénées-Orientales department. The landscape is shaped by erosion, successive deposits resulting from marine intrusions and a set of ancient formations repositioned on the surface following the Pyrenean uprising. All geological eras are represented, and the soils, whether from these parent rock formations, or from lake and marine transport or deposition, are varied. The precisely defined parcels for the harvest of the grapes are located: - on steep slopes on shale or limestone and their collusions, north of the geographical area; - either on hills of sand molasses in the south; - either on stony terraces along the valleys that traverse the geographical area. The common characteristics of these plots are dry, organic, stony and well drained. The geographical area enjoys a Mediterranean climate. Annual sunshine is greater than 2500 hours. The annual rainfall between 500 mm and 650 mm is often stormy. It is distributed in the spring and fall with a very marked summer drought. The average annual temperature is between 13°C and 14°C with a cooler gradient going west or taking altitude. The climate is also characterized by the frequency (1 day out of 3) and the violence of the \"Tramontane\", wind of north-west, very cold winter after its passage on the snowy peaks of the Pyrenees, which cleanses but also accentuates the drought. In this very hot, dry, windy and favorable to the optimal maturity of the grapes, Mediterranean grape varieties have found a privileged natural environment. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique se situe au sein d'un vaste amphithéâtre largement ouvert à l’est vers la mer Méditerranée et délimité par un ensemble de hauts reliefs : -à l'ouest, le massif du Canigou (Pic du Canigou d’une altitude de 2 780 mètres) ; -au sud, le massif des Albères (Roc de France d’une altitude de 1 450 mètres) ; -au nord, le massif des Corbières (Mont Tauch d’une altitude de 878 mètres). La zone géographique est traversée, d’ouest en est, par 3 fleuves au trajet court et des rivières souvent asséchées qui ont au cours des âges, transporté les éléments arrachés aux formations montagneuses pour bâtir de nombreuses terrasses. Elle s’étend sur le territoire de 118 communes du département des Pyrénées-Orientales. Le paysage est façonné par l’érosion, par des dépôts successifs consécutifs à des intrusions marines et par un ensemble de formations anciennes repositionnées en surface suite au soulèvement Pyrénéen. Toutes les ères géologiques sont représentées, et les sols, qu’ils soient issus de ces formations sur roche-mère, ou de transport ou de dépôts lacustres et marins, sont variés. Les parcelles précisément délimitées pour la récolte des raisins sont situées : -soit sur des versants abrupts sur schistes ou calcaires et leurs colluvions, au nord de la zone géographique; -soit sur des collines de molasses argilo-sableuses, au sud ; -soit sur des terrasses caillouteuses le long des vallées qui parcourent la zone géographique. Ces parcelles présentent des sols qui ont pour caractéristiques communes d'être secs, pauvres en matières organiques, caillouteux et bien drainés. La zone géographique bénéficie d’un climat méditerranéen. L’ensoleillement annuel est supérieur à 2500 heures. La pluviométrie annuelle comprise entre 500 millimètres et 650 millimètres a un caractère souvent orageux. Elle se répartit au printemps et à l'automne avec une période de sécheresse estivale très marquée. La température moyenne annuelle est comprise entre 13°C et 14°C avec un gradient plus frais en allant vers l’ouest ou en prenant de l’altitude. Le climat est aussi caractérisé par la fréquence (1 jour sur 3) et la violence de la « Tramontane », vent de nord-ouest, très froid l’hiver après son passage sur les sommets enneigés des Pyrénées, qui assainit mais accentue également la sécheresse. Dans ce contexte très chaud, sec, venté et favorable à la maturité optimale des raisins, les cépages méditerranéens ont trouvé un milieu naturel privilégié. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0919",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0919_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

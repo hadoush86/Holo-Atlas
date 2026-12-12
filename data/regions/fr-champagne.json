@@ -1,0 +1,482 @@
+{
+ "id": "fr-champagne",
+ "name": {
+  "local": "Champagne"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1359",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1359 — Champagne",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2663"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": true,
+  "missing": [
+   "service temperature, glass and pairings (no published source read yet)",
+   "vintage chart",
+   "blind-tasting markers",
+   "amendment Ares(2026)10183293 of 19.11.2026 (not yet published in the OJ)",
+   "grand cru / premier cru commune boundaries as child regions"
+  ],
+  "reviewed_on": "2026-12-11"
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-champagne.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   4.53432,
+   48.11264
+  ],
+  "bbox": [
+   3.16103,
+   47.92348,
+   5.01232,
+   49.40772
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "soil": {
+  "main": [
+   {
+    "plain": "Chalk",
+    "lithology": "craie",
+    "origin": "Hard chalk or limestone layers form the cuesta fronts. Chalk's porosity drains excess water and returns water to the soil by capillary rise in dry weather."
+   }
+  ],
+  "secondary": [
+   {
+    "plain": "Marl",
+    "lithology": "marnes",
+    "origin": "Marly layers on the softer slopes act as the water reserve"
+   },
+   {
+    "plain": "Limestone beds or carbonate sands",
+    "lithology": "bancs calcaires, sables carbonatés",
+    "origin": "Let excess water from wet periods infiltrate"
+   },
+   {
+    "plain": "Colluvium",
+    "lithology": "produits de colluvionnement",
+    "origin": "Slopes cleared by erosion and covered with material from the cuesta fronts above"
+   }
+  ],
+  "note": "The cahier describes chalky, marly or sandy slopes on three cuestas of the eastern Paris Basin. Chalk dominates the Marne sectors in popular accounts, but the Côte des Bar (Aube) lies on a different cuesta, and the cahier does not name a single soil for the whole area.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "topography": {
+  "aspect_note": "Hillside vineyards on cuestas of the eastern Paris Basin, mostly facing east and south, sometimes north (northern Montagne de Reims, left bank of the Marne valley).",
+  "units": [
+   "Côte d'Île-de-France: Montagne de Reims, Vallée de la Marne (into southern Aisne and Seine-et-Marne), Côte des Blancs, Côte du Sézannais",
+   "Côte de Champagne: Vitryat (Marne) and Montgueux (Aube)",
+   "Côte des Bar: Bar-sur-Aubois and Bar séquanais (Aube, Haute-Marne)"
+  ],
+  "named_slopes": [
+   "Grand cru villages (17, all in the Marne): Ambonnay, Avize, Ay, Beaumont-sur-Vesle, Bouzy, Chouilly, Cramant, Louvois, Mailly-Champagne, Le Mesnil-sur-Oger, Oger, Oiry, Puisieulx, Sillery, Tours-sur-Marne, Verzenay, Verzy",
+   "Premier cru villages: 42 communes listed in the cahier (chapter I, II c)"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vines go back to Antiquity and were well established by the 9th century through monastic viticulture. Naturally sparkling white wine and the prise de mousse were developed at the end of the 17th century. The abbé Chaulieu's poems mention 'saute-bouchon' wine in 1700, and the method was first described in 1718 by canon Godinot. Houses formed the Union des maisons de Champagne in 1882 to take legal action. Just before the law of 1 August 1905, case law reserved the name for wine made in Champagne from Champagne grapes; the cahier calls this the first protection of an appellation of origin. Delimitation work began in 1908. The AOC was first recognised by decree of 29 June 1936. The CIVC was created by the law of 12 April 1941.",
+  "key_dates": [
+   {
+    "year": 1718,
+    "event": "Method described by canon Godinot"
+   },
+   {
+    "year": 1882,
+    "event": "Union des maisons de Champagne founded"
+   },
+   {
+    "year": 1898,
+    "event": "Association viticole champenoise founded against phylloxera"
+   },
+   {
+    "year": 1904,
+    "event": "Syndicat général des vignerons de la Champagne founded"
+   },
+   {
+    "year": 1908,
+    "event": "Delimitation of the area begins"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Champagne recognised (decree of 29 June 1936)"
+   },
+   {
+    "year": 1941,
+    "event": "Comité interprofessionnel du vin de Champagne (CIVC) created by the law of 12 April 1941"
+   }
+  ],
+  "expert_note": "The cahier says the 1905-era case law was the first protection of an appellation of origin; that is the region's own claim. Dom Pérignon does not appear in the official text. The popular story that he 'invented' Champagne is not supported by it, and historians treat the method as a gradual development.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "sommelier": {
+  "tasting": {
+   "quality_readiness": "Official description: all the wines share acidity, which gives freshness and ageing ability. Young wines show white flowers and fruit, citrus and mineral notes. Mature wines show yellow and cooked fruit and spice. The most evolved wines ('de plénitude') show candied fruit, forest floor and roasted notes. The mousse is sustained and persistent when young and becomes finer and creamier with age."
+  },
+  "label_terms": [
+   {
+    "term": "Blanc de blancs",
+    "lang": "fr",
+    "en": "white from white grapes",
+    "meaning": "White Champagne from white grapes only."
+   },
+   {
+    "term": "Blanc de noirs",
+    "lang": "fr",
+    "en": "white from black grapes",
+    "meaning": "White Champagne from black grapes only."
+   },
+   {
+    "term": "Millésimé",
+    "lang": "fr",
+    "en": "vintage",
+    "meaning": "From a single year's grapes; at least 36 months from tirage before release."
+   },
+   {
+    "term": "Grand cru / Premier cru",
+    "lang": "fr",
+    "en": "great growth / first growth",
+    "meaning": "Grapes from the 17 grand cru or listed premier cru communes (a village-level classification, unlike Burgundy's vineyard-level one)."
+   },
+   {
+    "term": "Brut nature / pas dosé / dosage zéro",
+    "lang": "fr",
+    "en": "no added sugar",
+    "meaning": "Under 3 g/L sugar, with no sugar added after the second fermentation (Reg. (EU) 2019/33)."
+   },
+   {
+    "term": "Extra brut",
+    "lang": "fr",
+    "en": "extra brut",
+    "meaning": "0-6 g/L sugar."
+   },
+   {
+    "term": "Brut",
+    "lang": "fr",
+    "en": "brut",
+    "meaning": "Under 12 g/L sugar."
+   },
+   {
+    "term": "Extra dry / extra sec",
+    "lang": "fr",
+    "en": "extra dry",
+    "meaning": "12-17 g/L sugar: sweeter than brut, despite the name."
+   },
+   {
+    "term": "Sec",
+    "lang": "fr",
+    "en": "dry",
+    "meaning": "17-32 g/L sugar."
+   },
+   {
+    "term": "Demi-sec",
+    "lang": "fr",
+    "en": "medium dry",
+    "meaning": "32-50 g/L sugar."
+   },
+   {
+    "term": "Doux",
+    "lang": "fr",
+    "en": "sweet",
+    "meaning": "Over 50 g/L sugar."
+   },
+   {
+    "term": "Vigne de / Vignoble de",
+    "lang": "fr",
+    "en": "vines of",
+    "meaning": "Required wording before a commune name on the label, except for grand or premier cru communes (2020 amendment)."
+   }
+  ],
+  "winemaking": [
+   {
+    "method": "traditional method (second fermentation in bottle)",
+    "tradition": "traditional",
+    "note": "Lees ageing, riddling (remuage), disgorgement and dosage with liqueur d'expédition."
+   },
+   {
+    "method": "fractional pressing (cuvée and taille)",
+    "tradition": "traditional",
+    "note": "The cuvée is high in acid with fresh, lively aromas; the taille is fruitier and richer in tannin (cahier, causal link)."
+   },
+   {
+    "method": "reserve wines",
+    "tradition": "traditional",
+    "note": "Wines from earlier harvests add mature character to non-vintage blends."
+   }
+  ],
+  "note": {
+   "beginner": "Champagne is sparkling wine from a cool northern region east of Paris. Its bubbles come from a second fermentation inside the bottle. Most Champagnes blend grapes and years; a 'millésimé' comes from one year. 'Brut' is dry. 'Extra dry' and 'sec' are actually sweeter than brut.",
+   "expert": "Yields are set in kg/ha (10,400 base, 15,500 limit), and the 160 kg : 102 L pressing ratio is the real quality lever. Minimum ageing on lees is 15 months for non-vintage and 36 for vintage, counted from tirage. Grand and premier cru are commune-level ratings, and the cahier gives no échelle percentages. Rules are changing: Voltis (a resistant hybrid-derived variety, at most 10 % of a blend) since 2023, Chardonnay Rose since 2026, wider rows (up to 2 m) since 2023, and a partial ban on chemical weeding (2020, tightened 2026)."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2020.432.01.0011.01.ENG",
+    "title": "Standard amendment 'Champagne' (OJ C 432, 14.12.2020)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2023.222.01.0065.01.ENG",
+    "title": "Standard amendment 'Champagne' (OJ C 222, 26.6.2023)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2026/3119/oj",
+    "title": "Standard amendment 'Champagne' (C/2026/3119), with the consolidated single document",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0033",
+    "title": "Commission Delegated Regulation (EU) 2019/33, Annex III Part A (sugar-content terms for sparkling wines)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "dataset": "Product specification (official reference values)",
+  "official_reference": {
+   "note": "A northern vineyard under two climate influences: oceanic (regular rain, small seasonal temperature contrasts) and continental (sometimes destructive frosts, favourable summer sunshine). The open cuesta landscapes give enough light for ripening, even on north-facing slopes, and stop cold air stagnating, which reduces frost risk."
+  },
+  "influences": [
+   "oceanic",
+   "continental",
+   "open cuesta landscapes limit cold-air pooling"
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "max_yield_hl_ha": null,
+   "min_alcohol_pct": 9.0,
+   "must_weight": [
+    {
+     "term": "Minimum grape sugar",
+     "value": 143,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Non-vintage",
+     "rule": "At least 15 months from tirage before release; disgorgement no earlier than 12 months after tirage"
+    },
+    {
+     "term": "Millésimé (vintage)",
+     "rule": "At least 36 months from tirage before release; grapes of the stated year only (except for tirage and dosage liqueurs and permitted treatments); vintage wines may be at most 80 % of the operator's volume for that year"
+    }
+   ],
+   "harvest": "Whole-bunch harvest only: any method that does not pick whole bunches is banned, which in practice rules out machine harvesting. Grapes travel whole to the press in perforated containers. Minimum grape sugar 143 g/L.",
+   "note": "Yields are set in kilograms of grapes, not hectolitres: base yield 10,400 kg/ha and upper limit (rendement butoir) 15,500 kg/ha. Pressing is limited to 102 L of settled must per 160 kg of grapes, with the cuvée and taille fractions vinified separately. Second fermentation in glass bottles only, with tirage from 1 January after the harvest. At most 13 % total alcohol after enrichment. Oak pieces are banned. Wine must be sold in the bottle it fermented in, except formats under 75 cl or over 150 cl (2023; previously 37.5 cl and 300 cl). Bottles must be bought new. Rosé may be made by blending white and red wine before tirage, or by maceration or saignée. Reserve: set-aside volumes are capped at 10,000 kg/ha (2024; previously 8,000).",
+   "varieties_note": "Main varieties: Arbane B, Chardonnay B, Meunier N, Petit Meslier B, Pinot Blanc B, Pinot Gris G and Pinot Noir N. Chardonnay Rose was added in 2026. Voltis B, a disease-resistant variety 'of interest for adaptation', was added in 2023 with limits: at most 5 % of the holding's plantings (from 2024, plantings within 20 m of dwellings do not count towards this) and at most 10 % of a blend, never alone.",
+   "vineyard_practice": "Density (2023): rows at most 2.0 m apart, vines 0.70-1.50 m apart in the row, and the two spacings may sum to at most 3.0 m. Pruning: Chablis, Cordon de Royat, Vallée de la Marne or Guyot, with at most 18 buds per m². Since 2023, inter-row cover is required from 30 November to 31 January. Since 2026, chemical weeding is allowed only on a strip up to 40 cm either side of the row.",
+   "max_yield_kg_ha": 15500,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Cahier des charges (PDO-FR-A1359, eAmbrosia attachment 8209)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8209",
+    "title": "Décret n° 2010-1441 du 22 novembre 2010 and annexed cahier des charges AOC Champagne, eAmbrosia PDO-FR-A1359",
+    "publisher": "Journal officiel de la République française / INAO, via European Commission eAmbrosia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2020.432.01.0011.01.ENG",
+    "title": "Standard amendment 'Champagne' (OJ C 432, 14.12.2020)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2023.222.01.0065.01.ENG",
+    "title": "Standard amendment 'Champagne' (OJ C 222, 26.6.2023)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2024/7445/oj",
+    "title": "Standard amendment 'Champagne' (C/2024/7445)",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "http://data.europa.eu/eli/C/2026/3119/oj",
+    "title": "Standard amendment 'Champagne' (C/2026/3119), with the consolidated single document",
+    "publisher": "Official Journal of the European Union",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "arbane",
+   "chardonnay-blanc",
+   "meslier-petit",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arbane": "Arbane",
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-meunier": "Meunier",
+   "meslier-petit": "Petit Meslier",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are sparkling wines of rosé and white quality Wines have a minimum natural alcoholic strength by volume of 9%. After enrichment, the wines do not exceed the total alcoholic strength by 13 % after taking foam. The levels of volatile acidity, total acidity, sulphur dioxide and carbon dioxide are those laid down by Community legislation. Organoleptic characteristics The wines may be white (made from the assembly of white grapes and black grapes, only from white grapes [white white], or only from black grapes [white black ones]) or rosé (made by assembly or bleeding), made from grapes from one or more communes. They may or may not be vintage. All wines have one thing in common: their acidity, guaranteeing their freshness and their fitness for ageing. The youngest wines have notes of great freshness: white flowers and fruits, citrus, mineral notes. The mature wines offer a palette of more round aromas: yellow fruits, cooked fruits, spices. The \"fullness\" wines, the most advanced, reveal deep tertiary aromas: candied fruit, undergrowth, roasting. The effervescence, brand of identity of champagne, is sustained and persistent in young wines. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins mousseux de qualité rosés et blancs Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. Les teneurs en acidité volatile, acidité totale, anhydride sulfureux et anhydride carbonique sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins peuvent être blancs (issus de l’assemblage de raisins blancs et raisins noirs, issus seulement de raisins blancs [blanc de blancs], ou seulement de raisins noirs [blanc de noirs]) ou rosés (obtenus par assemblage ou par saignée), élaborés à partir de raisins provenant d’une ou plusieurs communes. Ils peuvent être millésimés ou non. Tous les vins ont un point commun : leur acidité, garantissant leur fraîcheur et leur aptitude au vieillissement. Les vins les plus jeunes présentent des notes d’une grande fraîcheur : fleurs et fruits blancs, agrumes, notes minérales. Les vins matures offrent une palette d’arômes plus ronds : fruits jaunes, fruits cuits, épices. Les vins dits « de plénitude », les plus évolués, dévoilent de profonds arômes tertiaires : fruits confits, sous-bois, torréfaction. L’effervescence, marque d’identité du champagne, est soutenue et persistante chez les vins jeunes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1359",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1359_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: a) Description of the natural factors contributing to the link. The geographical area lies to the north-east of the French territory and covers communes in the departments of Aisne, Aube, Haute-Marne, Marne and Seine-et-Marne. The parcels, precisely defined for the harvest of grapes, are part of a landscape characterized by a hillside vineyard based on cuestas of the eastern part of the Paris Basin, imposing geomorphological structures: – the Côte d'Ile-de-France in the Marne, as well as the slopes of the associated valleys, bringing together from north to south the Montagne de Reims, the valley of the Marne (which extends in the south of the Aisne and until Seine-et-Marne), the Côte des Blancs and the Côte du Sézannais for the most emblematic sectors; – the Côte de Champagne with the Vitryat Marnais and the wood sector of Montgueux; – the Côte des Bar interspersed with multiple valleys, bringing together the Bar-sur-Aubois in the east and the Bar-sequanais in the west, in the Aube and the Haute-Marne. This typical Cuesta relief, with these adjacent valleys, has slopes exposed to the east and south, sometimes to the north as for the Northern Reims Mountain and the left bank of the Marne Valley. The coastal fronts consist of hard layers of limestone or chalk. The slopes of the slopes are chalky, marry or sandy, softer, cleared by erosion and covered with colluding products from the overlying coastal fronts. The Champagne vineyard is located in the northern zone. It is subject to a double climatic influence: – oceanic, bringing water in regular quantity with little thermal contrasts from one season to another; – continental, responsible for sometimes destructive frosts and favourable summer sunshine. (b) Description of the human factors contributing to the linkage. Back to antiquity, the vine was well established in Champagne in the 9th century, following the development of monastic viticulture. The peculiarity of naturally sparkling white wine and foaming is experienced at the end of the seventeenth century. At the end of the 19th century, Weinmann, a renowned oenologist, found that \"champenois wine is eminently fermentable. Champagne wines perform the work of taking foam much easier, more regularly and better than any other ferment\". ...",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien. La zone géographique se situe au nord-est du territoire français et s’étend sur des communes réparties sur les départements de l’Aisne, de l’Aube, de la Haute-Marne, de la Marne et de Seine-et-Marne. Les parcelles, précisément délimitées pour la récolte des raisins, s’inscrivent dans un paysage caractérisé par un vignoble de coteau reposant sur des cuestas de l’est du Bassin parisien, structures géomorphologiques imposantes : – la Côte d’Ile-de-France dans la Marne, ainsi que les versants des vallées associées, regroupant du nord au sud la Montagne de Reims, la vallée de la Marne (qui se prolonge dans le sud de l’Aisne et jusqu’en Seine-et-Marne), la Côte des Blancs et la Côte du Sézannais pour les secteurs les plus emblématiques ; – la Côte de Champagne avec le Vitryat marnais et le secteur aubois de Montgueux ; – la Côte des Bar entrecoupée de multiples vallées, réunissant le Bar-sur-Aubois à l’est et le Bar séquanais à l’ouest, dans l’Aube et la Haute-Marne. Ce relief typique de cuesta, avec ces vallées adjacentes, présente des coteaux exposés à l’est et au sud, quelquefois au nord comme pour la Montagne de Reims septentrionale et la rive gauche de la vallée de la Marne. Les fronts de côte sont constitués de couches dures de calcaire ou de craie. Les pentes des coteaux sont crayeuses, marneuses ou sableuses, plus tendres, déblayées par l’érosion puis recouvertes de produits de colluvionnement provenant des fronts de côte sus-jacents. Le vignoble champenois se situe en zone septentrionale. Il est soumis à une double influence climatique : – océanique, apportant de l’eau en quantité régulière avec des contrastes thermiques peu marqués d’une saison à l’autre ; – continentale, responsable de gelées parfois destructrices et d’un ensoleillement favorable l’été. b) Description des facteurs humains contribuant au lien. Remontant à l’Antiquité, la vigne est bien établie en Champagne au IXe siècle, suite au développement de la viticulture monastique. La particularité du vin blanc naturellement mousseux et de la prise de mousse est expérimentée à la fin du XVIIe siècle. A la fin du XIXe siècle, Weinmann, un oenologue renommé, constate que « le vin champenois est éminemment fermentescible. Les vins de champagne accomplissent le travail de la prise de mousse beaucoup plus facilement, plus régulièrement et mieux que n’importe quel autre ferment ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1359",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1359_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

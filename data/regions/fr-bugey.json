@@ -1,0 +1,174 @@
+{
+ "id": "fr-bugey",
+ "name": {
+  "local": "Bugey"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-bugey-cerdon",
+  "fr-bugey-manicle",
+  "fr-bugey-montagnieu"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0174",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin mousseux, Vin pétillant, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0174 — Bugey",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8017"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bugey.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.34689,
+   46.12215
+  ],
+  "bbox": [
+   5.32225,
+   45.64566,
+   5.82321,
+   46.19742
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "altesse",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "jacquere",
+   "molette",
+   "mondeuse-blanche",
+   "mondeuse-noire",
+   "pinot-gris",
+   "pinot-noir",
+   "poulsard-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "altesse": "Altesse",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "jacquere": "Jacquère",
+   "molette": "Molette",
+   "mondeuse-blanche": "Mondeuse Blanche",
+   "mondeuse-noire": "Mondeuse",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "poulsard-noir": "Poulsard"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 78.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description The wines are still white, red or rosé wines and sparkling or sparkling white and rosé wines, as well as rosé sparkling wines of the aromatic type. The minimum natural alcoholic strength by volume is fixed at: White and rosé wines: 9.5%. Red wines from Gamay N or Pinot Noir N: 9.5% Red wines from world-class grape variety N: 9% Sparkling wines of aromatic type: 8.5%. The wines do not exceed, after enrichment, the following total alcoholic strength by volume: White and rosé wines: 12.5%. Red wines from Gamay N or Pinot Noir N vines: 12.5%. Red wines from world-class grape variety N: 12% Basic wines for the production of sparkling and sparkling white wines from chardonnay B, pinot grey G or pinot black N: 12% Basic wines for the production of rosé sparkling wines from pinot grey G or pinot black N: 12% Basic wines for the production of sparkling and sparkling white and rosé wines from other grape varieties: 11.5%. Rosé sparkling wines of aromatic type, after taking foam: 11.5%. ...",
+   "original": "Description textuelle concise Les vins sont des vins tranquilles blancs, rouges ou rosés et des vins mousseux ou pétillants blancs et rosés, ainsi que des vins mousseux rosés de type aromatique. Le titre alcoométrique volumique naturel minimum est fixé à : Vins blancs et rosés : 9,5 %. Vins rouges issus des cépages gamay N ou pinot noir N : 9,5 % Vins rouges issus du cépage mondeuse N : 9 % Vins mousseux de type aromatique : 8,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : Vins blancs et rosés : 12,5 %. Vins rouges issus des cépages gamay N ou pinot noir N : 12,5 %. Vins rouges issus du cépage mondeuse N : 12 % Vins de base destinés à l’élaboration de vins mousseux et pétillants blancs issus des cépages chardonnay B, pinot gris G ou pinot noir N : 12 % Vins de base destinés à l’élaboration de vins mousseux rosés issus des cépages pinot gris G ou pinot noir N : 12 % Vins de base destinés à l’élaboration de vins mousseux et pétillants blancs et rosés issus des autres cépages : 11,5 %. Vins mousseux rosés de type aromatique, après prise de mousse : 11,5 %. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0174",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0174_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "a) -Description of natural factors contributing to the link The geographical area extends over a set of small rugged mountains, covered by narrow valleys dominated by the Grand Colombier and its 1534 meters altitude. In a landscape marked by the dominant presence of the forest and large groves, covering crets and slopes, the vineyard, distributed in the heart of three production islands, is inserted into a set of clearings with mainly south/south-east to south/south-west orientation and domes shaped by glaciers. The geographical area thus appears as a mosaic of wine-growing sites set up according to the slopes and exhibitions. The vine does not impose itself at first glance but arises at the detour of a valley. The \"Bugey\" vineyard occupies very different geological situations. These are the result of the folding, in the Tertiary era during the Alpine uprising, of the Jura chain, which is organized into a complex system of folds and faults. The relief is shaped at the Quaternary by the Alpine glaciers that cover the whole region. To the south of the geographical area, the Belley region extends from the foothills of the Colombier massif to the Rhone shore. The precisely defined parcel area for the collection of grapes classifies plots located on well-exposed slopes, with well-drained soils developed both on the limestone and marry (claystone) formations of the Jurassic or Lower Cretaceous, and on molasses (sea deposits from the erosion of the Alps) of the Miocene, glacial moraines or ancient alluvions. To the west of this ensemble emerges the islet of \"Manicle\", a small vineyard perched on a flat, on mountainside, on soils of limestone. To the south west, on the banks of the Rhône, the vineyard of \"Montagnieu\" is installed at the foot of the reliefs of Jurassic limestone, on magnificent hillsides whose steep slopes are exposed to the south and have shallow clay-calcareous soils The northwestern facade of the geographical area is characterized by limestone and marnous substrates in a very rough environment. The vineyard is located on plots with very steep slopes facing south and west exceeding 500 meters in altitude. The climate is oceanic, with abundant and regular annual precipitation, ranging from 1100 millimetres to 1300 millimetres. ...",
+   "original": "a) -Description des facteurs naturels contribuant au lien La zone géographique s’étend sur un ensemble de petites montagnes accidentées, entaillées par des vallées étroites que dominent le Grand Colombier et ses 1534 mètres d’altitude. Dans un paysage marqué par la présence prégnante de la forêt et de larges bosquets, recouvrant crêts et pentes, le vignoble, réparti au cœur de trois ilots de production, s’insère dans un ensemble de clairières à l’orientation majoritairement sud/sud-est à sud/sud-ouest et de dômes façonnés par les glaciers. La zone géographique apparaît ainsi comme une mosaïque de sites viticoles implantés au gré des pentes et des expositions. La vigne ne s’impose pas au premier regard mais surgit au détour d’une vallée. Le vignoble du « Bugey » occupe des situations géologiques bien différentes. Celles-ci résultent du plissement, à l'ère Tertiaire pendant le soulèvement alpin, de la chaîne du Jura qui s’organise en un système complexe de plis et de failles. Le relief est façonné au Quaternaire sous l'action des glaciers alpins qui recouvrent l'ensemble de la région. Au sud de la zone géographique, la région de Belley s’étend des contreforts du massif du Colombier jusqu’au rivage du Rhône. L’aire parcellaire précisément délimitée pour la récolte des raisins classe les parcelles situées sur les versants bien exposés, et présentant des sols bien drainés développés tant sur les formations calcaires et marneuses (calcaires argileux) du Jurassique ou du Crétacé inférieur que sur des molasses (dépôts marins issus de l'érosion des Alpes) du Miocène, des moraines glaciaires ou des alluvions anciennes. A l'ouest de cet ensemble émerge l’îlot de « Manicle », petit vignoble perché sur un replat, à flanc de montagne, sur des sols d'éboulis calcaires. Au sud ouest, en bordure du Rhône, le vignoble de « Montagnieu » est installé au pied des reliefs de calcaires jurassiques, sur de magnifiques coteaux dont les fortes pentes sont exposées au sud et présentent des sols argilo-calcaires peu profonds La façade nord-ouest de la zone géographique se caractérise par des substrats calcaires et marneux, dans un environnement très accidenté. Le vignoble est implanté sur des parcelles dont les très fortes pentes exposées vers le sud et vers l’ouest dépassant 500 mètres en altitude. Le climat est océanique, avec des précipitations annuelles abondantes et régulières, de l’ordre de 1100 millimètres à 1300 millimètres. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0174",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0174_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "fr-romanee-conti",
+ "name": {
+  "local": "Romanée-Conti"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0584",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0584 — Romanée-Conti",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2861"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-romanee-conti.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.94997,
+   47.16153
+  ],
+  "bbox": [
+   4.94849,
+   47.16098,
+   4.95084,
+   47.16232
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_version": "25 octobre 2011",
+  "proportion_rules": {
+   "text": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 5 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4592",
+   "title": "Cahier des charges (PDO-FR-A0584, eAmbrosia attachment 4592)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 49.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 35.0,
+     "ceiling_hl_ha": 49.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4592",
+    "title": "Cahier des charges (PDO-FR-A0584, eAmbrosia attachment 4592)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 25 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4592",
+    "title": "Cahier des charges (PDO-FR-A0584, eAmbrosia attachment 4592)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red dry wines. The wines have a minimum natural alcoholic strength by volume of 11.5%. The wines do not exceed, after enrichment, the total alcoholic strength by volume of 14.5%. At the packaging stage, wines have a maximum malic acid content of 0.4 grams per litre Finished wines, ready for consumption, have a maximum fermentable sugar content (glucose + fructose) of 2 grams per litre. The levels of total acidity, volatile acidity and sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics More than by its power, wine is distinguished by its exceptional delicacy combined with great complexity. His personality can be defined \"as a set of great wealth that defies analysis and whose each vintage would order unity according to the rules of subtle orchestration\". Expressing in its youth intense aromas, mixing very frequently fruity notes with shades of undergrowth or leather, the wine develops, gradually, all its potential of delicacy and harmony, and gradually exposes subtle fragrances, sometimes floral, of exceptional suavity combined with great aromatic persistence. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins ont un titre alcoométrique volumique naturel minimum de 11,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5%. Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de 2 grammes par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Plus que par sa puissance, le vin se distingue par son exceptionnelle délicatesse alliée à une grande complexité. Sa personnalité peut se définir « comme un ensemble d’une grande richesse qui défie l’analyse et dont chaque millésime ordonnerait l’unité suivant les règles d’une subtile orchestration ». Exprimant dans sa jeunesse des arômes intenses, mêlant très fréquemment des notes fruitées à des nuances de sous-bois ou de cuir, le vin développe, peu à peu, tout son potentiel de délicatesse et d’harmonie, et expose progressivement de subtils parfums, parfois floraux, d’une suavité exceptionnelle alliés à une grande persistance aromatique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0584",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0584_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is located in the vineyard of the \"Cote de Nuits\", straight relief of tectonic origin extending for about 25 kilometers in a general direction north/south. The \"Côte de Nuits\" separates the limestone plateaux from the \"Hautes Côtes\", to the west, with an altitude of 400 meters and 500 meters, and the plain of Bresse, to the east, a tertiary collapse ditch whose altitude, at the right of the \"Côte\", is around 250 meters. The climate is a temperate oceanic climate, nuanced by continental and southern influences, the latter dating back to the Rhodanian corridor. The regional oceanic character is affirmed by a moderate and regular rainfall regime (about 750 mm per year), without an asserted summer drought. Temperatures show some freshness with an annual average of 10.5°C. The \"Coast\", located east of the heights of Morvan and the Burgundian plateaus, benefits from a shelter effect compared to the prevailing winds concretizing higher temperatures and reduced precipitation. The geographical area is thus limited to the territory of the municipality of Vosne-Romanée between the cities of Dijon and Nuits-Saint-Georges, in the department of Côte-d-Or, in Burgundy. The slope, about 150 metres of elevation, consists of a series of limestones of the middle Jurassic, including the particularly compact \"Comblanchien limestone\", which forms the structure of the relief. A level of the Bajocian marnes (claystones) intercede in the limestone series in the lower part of the slope, forming, in the topography, a slight flat. The parcels delimited for the harvest of grapes are located in the foothills of the relief, on a slight slope oriented to the east, between the altitudes of 260 meters and 270 meters, at the hollow of the concavity generated by the Bajocian marry level. The substrate consists of these marnes and, for the lower part, \"calcareous to entroques\". The entire substrate is masked by a thin layer (a few decimetres to 1 metre) of colliding scoops with clays and silts from subsoil alteration and overlying reliefs. Soils are poorly evolved, generally carbonated and thin, characterized by a high clay content. They are, however, well draining because of the limestone nature of the basement. The high presence of iron oxides gives the ground a characteristic red colour. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe dans le vignoble de la « Côte de Nuits », relief rectiligne d'origine tectonique s'allongeant sur environ 25 kilomètres selon une direction générale nord/sud. La « Côte de Nuits » sépare les plateaux calcaires des « Hautes Côtes », à l'ouest, d’une altitude comprise en 400 mètres et 500 mètres, et la plaine de Bresse, à l'est, fossé d'effondrement tertiaire dont l'altitude, au droit de la « Côte », avoisine 250 mètres. Le climat est un climat océanique tempéré, nuancé par des influences continentales et méridionales, ces dernières remontant par le couloir rhodanien. Le caractère océanique régional s’affirme par un régime pluviométrique modéré et régulier (environ 750 millimètres par an), sans sécheresse estivale affirmée. Les températures témoignent d'une certaine fraîcheur avec une moyenne annuelle de 10,5°C. La « Côte », située à l'est des hauteurs du Morvan et des plateaux bourguignons, bénéficie d'un effet d'abri par rapport aux vents dominants se concrétisant par des températures plus élevées et une réduction des précipitations. La zone géographique est ainsi limitée au seul territoire de la commune de Vosne-Romanée entre les villes de Dijon et Nuits-Saint-Georges, dans le département de la Côte-d’Or, en Bourgogne. Le versant, d'environ 150 mètres de dénivelé, est constitué d'une série de calcaires du Jurassique moyen dont le « calcaire de Comblanchien », particulièrement compact, qui forme l'ossature du relief. Un niveau de marnes (calcaires argileux) du Bajocien s'intercale dans la série calcaire dans la partie basse du versant, formant, dans la topographie, un léger replat. Les parcelles délimitées pour la récolte des raisins se localisent en piémont du relief, en légère pente orientée à l’est, entre les altitudes de 260 mètres et 270 mètres, au creux de la concavité générée par le niveau marneux bajocien. Le substrat est constitué de ces marnes et, pour la partie basse, de « calcaires à entroques ». L'ensemble du substrat est masqué par une couche peu épaisse (quelques décimètres à 1 mètre) de colluvions mêlant des éboulis à des argiles et limons issus de l'altération du sous-sol et des reliefs sus-jacents. Les sols sont peu évolués, généralement carbonatés et peu épais, caractérisés par une forte teneur en argile. Ils sont, malgré tout, bien drainants du fait de la nature calcaire du sous-sol. La forte présence d'oxydes de fer donne au sol une couleur rouge caractéristique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0584",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0584_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

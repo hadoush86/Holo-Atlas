@@ -1,0 +1,324 @@
+{
+ "id": "it-venezia",
+ "name": {
+  "local": "Venezia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0517",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-13",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0517 — Venezia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3141"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-venezia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.43456,
+   45.69202
+  ],
+  "bbox": [
+   11.7427,
+   45.05561,
+   13.09993,
+   46.08256
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "barbera-nera",
+   "bela-dinka",
+   "bianchetta-trevigiana",
+   "blaufraenkisch",
+   "boschera",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-eidos",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cabernet-volos",
+   "carmenere",
+   "chardonnay-blanc",
+   "corbina",
+   "cot",
+   "dorona-veneziana",
+   "fertilia",
+   "flavis",
+   "fleurtai",
+   "friulano",
+   "garnacha-tinta",
+   "gewuerztraminer",
+   "glera",
+   "grapariol",
+   "helios",
+   "italica",
+   "johanniter",
+   "julius",
+   "lambrusco-di-sorbara",
+   "malvasia-istriana",
+   "manzoni-2-15",
+   "manzoni-2-3",
+   "manzoni-bianco",
+   "manzoni-moscato",
+   "marselan",
+   "marzemina-bianca",
+   "marzemina-nera-bastarda",
+   "marzemino",
+   "merlot-kanthus",
+   "merlot-khorus",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscaris",
+   "muscat-a-petits-grains-blancs",
+   "nigra",
+   "palava",
+   "perera-gialla",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "prior",
+   "prodest",
+   "raboso-piave",
+   "raboso-veronese",
+   "rebo",
+   "recantina",
+   "refosco-dal-peduncolo-rosso",
+   "regent",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "sauvignon-kretos",
+   "sauvignon-nepis",
+   "sauvignon-rytos",
+   "semillon",
+   "solaris",
+   "soreli",
+   "souvignier-gris",
+   "syrah",
+   "turchetta",
+   "verdiso",
+   "verdot-petit",
+   "verduzzo-friulano",
+   "verduzzo-trevigiano",
+   "viognier",
+   "welschriesling",
+   "wildbacher-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Incrocio Manzoni 2-14 N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "boschera": "Boschera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "corbina": "Corbina",
+   "fertilia": "Fertilia",
+   "flavis": "Flavis",
+   "blaufraenkisch": "Franconia",
+   "glera": "Glera",
+   "grapariol": "Grapariol",
+   "manzoni-2-3": "Incrocio Manzoni 2-3",
+   "manzoni-2-15": "Incrocio Manzoni 2. 15",
+   "italica": "Italica",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "cot": "Malbech",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-bianca": "Marzemina Bianca",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nigra": "Nigra",
+   "perera-gialla": "Perera",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "prodest": "Prodest",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "recantina": "Recantina",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "friulano": "Tocai Friulano",
+   "garnacha-tinta": "Tocai Rosso",
+   "gewuerztraminer": "Traminer Aromatico",
+   "turchetta": "Turchetta",
+   "verdiso": "Verdiso",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verduzzo-trevigiano": "Verduzzo Trevigiano",
+   "viognier": "Viognier",
+   "wildbacher-blau": "Wildbacher",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "dorona-veneziana": "Dorona",
+   "fleurtai": "Fleurtai",
+   "bela-dinka": "Glera Lunga",
+   "helios": "Helios",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "palava": "Palava",
+   "prior": "Prior",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 119.0,
+   "max_yield_kg_ha": 17000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Venice: Red, Merlot, Cabernet Sauvignon, Cabernet franc. Short text description Red wines have a colour from ruby red to garnet with aging; a winey smell, pleasantly intense, persistent; dry to soft, harmonious, velvety, full body flavor. Total alcoholic strength min. 11,00 %vol. extract not reducer min.20,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Venice Rosato or rosè, also in sparkling and sparkling version Short text description The rosé wines have a more or less soft pink color, a delicate fruity smell, sometimes with hints of yeast; a flavor that goes from dry to the bitter, harmonious, velvety. Total alcoholic strength minimum 10.50 % vol, extract not reduced minimum 14.0g/l. ...",
+   "original": "Venezia: Rosso, Merlot, Cabernet Sauvignon, Cabernet franc. Breve descrizione testuale I vini rossi presentano un colore dal rosso rubino al granato con l’invecchiamento; un odore vinoso, piacevolmente intenso, persistente; sapore da secco a morbido, armonico, vellutato, di pieno corpo. Titolo alcolometrico volumico totale min. 11,00 %vol. estratto non riduttore min.20,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Venezia Rosato o rosè, anche in versione spumante e frizzante Breve descrizione testuale I vini rosé hanno un colore rosato più o meno tenue, un odore di fruttato delicato, talvolta con sentore di lievito; un sapore che va da secco all’amabile, armonico, vellutato. Titolo alcolometrico volumico totale minimo 10,50 % vol, estratto non riduttore minimo 14,0g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0517",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0517_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Venice The territory on which the DOC “Venice” develops is able to determine peculiar characteristics in the different wines depending on the land of origin. The difference of soils allows to dedicate the most loose and rich soils to the white varieties to obtain greater fragrance and freshness; the wines thus obtained express fresh floral and fruity notes, also excellent for sparkling wine. The clay soils are intended for red berry vines to have red and pink wines with greater body and structure. The high mineral endowment of the clay soils allows to obtain wines with full taste thanks to good tanninity and an excellent acidic balance.",
+   "original": "Venezia Il territorio su cui si sviluppa la DOC “Venezia” è in grado di determinare caratteristiche peculiari nei diversi vini a seconda dei terreni di origine. La differenza di suoli permette infatti di dedicare i terreni più sciolti e ricchi di scheletro alle varietà bianche per ottenere maggiore fragranza e freschezza; i vini così ottenuti esprimono note fresche floreali e fruttate, eccellenti anche per la spumantizzazione. I terreni argillosi vengono destinati ai vitigni a bacca rossa per avere vini rossi e rosati a maggior corpo e struttura. L’elevata dotazione minerale dei terreni argillosi permette di ottenere vini dal gusto pieno grazie alla buona tannicità e un ottimo equilibrio acidico.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0517",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0517_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

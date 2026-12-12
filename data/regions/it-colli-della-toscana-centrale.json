@@ -1,0 +1,152 @@
+{
+ "id": "it-colli-della-toscana-centrale",
+ "name": {
+  "local": "Colli della Toscana centrale"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1436",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1436 — Colli della Toscana centrale",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7022"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "gamay-noir",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rieslin renano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-della-toscana-centrale.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.46661,
+   43.5171
+  ],
+  "bbox": [
+   10.62094,
+   42.78576,
+   12.37104,
+   44.23925
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE19 Siena, ITE18 Arezzo, ITE15 Prato, ITE14 Firenze, ITE13 Pistoia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colli della Toscana centrale Rosso e Rosso novello, also with the specification of one or two vines Short text description Color: in the various shades violet or ruby; for red, tending to garnet with maturity; Odore: of primary and secondary aromas, simple with evident vivacity, which tends to a greater complexity for the evolution of tertiary aromas with the maturation, differentiated according to the percentage of the vines used; characterized in red novello by the particular vinification. Taste: young, easy, achieves a greater structure for a persistent aftertaste caused by the specific polyphenols in wines suitable for a prolonged maturation. Total minimum volume alcoholic strength (% vol)10,50 in red and 11,00 in red novello; Minimum non-reducer extract (g/l)20 General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Colli della Toscana centrale Rosato, also with the specification of one or two vines Short text description Color: of soft intensity, with shades that may vary depending on the or of the vines used or of the vinificaz...",
+   "original": "Colli della Toscana centrale Rosso e Rosso novello, anche con la specificazione di uno o due vitigni Breve descrizione testuale Colore: nelle varie tonalità violetto o rubino; per il rosso, tendente al granato con la maturità; Odore: di aromi primari e secondari, semplice con evidente vivacità, che tende ad una maggiore complessità per l’evoluzione di aromi terziari con la maturazione, differenziato a seconda della percentuale dei vitigni impiegati; caratterizzato nel rosso novello dalla particolare vinificazione.Sapore: giovane, facile, raggiunge una maggiore strutturazione per un persistente retrogusto causato dagli specifici polifenoli nei vini idonei ad una prolungata maturazione. Titolo alcolometrico volumico totale minimo (% vol)10,50 nel rosso e 11,00 nel rosso novello; Estratto non riduttore minimo (g/l)20 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli della Toscana centrale Rosato, anche con la specificazione di uno o due vitigni Breve descrizione testuale Colore: di intensità tenue, con tonalità che può variare in funzione del o dei vitigni utilizzati o della vinificaz …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT Hills of central Tuscany The hilly orography of the production area, as well as the location and orientation of the same vineyards, contribute to an unequivocal characterization for an excellent quality wine production. The size of the area includes different types of soil, ranging from clay to clay soil with the presence of skeletons, to medium dough, up to sandy. As a rule, they are soils with medium fertility, with financ hilly deposit to terraced soils.It is thanks to the combination of the environment with human factors, which is able to have a product, which, in its joints and specificity, represents a unique wine in the world",
+   "original": "IGT Colli della Toscana centrale L’orografia collinare della zona di produzione, nonché l’ubicazione e l’orientamento degli stessi vigneti, contribuiscono ad attribuire una caratterizzazione inequivocabile per una produzione vitivinicola di qualità eccelsa. La dimensione dell’area ricomprende diverse tipologie di terreno, che vanno dal terreno argilloso a quello argilloso con presenza di scheletro, a quello di medio impasto, fino al sabbioso. Di regola, sono terreni con media fertilità, con giacitura collinare financo a terreni terrazzati .E’ grazie alla combinazione dell’ambiente con i fattori umani, che si riesce ad avere un prodotto, il quale, nelle sue articolazioni e specificità, rappresenta un vino unico al mondo",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

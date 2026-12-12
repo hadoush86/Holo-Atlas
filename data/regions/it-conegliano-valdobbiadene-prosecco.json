@@ -1,0 +1,174 @@
+{
+ "id": "it-conegliano-valdobbiadene-prosecco",
+ "name": {
+  "local": "Conegliano Valdobbiadene - Prosecco",
+  "alt": [
+   "Valdobbiadene - Prosecco",
+   "Conegliano - Prosecco"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0515",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0515 — Conegliano Valdobbiadene - Prosecco / Valdobbiadene - Prosecco / Conegliano - Prosecco",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2938"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-conegliano-valdobbiadene-prosecco.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.18105,
+   45.94444
+  ],
+  "bbox": [
+   11.94924,
+   45.80732,
+   12.39305,
+   46.08256
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bela-dinka",
+   "bianchetta-trevigiana",
+   "glera",
+   "perera-gialla",
+   "verdiso"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "glera": "Glera",
+   "perera-gialla": "Perera",
+   "verdiso": "Verdiso",
+   "bela-dinka": "Glera Lunga"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 13500.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Conegliano Valdobbiadene – Prosecco” also in the sparkling, sparkling, superior and superior types of Cartizze Short text description The Conegliano Valdobbiadene-Prosecco is a wine with a straw yellow color more or less intense, brilliant, with a winey, fresh, harmonious, pleasing fruity, characteristic aroma with persistent foam in the sparkling versions. The sparkling version with refermentation on yeasts, can have light scents of bread crust and yeast. The Superior of Cartizze is the sparkling wine obtained in a small subzone with a very fine perlage and pleasing and velvety olfactory sensations. Extract reducer min 14,0 g/l; alcoholic strength vol. tot min 10,50% vol; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "“Conegliano Valdobbiadene – Prosecco” anche nelle tipologie frizzante, spumante superiore e Superiore di Cartizze Breve descrizione testuale Il Conegliano Valdobbiadene-Prosecco è un vino dal colore giallo paglierino più o meno intenso, brillante, dal profumo vinoso, fresco, armonico, gradevolmente fruttato, di aroma caratteristico con spuma persistente nelle versioni spumante. La versione frizzante con rifermentazione sui lieviti, può avere leggeri sentori di crosta di pane e lievito. Il Superiore di Cartizze è lo spumante ottenuto in una ristretta sottozona dotato di un perlage molto fine e sensazioni olfattive gradevoli e vellutate. Estratto riduttore min 14,0 g/l; titolo alcolometrico vol. tot min 10,50% vol; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0515",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0515_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Conegliano Valdobbiadene -Prosecco (it) / Valdobbiadene -Prosecco (it) / Conegliano -Prosecco (it) The hills, elongated “a cordonata” in the east-west direction, are composed of soils made up of sandstone and marl on a substrate of carbonates, which give the grapes very intense aromatic notes, fine and an accentuated minerality. The temperate climate and thermal excursions determine an aromatic and acidic charge that I give wine and floral notes in wine. The hills very bright, have been shaped by hand over the centuries. The first written quotation of the cultivation of Prosecco in these hills, reported in the VIII issue of the Italian Journal of 1772 is the work of the noble Coneglianese Francesco Maria Malvolti. The name is protected with DOC since 1969 and DOCG since 2009",
+   "original": "Conegliano Valdobbiadene -Prosecco (it) / Valdobbiadene -Prosecco (it) / Conegliano -Prosecco (it) Le colline, allungate “a cordonata” in direzione est-ovest, si compongono di suoli costituiti da arenarie e marne su un substrato di carbonati, che conferiscono alle uve note aromatiche molto intense, fini e una mineralità accentuata. Il clima temperato e le escursioni termiche determinano una carica aromatica ed acidica che conferisco note vinose e floreali nel vino. Le colline molto acclivi, sono state modellate a mano nei secoli. La prima citazione scritta della coltivazione del Prosecco in queste colline, riportata nel VIII numero del Giornale d’Italia del 1772 è opera del nobile coneglianese Francesco Maria Malvolti. La denominazione è tutelata con DOC dal 1969 e con DOCG dal 2009",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0515",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0515_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "id": "hu-hajos-baja",
+ "name": {
+  "local": "Hajós-Baja"
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1388",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "other_register_ids": [
+   "PDO-HU-A1388-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1388 — Hajós-Baja",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6904"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1388-AM03 — Hajós-Baja",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 18740"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-hajos-baja.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   19.01184,
+   46.20945
+  ],
+  "bbox": [
+   18.82208,
+   45.9433,
+   19.29074,
+   46.47686
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "generosa",
+   "irsai-oliver",
+   "kadarka-kek",
+   "koevidinka",
+   "merlot-noir",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "generosa": "Generosa",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "koevidinka": "Kövidinka",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Szürkebarát",
+   "zweigeltrebe-blau": "Zweigelt"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14300.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine Short text description Green to white, pale straw-yellow color, intense smell, light, often soft acid, dry or semi-sweet wines with a determining characteristic of flowery or fruity scent. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosewine Short description of pale pink, pink, pale violet, onion peel or salmon in colour, light, vivid acidity, extremely fruity wines with no traces of barrel maturation and taste. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total acidity expressed as 3,5 tartaric acid content (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Red wine Short description Ude, fruity red wines: more powerful rubies, dark rubies, simple, fruity, youthful, minimum oak and tannin aromatic red wines, typically with a vivid acid content and low alcoholic content....",
+   "original": "Fehérbor Rövid szöveges leírás Zöldes-fehér, halvány szalmasárga színű, intenzív illatú, könnyű, gyakran lágy savú, száraz vagy félédes borok, melyek meghatározó jegye a virágos vagy gyümölcsös illat. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rosébor Rövid szöveges leírás Halvány rózsaszín, rózsaszín, halvány ibolya, hagymahéj vagy lazac színű, könnyed, élénk savérzetű, rendkívül gyümölcsös illatú borok, a hordós érlelés nyomait nélkülöző illat-és ízvilággal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Vörösbor Rövid szöveges leírás Üde, gyümölcsös vörösborok: erőteljesebb rubin, sötét rubinszínű, egyszerű, gyümölcsös, fiatalos, minimális tölgyfa és tannin aromájú vörösborok, jellemzően élénk savtartalommal és alacsony alkoholtartalommal. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1388",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1388_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine In the production site, the characteristics are mainly the calcareous marsh soils found on the ponytail basis, while the climatic conditions are determined by the continental climate. The ecological environment allows for the production of soft, alcohol-rich wines with moderate acid content. The nutritional and water storage capacity of the dart subsoil gives a particular content to the grapes produced here, and the calcareous subsoil gives mineral wines. The fragrance of white and rosé wines is intense, the wines are rich in flavour. The red wines are usually fruity, deep-coloured, and their tannins are determined. Wines of the place of production are usually marketed after maturing in barrels and bottles. Champagne In the production site, the characteristics are mainly the calcareous sand soils found on the ponytail basis, while climate conditions are defined by the continental climate. The production site started in 1975 to make champagne, in the 1980s production reached 25 million bottles per year. The ecological environment has a significant impact on the characteristics of basic wines. The fragrance of white and rosé basic wines is intense and the basic wines are rich. The red basic wines are usually fruity, deep-coloured, their CherSavas are firm, their development slow. Typically used bottled fermentation maintains the local characteristics of basic wines.",
+   "original": "Bor A termőhelyen főként a lösz alapon található meszes lepelhomoktalajok a jellemzők, míg klimatikus viszonyait a kontinentális éghajlat határozza meg. Az ökológiai környezet hatására testes, mérsékelt savtartalmú, lágyabb, alkoholban gazdag borok készíthetők a termőhelyen. A lösz altalaj tápanyag-szolgáltató és víztartó képessége sajátos tartalmat ad az itt termett szőlőnek, a meszes altalaj hatására a boroknál ásványos jegyek tapasztalhatók. A fehér és rosé borok illatanyaga intenzív, a borok zamatban gazdagok. A vörös borok általában gyümölcsösek, mély színűek, csersavaik határozottak. A termőhely borai általában hordós és palackos érlelést követően kerülnek forgalomba. Pezsgő A termőhelyen főként a lösz alapon található meszes lepelhomoktalajok a jellemzők, míg klimatikus viszonyait a kontinentális éghajlat határozza meg. A termőhelyen 1975-ben kezdődött a pezsgőkészítés, a 80-as évekre a termelés elérte a 25 millió palackot évente. Az ökológiai környezet jelentős hatással van az alapborok jellemzőire. A fehér és rosé alapborok illatanyaga intenzív, az alapborok zamatban gazdagok. A vörös alapborok általában gyümölcsösek, mély színűek, csersavaik határozottak, fejlődésük lassú. A jellemzően alkalmazott palackos erjesztés megőrzi az alapborok termőhelyi jellegzetességeit.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1388",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1388_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

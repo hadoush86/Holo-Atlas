@@ -1,0 +1,307 @@
+{
+ "id": "fr-ventoux",
+ "name": {
+  "local": "Ventoux"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0399",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-09",
+  "status_note": "INAO categories: Vin primeur, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1560 of 15 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3679",
+     "title": "Cahier des charges (PDO-FR-A0399, eAmbrosia attachment 3679)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0399 — Ventoux",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 404"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ventoux.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.23086,
+   43.99764
+  ],
+  "bbox": [
+   4.98897,
+   43.85057,
+   5.60829,
+   44.24545
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "marselan": "Marselan",
+   "monastrell": "Mourvèdre",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "15 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - Vins blancs : La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges et vins rosés. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage marselan N est inférieure ou égale à 10 % de l'encépagement ; - La proportion du cépage vermentino B est inférieure ou égale à 10 % de l'encépagement. c) - La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. 2/12",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3679",
+   "title": "Cahier des charges (PDO-FR-A0399, eAmbrosia attachment 3679)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The appellation of origin « Ventoux » is reserved for still white, red and rosé wines. The wines have a minimum natural alcoholic strength by volume of: -11,5% for white and rosé wines; -12% for red wines. In the case of red wines, with the exception of wines eligible for the entry 'early' or 'new', the malic acid content is less than 0.4 grams per litre at the packaging stage. The reference to the stage value at which the additional value (glucose and fructose) (milliequivalent per litre) applies (grams per litre) Wines which may benefit from the less than or equal to 10.2 indication \"early\" or \"new\" (lot not packed) Red wines which are less than 2 eligible for the indication \"early\" (packaged lot) or \"new\" Less than or equal to 4 White and rosé wines (packaged) Red wine (with an alcoholic strength less than or equal to 3 natural volume less than or equal to (in packing) 14 %) Red wine (with an alcoholic strength of less than or equal to 4 natural volume greater than 14 %) (for packaging) The wines do not exceed, after enrichment, the total alcoholic strength by volume of 13% for white and rosé wines and 13, ...",
+   "original": "Caractéristiques analytiques L'appellation d'origine « Ventoux », est réservée aux vins tranquilles blancs, rouges et rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de : -11,5 % pour les vins blancs et rosés ; -12 % pour les vins rouges. Pour les vins rouges, à l'exception des vins susceptibles de bénéficier de la mention « primeur » ou « nouveau », la teneur en acide malique est inférieure à 0,4 gramme par litre, au stade du conditionnement. TENEUR EN SUCRES FERMENTESCIBLES et stade auquelTENEUR EN ACIDITÉ VOLATILE et COULEUR DES VINS, mention s'applique la valeur stade auquel s'applique la valeur complémentaire (glucose et fructose) (milliéquivalents par litre) (grammes par litre) Vins susceptibles de bénéficier de la Inférieure ou égale à 10,2 mention « primeur » ou « nouveau » (lot non conditionné) Vins rouges susceptibles de Inférieure à 2 bénéficier de la mention « primeur » (lot conditionné) ou « nouveau » Inférieure ou égale à 4 Vins blancs et rosés (au conditionnement) Vins rouges (avec titre alcoométrique Inférieure ou égale à 3 volumique naturel inférieur ou égal à (au conditionnement) 14 %) Vins rouges (avec titre alcoométrique Inférieure ou égale à 4 volumique naturel supérieur à 14 %) (au conditionnement) Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins blancs et rosés et 13, …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0399",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0399_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Located inside all the vineyards of the Rhône Valley, the geographical area extends to the east of the Rhône, from the suburbs of Vaison-la-Romane, to the north, to Apt, to the south, from the Ouvèze River to the valley of Coulon, It thus passes from the Dentelles de Montmirail to the slopes of the northern Luberon, crossing the Monts du Vaucluse and winding at the foot of the \"Géant de Provence\", the Mont Ventoux, which from the top of its 1912 meters dominates the entire landscape. It covers the territory of 51 communes in the department of Vaucluse. The geomorphology of the geographical area, derived from Pyrenean lørogenesis, generated multiple slopes on limestone substrate. The thick hard limestone formation of the Urgonian (Lower Cretaceous) provides the structure of these reliefs, the present structure of which was formed during the alpine surrection during the middle Miocene. The result is Mediterranean red soils, low-evolved, arid limestone brown soils, collusive, eluvial and skeletal erosion soils. All of them are relatively stony, fed by limestone shovels from reliefs. The soils with a sandy, light texture, rich in pebbles from the \"safres\", term of the Comtat designating the Greso-Sablo-Martous formation of the Miocene are, no doubt, the most representative. Note the Cretaceous sands and sandstones that mark the landscape of the southern area of the geographical area (Ochres de Roussillon). Marked by the Mediterranean climate, the geographical area nevertheless constitutes the transition with the colder alpine sectors. It is also one of the sunniest in the department (2800 hours a year in Carpentras). The average annual rainfall is 700 mm, concentrated mainly in autumn and, at least, in summer, during the ripening period of the grapes. In addition, at the end of the summer, the daily thermal amplitude is greater than in the rest of the department with cooler nights. The Mistral is certainly present, but its excesses of violence and cold are significantly limited by the climatic barrier offered by the chain of the Dentelles de Montmirail and the foothills of Mont Ventoux (mount of all winds). Its beneficial effects of wind characterized by its drought remain. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Inscrite à l’intérieur de l’ensemble des vignobles de la Vallée du Rhône, la zone géographique s’étend à l’est du Rhône, des faubourgs de Vaison-la-Romaine, au nord, à Apt, au sud, de la rivière Ouvèze à la vallée du Coulon, Elle passe ainsi des Dentelles de Montmirail aux versants du nord du Luberon, traversant les Monts du Vaucluse et s’enroulant au pied du « Géant de Provence », le Mont Ventoux, qui du haut de ses 1912 mètres domine l’ensemble du paysage. Elle couvre le territoire de 51 communes du département de Vaucluse. La géomorphologie de la zone géographique, issue de l’orogénèse pyrénéenne, a généré de multiples coteaux sur substratum calcaire. L’épaisse formation de calcaire dur de l’Urgonien (Crétacé inférieur) fournit l’ossature de ces reliefs, dont la structure actuelle a été formée lors de la surrection alpine au cours du Miocène moyen. Il en résulte des sols rouges méditerranéens, des sols bruns calcaires peu évolués, arides, des sols d’érosion colluviaux, éluviaux et squelettiques. Tous sont relativement caillouteux, alimentés grâce aux éboulis calcaires issus des reliefs. Les sols à la texture sableuse, légère, riche en cailloutis issus des « safres », terme du Comtat désignant la formation gréso-sablo-marneuse du Miocène sont, sans doute, les plus représentatifs. A noter les sables et grès ocreux du Crétacé qui marquent le paysage du secteur méridional de la zone géographique (ocres de Roussillon). Marquée par le climat méditerranéen, la zone géographique constitue néanmoins la transition avec les secteurs alpins plus froids. Elle est par ailleurs l’une des plus ensoleillée du département (2800 heures par an à Carpentras). La pluviométrie moyenne annuelle est de 700 millimètres concentrée essentiellement en automne et, au minimum, en été, pendant la période de maturité des raisins. De plus, en fin d’été, l’amplitude thermique journalière est plus importante que dans le reste du département avec des nuits plus fraîches. Le Mistral est certes présent, mais ses excès de violence et de froid sont significativement limités par la barrière climatique offerte par la chaîne des Dentelles de Montmirail et les contreforts du Mont Ventoux (Mont de tous les vents). Restent ses effets bénéfiques de vent caractérisé par sa sécheresse. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0399",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0399_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

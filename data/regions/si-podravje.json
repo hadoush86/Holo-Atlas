@@ -1,0 +1,160 @@
+{
+ "id": "si-podravje",
+ "name": {
+  "local": "Podravje"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-SI-A0995",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-SI-A0995 — Podravje",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8354"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "kraljevina",
+   "muscat-a-petits-grains-blancs",
+   "pinot-gris",
+   "pinot-blanc",
+   "furmint",
+   "blaufraenkisch",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "chardonnay-blanc",
+   "welschriesling",
+   "portugieser-blau",
+   "mueller-thurgau-weiss",
+   "muscat-ottonel",
+   "gewuerztraminer",
+   "pinot-noir",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "silvaner-gruen",
+   "kerner",
+   "bouvier",
+   "zweigeltrebe-blau",
+   "gamay-noir",
+   "ranfol-beli"
+  ],
+  "unresolved": [
+   {
+    "name": "Žametovka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "vino",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SI-A0995",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SI-A0995_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-podravje.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.76432,
+   46.43528
+  ],
+  "bbox": [
+   14.56518,
+   45.99616,
+   16.5968,
+   46.8763
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (SI014 Savinjska, SI012 Podravska, SI011 Pomurska). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SI-A0995",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SI-A0995_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The content of the substance in wine must comply with Annexes 1A, 1B and 1C of Commission Regulation 606/2009. The sugar free extract must be at least 15 g/l for white and rosé wines and 18 g/l for red wines. The glycerol content shall be at least 4 g/l. The ash content shall be at least 1,2 g/l for white, 1,4 g/l for rosé and 1,6 g/l for red wines. Organoleptic characteristics: Wine Podravje The rich variety of varieties is interesting as this allows suitable soil and favourable climate. Thus it is possible to economically produce grapes of a large number of varieties from early to late, from white to red. Of the white varieties, these are the shillings, Laški Riesling, Green Silvanec, Rizvanec, Rizvanec, Pinot White, Chardonnay, Ranina, Pinot Grey, Kerner, Riesling Rhine, Sauvignon, Traminer, scented Traminer, Muscat Ottonel, Yellow Muscat, Ranfol, Kingdom, White and Red Pinot; of the red varieties, Velvet, Portugal, Zweigelt, Gamma, Blue Franckin and Pinot. The wine-growing country Podravje is famous for its elegant, varietal white wines and genres, highlighted by the Pannonian climate, characterised by greater temperature differences between day and night, relatively dry summers and real winters. Thus the wines are distinguished by their seductive appearance – shiny, varietally characteristic colors that reflect green yellowish to yellow greenish shades. ...",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 15 g/l za bela in rose vina ter 18 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 4 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Vino Podravje Zanimiva je bogata pestrost sort, saj to omogočajo primerna tla in ugodno podnebje. Tako je možna gospodarna pridelava grozdja velikega števila sort od ranih do poznih, od belih do rdečih. Od belih sort so to šipon, laški rizling, zeleni silvanec, rizvanec, beli pinot, chardonnay, ranina, sivi pinot, kerner, renski rizling, sauvignon, traminec, dišeči traminec, muškat ottonel, rumeni muškat, ranfol, kraljevina, bela in rdeča žlahtnina,; od rdečih sort pa žametovka, portugalka, zweigelt, gamay, modra frankinja in modri pinot. Vinorodna dežela Podravje slovi po elegantnih, sortno značilnih belih vinih in zvrsteh, ki jih poudari panonsko podnebje, za katerega so značilne večje temperaturne razlike med dnevom in nočjo, razmeroma suha poletja in prave zime. Tako vina odlikuje zapeljivi videz – sijoče, sortno značilne barve, ki odsevajo zeleno rumenkaste do rumeno zelenkaste odtenke. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-SI-A0995",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-SI-A0995_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area The Vinorodna Region Podravje extends to the north-eastern part of Slovenia, from the eastern edge of Pohorje to the Lendava hills in the direction of east-west and from Austria to the Croatian border in the direction of north-south. The largest part of the wine-growing region of Podravje lies in the area of Slovenske gorice. The slopes are steep in some places and at the top of the mountain range (Ljutomer hills, hills north of Maribor), and elsewhere the slopes are more supple with broad backs (central part of Slovenske gorice, Radgona gorice, Dravinja gorice, etc.). In the south of the wine-growing region of Podravje, as a separate geographical unit of Haloze with Dravinja gorice and Macl, which are much steeper in contrast to the Slovenian hills, the use of standard agricultural machinery is almost impossible without a terrace device. As another independent geographical unit of this wine-growing country, in the far north-east of Slovenia there are Prekmurje hills, with the most peaceful relief. The largest part of vineyards grow in the wine-growing region of Podravje on the ground, which developed on soft carbonate rocks. The natural development of these soils was similar to the development of soils on flishes in Primorska. The genetic soil sequence is composed of articles: rendsin, brown saturated soil, brown eutric soil, washed floor. Most of these soils have lost their natural morphology by burping. Original horizons are mixed and homogenised in a single anthropogenic P horizon. The soil development on Pleistocene and Pliocene clays is slightly different. This is where the clay is dominated by the hydromorphic floor of the pseudoview type, and by the clay pebbles by the acidic brown soil. The acid rocks of Pohorje are represented mainly by the rancher type and skeletal acid brown soil. Product information: With just over 10,000 hectares of vineyards, this wine-growing country accounts for about 40% of all Slovenian vineyards. Relatively favourable agro-ecological and micro-climatic conditions (mostly linked to individual excellent wine-growing positions) allow the production of white wines that are distinguished by their distinctive flower, pleasant acid, rich extract, harmony of taste and characteristic greenish yellow colour. This is especially true for Laški Riesling, Renski Riesling, Sauvignon, Chardonnay, Grey Pinot, Traminec, Shipon. The wine-growing country Podravje is famous for its elegant, varietal white wines and genres, which are highlighted by the Pannonian climate, characterised by greater temperature differences between day and night, relatively dry summers and real winters. ...",
+   "original": "Podrobnosti o geografskem območju Vinorodna dežela Podravje se razprostira na severovzhodnem delu Slovenije in sicer od vzhodnega obrobja Pohorja do Lendavskih goric v smeri vzhod-zahod in od avstrijske do hrvaške državne meje v smeri sever-jug. Največji del vinorodne dežele Podravje leži na območju Slovenskih goric. Nagibi pobočij so ponekod strmi in pri vrhu priostreni (Ljutomerske gorice, gorice severno od Maribora), drugje pa so pobočja položnejša s širokimi hrbti (srednji del Slovenskih goric, Radgonske gorice, Dravinjske gorice, itn.). Na jugu vinorodne dežele Podravje so kot samostojna geografska enota Haloze z Dravinjskimi goricami in Macljem, ki so v nasprotju s Slovenskimi goricami precej strmejše, uporaba standardne kmetijske mehanizacije pa je brez naprave teras skoraj nemogoča. Kot druga samostojna geografska enota te vinorodne dežele, na skrajnem severovzhodu Slovenije ležijo še Prekmurske gorice, z najbolj umirjenim reliefom. Največji del vinogradov raste v vinorodni deželi Podravje na tleh, ki so se razvila na mehkih karbonatnih kameninah. Naravni potek razvoja teh tal je bil podoben kot razvoj tal na fliših v Primorju. Genetsko talno zaporedje tvorijo členi: rendzina, rjava nasičena tla, rjava eutrična tla, sprana tla. Večina teh tal je z rigolanjem izgubilo naravno morfologijo. Prvotni horizonti so premešani in homogenizirani v enoten antropogeni P horizont. Nekoliko drugačen je razvoj tal na pleistocenskih in pliocenskih ilovicah. Tu prevladujejo na ilovicah hidromorfna tla tipa psevdoglej, na ilovicah s kremenovim prodom pa kisla rjava tla. Na kislih pohorskih kameninah so zastopana predvsem tla tipa ranker in skeletna kisla rjava tla. Podatki o proizvodu: Z nekaj nad 10.000 ha vinogradov, obsega ta vinorodna dežela okrog 40 % vseh slovenskih vinogradov. Relativno ugodne agroekološke in mikroklimatske razmere (vezane večinoma na posamezne odlične vinorodne lege), omogočajo pridelavo belih vin, ki se odlikujejo po izraziti cvetici, prijetni kislini, bogatem ekstraktu, harmoniji okusa in značilni zelenkasto rumeni barvi. Posebej to velja za sorte Laški rizling, Renski rizling, Sauvignon, Chardonnay, Sivi pinot, Traminec, Šipon. Vinorodna dežela Podravje slovi po elegantnih, sortno značilnih belih vinih in zvrsteh, ki jih poudari panonsko podnebje, za katerega so značilne večje temperaturne razlike med dnevom in nočjo, razmeroma suha poletja in prave zime. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-SI-A0995",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-SI-A0995_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

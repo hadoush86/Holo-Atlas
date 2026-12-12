@@ -1,0 +1,219 @@
+{
+ "id": "it-colline-di-levanto",
+ "name": {
+  "local": "Colline di Levanto"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0354",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0354 — Colline di Levanto",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4928"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colline-di-levanto.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   9.61603,
+   44.19536
+  ],
+  "bbox": [
+   9.51134,
+   44.13353,
+   9.68437,
+   44.2576
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "albarola",
+   "albarossa",
+   "alicante-42205",
+   "barbera-nera",
+   "barsaglina",
+   "bosco",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "dolcetto",
+   "genovese",
+   "greco",
+   "lumassina",
+   "malvasia-bianca-lunga",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pollera-nera",
+   "rollo",
+   "rossese-bianco",
+   "ruzzese",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino",
+   "vermentino-nero"
+  ],
+  "unresolved": [
+   {
+    "name": "Bianchetta Genovese B",
+    "why": "ambiguous: [238, 4766]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "albarossa": "Albarossa",
+   "alicante-42205": "Alicante",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "bosco": "Bosco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "ciliegiolo": "Ciliegiolo",
+   "dolcetto": "Dolcetto",
+   "greco": "Greco",
+   "lumassina": "Lumassina",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "vermentino": "Pigato",
+   "pollera-nera": "Pollera Nera",
+   "rollo": "Rollo",
+   "rossese-bianco": "Rossese Bianco",
+   "tibouren": "Rossese",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino-nero": "Vermentino Nero",
+   "ruzzese": "Ruzzese",
+   "genovese": "Scimiscia'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colline di Levanto bianco Short text description More or less intense straw yellow color, delicate smell, persistent, characteristic, dry taste, wise, harmonic alcoholic strength total minimum: 11,00% vol; extract not reducer minimum: 15.0 g/l; colour: straw yellow; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Colline di Levanto vermentino Short description Textual color Straw yellow, intense smell, characteristic, fruity, dry harmonic taste, delicately mandored minimum total volume alcoholic strength: 11.50% vol; extract not reducer minimum: 16.0 g/l; General analytical characteristics Total maximum alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red Levanto Hills: Short text description More or less intense ruby red color, delicate smell, persistent, dry taste, deli...",
+   "original": "Colline di Levanto bianco Breve descrizione testuale Di colore giallo paglierino più o meno intenso, odore delicato, persistente, caratteristico, sapore secco, sapito, armonico titolo alcolometrico volumico totale minimo: 11,00% vol; estratto non riduttore minimo: 15,0 g/l; colore: giallo paglierino; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colline di Levanto vermentino Breve descrizione testuale Di colore giallo paglierino, odore intenso, caratteristico, fruttato, sapore armonico asciutto, delicatamente mandorlato titolo alcolometrico volumico totale minimo: 11,50% vol; estratto non riduttore minimo: 16,0 g/l ; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colline di Levanto rosso: Breve descrizione testuale Colore rosso rubino più o meno intenso, odore delicato, persistente, sapore asciutto, deli …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0354",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0354_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Colline di Levanto Pedologic aspects:terreni cultivated with vines present mainly coarse or coarse weaving, are well drained and therefore very permeable. Topographical aspects: the altitude of vine-growing land is between 0 and 600 m a.s.l. with prevailing altitude between 100 and 200m. Climate aspects:the average temperature of the affected area is about 15°C. The most precipitation is not expected in November, with an average of about 150 mm, in July, with an average of 26 mm. Important human factors The first certain news of the presence of viticultural activities in the area of Levanto and the nearby Cinque Terre date back to the Vi-V centuries B.C.",
+   "original": "Colline di Levanto Aspetti pedologici:terreni coltivati a vite presentano principalmente tessitura franco grossolana o grossolana, sono ben drenati e quindi molto permeabili. Aspetti topografici: l’altitudine dei terreni coltivati a vite è compresa tra lo 0 e i 600 m s.l.m. con quota prevalente compresa tra 100 e 200m.Aspetti climatici:la temperatura media dell’area interessata è pari a circa 15°C.Il massimo della piovosità si verifica nel mese di novembre con una media di circa 150 mm, il minimo di piovosità nel mese di luglio con 26 mm medi.Fattori umani rilevanti Le prime notizie certe della presenza di attività viticole nella zona di Levanto e delle limitrofe Cinque Terre risalgono ai secoli Vi-V a.C.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0354",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0354_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

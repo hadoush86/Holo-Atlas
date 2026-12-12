@@ -1,0 +1,265 @@
+{
+ "id": "fr-corton",
+ "name": {
+  "local": "Corton"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-corton-basses-mourottes",
+  "fr-corton-clos-des-meix",
+  "fr-corton-hautes-mourottes",
+  "fr-corton-la-toppe-au-vert",
+  "fr-corton-la-vigne-au-saint",
+  "fr-corton-le-clos-du-roi",
+  "fr-corton-le-corton",
+  "fr-corton-le-meix-lallemand",
+  "fr-corton-le-rognet-et-corton",
+  "fr-corton-les-bressandes",
+  "fr-corton-les-carrieres",
+  "fr-corton-les-chaumes",
+  "fr-corton-les-combes",
+  "fr-corton-les-fietres",
+  "fr-corton-les-grandes-lolieres",
+  "fr-corton-les-greves",
+  "fr-corton-les-languettes",
+  "fr-corton-les-marechaudes",
+  "fr-corton-les-moutottes",
+  "fr-corton-les-paulands",
+  "fr-corton-les-perrieres",
+  "fr-corton-les-pougets",
+  "fr-corton-les-renardes",
+  "fr-corton-les-vergennes"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0319",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+     "title": "Cahier des charges (PDO-FR-A0319, eAmbrosia attachment 3166)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1390 of 26 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+     "title": "Cahier des charges (PDO-FR-A0319, eAmbrosia attachment 3166)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0319 — Corton",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2102"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-corton.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.86432,
+   47.07351
+  ],
+  "bbox": [
+   4.84985,
+   47.06443,
+   4.87673,
+   47.08146
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_version": "26 octobre 2011",
+  "proportion_rules": {
+   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : La proportion du cépage pinot blanc B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges : Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+   "title": "Cahier des charges (PDO-FR-A0319, eAmbrosia attachment 3166)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 54.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+    "title": "Cahier des charges (PDO-FR-A0319, eAmbrosia attachment 3166)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white or red dry wines. White wines have a minimum natural alcoholic strength by volume of 12%. Red wines have a minimum natural alcoholic strength by volume of 11.5%. The wines do not exceed, after enrichment, the total alcoholic strength by volume of 14.5%. Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. The finished wines, ready for consumption, have a maximum content of fermentable sugars (glucose + fructose) of : maximum colour sugar content of fermentable wines (glucose + fructose) -3 grams per litre; -or 4 grams per litre, if total acidity is greater than or equal to 55.10 Milliequivalent white wines per litre, i.e. 4.13 grams per litre, expressed as tartaric acid (or 2.7 grams per litre, expressed as H SO). 2 4 Red wine 2 grams per litre The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics Red wines usually have a deep ruby dress. They frequently exhale, in their youth, intense aromas of small red fruits and black berries, accompanied by complex scents different according to the different \"climates\". ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 12%. Les vins rouges ont un titre alcoométrique volumique naturel minimum de 11,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : teneur maximale en sucres couleur des vins fermentescibles (glucose + fructose) -3 grammes par litre ; -ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 Vins blancs milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H SO ). 2 4 Vins rouges 2 grammes par litre Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont généralement dotés d’une robe rubis profond. Ils exhalent fréquemment, dans leur jeunesse, d’intenses arômes de petits fruits rouges et de baies noires, accompagnés de senteurs complexes différentes selon les différents « climats ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0319",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0319_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area lies at the northern end of the \"Cote de Beaune\" vineyard. The \"Cote de Beaune\" is a straight relief of tectonic origin extending in a general direction northeast/southwest. It separates the limestone plateaus from the \"High Coasts\", to the west, from an altitude between 400 meters and 500 meters, and the plain of Bresse, to the east, a tertiary collapse ditch whose altitude, at the right of the \"Coast\", is around 200 meters. The climate is dominated by a cool oceanic trend, disturbed by continental or southern influences led by the Rhône-Saône axis. The regional oceanic character is manifested by a moderate and regular rainfall regime (about 750 mm per year), without an asserted summer drought. Temperatures show some freshness with an annual average of 10.5°C. 10.5°C. The \"Coast\", east of the Morvan massif and the plateaus of Burgundy, enjoys a climate shelter concretizing by a thermal advantage as well as a notable rainfall deficit for the region. The geographical area extends over the territory of 3 communes located a few kilometers north of the city of Beaune, in the department of Côte-d-Or, in Burgundy. It corresponds morphologically to the slopes of the Corton Mountain. It presents itself as an isolated element of the \"Coast\", individualised between two valleys draining the hinterland. The geological series on the slope is relatively complex, with outcroppings of Jurassic sedimentary formations. At the bottom of the slope, the limestones of the \"Dalle nacrée\" of the middle Jurassique, breaking in platelets, the \"washes\", hardly touch, at random, some old quarries. The limestones are masked by a layer of collusions from runoff along the slope. The soils are shallow, draining though rich in clay, sometimes very stony. These limestones are surmounted by a series essentially marous (clay limestone) of the upper Jurassic, forming the upper half of the slope, often steeply sloped. These marnes have the peculiarity of being rich in silica, appearing in the form of \"challeys\" (lens resembling flint) in the first meters, or fine sands and silts, higher in the series. Soils are silty, erosion sensitive and not fertile. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe à l’extrémité nord du vignoble de la « Côte de Beaune ». La « Côte de Beaune » est un relief rectiligne d'origine tectonique s'allongeant selon une direction générale nord-est/sud-ouest. Il sépare les plateaux calcaires des « Hautes Côtes », à l'ouest, d’une altitude comprise entre 400 mètres et 500 mètres, et la plaine de Bresse, à l'est, fossé d'effondrement tertiaire dont l'altitude, au droit de la « Côte », avoisine 200 mètres. Le climat est dominé par une tendance océanique fraîche, perturbée par des influences continentales ou méridionales conduites par l'axe Rhône-Saône. Le caractère océanique régional se manifeste par un régime pluviométrique modéré et régulier (environ 750 millimètres par an), sans sécheresse estivale affirmée. Les températures témoignent d'une certaine fraîcheur avec une moyenne annuelle de 10,5°C. 10,5°C. La « Côte », à l'est du massif du Morvan et des plateaux de Bourgogne, bénéficie d'un abri climatique se concrétisant par un avantage thermique ainsi qu'un déficit pluviométrique notable pour la région. La zone géographique s’étend sur le territoire de 3 communes situées à quelques kilomètres au nord de la ville de Beaune, dans le département de la Côte-d’Or, en Bourgogne. Elle correspond morphologiquement aux versants de la « Montagne de Corton ». Celle-ci se présente comme un élément isolé de la « Côte », individualisé entre deux vallées drainant l’arrière-pays. La série géologique, sur le versant, est relativement complexe, avec des affleurements de formations sédimentaires du Jurassique. En bas de versant, les calcaires de la « Dalle nacrée » du Jurassique moyen, se délitant en plaquettes, les « laves », n’affleurent que peu, au hasard de quelques carrières anciennes. Les calcaires sont masqués par une couche de colluvions issues du ruissellement le long du versant. Les sols sont peu profonds, drainants bien que riches en argile, parfois très caillouteux. Ces calcaires sont surmontés par une série essentiellement marneuse (calcaire argileux) du Jurassique supérieur, formant la moitié supérieure du versant, en pente souvent forte. Ces marnes ont la particularité d’être riches en silice, se présentant sous forme de « chailles » (rognons ressemblant à des silex) dans les premiers mètres, ou de sables fins et de limons, plus haut dans la série. Les sols sont limoneux, sensibles à l’érosion et peu fertiles. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0319",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0319_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "ge-akhasheni",
+ "name": {
+  "local": "ახაშენი",
+  "translit": "Akhasheni"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 4",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/4",
+     "title": "National Wine Agency of Georgia: Akhasheni",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/4"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 30/08/2005. The National Wine Agency's regions page (https://wine.gov.ge/En/WineMakingRegions) names it under Kakheti (a descriptive viticulture region, not a legal unit). Also protected in the UK as \"ახაშენი Akhasheni\" (registered 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/4",
+   "title": "National Wine Agency of Georgia: Akhasheni",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/4"
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/axasheni-akhasheni",
+   "title": "UK GI register: ახაშენი Akhasheni",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK under the UK-Georgia agreement."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Akhasheni\" shall be prepared with the grapes of Saperavi. Usage of other varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-akhasheni.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.73333,
+   41.8
+  ],
+  "bbox": [
+   45.71503,
+   41.75178,
+   45.83234,
+   41.81128
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the coordinates the specification states. Outline: hull of the 4 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 350,
+  "alt_max_m": 700,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "National Wine Agency of Georgia: product specification of Akhasheni (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "naturally semi-sweet",
+    "sugar": "18–45 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "10.5%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/4",
+    "title": "Appellation of origin specification: Akhasheni",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/axasheni-akhasheni",
+    "title": "ახაშენი Akhasheni: UK protected wine name and product specification",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register); Open Government Licence v3.0",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Same specification as protected in the UK under the UK-Georgia agreement; PDF: https://assets.publishing.service.gov.uk/media/64145f098fa8f55568784e3a/Akhasheni_wine.pdf"
+   }
+  ]
+ }
+}

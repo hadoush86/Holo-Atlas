@@ -1,0 +1,206 @@
+{
+ "id": "si-kras",
+ "name": {
+  "local": "Kras"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A0616",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A0616 — Kras",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6521"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-kras.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.85267,
+   45.77312
+  ],
+  "bbox": [
+   13.57445,
+   45.6415,
+   14.00026,
+   45.90388
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "glera",
+   "klarnica",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pergolin",
+   "pinella",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "poljsakica",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling",
+   "zelen"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvazija B",
+    "why": "ambiguous: [7266, 7269]"
+   },
+   {
+    "name": "Pikolit B",
+    "why": "ambiguous: [9236, 16421]"
+   },
+   {
+    "name": "Rebula B",
+    "why": "ambiguous homonym in VIVC: ZUPLJANKA (13480); RIBOLLA GIALLA (10054)"
+   },
+   {
+    "name": "Refošk N",
+    "why": "ambiguous: [9987, 12374, 25285]"
+   },
+   {
+    "name": "Vitovska Grganja B",
+    "why": "ambiguous: [16017, 24412]"
+   },
+   {
+    "name": "Zeleni Sauvignon B",
+    "why": "ambiguous: [10790, 12543]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "pinot-blanc": "Beli Pinot",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "klarnica": "Klarnica",
+   "welschriesling": "Laški Rizling",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Modri Pinot",
+   "pergolin": "Pergolin",
+   "pinella": "Pinela",
+   "poljsakica": "Poljsakica",
+   "glera": "Prosecco",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "syrah": "Syrah",
+   "zelen": "Zelen"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The content of the substance in wine must comply with Annexes 1A, 1B and 1C of Commission Regulation 606/2009. The sugar free extract must be at least 17 g/l for white and rosé wines and 20 g/l for red wines. The glycerol content shall be at least 5 g/l. The ash content shall be at least 1,2 g/l for white, 1,4 g/l for rosé and 1,6 g/l for red wines. Organoleptic characteristics: White wines are harmonious, the relationship between ingredients is just right, which gives them harmony and brings them closer to wine perfection. They are characterized by freshness, fruitiness, and pitiness. Winemakers produce varietal wines that impress us with their distinctiveness and special quality and quality. From red varieties winemakers also produce many varieties, varietal wines, which impress us with visibility and special quality. As with white varieties, red sugar varieties are high and alcohols, extracts, are higher. Suitable polyphenolic maturation affects the strong colouring of wine and the structure of tannins that allow aging of wines and ripening in a wooden vessel. The specifics of the Karst district are the production of Teran PTP wine, which is produced from the Refošk variety, which is also planted by wine growers in other districts and produced by the wine Refošk.",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 17 g/l za bela in rose vina ter 20 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 5 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Bela vina so skladna, odnos med sestavinami je ravno pravi, kar jim daje ubranost in jih približuje vinski popolnosti. Zanje je značilna svežina, sadnost in pitkost. Vinarji pridelujejo sortna vina, ki nas navdušujejo s razpoznavnostjo in posebno kakovostjo in kakovostne zvrsti. Iz rdečih sort vinarji prav tako pridelujejo veliko zvrsti, sortna vina, ki nas navdušujejo z razpoznavnostjo in posebno kakovostjo. Tako kot pri belih sortah so tudi pri rdečih sortah sladkorne stopnje visoke, posledično so višji tudi alkoholi, ekstrakti. Primerna polifenolna dozorelost vpliva na močno obarvanost vina in strukturo taninov, ki omogočajo staranje vin in zorenje v leseni posodi. Specifika okoliša Kras je pridelava vina Teran PTP, ki ga pridelujejo iz sorte refošk, katero vinogradniki sadijo tudi v ostalih okoliših in pridelujejo vino refošk.",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0616",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0616_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area of Planota Kras are inscribed between the Gulf of Trieste, the slopes of Vipava Valley and the Brkin hills. This name was given to her because of the abundance of karst phenomena such as gardens, coves, where there are still vineyards today. The average altitude is 300 m, on the southern part the plateau is slightly higher and is decreasing towards the northwest, reaching only 200-250 m above sea level at Komn. From the south to the southwest, it closes the plateau and separates it to a sea low 400 to 500 m high, which has a significant impact on the climate of the area. In the northwest, the plateau descends towards the Vipava Valley and is connected to the sea through the Soča Valley and has a milder climate. The soil or terra dew lies on the mother base, which is calcareous and a little on the limestone eocene character. There are two geological sources: flat funds containing fossil residues, which produce early chalk limestone and radiolithic funds that yield epnance from early chalk. There are no watercourses in the Karst, the rainwater immediately disappears into a corroded, permeable limestone surface. The rainfall is rising north and northwest. The average rainfall is between 1417 and 1638 mm. In the summer, most rains in the rains and summers are warm. The winters are dry and cold. The average sum of active temperatures for the growth period is 1340,5 (250 days). The highest air temperatures are between 19,6 and 21 °C in July, while the lowest is between 1,8 and 2,6 °C in January. The average rainfall during the growing season is 940 mm. In the district, 9.34 % of the vineyards of Primorska region or 3.8% of the vineyards of Slovenia are planted. The area of Kras is divided into two sub-circumstances: Kraška plateau and Vrhe. Wine is produced and sold both at home on farms, , shopping centres and abroad, so that the link between tourism and winemakers is maintained. One way to offer wine is through eight, just like in other districts. This is a traditional form of sale of non-originally stuffed wine with geographical origin directly from the producer, in a facility where the wine is kept and nurtured. Eight may be open for up to eight days. In addition to the eight, farm tours are opened, offering food and wine of their own production and production. Product information: White wines are consistent, the relationship between ingredients is just right, which gives them harmony and brings them closer to wine perfection. They are characterized by freshness, fruitiness, and pitiness. Winemakers produce varietal wines that impress us with their distinctiveness and special quality and quality ...",
+   "original": "Podrobnosti o geografskem območju Planota Kras je vtisnjena med Tržaški zaliv, obronke Vipavske doline in Brkinskega gričevja. To ime je dobila zaradi obilice kraških pojavov kot so vrtače, uvale, kjer so še danes vinogradi. Povprečna nadmorska višina je 300 m, na južnem delu je planota nekoliko višja in se proti severozahodu znižuje, tako da doseže pri Komnu samo še 200-250 m nadmorske višine. Od juga proti jugozahodu zapira planoto in jo loči do morja nizko 400 do 500 m visoko gričevje, ki ima precejšen vpliv na klimo področja. Na severozahodu se spušča planota proti Vipavski dolini in je tako prek Soške doline povezana z morjem in ima milejše podnebje. Prst jerina ali terra rosa leži na matični podlagi, ki je apnenčastega značaja in nekaj malega tudi na apnenci eocenskega značaja. Geološki podlagi sta dve: ploščati skladi, ki vsebujejo ostanke fosilov in pripradajo zgodnje krednim apnencem in radiolitni skladi, ki pripradajo epnencem iz zgodnje krede. Na Krasu ni vodnih tokov, padavinska voda takoj izgine v razjedeno, propustno apnenčasto podlago. Količina padavin narašča proti severu in severozahodu. Povprečna količina padavin je med 1417 in 1638 mm. Poleti je večina padavin v nalivih in poletja so topla. Zime so suhe in hladne. Povprečna vsota aktivnih temperatur za rastno dobo je 1340,5 (250 dni). Najvišje temperature zraka so v mesecu juliju in se gibljejo med 19,6 in 21 °C., najnižje pa meseca januarja in se gibljejo med 1,8 do 2,6 °C. Povprečna količina padavin med rastno dobo je 940 mm. V okolišu je posajenih 9,34 % vinogradov Primorske dežele oziroma 3,8 % vinogradov Slovenije. Okoliš Kras se deli v dva podokoliša in sicer Kraška planota in Vrhe. Vino se pridela in prodaja tako doma na kmetijah, , trgovskih centrih in tujini, tako da se vzdržuje povezava med turizmom in vinarji. Eden izmed načinov ponudbe vina je tudi osmica, tako kot v ostalih okoliših. To je tradicionalna oblika prodaje neoriginalno polnjenega vina z geografskim poreklom neposredno pri pridelovalcu, v objektu, kjer se vino hrani in neguje. Osmica je lahko odprta največ osem dni. Poleg osmice se na kmetijah odpirajo tudi kmečki turizmi, kjer ponujajo hrano in vino lastne pridelave in proizvodnje. Podatki o proizvodu: Bela vina so skladna, odnos med sestavinami je ravno pravi, kar jim daje ubranost in jih približuje vinski popolnosti. Zanje je značilna svežina, sadnost in pitkost. Vinarji pridelujejo sortna vina, ki nas navdušujejo s razpoznavnostjo in posebno kakovostjo in kakovostne zvrsti. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0616",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0616_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

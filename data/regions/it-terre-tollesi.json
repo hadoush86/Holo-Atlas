@@ -1,0 +1,294 @@
+{
+ "id": "it-terre-tollesi",
+ "name": {
+  "local": "Terre Tollesi",
+  "alt": [
+   "Tullum"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0742",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0742 — Terre Tollesi / Tullum",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2941"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-tollesi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.3176,
+   42.34518
+  ],
+  "bbox": [
+   14.29364,
+   42.31924,
+   14.34208,
+   42.37142
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "barbera-bianca",
+   "barbera-nera",
+   "bombino-bianco",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "canaiolo-nero",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "cococciola",
+   "cot",
+   "dolcetto",
+   "dorona-veneziana",
+   "fiano",
+   "friulano",
+   "gaglioppo",
+   "garganega",
+   "garnacha-tinta",
+   "grechetto-bianco",
+   "greco",
+   "kerner",
+   "koenigin-der-weingaerten",
+   "maiolica",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "malvasia-istriana",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marzemino",
+   "merlot-noir",
+   "montepulciano",
+   "montonico-bianco",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "passerina",
+   "pecorino",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "refosco-nostrano",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "syrah",
+   "tannat",
+   "terrano",
+   "trebbiano-abruzzese",
+   "trebbiano-toscano",
+   "veltliner-gruen",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame B",
+    "why": "ambiguous: [224, 7266, 12628]"
+   },
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Regina B",
+    "why": "ambiguous homonym in VIVC: BERMESTIA BIANCA (1178); AFUS ALI (122)"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "cococciola": "Cococciola",
+   "dolcetto": "Dolcetto",
+   "fiano": "Fiano",
+   "gaglioppo": "Gaglioppo",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "dorona-veneziana": "Incrocio Bianco Fedit 51 C.S.G.",
+   "kerner": "Kerner",
+   "maiolica": "Maiolica",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "nebbiolo": "Nebbiolo",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-nostrano": "Refosco Nostrano",
+   "koenigin-der-weingaerten": "Regina Dei Vigneti",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbiano-abruzzese": "Trebbiano Abruzzese",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "veltliner-gruen": "Veltliner",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Terre Tollesi o Tullum Bianco e Terre Tollesi o Tullum Bianco Superiore Short text description Color: straw yellow; Bouquet: fruity, fine, intense, characteristic; Taste: dry, full, harmonious, with possible bitter aftertaste. Minimum total volume alcoholic strength: 12.5% vol (13% vol for higher mention). Minimum non-reducer extract: 18 g/l (20 g/l for upper mention). General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Terre Tollesi o Tullum Rosso e Terre Tollesi o Tullum Rosso Riserva Short text description Color: ruby red with violet hues, tending to garnet with ageing; Odore: vinous, soft, intense, characteristic; Taste: dry, full, harmonious, slightly tannic, velvety. Minimum total volume alcoholic strength: 13% vol (13.5% vol for mention reserve). Minimum non-reducer extract: 26 g/l (28 g/l for reserve mention). ...",
+   "original": "Terre Tollesi o Tullum Bianco e Terre Tollesi o Tullum Bianco Superiore Breve descrizione testuale Colore: giallo paglierino; Odore: fruttato, fine, intenso, caratteristico; Sapore: secco, pieno, armonico, con eventuale retrogusto amarognolo. Titolo alcolometrico volumico totale minimo: 12,5% vol (13% vol per la menzione superiore). Estratto non riduttore minimo: 18 g/l (20 g/l per la menzione superiore). Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terre Tollesi o Tullum Rosso e Terre Tollesi o Tullum Rosso Riserva Breve descrizione testuale Colore: rosso rubino con sfumature violacee, tendenti al granato con l’invecchiamento; Odore: vinoso, tenue, intenso, caratteristico; Sapore: asciutto, pieno, armonico, leggermente tannico, vellutato. Titolo alcolometrico volumico totale minimo: 13% vol (13,5% vol per la menzione riserva). Estratto non riduttore minimo: 26 g/l (28 g/l per la menzione riserva). …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0742",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Terre Tollesi or Tullum The particular horographic conformation of the Tollese territory, characterized by large hills degrading to the Adriatic sea and the presence of the imposing Maiella massif, associated with the excellent exposure of the vineyards, good ventilation and the absence of water stagnations, guarantee the vines cultivated in the area optimal conditions to produce quality grapes and typical characteristics. The interaction of factors to produce quality grapes and typical characters. The interaction of natural factors with human ones, closely linked to historical tradition, to modern techniques of cultivation and wine making, suggest to obtain white and red wines with strong distinguishing elements,characteristics, typical of the territory and the vines of origin.",
+   "original": "Terre Tollesi o Tullum La particolare conformazione orografica del territorio Tollese, caratterizzato da ampie colline degradanti verso il mare Adriatico e la presenza dell’imponente massiccio della Maiella, associata all’ottima esposizione dei vigneti, alla buona ventilazione ed all’assenza di ristagni idrici, garantiscono ai vitigni coltivati in zona condizioni ottimali per produrre uve di qualità e dai caratteri tipici. L’interazione dei fattori per produrre uve di qualità e dai caratteri tipici. L’interazione dei fattori naturali con quelli umani, strettamente legati alla tradizione storica, alle moderne tecniche di coltivazione e di vinificazione,consentono di ottenere vini bianchi e rossi con forti elementi distintivi,caratteristici, tipici del territorio e dei vitigni di provenienza.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0742",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

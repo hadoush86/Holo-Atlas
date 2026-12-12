@@ -1,0 +1,279 @@
+{
+ "id": "it-squinzano",
+ "name": {
+  "local": "Squinzano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0569",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0569 — Squinzano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4982"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-squinzano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.10464,
+   40.43565
+  ],
+  "bbox": [
+   17.87857,
+   40.31279,
+   18.30756,
+   40.55862
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "barbera-nera",
+   "bianco-d-alessano",
+   "bombino-bianco",
+   "bombino-nero",
+   "bratkovina-bijela",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "chardonnay-blanc",
+   "cinsaut",
+   "cot",
+   "fiano",
+   "garganega",
+   "greco",
+   "grillo",
+   "lacrima",
+   "lagorthi",
+   "lambrusco-maestri",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "manzoni-bianco",
+   "merlot-noir",
+   "minutolo",
+   "montepulciano",
+   "moscatello-selvatico",
+   "muscat-a-petits-grains-blancs",
+   "negro-amaro",
+   "notardomenico",
+   "piedirosso",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "susumaniello",
+   "syrah",
+   "trebbiano-giallo",
+   "trebbiano-toscano",
+   "uva-di-troia",
+   "verdicchio-bianco",
+   "verdot-petit",
+   "vermentino",
+   "welschriesling",
+   "zlatarica-vrgorska"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   },
+   {
+    "name": "Negroamaro Precoce N",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bianco-d-alessano": "Bianco D'Alessano",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "chardonnay-blanc": "Chardonnay",
+   "fiano": "Fiano",
+   "zlatarica-vrgorska": "Francavidda",
+   "garganega": "Garganega",
+   "greco": "Greco",
+   "grillo": "Grillo",
+   "lacrima": "Lacrima",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "manzoni-bianco": "Manzoni Bianco",
+   "bratkovina-bijela": "Maresco",
+   "merlot-noir": "Merlot",
+   "minutolo": "Minutolo",
+   "montepulciano": "Montepulciano",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "negro-amaro": "Negro Amaro",
+   "notardomenico": "Notardomenico",
+   "cinsaut": "Ottavianello",
+   "lagorthi": "Pampanuto",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "susumaniello": "Susumaniello",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3800.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Squinzano Red Short text description Color: ruby red more or less intense sometimes with orange reflections if aged; Odore: ethereal, characteristic, intense; Taste: full, velvety, harmonious. Total volume alcohol content minimum 12,00% vol. Extract not reduced minimum:24,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): 'Squinzano' Red Novello Short text description Color: red more or less intense; Odore: rightly persistent, fruity; Flavour: harmonious velvety and pleasing alcoholic strength total volume minimum 12,00% vol. Extract not reduced minimum:19,0 g/l. ...",
+   "original": "Squinzano» Rosso Breve descrizione testuale Colore: rosso rubino più o meno intenso talvolta con riflessi arancioni se invecchiato; Odore: etereo, caratteristico, intenso; Sapore: pieno, vellutato, armonico. Titolo alcolometrico volumico totale minimo:12,00% vol. Estratto non riduttore minimo:24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Squinzano» Rosso Novello Breve descrizione testuale Colore: rosso più o meno intenso; Odore: giustamente persistente, fruttato; Sapore: vellutato armonico e gradevole Titolo alcolometrico volumico totale minimo:12,00% vol. Estratto non riduttore minimo:19,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0569",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0569_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Squinzano\" The name of this wine comes from the homonymous city of Salento, the forms of breeding used are the Apulian tree and the spalliera The main vine is the Negroamaro or Negro amaro. The wines have peculiar characteristics, which allow a clear identification and typicalization linked to the geographical environment The Negromaro is of remote introduction and from the 6th century BC, they were characterized almost exclusively by this vine, as evidenced by numerous documents and is the testimony of how the intervention of man in the territory has handed down the techniques of cultivation of the vine and enological, which have been improved and refined, until obtaining the current wines.",
+   "original": "DOC \"Squinzano\" Il nome di questo vino deriva dalla omonima città del Salento, le forme di allevamento utilizzate sono l'alberello pugliese e la spalliera Il vitigno principale è il Negroamaro o Negro amaro. I vini presentano caratteristiche peculiari, che ne permettono una chiara individuazione e tipicizzazione legata all’ambiente geografico Il Negromaro é di remota introduzione e sin dal VI secolo a.C., erano caratterizzate quasi unicamente da questo vitigno, come attestato da numerosi documenti ed è la testimonianza di come l’intervento dell’uomo nel territorio abbia tramandato le tecniche di coltivazione della vite ed enologiche, che sono state migliorate ed affinate, fino ad ottenere gli attuali vini.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0569",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0569_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "gr-chios",
+ "name": {
+  "local": "Χίος",
+  "translit": "Chios"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0118",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-11-15"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0118 — Χίος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4001"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "athiri-lefko-kotinis",
+   "mandilaria"
+  ],
+  "unresolved": [
+   {
+    "name": "Fokiano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Agianiotiko",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Chiotiko Krassero",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0118",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0118_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-chios.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.06712,
+   38.37045
+  ],
+  "bbox": [
+   25.28397,
+   38.15308,
+   26.29593,
+   38.60098
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR413 Chios). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0118",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0118_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red semi-dry wine Analytical characteristics: - Minimum alcoholic strength: 12,5 % Vol -Minimum natural alcoholic strength: 12,0% Vol -Content of total sugars (g/l): Minimum 4,5 -maximum 12 - Total acidity expressed in tartaric acid (g/l): Minimum 4,5 -maximum 6 -Flat acidity expressed as acetic acid (g/l): Maximum 1 - Maximum content of wines in total sulphur dioxide (mg/l): 200*** where the sugar content is at least 5g/l Organoleptic characteristics: Red semi-dry wine with P.G.E. Chios is distinguished for the deep purple color. Good structure, with round and rich body, rounded and soft tannins, balanced acidity. Full of red fruit and vanilla. Long and soft aftertaste . Red semisweet wine Analytical characteristics: - Minimum alcoholic strength: 12,5 % Vol - Minimum natural alcoholic strength: 12,0% Vol - Total sugar content (g/l): Minimum 13 -maximum 45 - Total acidity expressed in tartaric acid (g/l): Minimum 4,5 -maximum 7 -Flat acidity expressed in acetic acid (g/l): Maximum 1 - Maximum content of wines in total sulphur dioxide (mg/l): 200*** where the sugar content is at least 5g/l Organoleptic characteristics: Red semi-sweet wine P.G.E. ...",
+   "original": "Οίνος Ερυθρός ημίξηρος Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 12,0% Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4,5 -Μέγιστη 12 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 4,5 -Μέγιστη 6 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg / l): 200* * όταν η περιεκτικότητα σε σάκχαρα είναι τουλάχιστον ίση με 5g/l Οργανοληπτικά χαρακτηριστικά: Ο ερυθρός ημίξηρος οίνος με Π.Γ.Ε. Χίος διακρίνεται για το βαθύ πορφυρό χρώμα. Καλή δομή, με στρόγγυλο και πλούσιο σώμα, στρογγυλεμένες και μαλακές ταννίνες, ισορροπημένη οξύτητα. Γεμάτο άρωμα κόκκινων φρούτων και βανίλιας. Μακριά και απαλή επίγευση . Οίνος Ερυθρός ημίγλυκος Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 12,0% Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 13 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 4,5 -Μέγιστη 7 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 200* * όταν η περιεκτικότητα σε σάκχαρα είναι τουλάχιστον ίση με 5g/l Οργανοληπτικά χαρακτηριστικά: Ο ερυθρός ημίγλυκος οίνος Π.Γ.Ε. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0118",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0118_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical bond. IDENTITY OF THE AREA One of the most remarkable and famous products that Chios made in ancient times was wine. God Dionysus blessed the island. Theopolos says that Winepion, considered the son of God, taught the Chians to plant and grow vineyards and produce black wine. Oinopion had five sons, Talon, Evanth, Melana, Salagon and Athamanta in tradition. They are related to the historical Zolotas to the five, probably, qualities of the Chios wine. The area between the Pelinnaio and Amani Mountains, in Northwest Chios, with rough limestone soil, subject to special climatic conditions due to the high mountain ranges of the eastern side of the island, is mentioned from ancient times (Athens - I,32 F, Pausanias - Vii,4,8, Strabonas) as an Arionian region which was one of the most glorious names in the wine's chronicles. Undoubtedly, of the wines of Chios, the best was Arious wine. He quickly became known in Greece. The Chios ships took him everywhere. He made his appearance at the most expensive and luxurious banquets. \"Happily is Chios wine and Chios the so-called Arius\". No one hid his admiration for his excellent quality. Nectar, drink of the gods, was said by the poets, Homer wine was named by the travelers. The wine of Chios did not cease to bear the primacy of the Byzantine period. At least this means Porphyroborn, the Ppochoprodromos, Psellos. For 1500 years, his name (Arousios wine) sounded in the ears of the Aegean wine lovers, as the name of Bordeaux sounds in ours during the last 150 years. (Excerpt from Milew Lambert-Gocs' work THE HELLENIC CREASES - Travelling to the country of Dionysus. Publications Trident 1993). The culmination of all the above is the establishment of the unique museum in Greece, on the subject of wine, by the Archaeological service in Volissos, the seat of the Municipality of Amanis and with the distinctive title \"Wine and Chios jars\". B. Cultural, social and economic ties. Ariusia and Kurounia Ariosia The Ariosia country, the part that made the excellent wine, was named after Arousios (wine). The above is expressed by Korais and approves by Zolotas. Strabo the geographer (lived at the time of August and descended from Amasiah of Pontus), determines first and more accurately the position of Ariusia. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ΤΑΥΤΟΤΗΤΑ ΤΗΣ ΠΕΡΙΟΧΗΣ Από τα πιο αξιόλογα και φημισμένα προϊόντα που έβγαζε η Χίος στην αρχαία εποχή ήταν το κρασί. Την ευλογία στο νησί έδωσε ο θεός Διόνυσος. Ο Θεόπομπος αναφέρει πως ο Οινοπίων, που θεωρήθηκε γιος του θεού, έμαθε στους Χιώτες να φυτεύουν και να καλλιεργούν αμπέλια και να παράγουν το μαύρο κρασί. Ο Οινοπίων είχε κατά την παράδοση πέντε γιους, τον Τάλον, τον Ευάνθη, τον Μέλανα, τον Σάλαγον και τον Αθάμαντα. Αυτούς σχετίζει ο ιστορικός Ζολώτας με τις πέντε, πιθανότατα, ποιότητες του Χιώτικου κρασιού. Η περιοχή ανάμεσα στα όρη Πελινναίο και Αμανή, στη Βορειοδυτική Χίο, με τραχύ ασβεστολιθικό έδαφος, που υπόκειται σε ιδιάζουσες κλιματολογικές συνθήκες εξαιτίας των υψηλών οροσειρών της ανατολικής πλευράς του νησιού, αναφέρεται από αρχαιοτάτων χρόνων (Αθηναίος -Ι,32 F, Παυσανίας -Vii,4,8, Στράβωνας) ως Αριουσία περιοχή η οποία και αποτελούσε ένα από τα πιο ένδοξα ονόματα στα χρονικά του κρασιού. Αναμφισβήτητα, από τα κρασιά της Χίου, το καλύτερο ήταν ο \"Αριούσιος οίνος\". Αυτός έγινε γρήγορα γνωστός στην Ελλάδα. Τα Χιώτικα πλοία τον πήγαιναν παντού. Έκανε την εμφάνισή του στα πιο δαπανηρά και πολυτελή συμπόσια. «Χαριέστατος εστιν ο Χίος οίνος και του Χίου ο καλούμενος Αριούσιος». Κανείς δεν έκρυβε τον θαυμασμό του για την εξαιρετική του ποιότητα. Νέκταρ, ποτό των θεών, τον είπαν οι ποιητές, Ομηρικό κρασί το ονόμασαν οι περιηγητές. Το κρασί της Χίου δεν έπαψε να βαστά τα πρωτεία και στη Βυζαντινή περίοδο. Αυτό τουλάχιστον αφήνουν να εννοηθεί ο Πορφυρογέννητος, ο Πτωχοπρόδρομος, ο Ψελλός. Επί 1500 χρόνια, το όνομα του (Αριούσιου οίνου) ηχούσε στα αφτιά των οινοφίλων του Αιγαίου, όπως ηχεί στα δικά μας το όνομα του Bordeaux κατά τα τελευταία 150 χρόνια. (Απόσπασμα από το έργο του Milew Lambert-Gocs ΤΑ ΕΛΛΗΝΙΚΑ ΚΡΑΣΙΑ -Οδοιπορικό στη χώρα του Διονύσου. Εκδόσεις Τρίαινα 1993). Επιστέγασμα όλων των παραπάνω, είναι η ίδρυση του μοναδικού στον Ελλαδικό χώρο μουσείου, με θέμα το κρασί, από την Αρχαιολογική υπηρεσία στην Βολισσό, έδρα του Δήμου Αμανής και με διακριτικό τίτλο «Οίνου τε χίου στάμνον ήκειν». Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Αριουσία και Κουρούνια Η Αριουσία χώρα, το τμήμα που έβγαζε το εξαίρετο κρασί, ονομάστηκε από το Αριούσιος (οίνος). Τα παραπάνω διατυπώνει ο Κοραής και επιδοκιμάζει ο Ζολώτας. Ο Στράβων ο γεωγράφος (έζησε την εποχή του Αυγούστου και καταγόταν από την Αμάσεια του Πόντου), ορίζει πρώτος και με μεγαλύτερη ακρίβεια τη θέση της Αριουσίας. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0118",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0118_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

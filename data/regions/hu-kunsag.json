@@ -1,0 +1,240 @@
+{
+ "id": "hu-kunsag",
+ "name": {
+  "local": "Kunság",
+  "alt": [
+   "Kunsági"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1332",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1332 — Kunság / Kunsági",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5942"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-kunsag.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   19.31312,
+   46.80999
+  ],
+  "bbox": [
+   18.87291,
+   46.03581,
+   20.37092,
+   47.60766
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "biborkadarka",
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cserszegi-fueszeres",
+   "ezerfuertue",
+   "ezerjo",
+   "feteasca-regala",
+   "furmint",
+   "generosa",
+   "gyoengyrizling",
+   "harslevelue",
+   "irsai-oliver",
+   "izsaki-sarfeher",
+   "jubileum-75",
+   "kadarka-kek",
+   "karat",
+   "karmin",
+   "keknyelue",
+   "koevidinka",
+   "matrai-muskotaly",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "nektar",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "pozsonyi",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "veltliner-gruen",
+   "welschriesling",
+   "zengoe",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "izsaki-sarfeher": "Arany Sárfehér",
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerfuertue": "Ezerfürtü",
+   "ezerjo": "Ezerjó",
+   "furmint": "Furmint",
+   "generosa": "Generosa",
+   "gyoengyrizling": "Gyöngyrizling",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "jubileum-75": "Jubileum 75",
+   "kadarka-kek": "Kadarka",
+   "karat": "Karát",
+   "feteasca-regala": "Királyleányka",
+   "karmin": "Kármin",
+   "blaufraenkisch": "Kékfrankos",
+   "keknyelue": "Kéknyelü",
+   "portugieser-blau": "Kékoportó",
+   "koevidinka": "Kövidinka",
+   "merlot-noir": "Merlot",
+   "matrai-muskotaly": "Mátrai Muskotály",
+   "nektar": "Nektár",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "pozsonyi": "Pozsonyi Fehér",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Szürkebarát",
+   "savagnin-blanc": "Tramini",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Aerated Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14300.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine Short text description Light green, pale straw yellow, stronger straw yellow, often soft, low-alcoholic wine, fresh, summer fruit, sometimes citrus characters, sugar content based on dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Minimum total of 3,5 tartaric acid (g / l) acidity: 16,67 Maximum volatile acid content (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosewine Short description of pale pink, pink, pale violet, light vivid acidity, fruit odour and taste. It may be dry, semi-dry, semi-sweet or sweet wine based on its sugar content. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 13,33 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Sillerwine Briefly described in the case of wood wines with a characteristic odour and taste of the variety, depending on the marriage rate of the varieties, with reduced acidity, moderate tannin content, sugar content, dry, semi-dry, semi-sweet or sweet wine....",
+   "original": "Fehébor Rövid szöveges leírás Halványzöld, halvány szalmasárga, erőteljesebb szalmasárga színű, gyakran lágy, alacsony alkoholtartalmú bor, friss, nyári gyümölcs, esetenként citrus karakterrel, cukortartalma alapján száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: 16,67 Maximális illósavtartalom (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rosébor Rövid szöveges leírás Halvány rózsaszín,rózsaszín, halvány ibolya színű, könnyed élénk savérzetű, gyümölcs illatú és ízű. Cukortartalma alapján lehet száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 13,33 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Sillerbor Rövid szöveges leírás Fajtaborok esetében a fajtára jellemző illatú és ízű, házasított borok esetében a fajták házasítási arányától függő jelleggel, lekerekedett savakkal, mérsékelt tannintartalommal, testességgel rendelkező, cukortartalma alapján száraz, félszáraz, félédes vagy édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1332",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1332_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The place of production is essentially defined by the subterrestrial nature and the continental climate, where mainly lime- containing sand soils are located. It also has significant traditions in the area of vine and wine culture due to the large geographical extent of the site. Because of sand soils and the lack of rainfall, vine cultivation is one of the most economical cultivation branches in this region. Thanks to sand soils, the region is characterised mainly by wines with a faster development, usually light, lower acid content, softer, fast acid development, and a moderate alcoholic quality in the majority of the seasons. Champagne The place of production is essentially defined by the subterranean nature and the continental climate, where mainly lime- containing sand soils are located. It also has significant traditions in the area of vine and wine culture due to its large geographical scope. Champagne production has decades of tradition in the wine region. Due to sand soils, basic wines with light, lower acid content, softer, fast acid development can be produced in the production site in the majority of the years. These light, fresh basic wines are used to make champagne. The place of production is essentially defined by the subterrestrial nature and the continental climate, where the sand soils are mostly calcareous. It also has significant traditions in the area of vine and wine culture due to its large geographical scope. Thanks to sand soils, the region is characterised mainly by wines with a faster development, usually light, lower acid content, softer, fast acid development, and a moderate alcoholic quality in the majority of the seasons. Light fresh wines are an excellent raw material for the preparation of semi-sparkling wine with the addition of carbon dioxide.",
+   "original": "Bor A termőhelyet alapvetően az alföldi jelleg és a kontinentális éghajlat határozza meg, ahol zömmel mésztartalmú homoktalajok találhatók. A termőhely nagy földrajzi kiterjedése miatt is jelentős hagyományokkal rendelkezik a szőlő-és borkultúra területén. A homoktalajok, és a csapadékhiány miatt a szőlőtermesztés az egyik leggazdaságosabb művelési ág ezen a vidéken. A homoktalajoknak köszönhetően elsősorban a gyorsabban fejlődő, általában könnyű, kisebb savtartalmú, lágyabb, gyors sav-fejlődésű, az évjáratok többségében mérsékelt alkoholtartalmú borok jellemzik a termőhelyet. Pezsgő A termőhelyet alapvetően az alföldi jelleg és a kontinentális éghajlat határozza meg, ahol zömmel mésztartalmú homoktalajok találhatók. A termőhely nagy földrajzi kiterjedtsége miatt is jelentős hagyományokkal rendelkezik a szőlő-és borkultúra területén. A pezsgőkészítés több évtizedes hagyományokkal rendelkezik a borvidéken. A homoktalajoknak köszönhetően általában könnyű, kisebb savtartalmú, lágyabb, gyors sav-fejlődésű, az évjáratok többségében mérsékelt alkoholtartalmú alapborok készíthetők a termőhelyen. Ezeket a könnyű, friss alapborokat használják fel pezsgőkészítéshez. Szén-dioxid hozzáadásával készült gyöngyözőbor A termőhelyet alapvetően az alföldi jelleg és a kontinentális éghajlat határozza meg, ahol zömmel mésztartalmú homoktalajok találhatók. A termőhely nagy földrajzi kiterjedtsége miatt is jelentős hagyományokkal rendelkezik a szőlő-és borkultúra területén. A homoktalajoknak köszönhetően elsősorban a gyorsabban fejlődő, általában könnyű, kisebb savtartalmú, lágyabb, gyors sav-fejlődésű, az évjáratok többségében mérsékelt alkoholtartalmú borok jellemzik a termőhelyet. A könnyű, friss borok kiváló alapanyagául szolgálnak a szén-dioxid hozzáadásával készült gyöngyözőbor készítéséhez.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1332",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1332_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

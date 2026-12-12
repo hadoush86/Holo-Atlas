@@ -1,0 +1,206 @@
+{
+ "id": "si-goriska-brda",
+ "name": {
+  "local": "Goriška Brda"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A0270",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A0270 — Goriška Brda",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8091"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-goriska-brda.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.72113,
+   45.97083
+  ],
+  "bbox": [
+   13.47616,
+   45.83387,
+   13.86836,
+   46.10806
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "glera",
+   "klarnica",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pergolin",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "poljsakica",
+   "sauvignon-blanc",
+   "schioppettino",
+   "syrah",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvazija B",
+    "why": "ambiguous: [7266, 7269]"
+   },
+   {
+    "name": "Pikolit B",
+    "why": "ambiguous: [9236, 16421]"
+   },
+   {
+    "name": "Rebula B",
+    "why": "ambiguous homonym in VIVC: ZUPLJANKA (13480); RIBOLLA GIALLA (10054)"
+   },
+   {
+    "name": "Refošk N",
+    "why": "ambiguous: [9987, 12374, 25285]"
+   },
+   {
+    "name": "Verduc B",
+    "why": "ambiguous: [12976, 12977]"
+   },
+   {
+    "name": "Zeleni Sauvignon B",
+    "why": "ambiguous: [10790, 12543]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "pinot-blanc": "Beli Pinot",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "klarnica": "Klarnica",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Modri Pinot",
+   "pergolin": "Pergolin",
+   "schioppettino": "Pokalca",
+   "poljsakica": "Poljsakica",
+   "glera": "Prosecco",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "syrah": "Syrah",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The content of the substance in wine must comply with Annexes 1A, 1B and 1C of Commission Regulation 606/2009. The sugar free extract must be at least 17 g/l for white and rosé wines and 20 g/l for red wines. The glycerol content shall be at least 5 g/l. The ash content shall be at least 1,2 g/l for white, 1,4 g/l for rosé and 1,6 g/l for red wines. Organoleptic characteristics: White wines from Goriška Brda are wines with golden yellow colours that often border already on amber, high alcohols 12,5 – 16 % vol., higher extracts, which together with other compounds give mineral-rich wines, warm with long curds. Secondary flowers are expressed, which remind us of the overripe, dried fruit, which complements itself with herbal notes. Rarely do we meet wines with primary flower. Dry and warm autumn allows certain varieties (ribula, chardonnay) to be picked up and dried on straw in optimal maturity. Special wines are produced – wines from dried grapes. After fermentation, these are wines with residual sugar, alcohol from 12.0 to 15.%, with developed secondary flowers on dry, ripe fruit, seasoning notes and amber colors, which mature 2 to 4 years in a wooden container and only then the winemaker offers them to the market. Even with red wine, sugar levels are high (19 – 25 brix) and alcohols, extracts are higher. ...",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 17 g/l za bela in rose vina ter 20 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 5 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Bela vina iz Goriških Brda so vina z zlatorumenimi barvami, ki velikokrat mejijo že na jantarno, visokimi alkoholi 12,5 – 16 vol.%, višjimi ekstrakti, ki skupaj z ostalimi spojinami dajejo mineralno bogata vina, topla z dolgimi zatoni. Izražene so sekundarne cvetice, ki nas spominjajo na prezrelo, suho sadje, ki se prijetno dopolnjuje z zeliščnimi notami. Redkeje srečamo vina s primarno cvetico. Suha in topla jesen omogoča, da se nekatere sorte (rebula, chardonnay) v optimalni dozorelosti poberejo in sušijo na slami. Pridelajo se posebna vina – vina iz sušenega grozdja. Po vrenju so to vina s preostankom sladkorja, alkoholom od 12,0 – 15, vol.%, z razvitimi sekundarnimi cveticami po suhem, dozorelem sadju, začimbnimi notami in jantarne barve, ki zorijo 2 – 4 leta v leseni posodi in šele nato jih vinar ponudi tržišču. Tudi pri vinih iz rdečih sort so sladkorne stopnje visoke (19 – 25 brix-a), posledično so višji tudi alkoholi, ekstrakti. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0270_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area of the floor characteristics of the wine-growing district Goriška Brda a) Surface geomorphology of Goriška Brda presents the continuation of the Vipava Eocene Synclinal by geological composition and tectonic structure. The densely dispersed watercourses are poorly resistant but water-resistant flish stone, shaped into a low hilly world. Above the valleys are mostly steep slopes of ridges, which in some places have the shape of wider, more supple backs. Tops of hills that rise up to 350 m high and take place mostly in the southwest direction are mildly rounded. In order to prevent the strong action of water erosion, both steep and more supple slopes need to be terraced. b) Parent base The Goriška Brda area is built by eocene flish deposits, which are slightly younger than those in the Vipava Valley. Flish is a facial form of rapid change of marine classic sediments. It is one of the carbonate rocks on which deep clay to clay-gly soils have been formed, where vines thrive particularly well. Several soil forms are represented on the flish, which differ only in the degree of soil development. The genetic soil sequence covers the following articles: regosol-rendzina-brown saturated soil -serrana, pseudo-viewed soil. Outside this sequence, there are also Rigolated soils that have been formed under human influence and have a special morphology profile. c) The ground on very steep fly slopes occurs rendsin only because of natural ecological conditions (steep relief, lack of soil moisture, erosion). Such soils are very shallow and skeletal, and their main characteristics are: -the soil reaction is neutral; -the soil is free from carbonates; -the total saturation of the soil with calcium and magnesium ions; -the exchange capacity is small and is about 15 me/100 g of soil; -the soil texture is clay-gly and the structure is lumpy. - On less steep slopes are represented brown saturated floors (eutric cambisols), which have a relatively deep floor profile (over 60 cm). This soil has a good structure and is biologically active. They have fields, vineyards, orchards, and only in the northern parts of the forest. The basic characteristics of such soils are: -The soil reaction is poorly acidic to neutral; -in the upper part of the profile the soil does not contain free carbonates; -the exchangeable part of the soil is saturated with bases; the exchange capacity is 20-30 me/100 g of soil; -the soil texture is clay-like in the upper and lylovable clay in the lower part of the profile; -the soil structure is persistent, lumpy, in the lower part of the profile of the subpolyedric, clustered; -the soils are quite difficult to process, but fragile and watery. ...",
+   "original": "Podrobnosti o geografskem območju Talne značilnosti vinorodnega okolišaGoriška Brda a) Površinska geomorfologija Goriška Brda predstavljajo po geološki sestavi in tektonski zgradbi nadaljevanje Vipavske eocenske sinklinale. Gosto razpredeni vodotoki so slabo odporno, vendar vododržno flišno kamenino, oblikovali v nizek gričevnat svet. Nad dolinami se dvigajo večinoma dokaj strma pobočja grebenov, ki imajo le ponekod obliko širših, položnejših hrbtov. Vrhovi gričev, ki se dvigajo do 350 m visoko in potekajo večinoma v jugozahodni smeri, so blago zaobljeni. Zaradi preprečevanja močnega delovanja vodne erozije, je potrebno tako strma kot položnejša pobočja večinoma terasirati. b) Matična podlaga Območje Goriških Brd gradijo eocenske flišne usedline, ki pa so po nastanku nekoliko mlajše od tistih v Vipavski dolini. Fliš predstavlja facialno obliko hitrega menjavanja morskih klastičnih sedimentov. Spada med karbonatne kamenine na katerih so nastala globoka ilovnata do ilovnato-glinasta tla, na katerih zlasti dobro uspeva vinska trta. Na fliših je zastopanih več talnih oblik, ki se med seboj razlikujejo le po stopnji razvoja tal. Genetsko talno zaporedje zajema naslednje člene: regosol -rendzina -rjava nasičena tla -sprana, psevdooglejena tla. Izven tega zaporedja se pojavljajo še rigolana tla, ki so nastala pod vplivom človeka in imajo posebno morfologijo profila. c) Tla Na zelo strmih flišnih pobočjih se pojavlja rendzina le zaradi naravnih ekoloških razmer (strm relief, pomanjkanje talne vlage, erozija). Taka tla so zelo plitva in skeletna, njihove glavne značilnosti pa so: -reakcija tal je nevtralna; -v tleh so prisotni prosti karbonati; -popolna nasičenost tal s kalcijevimi in magnezijevimi ioni; -izmenjalna kapaciteta je majhna in znaša okoli 15 me/100 g tal; -tekstura tal je ilovnato-glinasta, struktura pa grudičasta. -Na manj strmih pobočjih so zastopana rjava nasičena tla (eutric cambisols), ki imajo razmeroma globok talni profil (nad 60 cm). Ta tla imajo dobro strukturo in so biološko aktivna. Na njih so predvsem njive, vinogradi in sadovnjaki, le na severnih legah je gozd. Osnovne značilnosti takih tal so: -reakcija tal je slabo kisla do nevtralna; -v gornjem delu profila tla ne vsebujejo prostih karbonatov; -izmenljivi del tal je nasičen z bazami, izmenjalna kapaciteta znaša 20-30 me/100 g tal; -tekstura tal je glinasto-ilovnata v gornjem in ilovnato-glinasta v spodnjem delu profila; -struktura tal je obstojna, grudičasta, v spodnjem delu profila subpoliedrična, grozdasta; -tla so dokaj težka za obdelovanje, vendar drobljiva in propustna za vodo. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0270_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovenian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

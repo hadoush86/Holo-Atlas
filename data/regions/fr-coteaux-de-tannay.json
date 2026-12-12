@@ -1,0 +1,137 @@
+{
+ "id": "fr-coteaux-de-tannay",
+ "name": {
+  "local": "Coteaux de Tannay"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1134",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1134 — Coteaux de Tannay",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2965"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "gamay-noir",
+   "gamay-teinturier-de-bouze",
+   "pinot-noir",
+   "melon",
+   "pinot-gris",
+   "pinot-blanc",
+   "auxerrois",
+   "gamay-teinturier-de-chaudenay"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1134",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1134_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-de-tannay.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.54339,
+   47.11874
+  ],
+  "bbox": [
+   2.84519,
+   46.65239,
+   4.23194,
+   47.5881
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR262 Nièvre). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1134",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1134_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \"Coteaux de Tannay\" is reserved for still wines and sparkling wines of quality red, rosy, grey and white. Still wines with a protected geographical indication \"Coteaux de Tannay\" have a minimum actual alcoholic strength by volume of 9%. For still wines, the levels (minimum or maximum) of volatile acidity, total acidity, total sulphur dioxide, and total alcoholic strength by volume are laid down in the Community regulations. For quality sparkling wines, the contents (minimum or maximum) of volatile acidity, total acidity, total sulphur dioxide, carbon dioxide, and total and acquired alcoholic strength by volume shall be laid down in Community regulations. Organoleptic characteristics The wines produced are marked by fruity aromas often present even if their intensity and nature vary according to the grape varieties and the technologies used. For white, rosé and grey wines, the methods of vinification allow the expression of fruity and floral notes, while maintaining a certain vivacity and minerality. For red wines, extractions are conducted to obtain flexible structures. The quality sparkling wines express with finesse and are characterized by their aromas of fruit.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux de Tannay » est réservée aux vins tranquilles et vins mousseux de qualité rouges, rosés, gris et blancs. Les vins tranquilles à indication géographique protégée « Coteaux de Tannay » présentent un titre alcoométrique volumique acquis minimum de 9 %. Pour les vins tranquilles, les teneurs (minimum ou maximum) en acidité volatile, en acidité totale, en anhydride sulfureux total, et le titre alcoométrique volumique total, sont fixés par la règlementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en acidité volatile, en acidité totale, en anhydride sulfureux total , en anhydride carbonique, et les titres alcoométriques volumiques total et acquis, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités souvent présents même si leur intensité et leur nature varient selon les cépages et les technologies utilisés. Pour les vins blancs, rosés et gris, les méthodes de vinification permettent l’expression de notes fruitées et florales, tout en conservant une certaine vivacité et minéralité. Pour les vins rouges, les extractions sont conduites pour obtenir des structures souples. Les vins mousseux de qualité s’expriment avec finesse et sont caractérisés par leurs arômes de fruits.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1134",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1134_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Located in the centre of France, the geographical area of the protected geographical indication covers 56 communes in the Nièvre department, crossed by Yonne and its tributaries which shape its reliefs. This set, dug in a wooded plateau, determines a double line of hillsides open to the south. The vineyards occupy mainly the western hillside line, the slopes exposed to the south of the valleys of the small tributaries perpendicular to the Yonne, and the slopes of many control mounds that spread this basin (expositions east, south and west). On these hills, the vines are mostly planted between 150 and 250 m above sea level, halfway down. The soils are argilocalcary and are based on lower and upper bathonian formations. There are three types of soil: - small land, rich in pebbles and coarse elements, very draining, giving good results in wet years; - ochre-coloured soils, rich in well-floated clays, which give a regular quality and yield; -land of light colour, with a fine and homogeneous structure, locally known as \"white wines\", favourable to the production of quality white wines. The vineyard is protected from the west winds by a line of wooded plateaux. As a result, precipitation is lower than in the rest of the department and higher sunshine. The vineyard therefore has a great homogeneity topographic, geo-pedological and meso-climatic particularly conducive to the cultivation of the vine. Detailed product information: According to R. Dion, in 1300 wines from the region were ordered for the supply of the king of \"Clamecy wines\", by inland waterway on the Yonne. At the beginning of the 15th century, Tannay surrounded himself with ramparts, financed by a tax on wine sales. In the middle of the 19th century, a sub prefect of Clamecy recorded more than 3000 hectares of vines in his district; for the villages surrounding Tannay, he said that viticulture then accounted for more than half of the inhabitants' incomes. The phylloxera will end this golden age. The vineyard will only be reconstituted for local consumption, with hybrid grape varieties. Its surfaces will decrease until 1989, when the renaissance of this vineyard began. ...",
+   "original": "Informations détaillées sur la zone géographique: Située au centre de la France, la zone géographique de l’indication géographique protégée s’étend sur 56 communes du département de la Nièvre, traversés par l’Yonne et ses affluents qui en façonnent les reliefs. Cet ensemble, creusé dans un plateau boisé, détermine une double ligne de coteaux ouverts vers le sud. Le vignoble en occupe principalement la ligne de coteaux ouest, les versants exposés au sud des vallées des petits affluents perpendiculaires à l'Yonne, ainsi que les pentes de nombreuses buttes témoins qui parsèment ce bassin (expositions est, sud et ouest). Sur ces coteaux, les vignes sont majoritairement plantées entre 150 et 250 m d'altitude, à mi pente. Les sols sont argilo-calcaires et reposent sur des formations du bathonien inférieur et supérieur. On y distingue trois types de sols : -des « petites terres », riches en cailloux et en éléments grossiers, très drainantes, donnant notamment de bons résultats en année humide ; -des sols de couleur ocre, riches en argiles bien floculées, qui donnent une qualité suivie et des rendements réguliers ; -des terres de couleur claire, à la structure fine et homogène, appelées localement «blanchées », favorables à la production de vins blancs de qualité. Le vignoble est protégé des vents d'ouest par une ligne de plateaux boisés. Les précipitations y sont donc plus faibles que dans le reste du département et l'ensoleillement supérieur. Le vignoble présente donc une grande homogénéité topographique, géo-pédologique et méso-climatique particulièrement propice à la culture de la vigne. Informations détaillées sur le produit: D’après R. Dion, en 1300 des vins de la région auraient été commandés pour l'approvisionnement du roi des « vins de Clamecy », par voie navigable sur l’Yonne. Au début du XVème siècle, Tannay s'entoure de remparts, financés par une taxe prélevée sur les ventes de vins. Au milieu du 19e siècle, un sous préfet de Clamecy recense plus de 3000 hectares de vignes dans son arrondissement ; pour les villages entourant Tannay, il précise que la viticulture représente alors plus de la moitié des revenus des habitants. Le phylloxéra mettra fin à cet âge d'or. Le vignoble ne sera reconstitué que pour une consommation locale, avec des cépages hybrides. Ses surfaces diminueront jusqu'en 1989, date qui marque le début de la renaissance de ce vignoble. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1134",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1134_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

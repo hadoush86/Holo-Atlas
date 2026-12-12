@@ -1,0 +1,158 @@
+{
+ "id": "bg-montana",
+ "name": {
+  "local": "Монтана",
+  "translit": "Montana"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1314",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1314 — Монтана",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6278"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-montana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.18819,
+   43.4748
+  ],
+  "bbox": [
+   22.82627,
+   43.10954,
+   23.63949,
+   43.83759
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "pecsi-szagos",
+   "pinot-noir",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "pecsi-szagos": "Misket Vrachanski",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rizzling Analytical characteristics: •actual alcoholic strength: a minimum of 10,5 vol.; •total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; •total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. Minor sediment of colorant material resulting from prolonged aging in bottles is allowed; •Colour: pale yellow with greenish shades; •Scent and taste: apple peach and kiwi are tasted, the taste is juicy, with well expressed fruit sweetness with balancing freshness. Misket Vrachan Analytical Characteristics: • Actual alcoholic strength: at least 10.5 vol.; • Total sugar content: up to 4 g/l or 9 g/l, provided that the total acidity expressed in grams of tartaric acid per litre is not more than 2 grams below the residual sugar content; • Total acidity such as tartaric acid  Organoleptic characteristics: • Bistro-clear liquid with shine. ...",
+   "original": "Ризлинг Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: бледожълт със зеленикави оттенъци; •Аромат и вкус: в аромата се усеща ябълка праскова и киви, вкусът е сочен, с добре изразена плодова сладост с балансираща свежест. Мискет врачански Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1314",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1314_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Montana Geographic Area Data The vine plantations in the villages of the town of Berkovitsa, Boychinovtsi, Brousartsi, Valcedram, Varshets, Montana, Bezdenitsa, Bistrilitsa, Bukovets, Viri, Gabrovnitsa, Gaganitsa, Georgi Damyanovo, Gorno Cervetsa, Zamfirovo, S. Kirevo, Kriva Bar, Lechchevo village, Rasovo village, Septemvritsi village, Slavotin village, Komoshtitsa village, Smirnenski village and Stoyanovo, located in the central part of Northwestern Bulgaria, between the Danube and Northern slopes of the Old Mountains of the North. The relief is diverse from plain in the Danube plain to hilly in the southern parts and slopes of the Balkan Mountains. The climate is moderately continental with warm summer and cold winter. The total temperature amount for the period with average daily temperatures above 10 oC (April-October) is around 3500 oC. The average temperature of the warmest month is 22.5 oC. The average annual precipitation amount is 620 mm. The soil types are: gray forest soils, low and medium-heroded, slightly eroded, slightly clayy and medium to heavy sandy clays. Product data White wines have fruity flavors, the taste is fresh and harmonious. Red wines are flavored with black forest fruit and in the taste with soft tannins. Causal relationship The warm and dry continental climate with characteristic features resulting from the relief of the northern slopes of Stara Planina, combined with the typical gray forest soils and the limitations of the human factor, contribute to the specificity of the produced wines.",
+   "original": "Монтана Данни за географския район Лозовите насаждения в землищата на гр. Берковица, гр. Бойчиновци, гр. Брусарци, гр. Вълчедръм, гр. Вършец, гр. Монтана, с. Безденица, с. Бистрилица, с. Буковец, с. Вирове, с. Габровница, с. Гаганица, с. Георги Дамяново, с. Горно Церовене, с. Замфирово, с. Киселево, с. Крива бара, с. Лехчево, с. Расово, с. Септемврийци, с. Славотин, с. Комощица, с. Смирненски и с. Стояново, находящи се в област Монтана, попадат в централната част на Северозападна България, между река Дунав на юг и Северните склонове на Стара планина на север. Релефът е разнообразен – от равнинен в Дунавската равнина до хълмист в по-южните части и склоновете на Стара планина. Климатът е умерено-континентален с топло лято и студена зима. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е около 3500 ºC. Средно-дневната температура на най-топлия месец е 22, 5 ºC. Средната годишна сума на валежите е 620 mm. Почвените типове са: сиви горски почви, слабо и средно еродирани, леко еродирани, леко глинести и средно до тежко песъчливо-глинести. Данни за продукта Белите вина са с плодови аромати, вкусът е свеж и хармоничен. Червените вина са с аромати на черен горски плод, а във вкуса с меки танини. Причинна взаимовръзка Топлият и сух континентален климат с характерните особености произтичащи от релефа на северните склонове на Стара планина, съчетан с типичните сиви горски почви и ограниченията на човешкия фактор, допринасят за специфичността на произведените вина.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1314",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1314_sd0.txt. Machine translation (Argos Translate, offline) of the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

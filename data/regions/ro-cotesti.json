@@ -1,0 +1,214 @@
+{
+ "id": "ro-cotesti",
+ "name": {
+  "local": "Coteşti"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1577",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1577 — Coteşti",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7208"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-cotesti.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.99658,
+   45.43961
+  ],
+  "bbox": [
+   26.89681,
+   45.29392,
+   27.28506,
+   45.81888
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "crimposie-selectionata",
+   "feteasca-alba",
+   "feteasca-regala",
+   "francuse",
+   "furmint",
+   "galbena-de-odobesti",
+   "kadarka-kek",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "negru-aromat",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sarba",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Burgund Mare N",
+    "why": "ambiguous: [1459, 9279]"
+   },
+   {
+    "name": "Băbeasacă Gri G",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "muscat-a-petits-grains-rouges": "Busuioacă De Bohotin",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kadarka-kek": "Cadarcă",
+   "chardonnay-blanc": "Chardonnay",
+   "crimposie-selectionata": "Crâmpoşie Selecţionată",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "francuse": "Frâncuşă",
+   "furmint": "Furmint",
+   "galbena-de-odobesti": "Galbenă De Odobeşti",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "mustoasa-de-maderat": "Mustoasă De Măderat",
+   "negru-aromat": "Negru Aromat",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling De Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "sarba": "Şarba"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 135.0,
+   "max_yield_kg_ha": 21500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics of wine when put into consumption Analytical characteristics: Actual alcoholic strength: not less than 9% vol. Total alcoholic strength: not more than 15% vol. Non-reducing dry extract: minimum 15 g / l, Sulphur dioxide content, maximum: -150 mg / l for dry red wines; -200 mg / l for dry white and pink wines; -200 mg / l for red wines, the sugar content of which is equal to or greater than 5 g / l; -250 mg / l for white and pink wines, the sugar content of which is greater than or equal to 5 g / l. Volatile acidity: 1.18 milliequivalents / litre or 1.08 g / litre acetic acid, for white wines and roses2. 20 milliequivalents / litre or 1,20 g / litre acetic acid for red wines Total acidity: minimum 3.5 grams / litre or 46.6 milliequivalents per litre....",
+   "original": "Caracteristici analitice şi organoleptice ale vinurilor la punerea în consum Caracteristici analitice: Tăria alcoolică dobândită : minim 9% vol. Tăria alcoolică totală: maxim 15% vol. Extractul sec nereducător: minim 15 g/l, Conţinutul de dioxid de sulf, maxim: -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l. Aciditatea volatilă: 1. 18 miliechivalenţi/litru sau 1,08 g/litru acid acetic, pentru vinurile albe si roze 2. 20 miliechivalenţi/litru sau 1,20 g/litru acid acetic, pentru vinurile roşii Aciditatea totală: minim 3,5 grame/litru sau 46,6 miliechivalenţi pe litru. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1577",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1577_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link to geographical area Geographical detail: The lithological substrate: alternates of sands, stone pebbles, lower and medium pleistocene, covered by a cloak of loessoids, sandy clay. This continental pleistocene deposition overlaps the pliocene-argilo-sand-brown marine sediment. Relief: Large, quasi-horizontal interfluvial spaces with majority exposure to the south and east, even the exposed slopes to the north are sufficiently insolent and suitable for vine culture, which explains the high percentage of vineyards in total agricultural areas. Hydrographic: The region is tributary to Siret, Milcov, Putnei, Ramnei and their tributaries (Seaca Valley, Dalgovu, Oreavu, Slimnic, Ramna, etc.). The annual leak regime is typically continental, with a hydrographic network largely satisfying water requirements. In order to prevent the negative effects of the dry season, especially those generated by global warming, it is advisable to set up a drip irrigation system to ensure water needs in the optimal amount and period for the development of the plantation. Climate: Specific to silvostepei here, gives excellent conditions for the development of high quality varieties, expressed mainly by large helithermic wealth and a convenient precipitation regime. The abundance of radiative flow and the average duration of sunlight ensure optimal values for the development of vines, ripeness of grapes and concentration of sugar in grapes. Soils: have light and medium texture, ensuring glomerular structure, permeability, ventilation, vertical drainage and mechanical processing. Chemical and biological inputs happily complement physical characteristics by forming a valuable ensemble for the development of the vine. Product details: The quality and characteristics of wines produced in the area bounded for the controlled designation of origin \"Cotesti\" is essentially due to the geographical environment, with its natural and human factors. Red wines have a bright red color and are very fine, with a striking personality, and white wines, due to the acidity of the soil, have freshness and vigour. Causal interaction: The Cotesti vineyard is located on the southern sector of the Vrancean piedmont in the east of the Carpathians and Subcarpathians, following the Panciu and Odobii vineyards to the north, along with which it forms the known \"vrancene vineyards\" or \"putnene.\"...",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Substratul litologic: alternanţe de nisipuri, pietrişuri piemontane, pleistocen inferioare şi medii, acoperite de o mantie de loessoide, luto-nisipoase. Aceasta depunere continentală pleistocenă se suprapune sedimentelor marine pliocene argilo-nisipo-marnoase. Relieful: Spaţii interfluviale largi, cvasiorizontale cu expunere majoritară spre sud şi est, chiar şi versanţii expuşi spre nord sunt suficient insolaţi fiind adecvaţi culturii de viţă de vie, ceea ce şi explică procentul mare al plantaţiilor de vie din totalul suprafeţelor agricole. Hidrografic: Regiunea este tributară Siretului, Milcovului, Putnei, Ramnei şi afluenţilor acestora( Valea Seaca , Dălhăuţi, Mera, Dalgovu, Oreavu, Slimnic, Ramna, etc). Regimul scurgerii anuale este tipic continental, existând o reţea hidrografică care satisface în mare parte cerinţele de apă. Pentru a preântâmpina efectele negative ale perioadei secetoase, în special cele generate de încălzirea globală, este recomandabilă înfiinţarea unui sistem de irigare prin picatură care să asigure necesarul de apă în cantitatea şi în perioada optimă pentru dezvoltarea plantaţiei. Climatul: Specific silvostepei de aici, conferă condiţii excelente de dezvoltare a soiurilor de înaltă calitate, exprimate în principal printr-o mare bogăţie heliotermică şi un regim convenabil al precipitaţiilor. Abundenţa fluxului radiativ şi durata medie de strălucire a soarelui asigură valori optime de dezvoltare a viţei de vie, de coacere a strugurilor şi de concentrarea a zahărului în struguri. Solurile: au textura uşoară şi mijlocie, asigurând o structurare glomerulară, permisibilitate, aerisire, drenaj vertical şi prelucrare mecanică. Însuşirile chimice şi cele biologice, completează fericit caracteristicile fizice formând un ansamblu valoros pentru dezvoltarea viţei de vie. Detalii privind produsul: Calitatea şi caracteristicile vinurilor produse în arealul delimitat pentru denumirea de origine controlată “Coteşti” se datorează în mod esenţial mediului geografic, cu factorii săi naturali şi umani. Vinurile roşii, au o culoare roşie strălucitoare şi sunt foarte fine, cu personalitate marcantă, iar cele albe, datorită acidităţii solului, au prospeţime şi vinozitate. Interacţiune cauzală: Podgoria Coteşti este amplasată pe sectorul sudic al piemontului vrâncean din estul Carpaţilor şi Subcarpaţilor, în continuarea Podgoriilor Panciu şi Odobeşti de la nord, împreună cu care formează cunoscutele „ podgorii vrâncene” sau „putnene”. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1577",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1577_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

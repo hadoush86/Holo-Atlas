@@ -1,0 +1,141 @@
+{
+ "id": "fr-yonne",
+ "name": {
+  "local": "Yonne"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1117",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1117 — Yonne",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3033"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "aligote",
+   "cesar",
+   "gamay-noir",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Tressot",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1117",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1117_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-yonne.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.64603,
+   47.8547
+  ],
+  "bbox": [
+   2.84897,
+   47.31061,
+   4.3403,
+   48.39869
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR264 Yonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1117",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1117_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines with the protected geographical indication \"Yonne\" are still red, rosé and white dry wines and sparkling wines of pink and white quality. Still wines with the protected geographical indication \"Yonne\" have an actual alcoholic strength by volume of at least 9% vol. The levels (minimum or maximum) of total acidity, volatile acidity, total sulphur dioxide, total alcoholic strength by volume shall be laid down by Community legislation. The levels (minimum or maximum) of total acidity, volatile acidity, total sulphur dioxide and carbon dioxide, the actual and total alcoholic strength by volume, are laid down by Community legislation. Organoleptic characteristics The red wines with the protected geographical indication \"Yonne\" are characterized by a strong purple dress, drawing slightly on the garnet and rich in reflections. They have a very fruity bouquet (cassis, cherry, raspberry, blackberry) where sometimes floral scents, smoothed or peppery notes come in according to the vines used. At the palace, their tannins melt to give way to a firm and velvety structure. ...",
+   "original": "Caractéristiques analytiques Les vins bénéficiant de l’indication géographique protégée « Yonne » sont des vins secs tranquilles rouges, rosés et blancs et des vins mousseux de qualité rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Yonne » présentent un titre alcoométrique volumique acquis minimum de 9 % vol. Les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total, le titre alcoométrique volumique total, sont fixées par la réglementation communautaire. Les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique, les titres alcoométriques volumiques acquis et total, sont fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges bénéficiant de l’indication géographique protégée « Yonne » sont caractérisés par une robe pourpre soutenue, tirant légèrement sur le grenat et riche en reflets. Ils possèdent un bouquet très fruité (cassis, cerise griotte, framboise, mûre) où entrent parfois des senteurs florales, des notes réglissées ou encore poivrées suivant les cépages mis en œuvre. Au palais, leurs tanins se fondent pour laisser place à une structure ferme et veloutée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1117",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1117_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area covers the whole of the department of Yonne, which is located in the northernmost part of the Burgundy region. Most of its territory corresponds to the sedimentary formations of the Paris Basin. The substrates are mostly limestone. Between the Auxerrois and Avallonnais regions, a strip of sands and clays generating siliceous soils, crosses the department from southwest to northeast. The chalk is locally masked by Cenozoic clay and flint sand formations on the Senonian plateaus. To the south of the department, Morvan is characterized by granite, giving very acidic soils. The whole geographical area is drained by the Yonne River and its tributaries, flowing north-west and central Paris Basin where it flows into the Seine. The landscapes are varied, consisting of large alluvial valleys (Yonne and its tributaries) and plateaus crossed by \"cuestas\", sometimes vigorous reliefs formed by differential erosion of hard limestones and soft levels. The climate is ocean-type, slightly altered by continental influences: it is marked by a moderate and regular precipitation regime (only 650 millimetres per year in Auxerre), with no pronounced summer drought and rather cool temperatures (annual average: 10.8 °C). The risks of potential frosts are stopped by the choice of well-located and well-orientated plots. Detailed product information: The existence of the vine in the region would probably go back to the Gallo-Roman period, as evidenced by the existence of a carved frieze representing grapes discovered in Escolives-Saint-Camille, south of Auxerre. The Abbey of Saint-Germain d'Auxerre, founded in the 6th century, soon owned important vineyards. Historically, the geographical area corresponds to the \"Lower Burgundy\", known from the Middle Ages for its important wine production, whose main outlet was the Paris region, thanks to the Yonne, navigable to the south of Auxerre. In 1248, Fra Salimbene, a Fransiscan monk author of chronicles, reports after a stay in Auxerre that \"mounts, hillsides, plains and fields are ... vines covered\". The town of Joigny, located on the banks of the Yonne River, was in the Middle Ages a wine-growers' town and an important port for the embarkation of wines to Paris. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique s’étend sur l’ensemble du département de l’Yonne, qui se situe dans la partie la plus septentrionale de la région Bourgogne. Elle correspond pour la plus grande partie de son territoire aux formations sédimentaires du Bassin parisien. Les substrats sont majoritairement calcaires. Entre les régions de l’Auxerrois et de l’Avallonnais, une bande de sables et d’argiles générant des sols siliceux, traverse le département du sud-ouest au nord-est. La craie est localement masquée par des formations d’argiles et sables à silex du Cénozoïque sur les plateaux du Sénonais. Au sud du département, le Morvan se caractérise par la présence de granite, donnant des sols très acides. L’ensemble de la zone géographique est drainée par la rivière Yonne et ses affluents, coulant vers le nord-ouest et le centre du Bassin parisien où elle se jette dans la Seine. Les paysages sont variés, constitués par de grandes vallées alluviales (Yonne et ses affluents) et des plateaux recoupés par des « cuestas », reliefs parfois vigoureux formés par l’érosion différentielle des calcaires durs et des niveaux tendres. Le climat est de type océanique légèrement modifié par des influences continentales : il se marque par un régime de précipitations modéré et régulier (650 millimètres annuels seulement à Auxerre), sans sécheresse estivale affirmée et des températures plutôt fraîches (moyenne annuelle : 10,8 °C). Les risques de gelées potentielles sont enrayés par le choix de parcelles bien situées et bien orientées. Informations détaillées sur le produit: L’existence de la vigne dans la région remonterait selon toute vraisemblance à la période gallo-romaine, comme en témoigne l’existence d’une frise sculptée représentant des raisins découverte à Escolives-Saint-Camille, au sud d’Auxerre. L’abbaye de Saint-Germain d’Auxerre, fondée au VIème siècle, a très tôt possédé d’importants vignobles. Historiquement, la zone géographique correspond à la « Basse-Bourgogne », connue dès le Moyen-âge pour son importante production viticole dont le débouché principal était la région parisienne, grâce à l’Yonne, navigable jusqu’au sud d’Auxerre. En 1248, Fra Salimbene, moine fransiscain auteur de chroniques, rapporte après un séjour à Auxerre que « monts, coteaux, plaines et champs sont … couverts de vigne ». La ville de Joigny, installée sur les rives de l’Yonne, était au Moyen-âge une cité de vignerons et un important port d’embarquement de vins à destination de Paris. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1117",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1117_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

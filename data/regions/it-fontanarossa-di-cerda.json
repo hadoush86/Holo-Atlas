@@ -1,0 +1,141 @@
+{
+ "id": "it-fontanarossa-di-cerda",
+ "name": {
+  "local": "Fontanarossa di Cerda"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0806",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0806 — Fontanarossa di Cerda",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5882"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "nerello-mascalese",
+   "trebbiano-toscano",
+   "perricone",
+   "calabrese",
+   "chardonnay-blanc",
+   "cabernet-sauvignon"
+  ],
+  "unresolved": [
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0806",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-fontanarossa-di-cerda.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.60623,
+   37.88221
+  ],
+  "bbox": [
+   12.93494,
+   37.54074,
+   14.2883,
+   38.72058
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG12 Palermo). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0806",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Fontanarossa di Cerda” white, with or without the specification of the vine, also in the sparkling type Short text description Color: straw yellow; smell: intense, fruity; flavor: dry to sweet, typical, savory. Minimum total volume alcoholic strength: 9,00% vol. Extract not reduced minimum:13,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Fontanarossa di Cerda” red, with or without the specification of the vine, also in the sparkling and new type Short text description Color: ruby red; odor: complex, fruity; flavor: dry to sweet, harmonious, typical. Minimum total volume alcoholic strength: 9,00% vol. Extract not reduced minimum:17,0 g/l. ...",
+   "original": "“Fontanarossa di Cerda” bianco, con o senza la specificazione del vitigno, anche nella tipologia frizzante Breve descrizione testuale Colore: giallo paglierino; odore: intenso, fruttato; sapore: da secco a dolce, tipico, sapido. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo:13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Fontanarossa di Cerda” rosso, con o senza la specificazione del vitigno, anche nella tipologia frizzante e novello Breve descrizione testuale Colore: rosso rubino; odore: complesso, fruttato; sapore: da secco a dolce, armonico, tipico. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo:17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0806",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Fontanarossa di Cerda The link with the geographical area delimited by the IGT “Fontanarossa di Cerda” is compromised by the interaction between the environmental peculiarities ( hilly area, soils of medium fertility, mild climate), the historical tradition and human factors (vitalization, forms of breeding, plant sets and traditional pruning systems), the practices related to the elaboration of the consolidated wines in the area, and the techniques of vintrins",
+   "original": "Fontanarossa di Cerda Il legame con la zona geografica delimitata della IGT “Fontanarossa di Cerda” è comprovato dall'interazione tra le peculiarità ambientali (zona collinare, terreni di media fertilità, clima mite), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini consolidate in zona, e le tecniche di vinificazione adottate che mirano allo sfruttamento delle caratteristiche aromatiche intrinseche dei vignteti fino ad ottenere gli attuali rinomati vini della IGT in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0806",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

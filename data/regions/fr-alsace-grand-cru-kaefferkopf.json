@@ -1,0 +1,172 @@
+{
+ "id": "fr-alsace-grand-cru-kaefferkopf",
+ "name": {
+  "local": "Alsace grand cru Kaefferkopf"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0914",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1373 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3333",
+     "title": "Cahier des charges (PDO-FR-A0914, eAmbrosia attachment 3333)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0914 — Alsace grand cru Kaefferkopf",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2026"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alsace-grand-cru-kaefferkopf.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.27675,
+   48.12894
+  ],
+  "bbox": [
+   7.2707,
+   48.11022,
+   7.28884,
+   48.13237
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "gewuerztraminer",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "pinot-gris",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gewuerztraminer": "Gewürztraminer",
+   "muscat-ottonel": "Muscat Ottonel",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "muscat-a-petits-grains-roses": "Muscat À Petits Grains Roses",
+   "pinot-gris": "Pinot Gris",
+   "riesling-weiss": "Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white wines. The natural alcoholic strength by volume of the wines shall meet the following characteristics: APPELLATION, Natural alcoholic strength by volume CEPAGES minimum AOC « Alsace grand cru Kaefferkopf» gewurztraminer Rs and pinot gris G 12,5 % Other grape varieties 11% Wine from an assembly of grape varieties 12% The wines do not exceed, after enrichment, the following total alcoholic strength by volume: APPELLATION, NAMES IN Total alcoholic strength by volume USAGE AOC 'Alsace grand cru Kaefferkopf' supplemented by the name in use (assembly wines) 15% Riesling 14% Gewurztraminer 15% Pinot gris 15% The levels of volatile acidity, total acidity, sulphur dioxide, total sugars are those laid down by Community legislation. Organoleptic characteristics White wines of watch par excellence, they are characterized by an affirmed freshness based on a dominant tartaric acidity in connection with a good ripeness of grapes. The name of the appellation may be supplemented by names in use, provided that the wines come exclusively from the grape varieties which can be designated under the name concerned. They have a great matter, a great complexity and a strong aromatic power with various nuances. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs. Les titres alcoométriques volumiques naturels des vins répondent aux caractéristiques suivantes : APPELLATION, Titre alcoométrique volumique naturel CEPAGES minimum AOC « Alsace grand cru Kaefferkopf» gewurztraminer Rs et pinot gris G 12,5 % Autres cépages 11 % Vin issu d'un assemblage de cépages 12 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION, DENOMINATIONS EN Titre alcoométrique volumique total USAGE AOC « Alsace grand cru Kaefferkopf» complétée par la dénomination en usage (vins d'assemblage) 15 % Riesling 14 % Gewurztraminer 15 % Pinot gris 15 % Les teneurs en acidité volatile, acidité totale, anhydride sulfureux, sucres totaux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Vins blancs de garde par excellence, ils se caractérisent par une fraîcheur affirmée reposant sur une acidité tartrique dominante en lien avec une bonne maturité des raisins. Le nom de l’appellation peut être complété par des dénominations en usage, sous réserve que les vins proviennent exclusivement des cépages pouvant être désignés sous la dénomination concernée. Ils présentent une grande matière, beaucoup de complexité et une forte puissance aromatique avec diverses nuances. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0914",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0914_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The controlled label of origin \"Alsace grand cru Kaefferkopf\" is an integral part of the Alsace vineyard, its geographical area being inserted in the heart of it. It is delimited within the area of the controlled label of origin \"Alsace\". The Vosges Massif offers protection against the humid and cool winds of the northwest, the vineyard finds its ideal conditions of settlement on the well exposed slopes (from east to southwest) and steeped in the sub-vosges hills. The delimitation therefore refers to this typical landscape. The controlled label of origin \"Alsace Grand Cru Kaefferkopf\" is characterized by soils associated with a most favorable mesoclimate. South-east view, located on the six hills (\"Kopf\") overlooking the town of Ammerschwihr, the place is fresh and at the maturity of the slow grapes. Brown soils from various parent rocks are mostly deep and saturated with calcium and magnesium. b) – Description of the human factors contributing to the link The Alsatian winegrowers, noting at an early stage the specificities of certain wine-growing and wine-making places, have valued these differences by communicating for centuries on the origin of the wines, more recently on the bottle the geographical origin of the products. Thus this use is included in Article 2 of the Ordinance of 2 November 1945 in its initial wording: \"the designations of sub-regional, communal and local origin of Alsace shall be the subject, within the production area, of delimitations on the proposal of the local wine unions.\" In 1338 Kaefferkopf was mentioned in the urbary of Pairis Abbey. Several books and theses cite him during the 19th and 20th centuries. In 1932, the Kaefferkopf was the first place to be recognized by judicial delimitation. The Brotherhood of Friends of Ammerschwihr and Kaefferkopf at the head of an important library has ensured its reputation since 1984. Translation of this use, the controlled label of origin \"Alsace Grand Cru Kaefferkopf\" was recognized in 2007. The wines come from parcels that have been carefully and precisely demarcated, inspired by historical production nuclei. This recognition was built around white grape varieties. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien L’appellation d’origine contrôlée « Alsace grand cru Kaefferkopf » fait partie intégrante du vignoble d’Alsace, sa zone géographique étant insérée au cœur de ce dernier. Elle est délimitée au sein de la zone de l’appellation d’origine contrôlée « Alsace ». Le massif des Vosges offrant une protection contre les vents humides et frais du nord-ouest, le vignoble trouve ses conditions idéales d’implantation sur les versants bien exposés (de l’est au sud-ouest) et pentu des collines sous-vosgiennes. La délimitation fait donc référence à ce paysage typique. L’appellation d’origine contrôlée « Alsace grand cru Kaefferkopf» est caractérisée par des sols associés à un mésoclimat des plus favorables. Exposé sud-est, établi sur les six collines (« Kopf ») surplombant la commune d’Ammerschwihr, le lieu-dit est frais et à maturité des raisins lente. Les sols bruns issus de diverses roches mères sont majoritairement profonds et saturés en calcium et en magnésium. b) – Description des facteurs humains contribuant au lien Remarquant très tôt les spécificités que certains lieux-dits conféraient à leur viticulture et à leurs vins, les vignerons alsaciens ont valorisé ces différences en communiquant pendant des siècles sur l’origine des vins, en précisant plus récemment sur la bouteille l’origine géographique des produits. Ainsi cet usage est inscrit à l'article 2 de l'ordonnance du 2 novembre 1945 dans sa rédaction initiale : « les appellations d’origine sous-régionales, communales et locales d’Alsace feront l’objet, à l’intérieur de l’aire de production, de délimitations sur proposition des syndicats viticoles locaux. ». C’est dans l’urbaire de l’abbaye de Pairis qu’apparaît en 1338 la mention Kaefferkopf. Plusieurs ouvrages et thèses le citent au cours des 19 et 20èmes siècles. En 1932, le Kaefferkopf est le premier lieu-dit à être reconnu par une délimitation judiciaire. La confrérie des Amis d’Ammerschwihr et du Kaefferkopf à la tête d’une importante oenothèque assure sa notoriété depuis 1984. Traduction de cet usage, l’appellation d’origine contrôlée « Alsace grand cru Kaefferkopf » a été reconnue en 2007. Les vins sont issus de parcelles ayant fait l’objet d’une délimitation rigoureuse et précise inspirée des noyaux historiques de production. Cette reconnaissance s’est construite autour des cépages blancs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0914",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0914_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

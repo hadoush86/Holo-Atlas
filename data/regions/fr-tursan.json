@@ -1,0 +1,172 @@
+{
+ "id": "fr-tursan",
+ "name": {
+  "local": "Tursan"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0734",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0734 — Tursan",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8012"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-tursan.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.52391,
+   43.7178
+  ],
+  "bbox": [
+   -0.556,
+   43.55269,
+   -0.24543,
+   43.76609
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "baroque",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chenin-blanc",
+   "claverie",
+   "fer",
+   "manseng-gros-blanc",
+   "manseng-petit-blanc",
+   "merlot-noir",
+   "raffiat-de-moncade",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "baroque": "Baroque",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chenin-blanc": "Chenin",
+   "claverie": "Claverie",
+   "fer": "Fer",
+   "manseng-gros-blanc": "Gros Manseng",
+   "merlot-noir": "Merlot",
+   "manseng-petit-blanc": "Petit Manseng",
+   "raffiat-de-moncade": "Raffiat De Moncade",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are white, rosé or red dry wines. The wines have a minimum natural alcoholic strength by volume of 11% for white and rosé wines and 11.5% for red wines. Each lot ready to be marketed in bulk or packaged shall have: -a total alcoholic strength by volume not exceeding 13% after enrichment. -for red wines a malic acid content of 0.30 grams per litre is less than or equal to -a fermentable sugar content (glucose + fructose): The levels of total acidity, volatile acidity and total sulphur dioxide are those laid down in the Community regulations. Organoleptic characteristics Soft tannins structure red wines. Tannat grape variety N brings its material and fruit. The grape varieties Cabernet franc N or Cabernet-Sauvignon N and the grape variety Fer N bring fruity. These are direct, frank wines. The rosé wines are fresh, fruity and structured. White wines have some aromatic complexity and a balance centered on freshness and fat on the palate. The aromas of white flowers and exotic fruits dominate.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs, rosés ou rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % pour les vins blancs et rosés et de 11,5% pour les vins rouges. Tout lot prêt à être commercialisé en vrac ou conditionné présente: -un titre alcoométrique volumique total ne dépassant pas 13% après enrichissement. -pour les vins rouges une teneur en acide malique est inférieure ou égale à 0,30 gramme par litre -une teneur en sucres fermentescibles (glucose + fructose): • inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés • inférieure ou égale à 3 grammes par litre pour les vins rouges. Les teneurs en acidité totale, en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les tanins souples structurent les vins rouges. Le cépage tannat N apporte sa matière et son fruit. Les cépages cabernet franc N ou cabernet-sauvignon N et le cépage fer N apportent le fruité. Ce sont des vins directs, francs. Les vins rosés sont frais, fruités et structurés. Les vins blancs présentent une certaine complexité aromatique et un équilibre centré sur la fraîcheur et le gras en bouche. Les arômes de fleurs blanches et de fruits exotiques dominent.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0734",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0734_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area is located 70 kilometres from the Atlantic Ocean, south of the Landes Forest. It forms part of a triangle of which the Gabas valley forms the base. The other two sides are, to the north, the Adour Valley between the cities of Aire-sur-l'Adour and Saint-Sever, and to the east, the Les Valley, which joins Adour at the entrance of the city of Aire-sur-l'Adour. In this area of hillsides, the plots of vines are cultivated on the slopes and are placed in a diversified agriculture where maize cultivation occupies an important place. The steepest slopes are often wooded. The geographical area extends to the south-east of the Landes department, on the territory of 36 communes (35 in the Landes department and 1 in the Gers department) distributed around the former Geaune bastide. The geographical area is subject to an oceanic influence. The rainfall regime is abundant with 900 millimetres to 1000 millimetres per year, for 180 days of rain. It is decreasing from west to east. The geographic area also benefits from the incursions of the east winds that favour the good weather and the strong summer heats, but sometimes also the risk of spring frosts. The summer is hot, and the back autumn season is often long, soft and warm. The oldest geological formations, which are significantly outcropping, date from the Eocene and consist of quartzitic sandstones which appear in the form of large isolated blocks and which mark a little the relief north of the geographical area, towards the commune of Coudures. But they cover small areas with little wine. The continental molass dated from the Miocene is much more present, especially at the bottom of the slopes oriented to the setting, in the heart of the geographical area where limestone banks mark the relief by their hardness and by the vegetation where orchid meadows develop. The geological formation, the most represented on the surface and which bears the main part of the vineyard, dates from Serravalli, and is represented by the \"fawn sands\". This formation consists mainly of sands but also gravel banks and clay passages. The most recent formations are represented by pebbles, including the \"Maucor tablecloth\", located on the high points, from Mauries to Geaune. It colluviates on the slopes and is the source of very rich pebbly soils. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est localisée à 70 kilomètres de l’océan Atlantique, au sud de la forêt des Landes. Elle s’inscrit dans un triangle dont la vallée du Gabas forme la base. Les deux autres côtés sont, au nord, la vallée de l’Adour entre les villes de Aire-sur-l'Adour et Saint-Sever, et à l’est, la vallée du Lées, qui rejoint l’Adour à l’entrée de la ville d’Aire-sur-l'Adour. Dans cette région de coteaux, les parcelles de vignes sont cultivées sur les pentes et s’insèrent dans une agriculture diversifiée où la culture du maïs occupe une place importante. Les versants les plus en pente sont souvent boisés. La zone géographique s’étend au sud-est du département des Landes, sur le territoire de 36 communes (35 dans le département des Landes et 1 dans le département du Gers) réparties autour de l'ancienne bastide de Geaune. La zone géographique est soumise à un climat est sous l'influence océanique. Le régime des pluies est abondant avec 900 millimètres à 1000 millimètres par an, pour 180 jours de pluies. Il est décroissant d’ouest en est. La zone géographique bénéficie aussi des incursions des vents d'est qui favorisent le beau temps et les fortes chaleurs estivales, mais parfois aussi les risques de gelées de printemps.L’été est chaud, et l’arrière saison automnale est souvent longue, douce et chaude. Les formations géologiques les plus anciennes, qui affleurent significativement, datent de l’Eocéne et sont constituées de grés quartzitiques qui apparaissent sous forme de gros blocs isolés et qui marquent un peu le relief au nord de la zone géographique, vers la commune de Coudures. Mais elles couvrent de petites surfaces peu viticoles. La molasse continentale datée du Miocène est bien plus présente, notamment en bas des coteaux orientés au couchant, au cœur de la zone géographique où les bancs calcaires marquent le relief par leur dureté et par la végétation où se développent des prairies à orchidées. La formation géologique, la plus représentée en surface et qui porte l’essentiel du vignoble, date du Serravallien, et est représenté par les « sables fauves ». Cette formation est surtout constituée de sables mais aussi de bancs de graviers et de passages argileux. Les formations les plus récentes sont représentées par des nappes à galets, dont la « nappe de Maucor », localisée sur les points hauts, de Mauriés à Geaune. Elle colluvionne sur les pentes et est à l’origine de sols très riches en galets. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0734",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0734_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

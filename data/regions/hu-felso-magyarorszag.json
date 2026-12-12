@@ -1,0 +1,210 @@
+{
+ "id": "hu-felso-magyarorszag",
+ "name": {
+  "local": "Felső-Magyarország",
+  "alt": [
+   "Felső-Magyarországi"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1329",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26",
+  "other_register_ids": [
+   "PGI-HU-A1329-AM02"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1329 — Felső-Magyarország / Felső-Magyarországi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5783"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1329-AM02 — Felső-Magyarország / Felső-Magyarországi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 21063"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zeta",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "viognier",
+   "cabernet-franc",
+   "bouvier",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerfuertue",
+   "feteasca-regala",
+   "kerner",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karmin",
+   "kadarka-kek",
+   "kabar",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "gyoengyrizling",
+   "csoka-szoeloe",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "welschriesling",
+   "honigler",
+   "merlot-noir",
+   "medoc-noir",
+   "medina",
+   "matrai-muskotaly",
+   "grasa-de-cotnari",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Zöldszilváni",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Zala gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet sauv",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Leányka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1329",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1329_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-felso-magyarorszag.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.04539,
+   48.00034
+  ],
+  "bbox": [
+   18.92839,
+   47.42137,
+   22.12108,
+   48.58263
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU313 Nógrád, HU312 Heves, HU311 Borsod-Abaúj-Zemplén). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1329",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1329_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Mushroom Short text description Fresh fresh white wine with typical colour, typical muscatel smell and flavour. Dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total alcoholic strength 9,5% by weight: Acid content in minimum total 4 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Siller Short text description made of blue grapes with more colour substances than rosé wine, with a deeper colour, softer, dry wine with both fruit and spicy flavourings in Illata. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total alcoholic strength of 9,5% vol.: Acid content in minimum total 4 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosé Short description made of blue grapes, hue of onion peel to bright pink colour, fresh, fresh, fresh, fresh fruit with odour, fruit flavors, possibly light wine with flowering aromas, fresh wine with moderate tenacity, semi-dry, semi-sweet or sweet wine....",
+   "original": "Muskotály Rövid szöveges leírás Friss üde fehérbor, fajtára jellemző színnel, jellegzetes muskotály illattal és zamattal. Száraz, félszáraz, félédes, illetve édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9,5 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Siller Rövid szöveges leírás Kékszőlőkből készült, a rozé boroknál több színanyagot tartalmazó, mélyebb színű, teltebb, fanyarabb, száraz bor, melynek Illatában és ízében egyaránt megtalálhatók a gyümölcs-és a fűszeres aromák. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9,5 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rozé Rövid szöveges leírás Kékszőlőből készült, színárnyalata a hagymahéj színtől az élénk rózsaszínig terjedő színig, friss, üde gyümölcs illatokkal, gyümölcs ízekkel, esetleg virág aromákkal rendelkező könnyed, élénk savakkal bíró friss bor, mérsékelt fanyarsággal, száraz, félszáraz, félédes, illetve édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1329",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1329_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The general climate features of Hungary are most shaped by the proximity of the Northern Middle Mountains. This results in protection against winter frostbite, and after warm summer and autumn days, cool nights due to the \"mountain wind\" ensure the preservation of fine elegant acids and primary fruit flavourings. Therefore, the wines produced here have exciting acids and long flavors. The tannin content of red wines is relatively low. Upper Hungary is also suitable for the production of light but long-tasting and heavy, bodily and full white wines. In addition, there is a rich taste of rosé, silers, the lighter and brighter red wines, which require long-term maturation.",
+   "original": "Felső-magyarország általános klimatikus adottságait az Északi középhegység közelsége alakítja leginkább. Ebből fakad a téli fagyok elleni védettség, a meleg nyári és őszi napok után pedig a „hegyi szélnek” köszönhető hűvös éjszakák biztosítják a finom elegáns savak és az elsődleges gyümölcs aromák megmaradását. Ezért az itt termelt borok izgalmas savakkal, hosszú ízekkel bírnak. A vörösborok tannintartalma viszonylag alacsony. Felső-magyarország alkalmas a könnyű, de hosszú ízű, illetve a nehéz, testes, telt fehérborok termelésére is. Emellett megtalálhatók gazdag ízvilágú, rozék, sillerek, a könnyebb és testesebb, hosszú idejű érlelésre alkalmas, azt igénylő vörösborok is.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1329",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1329_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

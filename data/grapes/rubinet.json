@@ -1,0 +1,104 @@
+{
+ "id": "rubinet",
+ "prime_name": "RUBINET",
+ "display_name": "Rubinet",
+ "vivc": 20000,
+ "wikidata": "Q2171636",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "R-27",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTET",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "CZECH REPUBLIC",
+  "parents": [],
+  "pedigree_confirmed_by_markers": false,
+  "pedigree_as_given": "(REVOLTA X ALIBERNET) X ANDRE",
+  "breeder": "Kraus, Vilem",
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=20000",
+    "title": "VIVC passport 20000 — RUBINET",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=20000",
+   "title": "VIVC passport 20000 — RUBINET",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q2171636",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "cz-cechy",
+  "cz-ceske",
+  "cz-melnicka",
+  "cz-mikulovska",
+  "cz-morava",
+  "cz-moravske",
+  "cz-novosedelske-slamove-vino",
+  "cz-slovacka",
+  "cz-velkopavlovicka",
+  "cz-znojemska",
+  "de-bayerischer-bodensee-landwein",
+  "de-brandenburger-landwein",
+  "de-franken",
+  "de-landwein-der-mosel",
+  "de-landwein-der-ruwer",
+  "de-landwein-der-saar",
+  "de-landwein-main",
+  "de-landwein-rhein",
+  "de-mosel",
+  "de-regensburger-landwein",
+  "de-rheinhessen",
+  "de-rheinischer-landwein",
+  "de-saarlandischer-landwein",
+  "de-wurttemberg"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

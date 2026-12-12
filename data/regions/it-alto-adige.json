@@ -1,0 +1,259 @@
+{
+ "id": "it-alto-adige",
+ "name": {
+  "local": "Alto Adige",
+  "alt": [
+   "dell'Alto Adige",
+   "Südtirol",
+   "Südtiroler"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0293",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29",
+  "other_register_ids": [
+   "PDO-IT-A0293-AM04"
+  ],
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0293 — Alto Adige / dell'Alto Adige / Südtirol / Südtiroler",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4161"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0293-AM04 — Alto Adige / dell'Alto Adige / Südtirol / Südtiroler",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22858"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-alto-adige.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.44586,
+   46.50906
+  ],
+  "bbox": [
+   10.69415,
+   46.21978,
+   11.80847,
+   46.79741
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "diolinoir",
+   "gewuerztraminer",
+   "kerner",
+   "lagrein",
+   "manseng-petit-blanc",
+   "merlot-noir",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "perricone",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "regent",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "silvaner-gruen",
+   "syrah",
+   "tannat",
+   "tempranillo-tinto",
+   "teroldego",
+   "veltliner-gruen",
+   "verdot-petit",
+   "viognier",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bronner B",
+    "why": "ambiguous: [17116, 17129]"
+   },
+   {
+    "name": "Malvasia N",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   },
+   {
+    "name": "Moscato Rosa Rs",
+    "why": "ambiguous: [8057, 8186]"
+   },
+   {
+    "name": "Schiava N",
+    "why": "ambiguous: [10823, 10825]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "diolinoir": "Diolinoir",
+   "kerner": "Kerner",
+   "lagrein": "Lagrein",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "portugieser-blau": "Portoghese",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "gewuerztraminer": "Traminer Aromatico",
+   "veltliner-gruen": "Veltliner",
+   "viognier": "Viognier",
+   "zweigeltrebe-blau": "Zweigelt",
+   "carmenere": "Carmenere",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "South Tyrolean with or without mention of subzone, with or without vine, and with or without mention of reserve, white color Short description of the textual color: straw yellow with any green or golden reflections; greenish yellow, clear, golden smell: pleasant, fruity, sometimes also aromatic; delicate, characteristic, slightly aromatic, fine, characteristic, characteristic of moscato, intense flavor, not very strong Alcoholic title 10,00 effective minimum (in % vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): South Tyrolean with or without mention of subzone, with or without vine, and with or without mention of reserve, red Short description of textual color: from red to red light ruby up to medium; intense ruby up to garnet load; light ruby red with orange reflections, light red up to ruby, smell: characteristic, slightly herbaceous, dry, ...",
+   "original": "Alto Adige con o senza menzione di sottozona, con o senza vitigno, e con o senza menzione di riserva, colore bianco Breve descrizione testuale colore: giallo paglierino con eventuali riflessi verdognoli o dorati; giallo verdognolo, chiaro, dorato odore: gradevole, fruttato, talvolta anche aromatico; delicato, caratteristico, leggermente aromatico, aromatico, fine, caratteristico di moscato, intenso, non molto spiccato, vinoso e leggero profumo gradevole sapore: sapido, fresco, fine e armonico, pieno, aromatico, gradevole, morbido, fruttato, gradevolmente amarognolo, giustamente acido, sapido, caratteristico; gradevolmente acidulo, leggero di corpo, delicato; secco, abboccato, dolce Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 10,00 effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Alto Adige con o senza menzione di sottozona, con o senza vitigno, e con o senza menzione di riserva, colore rosso Breve descrizione testuale colore: da rosso a rosso rubino chiaro fino a medio;rubino intenso fino a granato carico; rosso rubino chiaro con riflessi arancioni, rosso chiaro fino a rubino, odore: caratteristico, leggermente erbaceo, erbaceo, secco,  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0293",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0293_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "South Tyrol with or without sub-zone South Tyrol wines are characterized qualitatively especially for their strong primary aromas. The white wines grown in the areas at altitude (over 300 – 400 m) stand out for their freshness due to a contained acidity content. Due to the excellent insolation the wines are both fruity but at the same time with good structure. Red wines produced mostly under 400 m s.l.m. take advantage of the conditions of higher temperatures obtaining full-bodied wines with soft tannins.",
+   "original": "Alto Adige con o senza sottozona I vini Alto Adige si contraddistinguono qualitativamente soprattutto per i loro spiccati aromi primari. I vini bianchi coltivati nelle zone poste in altitudine (oltre 300 – 400 m) spiccano per la loro freschezza dovuta a un tenore di acidità contenuta. Data l’ottima insolazione i vini si presentano contemporaneamente fruttati ma allo stesso tempo con buona struttura. I vini rossi prodotti per di più sotto i 400 m s.l.m. approfittano delle condizioni di più alte temperature ottenendo vini corposi con tannini morbidi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0293",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0293_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "fr-alsace",
+ "name": {
+  "local": "Alsace",
+  "alt": [
+   "Vin d'Alsace"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-alsace-bergheim",
+  "fr-alsace-blienschwiller",
+  "fr-alsace-coteaux-du-haut-koenigsbourg",
+  "fr-alsace-cote-de-rouffach",
+  "fr-alsace-cotes-de-barr",
+  "fr-alsace-klevener-de-heiligenstein",
+  "fr-alsace-ottrott",
+  "fr-alsace-rodern",
+  "fr-alsace-saint-hippolyte",
+  "fr-alsace-scherwiller",
+  "fr-alsace-val-saint-gregoire",
+  "fr-alsace-vallee-noble",
+  "fr-alsace-wolxheim"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1101",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de sélection de grains nobles, Vin de vendanges tardives, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1373 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3120",
+     "title": "Cahier des charges (PDO-FR-A1101, eAmbrosia attachment 3120)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1101 — Alsace / Vin d'Alsace",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 601"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alsace.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.29588,
+   48.07682
+  ],
+  "bbox": [
+   7.09082,
+   47.79138,
+   7.95264,
+   49.05447
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "gewuerztraminer",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "savagnin-rose",
+   "silvaner-gruen"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chasselas-blanc": "Chasselas",
+   "chasselas-rose": "Chasselas Rose",
+   "gewuerztraminer": "Gewürztraminer",
+   "muscat-ottonel": "Muscat Ottonel",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "muscat-a-petits-grains-roses": "Muscat À Petits Grains Roses",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "savagnin-rose": "Savagnin Rose",
+   "silvaner-gruen": "Sylvaner"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 96.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3120",
+    "title": "Cahier des charges (PDO-FR-A1101, eAmbrosia attachment 3120)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still white, rosé and red wines. The natural alcoholic strength by volume of the wines shall meet the following characteristics: APPELLATION Natural alcoholic strength by volume CONTROL, COLOUR DES VINS, minimum \"Alsace\" or \"Alsace wine\" White wine 9.5% rosé wine 10% red wine 11% The wines do not exceed, after enrichment, the following total alcoholic strength by volume: APPELLATION D Total alcoholic strength by volume COLOUR DES VINS, \"Alsace\" or \"Vin d'Alsace\" White wines 15% rosé wines 13% Red wines 14.5% Wines eligible for the designation in use ‘Riesling' shall have, after fermentation, a fermentable sugar content (glucose and fructose) of not less than or equal to: -at 6 grams per litre if the wines have been enriched, -at 9 grams per litre if the total acidity expressed as tartaric acid is less than or equal to 6 grams per litre or 12 grams per litre if the total acidity expressed as tartaric acid is more than 6 grams per litre. This rule does not apply to wines from the riesling B grape variety which may benefit from the terms 'late vendanges' or 'selection of noble grains' or from wines which may benefit from a sub-regional, communal or local geographical name. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rosés et rouges. Les titres alcoométriques volumiques naturels des vins répondent aux caractéristiques suivantes : APPELLATION D’ORIGINE Titre alcoométrique volumique naturel CONTRÔLEE, COULEUR DES VINS, minimum « Alsace » ou « Vin d’Alsace » Vins blancs 9,5% vins rosés 10 % vins rouges 11 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLEE Titre alcoométrique volumique total COULEUR DES VINS, « Alsace » ou « Vin d’Alsace » Vins blancs 15 % vins rosés 13% Vins rouges 14,5% Les vins susceptibles de bénéficier de la dénomination en usage «Riesling» présentent, après fermentation, une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale : -à 6 grammes par litre si les vins ont fait l’objet d’un enrichissement, -à 9 grammes par litre si l'acidité totale exprimée en acide tartrique est inférieure ou égale à 6 grammes par litre ou à 12 grammes par litre si l'acidité totale exprimée en acide tartrique est supérieure à 6 grammes par litre. Cette règle ne s'applique pas aux vins issus du cépage riesling B susceptibles de bénéficier des mentions «vendanges tardives» ou «sélection de grains nobles» ni aux vins susceptibles de bénéficier d'une dénomination géographique sous-régionale, communale ou locale. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1101",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the link Geographical location Geographical location Vineyard Rhine, one of the most northerly of France and Europe, the vineyards of Alsace, mainly located on the east side of the Piedmont des Vosges, is located in 119 communes of the departments of the Lower Rhine and the Upper Rhine. Extending 120 km long, often less than 1 km wide, the vineyard stretches from a small enclave around Cleebourg, in the north, then from Marlenheim to Strasbourg, until Thann at Mulhouse in the south. A very diverse Landscape The Alsace vineyard is located on a series of hills under Vosges, interspersed with deep valleys. This very hilly landscape offers diverse orientations with often accused relief. The plantation altitude is mostly between 200 m and 400 m. A very contrasting climate The climate is clearly semicontinental: temperature differences are significant. Winters are cold (the average January temperature is 1.9°C), and hot and dry summers (the average July temperature is above 20°C). The sum of the effective temperatures (greater than 10°C) and during the vegetative period of the vine (1 April-30 September) reaches 1253°C. The ripening period of the grape is characterized by alternating hot days and cool nights. The Vosges Massif plays a protective screen against ocean influences, a role amplified by a foehn effect especially in autumn. This protective screen favours: -a high sunlight (1800 h/year in Colmar) -a low rainfall: the peaks of the Vosges experience annual precipitation of the order of 2000 mm, while on the whole of the vineyard the annual precipitation is between 500 mm and 650 mm. - excellent fall and rear-season conditions. -a diversity of mesoclimates related to landscape diversity, the situation of the valleys and the position of the Vosges peaks. Complex Geology The collapse of the north-south-facing Rhine ditch created a large network of geological faults forming a mosaic of small-surface compartments with a wide variety of geopedological situations. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Localisation géographique Localisation géographique Vignoble rhénan, un des plus septentrionaux de France et d’Europe, le vignoble d’Alsace, principalement établi sur la face est du piémont des Vosges, est situé sur 119 communes des départements du Bas Rhin et du Haut Rhin. S’étendant sur 120 km de long, pour souvent moins de 1 km de large, le vignoble s’étire d’une petite enclave aux environs de Cleebourg, au Nord, puis de Marlenheim à la hauteur de Strasbourg, jusqu'à Thann à la hauteur de Mulhouse au Sud. Un Paysage très diversifié Le vignoble d’Alsace est installé sur une succession de collines sous vosgiennes, entrecoupés de vallées profondes. Ce paysage très vallonné offre des orientations diverses avec un relief souvent accusé. L’altitude des plantations se situe majoritairement entre 200 m et 400 m. Un climat très contrasté Le climat est clairement semi-continental : les écarts de température sont importants. Les hivers sont froids (la température moyenne du mois de janvier est de 1,9°C), et les étés chauds et secs (la température moyenne du mois de juillet est supérieure à 20°C). La somme des températures efficaces (supérieure à 10°C) er pendant la période végétative de la vigne (1 avril-30 septembre) atteint 1253°C. La période de maturation du raisin est caractérisée par une alternance de journées chaudes et de nuits fraîches. Le massif des Vosges joue un rôle d’écran protecteur contre les influences océaniques, rôle amplifié par un effet de foehn surtout en automne. Cet écran protecteur favorise : -un ensoleillement élevé (1800 h/an à Colmar) -une pluviométrie faible : les sommets des Vosges connaissent des précipitations annuelles de l’ordre de 2000 mm, alors que sur l’ensemble du vignoble les précipitations annuelles sont comprises entre 500 mm et 650 mm. -d’excellentes conditions automnales et d’arrière-saison. -une diversité de mésoclimats liée à la diversité paysagère, aux situations des vallées et à la position des sommets vosgiens. Une géologie complexe L’effondrement du fossé rhénan orienté nord-sud a créé un important réseau de failles géologiques formant une mosaïque de compartiments de petite surface présentant des situations géo-pédologiques très variées. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1101",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

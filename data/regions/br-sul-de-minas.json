@@ -1,0 +1,127 @@
+{
+ "id": "br-sul-de-minas",
+ "name": {
+  "local": "Vinhos de Inverno Sul de Minas",
+  "alt": [
+   "Sul de Minas"
+  ]
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SuldeMinas.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Sul de Minas (BR402023000001-7)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SuldeMinas.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SuldeMinas.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Sul de Minas",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "grapes",
+   "legal boundary"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "IP (indicação de procedência)",
+  "eu_type": null,
+  "register_id": "INPI BR402023000001-7",
+  "status": "registered",
+  "year_created": {
+   "value": 2025,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SuldeMinas.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Sul de Minas (BR402023000001-7)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SuldeMinas.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (11/02/2025)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 11/02/2025. Product: Vinhos de inverno elaborados a partir de uvas Vitis vinifera L.."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-sul-de-minas.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -45.73775,
+   -21.1875
+  ],
+  "bbox": [
+   -46.0321,
+   -22.0224,
+   -44.6183,
+   -20.8489
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/SuldeMinas.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Sul de Minas (BR402023000001-7)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/SuldeMinas.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names (IBGE). Only land at 800 m or higher within these municipalities qualifies (4,240 km², discontinuous). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 4,240 km²; this outline covers about 4,959 km².",
+  "area_text": "A área geográfica delimitada da Indicação Geográfica (Indicação de Procedência) VINHOS DE INVERNO SUL DE MINAS (I.P. Vinhos de Inverno Sul de Minas) localiza-se no Estado de Minas Gerais. É constituída por um território com altitude igual ou superior a 800 m formando uma área descontínua de 4239,6 km2, cuja descrição dos limites se restringe às áreas dos seguintes municípios: São João da Mata, Cordislândia, São Gonçalo do Sapucaí, Três Corações, Três Pontas, Campos Gerais, Boa Esperança, Bom Sucesso, Ibituruna e Ijaci."
+ },
+ "grapes": {
+  "permitted": [
+   "syrah",
+   "merlot-noir",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "marselan",
+   "tempranillo-tinto",
+   "verdot-petit",
+   "pinot-noir",
+   "garnacha-tinta",
+   "sauvignon-blanc",
+   "viognier",
+   "marsanne",
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/SuldeMinas.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-sul-de-minas.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

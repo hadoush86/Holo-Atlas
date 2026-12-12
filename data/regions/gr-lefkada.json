@@ -1,0 +1,136 @@
+{
+ "id": "gr-lefkada",
+ "name": {
+  "local": "Λευκάδα",
+  "translit": "Lefkada"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0866",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0866 — Λευκάδα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6402"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir",
+   "vertzami"
+  ],
+  "unresolved": [
+   {
+    "name": "Vardea",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0866",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-lefkada.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.64959,
+   38.71051
+  ],
+  "bbox": [
+   20.55065,
+   38.54067,
+   20.96134,
+   38.85271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR224 Lefkada). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0866",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White dry wine Analytical characteristics: - Minimum alcoholic strength: 11.5% vol. - Total alcoholic strength: Minimum 11.5% Vol. - Total sugar content (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 -Maximum 7.5 -Flat acidity expressed in acetic acid (g/l): Maximum 1,08 -Maximum content of sulphur dioxide wines (total): 200 mg/L *when the sugar content exceeds 4g/l the conditions set out in Annex XIV to Regulation (EC) 607/2009 apply. Color yellow with green highlights. Composite nose with intense scent of flowers characteristic of Vardea variety grown in the area. Balanced taste, rich body and aftertaste aromatic long lasting. Red wine dry, semi-dry, semi-sweet Analytical characteristics: 1. Red wine dry - Minimum alcohol strength obtained: 12,0 % Vol — Total alcoholic strength: Minimum 12,0 % Vol. - Content in total sugars (g/l): Max 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3,5 -maximum 7,0 -Flat acidity expressed in acetic acid (g/l): Maximum 1,2 - Maximum sulphur dioxide content (total): 150 mg/L 2. ...",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα υποκίτρινο με πράσινες ανταύγειες. Σύνθετη μύτη με έντονο άρωμα λουλουδιών χαρακτηριστικό της ποικιλίας Βαρδέα που καλλιεργείται στην περιοχής. Ισορροπημένη γεύση, πλούσιο σώμα και επίγευση αρωματική μακράς διάρκειας. Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος Ερυθρός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L 2. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0866",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. the Verjami variety is a rare red variety of Italian origin, introduced to Lefkada around 14-17 century during the Venetian rule. It is cultivated in the prefecture of Lefkada almost exclusively. Since the last 30 years of the 19th century wine produced by the elite Lefkadiki variety Verjami with the deep red color has become sought after in Europe and in France in particular, where they use it to achieve ideal coloring in their own products. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. The income from viticulture was and is the second after olive oil a source of income from plant production in Lefkada. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. Lefkada Prefecture is a quite mountainous island, 72.6% of its territory being mountainous. The lowlands gather around the city of Lefkada and Vassiliki. The area dominates the limestone rocks which have created an interesting geomorphology that includes rocky slopes, plateaus, rocky outbursts etc. The natural plateaus of various sizes were dominated by vineyards, the cultivation of which was among the main agricultural activities of the inhabitants of the region. The climate of Lefkada is characterized by many winter rainfall, mild winters, great annual sunshine and almost arid summer. Based on research carried out by the Ministry of Development (Directorate of Water Resources and Physics the Resource), the average temperature ranges from 17 C to 18 C. The hottest months are July and August and the coldest January and February. The average annual rainfall height is 1100 mm (1000 mm in the coastal and lowlands and reaches up to 1400 mm in the mountains). The rainiest season is November to February and the driest from July to August. The dry season reaches 5-6 months (May to October) where northwestern winds prevail with greater intensity from mid-July to mid-September (Mayros). The rest of the months there are southeastern winds. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ο ο Η ποικιλία Βερτζαμί είναι μια σπάνια ερυθρή ποικιλία, ιταλικής προέλευσης, που εισήχθη στη Λευκάδα γύρω στο 14 – 17 αιώνα κατά την διάρκεια της κυριαρχίας των Ενετών. ου Καλλιεργείται στο νομό Λευκάδος σχεδόν κατ’ αποκλειστικότητα. Από την τελευταία 30ετία του 19 αιώνα ο οίνος που παράγεται από την εκλεκτή Λευκαδίτικη ποικιλία Βερτζαμί με το βαθύ κόκκινο χρώμα γίνεται περιζήτητος στην Ευρώπη και ειδικότερα στη Γαλλία, όπου το χρησιμοποιούν για επιτύχουν τον ιδανικό χρωματισμό στα δικά τους προϊόντα. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Το εισόδημα από την αμπελοκαλλιέργεια αποτελούσε και αποτελεί τη δεύτερη μετά το ελαιόλαδο πηγή εισοδήματος από τη φυτική παραγωγή στη Λευκάδα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Ο Νομός Λευκάδας πρόκειται για ένα αρκετά ορεινό νησί, του οποίου το 72,6% του εδάφους του είναι ορεινό. Οι πεδινές εκτάσεις συγκεντρώνονται γύρω από την πόλη της Λευκάδας και της Βασιλικής . Στην περιοχή κυριαρχούν τα ασβεστολιθικά πετρώματα τα οποία έχουν δημιουργήσει μια ενδιαφέρουσα γεωμορφολογία που περιλαμβάνει βραχώδεις πλαγιές, οροπέδια, βραχώδεις εξάρσεις κ.α. Στα φυσικά οροπέδια διαφόρων μεγεθών κυριαρχούσαν παλαιότερα αμπελώνες, η καλλιέργεια των οποίων ήταν από τις κύριες αγροτικές δραστηριότητες των κατοίκων της περιοχής . Το κλίμα της Λευκάδας χαρακτηρίζεται από πολλές χειμερινές βροχοπτώσεις, ήπιους χειμώνες, μεγάλη ετήσια ηλιοφάνεια και σχεδόν άνυδρο θέρος. Με βάση έρευνα που πραγματοποιήθηκε από το Υπουργείο Ανάπτυξης ( Διεύθυνση Υδατικού Δυναμικού και Φυσικών ο ο Πόρων), η μέση θερμοκρασία κυμαίνεται από 17 C έως 18 C. Οι πιο θερμοί μήνες είναι Ιούλιος και Αύγουστος και οι πιο ψυχροί Ιανουάριος και Φεβρουάριος. Το μέσο ετήσιο ύψος βροχής ανέρχεται σε 1100 mm ( 1000 mm στα παράκτια και πεδινά και φτάνει έως 1400 mm στα ορεινά). Η πιο βροχερή περίοδος είναι από Νοέμβριο έως Φεβρουάριο και η πιο ξηρή από Ιούλιο έως Αύγουστο. Η ξηρή περίοδος φτάνει τους 5-6 μήνες (Μάιο έως Οκτώβριο) όπου επικρατούν βορειοδυτικοί άνεμοι με μεγαλύτερη ένταση από τα μέσα Ιουλίου έως τα μέσα Σεπτεμβρίου (Μαϊστρος). Τους υπόλοιπους μήνες επικρατούν νοτιοανατολικοί άνεμοι. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0866",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

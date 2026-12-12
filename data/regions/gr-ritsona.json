@@ -1,0 +1,162 @@
+{
+ "id": "gr-ritsona",
+ "name": {
+  "local": "Ριτσώνα",
+  "translit": "Ritsona"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1527",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1527 — Ριτσώνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7261"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "moschofilero",
+   "agiorgitiko",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "aidani-aspro",
+   "syrah",
+   "assyrtiko",
+   "liatiko",
+   "karabraimis",
+   "athiri-lefko-kotinis",
+   "savvatiano",
+   "garnacha-blanca",
+   "mandilaria",
+   "cabernet-sauvignon",
+   "malagouzia",
+   "roditis"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Monemvasia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ritino",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Rouge",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1527",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1527_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-ritsona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.91785,
+   38.49989
+  ],
+  "bbox": [
+   22.82894,
+   37.9562,
+   24.68185,
+   39.03851
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR242 Evvoia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1527",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1527_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine White dry, semi-dry, semi-sweet Analytical characteristics: 1. White dry wine - Minimum alcoholic strength: 11.5 % vol. - Total alcoholic strength: Minimum 11.5% Vol. -Minimum natural alcoholic strength: 11.0% Vol. - Content in total sugars (g/l): Maximum 9,0* - Total acidity expressed in tartaric acid (g/l): Minimum 3.5 - Maximum 7.5 -Acetic acid expressed in acetic acid (g/l): Max 1.08 - Content of wines in sulphur dioxide (total): 200 mg/L 1.2. White semi-dry wine - Minimum alcohol strength: 11.5 % Vol. - Minimum natural alcoholic strength: 11.0% Vol. - Content in total sugars (g/l): Minimum 4,5 -maximum 17,5** - Total acidity expressed in tartaric acid (g/l): Minimum 3. -maximum 7,5 -Flat acidity expressed in acetic acid (g/l): Maximum 1.08 -Content of wines in sulphur dioxide (total): 250 mg/L** 3. White semi-glucose wine - Minimum alcohol content: 11.5 % Vol. - Minimum natural alcoholic strength: 11.0% Vol. ...",
+   "original": "Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 1. 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3. -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0% Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1527",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1527_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Historical, cultural, social and geographical environment Details of the geographical area: A. Historical link. According to mythology, Ogygis, king of Thebes, son of Poseidon and father of the Aulid, from which Aulid was named. Others so named from the sea lane between the bays \"Great Deep\" and \"Little Deep\" which is shaped like a pipe. The ancient Aulid was built in the rocky area that spreads between the hill of Vesala and the Great Mountain. The event led Homer to give her the adjective \"Petreessa\" in Iliad and Strabo to name her \"Peterous village\" in his \"Geographics\". Aulida is known from the Trojan War, praised by Homer in \"Iliad\" and the sacrifice of Iphigenia. From the ports of Avlida began the ships of the Greeks against Troy with the king of the Mycenaeans, Agamemnon. At the temple of Alydia Artemis Iphigenia, the daughter of Agamemnon and Klytemnestra, had to be sacrificed, so that the ships of the Greeks could leave for Troy. Ritsona is identified with the ancient city of \"Mykalissos\" a well-known city of Boeotia that also refers to Iliad. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. An important part of the rural economy of the region is also owned by olive cultivation. The reason for their coexistence dates back to the tradition of Euboean farmers. B. Cultural, social and economic ties. The vine and wine are inextricably bound to the cultural, social and economic life of the people of the region from antiquity to today. This bond continues nowadays, with the organization of events and workshops that promote wine, but also the cultural tradition of the place. G. Geographical environment and geographical origin. The wine-growing zone within which PGI PITSONA can be produced is located in the Ritsonas area of the Municipality of Chalkida at an altitude of more than 30 meters. It is a large area with diversity of terrain and topography. The soils vary from sandy, clay, clay, sand clay, to clay. Vineyard soils are medium mechanical composition (SL, SCL) mainly with neutral pH. Based on the weather elements of meteo.gr & freemeteo.gr, the region's climate is characterized as Mediterranean. ...",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Κατά την μυθολογία, στην Αυλίδα βασίλευε ο Ωγύγης, βασιλιάς των Θηβαίων, γιος του Ποσειδώνα και πατέρας της Αυλίδας, από την οποία πήρε το όνομά της και η Αυλίδα. Κατ¨ άλλους έτσι ονομάστηκε από τη θαλάσσια λουρίδα μεταξύ των όρμων «Μεγάλο Βαθύ» και «Μικρό Βαθύ» που έχει σχήμα αυλού. Η αρχαία Αυλίδα ήταν κτισμένη στην βραχώδη περιοχή που απλώνεται μεταξύ του λόφου του Βεσαλά και του Μεγάλου Βουνού. Το γεγονός οδήγησε τον Όμηρο να της δώσει το επίθετο «Πετρήεσσα» στην Ιλιάδα και τον Στράβωνα να την ονομάσει «Πετρώδες χωρίον» στα «Γεωγραφικά» του. Η Αυλίδα είναι γνωστή από τον Τρωικό Πόλεμο, που ύμνησε ο Όμηρος στην «Ιλιάδα» και τη θυσία της Ιφιγένειας. Από τα λιμάνια της Αυλίδας ξεκίνησαν τα πλοία των Ελλήνων εναντίον της Τροίας με αρχιστράτηγο το βασιλιά των Μυκηνών, Αγαμέμνονα. Στο ναό της Αυλίδειας Αρτέμιδος έπρεπε να θυσιαστεί η Ιφιγένεια, κόρη του Αγαμέμνονα και της Κλυταιμνήστρας, για να μπορέσουν να φύγουν τα πλοία των Ελλήνων για την Τροία. Η Ριτσώνα ταυτίζεται με την αρχαία πόλη «Μυκαλησσό» γνωστή πόλη της Βοιωτίας που αναφέρεται και στην Ιλιάδα. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Σημαντικό κομμάτι στην αγροτική οικονομία της περιοχής κατέχει και η ελαιοκαλλιέργεια. Ο λόγος της συνύπαρξης τους ανάγεται στην παράδοση των Ευβοέων αγροτών. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ ΡΙΤΣΩΝΑ βρίσκεται στην περιοχή Ριτσώνας Αυλίδας του Δήμου Χαλκίδας στο Νομό Ευβοίας σε υψόμετρο μεγαλύτερο από 30 μέτρα . Πρόκειται για μια μεγάλη έκταση με ποικιλομορφία εδαφών και τοπογραφίας. Τα εδάφη ποικίλουν από αμμώδη, πηλοαμμώδη, πηλώδη, αμμοαργιλώδη, έως και αργιλώδη. Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης (SL, SCL) κυρίως με ουδέτερο pH. Με βάση τα μετεωρολογικά στοιχεία του meteo.gr & freemeteo.gr , το κλίμα της περιοχής χαρακτηρίζεται ως Μεσογειακό. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1527",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1527_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

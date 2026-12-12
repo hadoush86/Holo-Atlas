@@ -1,0 +1,214 @@
+{
+ "id": "mt-malta",
+ "name": {
+  "local": "Malta"
+ },
+ "country": "MT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-MT-A1630",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-MT-A1630 — Malta",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7621"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/mt/mt-malta.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.4138,
+   35.90195
+  ],
+  "bbox": [
+   14.31893,
+   35.80634,
+   14.57632,
+   35.99827
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "carmenere",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "garnacha-tinta",
+   "gellewza",
+   "girgentina-blanche",
+   "graciano",
+   "insolia-nera",
+   "merlot-noir",
+   "monastrell",
+   "montepulciano",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "negro-amaro",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto",
+   "trebbiano-nero",
+   "verdot-petit",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Lambrusco N",
+    "why": "ambiguous: [32, 6688, 10680]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-noir": "Carignan",
+   "carmenere": "Carmenere",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin Blanc",
+   "gellewza": "Gellewza",
+   "girgentina-blanche": "Girgentina",
+   "graciano": "Graciano",
+   "garnacha-tinta": "Grenache",
+   "insolia-nera": "Insolia",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "muscat-of-alexandria": "Moscato D'Alessandria",
+   "moscato-giallo": "Moscato Giallo",
+   "monastrell": "Mourvedre",
+   "negro-amaro": "Negro Amaro",
+   "calabrese": "Nero D'Avola",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "primitivo": "Primitivo",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-nero": "Trebbiano",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytic characteristics: Red, white and rosé wines are produced following established norms for the production region. Minimum total alcoholic strength by volume and actual alcoholic strength by volume: -Dry wines: a minimum total alcoholic strength by volume and a minimum actual alcoholic strength by volume of 11.0% vol. for white and rosé wines, and 11.5% vol. for red wines. -Medium dry wines: minimum total alcoholic strength by volume of 11.0% vol. and minimum actual alcoholic strength by volume of 10.0% vol. for white, rosé and red wines. -Sweet wines: minimum total alcoholic strength by volume of 13.0% vol. and minimum actual alcoholic strength by volume of 10.0% vol. for white, rosé and red wines. -Sparkling wines: a minimum total alcoholic strength by volume and a minimum actual alcoholic strength by volume of 11.0% vol. for white, rosé and red typologies. Minimum reduced dry extract: 15g/L for white wines and 14g/L for sparkling white wines; 17g/L for rosé wines and 16g/L for sparkling rosé wines; to 19g/L for red wines and 18g/L for sparkling red wines. Minimum titratable acidity expressed as tartaric acid: 4.5 g/L for dry white wines, 4.0g/L for other still white, rosé and red wines and 5.0g/L for sparkling white, rosé and red wines. Maximum volatile acidity (expressed as acetic acid): 1.2 g/L for red wines and 1.0 g/L for white and rosé wines. …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-MT-A1630",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-MT-A1630_sd0.txt. Official text in English"
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Malta's climate is typically Mediterranean and is much influenced by its o surrounding sea. The monthly mean air temperature ranges from 9.9 C (during the o winter period) to 31.7 C (during the summer period). The highest average daily temperatures are usually recorded in July whereas the lowest are recorded in February. The annual pattern of the rainy winters is followed by the dry, generally rainless summers. The average total rainfall of the Maltese Islands is around 600 mm. The months with the highest precipitation are November and December, amounting to around 36% of the total annual precipitation. The summer period between June and August represents barely 1.8% of the total rainfall. The periods January till May and September till October represent 38.4% and 23.7% of the total precipitation respectively. The mean annual wind speed is 8.8 knots (nautical mile per hour) or 16.3 km/hr. However, there is considerable variation in the monthly averages. The most common wind direction is northwesterly which blows on an average of around 20.7% of the days in a year. Next in frequency are winds blowing from the West. These two main winds are cool and dry and help in keeping summer temperatures in check. Soil types range from sandy to loam to clay; it is rarely deeper than one meter and is slightly to markedly alkaline. The underlying rock is mostly friable, porous limestone, which the roots can penetrate to access water. The soil in the area of the South of Malta, stretching from Wied Il-Għajn all the way round to Żurrieq, is mainly composed or “Terra Rossa” Soil. This is generally the most fertile soil on the island but has the disadvantage of being quite shallow (30cm to 40 cm). The central part of the island is generally Xerorendzina Soil (known also as “Bajjad” locally), or a mixture of Xerorendzina Soil (Bajjad) and Clay soil (Carbonate Raw Soil). This soil is generally of good depth (50cm to 100cm). However, being calcareous in nature, in certain areas where the “Bajjad” type is predominant, the amount of active lime in this type of soil may have adverse effects on the nutrient uptake of the vines. Notwithstanding the above, today, with the easy availability of irrigation systems, a large number of vineyards have been planted very successfully in the central part of Malta which is dominated by the Xerorendzina (Bajjad) type of soil. The northern side of Malta, including most of Gozo, is clay soil (Carbonate Raw Soil). …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-MT-A1630",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-MT-A1630_sd0.txt. Official text in English"
+    }
+   ]
+  }
+ }
+}

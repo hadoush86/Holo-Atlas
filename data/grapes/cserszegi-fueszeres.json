@@ -1,0 +1,114 @@
+{
+ "id": "cserszegi-fueszeres",
+ "prime_name": "CSERSZEGI FUESZERES",
+ "display_name": "Cserszegi Fueszeres",
+ "vivc": 3277,
+ "wikidata": "Q872434",
+ "berry_colour": "rose",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "CSERSZEGI FUESZERIES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ZEFIR",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 13401",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  }
+ ],
+ "origin": {
+  "country": "HUNGARY",
+  "parents": [
+   "CSABA GYOENGYE"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "IRSAI OLIVER X TRAMINER ROT",
+  "breeder": "Bakonyi, Karoly",
+  "year_crossed": 1960,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=3277",
+    "title": "VIVC passport 3277 — CSERSZEGI FUESZERES",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=3277",
+   "title": "VIVC passport 3277 — CSERSZEGI FUESZERES",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q872434",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "hu-badacsony",
+  "hu-balaton",
+  "hu-balaton-felvidek",
+  "hu-balatonboglar",
+  "hu-balatonfured-csopak",
+  "hu-balatonmelleki",
+  "hu-bukk",
+  "hu-debroi-harslevelu",
+  "hu-duna",
+  "hu-duna-tisza-kozi",
+  "hu-dunantuli",
+  "hu-eger",
+  "hu-etyek-buda",
+  "hu-felso-magyarorszag",
+  "hu-hajos-baja",
+  "hu-kali",
+  "hu-kunsag",
+  "hu-matra",
+  "hu-monor",
+  "hu-mor",
+  "hu-nagy-somlo",
+  "hu-neszmely",
+  "hu-pannon",
+  "hu-pannonhalma",
+  "hu-pecs",
+  "hu-sopron",
+  "hu-szekszard",
+  "hu-tolna",
+  "hu-villany",
+  "hu-zala",
+  "hu-zemplen"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

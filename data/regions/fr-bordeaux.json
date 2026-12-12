@@ -1,0 +1,194 @@
+{
+ "id": "fr-bordeaux",
+ "name": {
+  "local": "Bordeaux"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-bordeaux-haut-benauge"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0821",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0821 — Bordeaux",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8011"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bordeaux.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.16273,
+   44.90802
+  ],
+  "bbox": [
+   -1.06041,
+   44.38277,
+   0.31317,
+   45.45666
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "alvarinho",
+   "arinarnoa",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "castets",
+   "colombard",
+   "cot",
+   "liliorila",
+   "marselan",
+   "merlot-blanc",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "touriga-nacional",
+   "trebbiano-toscano",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alvarinho": "Alvarinho",
+   "arinarnoa": "Arinarnoa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "castets": "Castets",
+   "colombard": "Colombard",
+   "cot": "Cot",
+   "liliorila": "Liliorila",
+   "marselan": "Marselan",
+   "merlot-blanc": "Merlot Blanc",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "verdot-petit": "Petit Verdot",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon",
+   "touriga-nacional": "Touriga Nacional",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "note": "From the single document: the minimum planting density is 4,000 vines/ha for vines planted from 1 August 2008, and may be lowered to 3,300 vines/ha with rows up to 3 m apart. Yields: white 67 hl/ha (ceiling 77), rosé 62 (ceiling 72), red 60 (ceiling 68, or 64 for vines planted after 1 August 2008 below 4,000 vines/ha). The 77 hl/ha shown above is the white-wine ceiling. Amendments published in the Official Journal in 2021, 2022 and 2026 could not be read here, so a later change is possible."
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/19750",
+    "title": "Single document PDO-FR-A0821-AM01 'Bordeaux', Ares(2013)3756484",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Fiche technique sections 4a (planting density) and 4b (maximum yields). Text saved as pipeline/raw/sd_check/PDO-FR-A0821_Ares2013-3756484.txt."
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still wines which are available in white wines (dry or fermentable sugars), rosé and especially red. -the minimum natural alcoholic strength by volume of the wines fulfils the following characteristics: APPELLATION OF THE ORIGIN CONTROL, Volume alcoholometric title COLOUR OF THE MINIMUM NATURAL VINS AOC \"Bordeaux\" (red wines) 10.5% AOC \"Bordeaux\" (roasted wines) 10.0% AOC \"Bordeaux\" (white wines) 10.0% AOC \"Bordeaux\" (white wines with fermentable sugars). -White wines with fermentable sugars have an actual alcoholic strength by volume of at least 10%. -Analytical standards of wines meet the following characteristics before packaging: Bordeaux wines Parameters Bordeaux white wines with Bordeaux wines Bordeaux white analytical wines rosé sugars red fermentescible Fermentable sugars ≤ 3* 5 <... Volatile acidity (limit 13.26 or 13.26 or 13.26 or maximum) 0.79 0.79 0.79 0.79 (meq/l or g/l (0.65 g/l (0.65 g/l (0.65 g/l (0.65 g/l expressed as H SO ) H SO ) H SO ) 2 4 2 2 4 2 4 acetic acid) total SO 2 (limit 180 250 180 140 maximum) (mg/l) Presence of malic acid Possible Possible < 0.3 (g/l) ICM (DO.420+DO - 1.10 520+DO 620) *This content can be increased to 5 grams per litre if total acidity is ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles qui se déclinent en vins blancs (secs ou avec sucres fermentescibles), rosés et surtout rouges. -le titre alcoométrique volumique naturel minimum des vins répond aux caractéristiques suivantes : APPELLATION D’ORIGINE CONTRÔLEE, Titre alcoométrique volumique COULEUR DES VINS naturel minimum AOC « Bordeaux » (vins rouges) 10,5 % AOC « Bordeaux » (vins rosés) 10,0 % AOC « Bordeaux » (vins blancs) 10,0 % AOC « Bordeaux » (vins blancs avec sucres 10,5 % fermentescibles) -Les vins blancs avec sucres fermentescibles présentent un titre alcoométrique volumique acquis minimum de 10 %. -Les normes analytiques des vins répondent, avant conditionnement, aux caractéristiques suivantes : Bordeaux vins Paramètres Bordeaux vins blancs avec Bordeaux vins Bordeaux vins analytiques blancs sucres rosés rouges fermentescibles Sucres fermentescibles ≤ 3* 5 <…≤ 60 ≤ 3* ≤ 3 (glucose et fructose) (g/l) Acidité volatile (limite 13.26 ou 13.26 ou 13.26 ou 13.26 ou maximale) 0.79 0.79 0.79 0.79 (meq/l ou g/l (0.65 g/l (0.65 g/l (0.65 g/l (0.65 g/l exprimé en H SO ) H SO ) H SO ) H SO ) 2 4 2 4 2 4 2 4 acide acétique) SO total 2 (limite 180 250 180 140 maximale) (mg/l) Présence d'acide malique Possible Possible Possible < 0,3 (g/l) ICM (DO.420+DO --≤ 1,1 520+DO 620) *Cette teneur peut être portée à 5 grammes par litre si l’acidité totale est s …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0821",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0821_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area enjoys relatively homogeneous climatic conditions for wine production: a situation close to large bodies of water (Atlantic Ocean, Gironde estuary, Garonne and Dordogne valleys) which play an important thermoregulatory role. The moderating oceanic influences on spring frost, however, fade as we move away from the sea and the large valleys, and as we move closer to the forest massifs of the Landes, Saintonge and Double Périgourdine. These particularities explain the weak location of the vine in the north and south-south-west extremities of the geographical area. It covers 501 of the 542 communes in the department of Gironde, excluding the southwest of the department, without a wine-growing vocation, and devolved to forestry. Precipitation is well distributed throughout the year and averages between 700 mm and 800 mm per year. However, at the end of the summer, ocean disturbance from the west varies from year to year. The oceanic climate, unpredictable and accompanied by some years of rainy fall depressions or, on the contrary, warm and very sunny back-seasons, is at the origin of the marked vintage effect. The largest wine-growing territory of controlled designation of origin of France, the landscapes of Bordelais, whether urban, periurban or rural, are always marked by viticulture and are available in several shades. The wine-growing Gironde is drained by the two watersheds of the Dordogne in the north and the Garonne in the south, which unite at the level of the Bec d'Ambès to form the Gironde estuary. Three large ensembles are thus defined: the Nord-Gironde on the right bank of the Dordogne and estuary, the area bounded by the Dordogne to the north and the Garonne to the south, and finally, the left bank of the Garonne and estuary. The geological formations supporting Bordeaux vineyards are relatively limited. Standing in the north on the Jurassic and Cretaceous assizes of the Charente border of the Aquitaine basin, they belong exclusively to the Tertiary and the Quaternary. They are mainly marnes, molasses and limestones of the Eocene and Oligocene, and gravelous and sandy alluvial formations, frequently masked by silt cover. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique bénéficie de conditions climatiques privilégiées relativement homogènes pour la production viticole : une situation à proximité de grandes masses d'eau (océan Atlantique, estuaire de la Gironde, vallées de la Garonne et de la Dordogne) qui jouent un rôle thermorégulateur important. Les influences océaniques modératrices sur le gel de printemps s'estompent cependant à mesure que l'on s'éloigne de la mer et des grandes vallées, et que l'on se rapproche des massifs forestiers des Landes, de Saintonge et de la Double Périgourdine. Ces particularités expliquent la faible implantation de la vigne dans les extrémités nord et sud-sud-ouest de la zone géographique. Elle s’étend sur 501 des 542 communes du département de la Gironde, en excluant le sud-ouest du département, sans vocation viticole, et dévolu à la sylviculture. Les précipitations sont bien réparties dans l’année et comprises en moyenne entre 700 millimètres et 800 millimètres par an. Toutefois, en fin d’été, les perturbations océaniques venues de l’ouest sont variables d’une année à l’autre. Le climat océanique, imprévisible et accompagné certaines années de quelques dépressions automnales pluvieuses ou, au contraire d’arrière-saisons chaudes et très ensoleillées, est à l’origine de l’effet millésime marqué. Plus vaste territoire viticole d’appellation d’origine contrôlée de France, les paysages du Bordelais, qu’ils soient urbains, périurbains ou ruraux sont toujours marqués par la viticulture et se déclinent en plusieurs nuances. La Gironde viticole est drainée par les deux bassins-versants de la Dordogne au nord et de la Garonne au sud, qui s’unissent au niveau du Bec d’Ambès pour former l’estuaire de la Gironde. Trois grands ensembles sont ainsi délimités : le Nord-Gironde sur la rive droite de la Dordogne et de l’estuaire, la zone limitée par la Dordogne au nord et la Garonne au sud, et enfin, la rive gauche de la Garonne et de l’estuaire. Les formations géologiques supportant le vignoble bordelais sont relativement peu diversifiées. S’appuyant, au nord, sur les assises jurassiques et crétacées de la bordure charentaise du bassin d’Aquitaine, elles appartiennent exclusivement au Tertiaire et au Quaternaire. Il s’agit surtout de marnes, molasses et calcaires de l’Eocène et de l’Oligocène, et de formations alluviales graveleuses et sableuses plio-quaternaires, fréquemment masquées par une couverture de limons. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0821",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0821_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

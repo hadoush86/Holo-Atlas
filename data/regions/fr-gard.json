@@ -1,0 +1,223 @@
+{
+ "id": "fr-gard",
+ "name": {
+  "local": "Gard"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1130",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1130 — Gard",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2934"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "brun-argente",
+   "caladoc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "cardinal",
+   "garnacha-peluda",
+   "marechal-foch",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "aspiran-noir",
+   "verdelho-branco"
+  ],
+  "unresolved": [
+   {
+    "name": "Lival",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Arvine",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1130",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1130_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-gard.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.2972,
+   43.95904
+  ],
+  "bbox": [
+   3.26311,
+   43.46019,
+   4.84333,
+   44.4598
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR812 Gard). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1130",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1130_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The protected geographical indication \" Gard\" is reserved for still red, rosé and white wines. Wines benefiting from the protected geographical indication Gard have an actual alcoholic strength by volume of at least 9%. The levels (minimum or maximum) of total alcoholic strength by volume, total acidity, volatile acidity, total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The red wines are marked by fruity aromas of varying intensity depending on the grape varieties used and a gullying and suave structure. White and rosé wines have a balance that highlights finesse and aromatic freshness. Since the majority of wines are young, the winemaking techniques used favour sweet extractions and good temperature control.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Gard » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins bénéficiant de l’indication géographique protégée « Gard » présentent un titre alcoométrique volumique acquis minimum de 9%. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile, anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont marqués par des aromes fruités d’intensité variable selon les cépages utilisés et une structure gouleyante et suave. Les vins blancs et rosés présentent un équilibre mettant en valeur finesse et fraicheur aromatique. La majorité des vins étant consommés jeunes, les techniques de vinification utilisées privilégient des extractions douces et une bonne maitrise des températures.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1130",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1130_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: The geographical area of this IGP covers the Gard department, located in southern France in Languedoc-Roussillon. The geographical area is very contrasting and consists of three main entities, each with a specific vineyard: the Cevennes on the foothills of the central massif, an important area of limestone garrigues and finally an area of plain that ends with the Camargue. The Mediterranean climate is particularly favourable to the cultivation of the vine and is characterized by its hot and dry summers and rainy periods, especially in autumn with the well known \"cevenol episodes\" responsible for intense rains. The wind regime is characterized by an alternation of sea winds, so favorable to the vine for the maturation of the vine summer and the wind of the North, usually violent and dry called Mistral. The rainfall, close to 500mm on its maritime fringe, can exceed 800mm inland. The eastern boundary of the area is bounded by the river Gardon or Gard which gave its name to this department. Detailed product information: Although history is very old, it is with the Roman era that settled in the Gard, the first large vineyard, with a road network, agrarian structures and world famous buildings such as the Pont du Gard and the Arenas of Nîmes. The 19th century, with the development of the railway will promote the growth of viticulture. This vineyard was first reached in France by the phylloxera. This event will encourage wine growers to react quickly by re-establishing the vineyard in submersible areas and seafront sands. Building on this history, the Gard still lists on its territory a large number of plant breeders and hosts the collection of clones of all French grape varieties at Domaine de l'Espiguette. All these elements have enabled the GARD PGI to develop a production of quality and original wines requested by the consumer. \"Vin de canton\" in 1964, a decree of 1968 will recognise them in \"Vin de Pays\" specifying special quality criteria (encépagement, natural degree of alcohol). The IGP Gard is produced in red, rosé and white wines with a very strong development of rosé wines which account for nearly 40% of production in recent years. The production of about 300,000 hectolitres in 2010 is widely distributed throughout the country. ...",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de cette IGP s’étend sur le département du Gard, situé dans le sud de la France dans le Languedoc-Roussillon. La zone géographique est très contrastée et comprend trois entités principales, chacune possédant un vignoble spécifique : les Cévennes sur les contreforts du massif central, une importante zone de garrigues calcaires et enfin une zone de plaine qui prend fin avec la Camargue. Le climat méditerranéen y est particulièrement favorable à la culture de la vigne et se caractérise par ses étés chauds et secs et ses périodes pluvieuses, notamment à l’automne avec les très connus « épisodes cévenols » responsables de pluies intenses. Le régime des vents se caractérise par une alternance de vents de la mer, si favorables à la vigne pour la maturation de la vigne l’été et le vent du Nord, en général violent et desséchant appelé Mistral. La pluviométrie, proche de 500mm sur sa frange maritime, peut dépasser 800mm à l’intérieur des terres. La frontière Est de la zone est délimitée par la rivière « Gardon » ou « Gard » qui a donnée son nom à ce département. Informations détaillées sur le produit: Bien que l’histoire y soit fort ancienne, c’est avec l’époque romaine que s’est installé dans le Gard, le premier grand vignoble, avec un réseau routier, des structures agraires et des édifices mondialement connus comme le Pont du Gard et les Arènes de Nîmes. Le XIXème siècle, avec le développement du chemin de fer favorisera la croissance de la viticulture. Ce vignoble fut le premier atteint en France par le phylloxera. Cet événement incitera les vignerons à réagir rapidement en réimplantant le vignoble dans des zones submersibles et dans les sables de bord de mer. Fort de cette histoire, le Gard recense toujours sur son territoire de très nombreux pépiniéristes et accueille au Domaine de l’Espiguette la collection des clones de l’ensemble des cépages français. Autant d’éléments qui ont très tôt permis à l’IGP GARD de développer une production de vins qualitatifs et originaux demandés par le consommateur. « Vin de canton » en 1964, un décret de 1968 les reconnaîtra en « Vin de Pays » en précisant des critères de qualité particuliers (encépagement, degré naturel d’alcool). L’IGP Gard se produit en vins rouges, rosés et blancs avec depuis quelques années un très fort développement des vins rosés qui représentent près de 40% de la production. Cette production d’environ 300 000 hectolitres en 2010, bénéficie d’une large diffusion sur le territoire national. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1130",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1130_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

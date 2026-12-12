@@ -1,0 +1,236 @@
+{
+ "id": "ro-odobesti",
+ "name": {
+  "local": "Odobeşti"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1586",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1586 — Odobeşti",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7181"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-odobesti.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.07203,
+   45.80728
+  ],
+  "bbox": [
+   26.94187,
+   45.71163,
+   27.20307,
+   45.90258
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "barbera-nera",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "codana",
+   "crimposie",
+   "crimposie-selectionata",
+   "donaris",
+   "feteasca-alba",
+   "feteasca-regala",
+   "francuse",
+   "furmint",
+   "galbena-de-odobesti",
+   "grasa-de-cotnari",
+   "merlot-noir",
+   "muscadelle",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "nebbiolo",
+   "pinot-gris",
+   "pinot-noir",
+   "plavaie",
+   "riesling-weiss",
+   "sangiovese",
+   "sarba",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbeasacă Gri G",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Băbeasacă Neagră N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Fetească Neagrăn",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Alb B",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Traminer Roz Rs",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească B",
+    "why": "ambiguous: [12246, 25546]"
+   },
+   {
+    "name": "Traminer Aromat",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "barbera-nera": "Barbera",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "codana": "Codană",
+   "crimposie": "Crâmpoşie",
+   "crimposie-selectionata": "Crâmpoşie Selecţionată",
+   "donaris": "Donaris",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "francuse": "Frâncuşă",
+   "furmint": "Furmint",
+   "galbena-de-odobesti": "Galbenă De Odobeşti",
+   "grasa-de-cotnari": "Grasă De Cotnari",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "muscat-ottonel": "Muscat Ottonel",
+   "mustoasa-de-maderat": "Mustoasă De Măderat",
+   "nebbiolo": "Nebbiolo",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "plavaie": "Plăvaie",
+   "riesling-weiss": "Riesling De Rhin",
+   "welschriesling": "Riesling Italian",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "zweigeltrebe-blau": "Zweigelt",
+   "sarba": "Şarba"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 165.0,
+   "max_yield_kg_ha": 21500.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: -actual alcoholic strength: minimum 9% vol. -total acidity (tartaric acid): not less than 3,5 g / l -volatile acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white and rosé wines; - 20 milliequivalents per litre or 1,2 g / l, for red wines; - non-reducing dry extract: not less than 15 g / l -sulphur dioxide total, maximum: - 150 mg / l for dry red wines; - 200 mg / l for white and dry rosé wines; - 200 mg / l for red wines, the sugar content of which is greater than or equal to 5 g / l; Organoleptic characteristics: White fescue - white, fine, aromatic neutral wines can develop by fermentation at low temperatures fermentation flavors that give it a remarkable flavor Royal fescue - is a white wine, sprinkler and restful with a delicate applesauce flavour and with floral notes Yellow of Odobii - wine obtained from the native variety, from which is obtained a delicate white wine, a wine with reduced alcoholic potential, a friendly Romanian incense wine - variety from which sweet wines are stopped in particular; a wine that can rival the Sauternes wines, with its aromatic wealth is incredible both in the first years of life when the flavor of roses is dominant...",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 9 % vol. -aciditate totală (acid tartric): minim 3,5 g/l -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; -extract sec nereducător : minim 15 g/l -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; Caracteristici organoleptice: Fetească albă – vinuri albe, fine, neutrale din punct de vedere aromatic, pot dezvolta prin fermentarea la temperaturi scăzute arome de fermentaţie care îi conferă o savoare remarcabilă Fetească regală –este un vin alb, sprinţar şi odihnitor cu o aromă delicată de mere şi cu note florale Galbenă de Odobeşti – vin obţinut din soi autohton, din care se obţine un vin alb cu aromă delicată, un vin cu potenţial alcoolic redus, un vin prietenos Tămâioasa românească – soi din care se oţin în mod special vinuri dulci; un vin care poate rivaliza cu vinurile de Sauternes, cu o bogăţie aromatică a acestuia este incredibilă atât în primii ani de viaţă când dominantă este aroma trandafirilor …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1586",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1586_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Link with area delimited Geographical detail: The lithological substrate: sands and alluvian-deluvial gravel, covered by a blanket of loessoid deposits, together constituting a pleistocene complex, which provides for an alternative of pleistocene marins, clays and sea sands. Relief: a uniform step of glacis deluvio-proluvian, relatively evenly tilted to 300 meters in the west and 100 meters in the east, respectively from the base of the Măgura Odobii slope to the forefront of the taluze that connects with the Roman Plain. The geomorphologic ensemble of the area is characterized by large, parallel interfluvii with the VE orientation. The morphometric differences of altitude, exhibition and grapevity allow a large variety of vine varieties to exist in the plantations. Hydrographic: The vineyard is crossed by a hydrographic network of the surface belonging to the Siret basin. The supply of the network is mainly pluvial. The groundwater is found at relative depths of 5- 8 metres, and is accessible in terms of mineralization the hydrochemical type being calcium bicarbonate. Climate: continental temperate, with excessive nuances due to the presence of Eastern European, Atlantic and Northwest air masses, all year round, but especially during transition seasons. The global solar radiation shows average annual values of over 120 Kcal / cm ², with variations between 110 on the northern and 140 on the southern exhibitions. The average annual sunstroke is about 2100 hours. These high values also justify the annual amount of temperatures below or equal to 0ºC, around 3800 °, which ensures optimal conditions for maturation and concentration of sugars and aromatic substances in grapes. The average annual temperature is about 9-10 ° C, thus having an average thermal amplitude. According to the data of the Odobii Research Station, during the last 40 years there has been a climate warming in this region. Soils: Area soils with the largest expansion are the pestilence, represented by legotic cernosiomas (cambics and clay) dominant in the eastern and central part of the vineyard and the grey soils in the western part of the vineyard. Their medium and light texture provides permeability, drainage and valuable physical and technological properties, a favorable chemistry, an appreciable content of humus and nutrients that are particularly suitable for vine culture....",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: Substratul litologic: nisipuri şi pietrişuri proluvio-deluviale, acoperite de o cuvertură de depozite loessoide, alcătuind împreună un complex detritic pleistocen, ce repausează pe o alternanţă de marne, argile şi nisipuri marine pliocene. Relieful: o treaptă unitară de glacis deluvio-proluvial, relativ uniform înclinată la 300 de metri în vest şi 100 de metri în est, respectiv de la baza versantului Măgura Odobeşti la fruntea taluzului care face legatura cu Câmpia Romană. Ansamblul geomorfologic al zonei este caracterizat de interfluvii largi, paralele cu orientare V-E. Diferenţierile mofometrice de altitudine, expoziţie şi declivitate permit existenţa în plantaţii a unei mari varietăţi de soiuri de viţă de vie. Hidrografic: Podgoria este strabătută de o reţea hidrografică de suprafaţa ce aparţine bazinului Siretului. Alimentarea reţelei este în special pluvionivală. Apele freatice se găsesc la adâncimi relative de 5-8 metri, şi sunt accesibile sub aspectul mineralizării tipul hidrochimic fiind bicarbonatat calcic. Climatul: de tip temperat continental, cu nuanţe excesive datorate prezenţei maselor de aer est-europene, a celor atlantice din vest şi nord-vest, tot timpul anului, dar cu precădere în anotimpurile de tranziţie. Radiaţia solara globală prezintă valori medii anuale de peste 120 Kcal/cm², cu variaţii între 110 pe expoziţiile nordice şi 140 pe expoziţiile sudice. Durata medie anuala a insolaţiei este de cca. 2100 ore. Aceste valori ridicate justifică şi suma anuală a temperaturilor mai mici sau egale cu 0ºC, în jur de 3800º, ceea ce asigura condiţii optime de maturare si concentrare a zaharurilor şi a substantelor aromatice în struguri. Temperatura medie anuală este de cca 9-10ºC având deci o amplitudine termică medie. Dupa datele Staţiunii de Cercetări Odobeşti, în ultimii 40 de ani s-a înregistrat o încălzire climătica în această regiune. Solurile: Solurile zonale şi cu cea mai mare extindere sunt molisolurile, reprezentate prin cernoziomuri levigate (cambice şi argiloiluviale) dominante în partea estică şi centrală a podgoriei şi solurile cenuşii în partea vestică a acesteia. Prin textura lor mijlocie şi uşoară se asigură permeabilitate, drenaj şi proprietăţi fizice şi tehnologice valoroase, se regăseşte un chimism favorabil, un conţinut apreciabil de humus şi de substanţe nutritive care se pretează in mod deosebit culturii de viţă de vie. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1586",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1586_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "id": "fr-gigondas",
+ "name": {
+  "local": "Gigondas"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0143",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2878",
+     "title": "Cahier des charges (PDO-FR-A0143, eAmbrosia attachment 2878)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 6 janvier 1971 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1507 of 10 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2878",
+     "title": "Cahier des charges (PDO-FR-A0143, eAmbrosia attachment 2878)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0143 — Gigondas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 183"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-gigondas.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.99049,
+   44.17898
+  ],
+  "bbox": [
+   4.96339,
+   44.13445,
+   5.06819,
+   44.19338
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "trebbiano-toscano": "Ugni Blanc",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "10 novembre 2011",
+  "proportion_rules": {
+   "text": "a) - La conformité de l'encépagement est appréciée pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 90 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement ; - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 15 % de l'encépagement.",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2878",
+   "title": "Cahier des charges (PDO-FR-A0143, eAmbrosia attachment 2878)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 36.0,
+     "ceiling_hl_ha": 40.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2878",
+    "title": "Cahier des charges (PDO-FR-A0143, eAmbrosia attachment 2878)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 10 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2878",
+    "title": "Cahier des charges (PDO-FR-A0143, eAmbrosia attachment 2878)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The name \"Gigondas\" is reserved for still red and rosé wines. Wines have a minimum natural alcoholic strength by volume of 12.5%. For red wines, the malic acid content is less than or equal to 0.4 grams per litre at the packaging stage. At the packaging stage: -Rosé wines have a volatile acidity content of less than or equal to 14.28 milliequivalents per litre; -Red wines have a volatile acidity content of 17.30 milliequivalents per litre or less; -The content of fermentable sugars (glucose+fructose) is less than or equal to 3 grams per litre; -For red wines, the index of total polyphenols is greater than or equal to 45; -The wines do not exceed, after enrichment, a total alcoholic strength by volume of 14.5%. -The total acidity and sulphur dioxide levels are those laid down by Community legislation. Organoleptic characteristics The red and rosé wines come mainly from the grape varieties Grenache N, Syrah N and Mourvèdre N. Grenache N grape variety brings tannins and roundness to the assemblages. This geographical area allows it to express its fullness. ...",
+   "original": "Caractéristiques analytiques L’appellation « Gigondas » est réservée aux vins tranquilles rouges et rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. Pour les vins rouges, la teneur en acide malique est inférieure ou égale à 0,4 gramme par litre au stade du conditionnement. Au stade du conditionnement : -Les vins rosés présentent une teneur en acidité volatile inférieure ou égale à 14,28 milliéquivalents par litre ; -Les vins rouges présentent une teneur en acidité volatile inférieure ou égale à 17,30 milliéquivalents par litre ; -La teneur en sucres fermentescibles (glucose+fructose) est inférieure ou égale à 3 grammes par litre ; -Pour les vins rouges, l’indice de polyphénols totaux est supérieur ou égal à 45 ; -Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5 %. -Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges et rosés sont issus majoritairement des cépages grenache N, syrah N et mourvèdre N. Le cépage grenache N apporte dans les assemblages des tanins et de la rondeur. Cette zone géographique lui permet d’exprimer dans toute sa plénitude. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0143",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0143_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Within the southern vineyards of the Rhône Valley and recognized as \"Cru des Côtes du Rhône\", the territory of the controlled designation of origin \"Gigondas\" is inseparable from the remarkable limestone massif of the Dentelles de Montmirail. This admirable mountain, \"Mons mirabilis\", bears witness to the first alpine advance towards the Rhône Valley, which it partially cuts from east to west. An imposing relief, culminating at 630 meters above sea level at the Rock of Turc, spectacular relief by the game of erosion, it constitutes the most complex geological structure on the left bank of the Rhone with substrates from the triasic, Jurassic and Cretaceous formations, surrounded by a halo of oligocene and Miocene formations. The geographical area is reserved for the only commune of Gigondas in the Vaucluse department. This territory is bounded by the line of the Montmirail Lace oriented from east to west. It is formed by a series of successive hillsides and valleys, tilting north-west to the Ouvèze valley, which it overlooks by a cliff. The natural limits are as follows: -To the north, a torrent, the Trignon, flowing on a stony bed that it ravinates without bringing any alluvial element; -To the south, the hills extending the Laces between Gigondas and Vacqueyras; -In the east, the hill line of the Dentelles de Montmirail joining to the north the mountain massif of the Crests of Saint-Amand which peaks at 730 meters of altitude, and the heights of Séguret and Crestet; -To the west, the Ouvèze, flowing on the edge of a few thin alluvial formations. The vineyard extends, in its largest part, on two strongly represented seats: -The upper part which rests on sandy and limestone moles, with skeletal and light soils, very hot and drought resistant; -The lower part, consisting of old and broken pebbles, on the terraces of the Ouvèze. They are mostly red soils (diluvium, loess, sandstone), and mostly high permeability soils, with high pierrosity and rich in clay fractions. The vineyard is located at an altitude between 160 meters and 400 meters, on west/northwest exposures that protect from excessive summer sunshine. Its hillside position protects it from fogs and spring frosts and ensures a regular harvest every year. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Au sein des vignobles méridionaux de la Vallée du Rhône et reconnu comme « Cru des Côtes du Rhône », le territoire de l’appellation d’origine contrôlée « Gigondas » est indissociable du remarquable massif calcaire des Dentelles de Montmirail. Cette montagne admirable, « mons mirabilis », témoigne de la première avancée alpine vers la Vallée du Rhône, qu’elle vient partiellement couper d’est en ouest. Relief imposant, culminant à 630 mètres d’altitude au Rocher du Turc, relief spectaculaire par le jeu de l’érosion, il constitue la structure géologique la plus complexe en rive gauche du Rhône avec des substrats issus des formations triasiques, jurassiques et crétacés, entourés d’une auréole de formations oligocènes et miocènes. La zone géographique est réservée à la seule commune de Gigondas située dans le département du Vaucluse. Ce territoire est délimité par la ligne des Dentelles de Montmirail orientées d’est en ouest. Il est formé par une série de coteaux et de vallonnements qui se succèdent, en s’inclinant vers le nord-ouest jusqu’à la vallée de l’Ouvèze qu’il surplombe par une falaise. Les limites naturelles en sont les suivantes : -Au nord, un torrent, le Trignon, coulant sur un lit caillouteux qu’il ravine sans apporter aucun élément alluvionnaire ; -Au sud, les collines prolongeant les Dentelles entre Gigondas et Vacqueyras ; -A l’est, la ligne de colline des Dentelles de Montmirail rejoignant vers le nord le massif montagneux des Crêtes de Saint-Amand qui culmine à 730 mètres d’altitude, et les hauteurs de Séguret et de Crestet ; -A l’ouest, l’Ouvèze, coulant au bord de quelques minces formations alluvionnaires. Le vignoble s’étend, dans sa plus grande partie, sur deux assises fortement représentées : -La partie haute qui repose sur des mollasses sableuses et calcaires, avec des sols squelettiques et légers, très chauds et résistants à la sécheresse ; -La partie basse, constituée d’alluvions anciennes à cailloux éclatés, sur les terrasses de l’Ouvèze. Ce sont le plus souvent des sols rouges (diluvium, loess, grès), et majoritairement des sols à perméabilité élevée, à forte pierrosité et riches en fraction argileuse. Le vignoble est implanté à une altitude comprise entre 160 mètres et 400 mètres, sur des expositions ouest/nord-ouest qui protègent de l’ensoleillement estival excessif. Sa situation en coteaux le protège des brouillards et des gelées printanières et assure chaque année une récolte régulière. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0143",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0143_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

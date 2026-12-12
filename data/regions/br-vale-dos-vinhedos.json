@@ -1,0 +1,127 @@
+{
+ "id": "br-vale-dos-vinhedos",
+ "name": {
+  "local": "Vale dos Vinhedos"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "DO (denominação de origem)",
+  "eu_type": "PDO",
+  "register_id": "INPI IG201008",
+  "status": "registered",
+  "year_created": {
+   "value": 2012,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG201008)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedosVinhedosDO.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (25/09/2012)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 25/09/2012. Product: Vinhos e espumantes. Also protected in the EU (eAmbrosia, from 2007, under the earlier indication of provenance).",
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG201008)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedosVinhedosDO.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Vale dos Vinhedos",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BR-18033 — Vale dos Vinhedos",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 16466"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary",
+   "grapes"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-vale-dos-vinhedos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.575,
+   -29.15797
+  ],
+  "bbox": [
+   -51.66,
+   -29.26,
+   -51.49,
+   -29.1233
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Vale dos Vinhedos (IG201008)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/ValedosVinhedosDO.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 72 km²; this outline covers about 249 km².",
+  "area_text": "A área geográfica delimitada da Região de Denominação de Origem Vale dos Vinhedos possui 72,45 km² e está localizada, aproximadamente, entre as latitudes 29°08' e 29°15' s e longitudes 51°30' e 51°39° wgr, sendo 61,07% no Município de Bento Gonçalves, 33,49 % no Município de Garibaldi e 5,44 % no Município de Monte Belo do Sul. O limite da DO é a linha do divisor de águas do sistema de drenagem dendrítico de quarta ordem com alta densidade ou textura fina, formado pelo arroio Vale dos Vinhedos e pelo arrolo Leopoldina, de terceira ordem, que nascem nas áreas mais elevadas a sudeste da região, descrita a seguir: norte, na crista e patamar de vertente da linha eulália; seguindo para nordeste e leste, nas cristas e patamares de vertente da cidade de Bento Gonçalves; seguindo para leste, na crista e patamar de vertente da linha tamandaré; seguindo para sul, nas cristas e patamares de vertente da cidade de Garibaldi e da linha garibaldina; seguindo para sudoeste e oeste, nas cristas e patamares de vertente da linha graciema e da linha leopoldina; seguindo pelo oeste, no patamar da cidade de Monte Belo do Sul; seguindo para noroeste, na crista e patamar de vertente da linha fernandes lim"
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
+   "tannat",
+   "chardonnay-blanc",
+   "welschriesling",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-vale-dos-vinhedos.txt (OCR for scanned files)."
+   }
+  ]
+ }
+}

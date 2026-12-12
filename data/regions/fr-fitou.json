@@ -1,0 +1,232 @@
+{
+ "id": "fr-fitou",
+ "name": {
+  "local": "Fitou"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0195",
+  "status": "registered",
+  "year_created": {
+   "value": 1948,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+     "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 28 avril 1948 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1374 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+     "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0195 — Fitou",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 421"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-fitou.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.96125,
+   42.95657
+  ],
+  "bbox": [
+   2.68426,
+   42.83042,
+   3.05999,
+   43.00363
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "garnacha-tinta",
+   "monastrell",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_version": "25 octobre 2011",
+  "proportion_rules": {
+   "text": "- La proportion des cépages principaux est supérieure ou égale à 60 % de l'encépagement. - La proportion du cépage carignan N est supérieure ou égale à 20 % de l'encépagement. - La proportion du cépage grenache N est supérieure ou égale à 20 % de l'encépagement. - La proportion des cépages mourvèdre N et syrah N, ensemble ou séparément, est supérieure ou égale à 10 % de l'encépagement. 1",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+   "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 54.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1882",
+    "title": "Cahier des charges (PDO-FR-A0195, eAmbrosia attachment 1882)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 25 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red dry wines. Wines have a minimum natural alcoholic strength by volume of 12 %. Wines ready to be marketed in bulk or packaged have a malic acid content of less than or equal to 0.4 grams per litre. Wines ready to be marketed in bulk or packaged have a fermentable sugar content (glucose and fructose): -less than or equal to 3 grams per litre for wines having a natural alcoholic strength by volume of less than or equal to 14 %; -less than or equal to 4 grams per litre for wines having a natural alcoholic strength by volume exceeding 14 %. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. The levels of volatile acidity, total acidity and total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines come from the assembly of grapes, musts, or wines from at least 2 grape varieties. Rich in tannins, the wines are powerful, carpented, with aromas of red fruits and spices, like pepper, which evolve with age towards notes of black fruits, truffle, grilled, or even leather or game. They can be appreciated in their youth, but they age wonderfully.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. Les vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en sucre fermentescibles (glucose et fructose) : -inférieure ou égale à 3 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 % ; -inférieure ou égale à 4 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel supérieur à 14 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les teneurs en acidité volatile, acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins proviennent de l'assemblage de raisins, de moûts, ou de vins issus d'au moins 2 cépages. Riches en tanins, les vins sont puissants, charpentés, avec des arômes de fruits rouges et d’épices, comme le poivre, qui évoluent avec l’âge vers des notes de fruits noirs, de truffe, de grillé, voire de cuir ou de gibier. Ils peuvent être appréciés dans leur jeunesse, mais ils vieillissent merveilleusement.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0195_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link Between the Mediterranean and the Corbières Massif in the department of Aude, the geographical area consists of two distinct entities, separated by a limestone plateau and distant about fifteen kilometers: -1 in the east, spreads over 5 communes of the Piedmont des Corbières maritimes, bordering ponds and the Mediterranean Sea, -1 in the west, consists of 4 communes, more at altitude, at the foot of Mount Tauch (917 meters). On the maritime front, the landscape offers a series of small hills extended by a long rocky plain, limited in its eastern part by the ponds and overhanged by the peninsula of the Leucate plateau, a promontory of 50 meters of visible altitude of the sea. On the Corbières side, the landscape consists of small basins organized around narrow and closed valleys, dominated by steep slopes. The precisely defined parcels for the harvest of grapes have: - in the coastal zone, argilo-calcar soils resulting from alteration of limestones and alluvial-collusive soils in the lower zones; - on the mountainous area, soils developed on shale, limestone or sandstone or developed on some rare stone terraces. These soils are generally stony, shallow and warm. The climate is warm and dry Mediterranean type but nuanced according to the sectors. On the coastline, which is very often windy (200 days of north/west wind), the low rainfall (an average of 600 mm per year) is compensated by sea moisture. In the hinterland, at higher altitudes and away from the sea, the climate is less windy, cooler, with higher precipitation of the order of 700 millimetres on average per year. The sunshine for both sectors remains high. Description of the human factors contributing to the link Arrived 2700 years ago, the Greeks found in Leucate (from the Greek \"leukos\" translated as \"white\") the white cliffs of their islands, installed and established the vine on the coast, near the ports. But it is the Romans, during the conquest of the Gauls, who make wine a commercial product using for this trade the \"Via Domitia\". After the turbulent period of the barbaric invasions, the archbishop, the primacy of all Gauls, (duke of Narbonne), extended his authority over the whole region and under this administrative unit, exchanges between the various parts of the country intensified. ...",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Entre Méditerranée et Massif des Corbières dans le département de l’Aude, la zone géographique est constituée de deux entités distinctes, séparées par un plateau calcaire et distantes d’une quinzaine de kilomètres : -l’une à l’est, s’étend sur 5 communes du piémont des Corbières maritimes, en bordure d’étangs et de la mer Méditerranée, -l’autre à l’ouest, regroupe 4 communes, plus en altitude, au pied du Mont Tauch (917 mètres). En façade maritime, le paysage offre une série de petites collines prolongées par une longue plaine caillouteuse, limitée, dans sa partie orientale, par les étangs et surplombée par la presqu’île du plateau de Leucate, promontoire de 50 mètres d’altitude visible de la mer. Côté « Corbières », le paysage est constitué de petits bassins organisés autour de vallées étroites et fermées, dominées par des coteaux aux pentes abruptes. Les parcelles précisément délimitées pour la récolte des raisins présentent : -en zone littorale, des sols argilo-calcaires issus de l’altération des calcaires et des sols alluvio-colluviaux dans les zones basses ; -sur la zone montagneuse, des sols développés sur schistes, calcaires ou grès ou développés sur quelques rares terrasses caillouteuses. Ces sols ont en commun d’être généralement caillouteux, peu profonds et chauds. Le climat est de type méditerranéen chaud et sec mais nuancé selon les secteurs. Sur le littoral, très souvent venté, (200 jours de vent de nord/ouest), la faible pluviométrie (600 millimètres en moyenne par an) est compensée par l'humidité maritime. Dans l'arrière-pays, plus en altitude, et éloigné de la mer, le climat est moins venté, plus frais, avec des précipitations plus élevées de l’ordre de 700 millimètres en moyenne par an. L’ensoleillement pour les deux secteurs reste élevé. Description des facteurs humains contribuant au lien Arrivés il y a 2700 ans, les Grecs retrouvent à Leucate (du grec « leukos » traduit par « blanc ») les falaises blanches de leurs îles, s’y installent et établissent la vigne sur le littoral, au voisinage des ports. Mais ce sont les Romains, lors de la conquête des Gaules, qui font du vin un produit de commerce utilisant pour ce négoce la « Via Domitia ». Après l’époque trouble des invasions barbares, l’archevêque, primat de toutes les Gaules, (duc de Narbonne), étend son autorité sur toute la région et sous cette unité administrative, les échanges entre les différentes parties du pays s’intensifient. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0195_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

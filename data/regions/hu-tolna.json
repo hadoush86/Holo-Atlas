@@ -1,0 +1,224 @@
+{
+ "id": "hu-tolna",
+ "name": {
+  "local": "Tolna",
+  "alt": [
+   "Tolnai"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1353",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1353 — Tolna / Tolnai",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6462"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-tolna.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.62934,
+   46.6327
+  ],
+  "bbox": [
+   18.10182,
+   46.18168,
+   19.00653,
+   47.16572
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "biborkadarka",
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "dornfelder",
+   "ezerfuertue",
+   "ezerjo",
+   "feteasca-regala",
+   "harslevelue",
+   "irsai-oliver",
+   "kadarka-kek",
+   "medoc-noir",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "nektar",
+   "odesskii-chernyi",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zengoe",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "odesskii-chernyi": "Alibernet",
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "dornfelder": "Dornfelder",
+   "ezerfuertue": "Ezerfürtü",
+   "ezerjo": "Ezerjó",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "nektar": "Nektár",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "silvaner-gruen": "Zöld Szilváni",
+   "veltliner-gruen": "Zöld Veltelíni",
+   "sauvignon-blanc": "Sauvignon Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: II / 1A. Analytical specifications Total actual total alcoholic strength Total acidity Minimum Illoic acid maximum sulphuric acid (SO2)% vol minimum alcoholic strength g / l mg / l Wine minimum product% vol max. 1 white wine 9.0 4.5 9.0 1,08 * rosé wine 2. The sugar content may be marked in accordance with the legislation in force. Sensory characteristics: wine type organoleptic characteristics The colour of white wines shows a wide variety depending on the technology used from white green to stronger straw yellow. Flexible wines with fixed acid structure, which are of a fruity nature, mostly characterised by a distinct variety without oak aromas, with a vegetative smell and taste. Dry, semi-sweet or sweet white wines with a characteristic of spicy, flowery or fruity smell are characterised by a soft acidity. The rosé colour shows a large rosé variation of 2: from pale pink, violet or salmon to strawberry, raspberry, colour. They are generally characterised by light, vivid, elegant acidity, fruity aroma, scent and taste world without traces of barrel ripening. 3.",
+   "original": "Analitikai jellemzők: II/1A. Analitikai előírások Összes Tényleges Összes alkoholtartalom Összes sav Minimális Illósav maximumkénessav (SO2) % vol minimum g/l alkoholtartalom g/l mg/l Borászati termékminimum % vol maximum 1. fehérbor 9.0 4.5 9.0 1,08 * 2. rozébor 9,0 4,5 9,0 1,08 * 3. vörösbor 9,0 4,5 9,0 1,2 * A *-al jelölt esetekben hatályos jogszabályok szerint kell eljárni. A cukortartalom jelölése a hatályos jogszabályoknak megfelelően történhet. Érzékszervi jellemzők: bortípus érzékszervi jellemzők A fehérborok színe a 1. fehér halványzöldtől az erőteljesebb szalmasárgáig az alkalmazott technológiától függően nagy változatosságot mutat. Határozott sav szerkezetű, gyümölcsös jellegű, vegetális illat és íz világú többnyire tölgyfás aromák nélküli, egyértelműen felismerhető fajtajelleggel jellemezhető lendületes borok. A száraz, félédes vagy édes fehérborok, melyek meghatározó jegye mindig a fűszeres, virágos vagy gyümölcsös illat, lágy savérzettel jellemezhetőek. A rozék színe nagy 2. rozé változatosságot mutat: a halvány rózsaszín, ibolya vagy lazac színűtől az epres, málnás, színig. Általánosan jellemző rájuk a könnyed, élénk, elegáns savérzet, gyümölcsös illataroma, a hordós érlelés nyomait nélkülöző illat-és ízvilág. 3. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1353",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1353_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Geographical environment Tolnai Borvidék is located in the departments of Baranya and Fejér in southern Hungary, mostly in Tolna county. The grapes in Tolna were mostly found on mild slopes, positive, southern exposures, protected hillsides and slopes. The most important and almost unique surface formation of the wine region and thus the most common soil formation rock are foxes. For example, the thickness of the layer of straw reaches 70 metres at Heroin. The vineyards were located in a smaller part of the sand (e.g. in the area of Winery, Heroic, Dust). The dominant types of land in the vineyards of Tolnai Hill and Outer Somogy are the brown lands (Ramann's brown forest soils), clay-scrubbing brown forest soils, but vineyards also occur on limestone sheets of shrub soils. The hilly-pointed area of the Tolnai Borvids is mostly the moderately warm to moderately wet climate. It can be said that both the duration of the day and the monthly and annual amount of solar radiation in the Tolnai wine region are particularly favourable for the production of grapes. The duration of the annual daylight illumination is 4400 hours and the actual sunny period can reach 2060 hours throughout the year. The annual amount of sunlight in the vineyards of Hungary is 1800-2070 hours on average. This shows that the Tolnai wine region is very rich in sunlight. The other important factor is his temperature. The average annual temperature in the wine region is 11,8 C over a number of years, o o during the growing period 15,8 C. The calculated total heat is 3400 C, and the effective heat element is 1300 C. The most precipitated month of May and June. The prevailing wind direction is the northwest. Based on the hill, soil, climate and water drawing of the Tolnai wine region, it can be classified as an excellent growing area. Human factor For the first time in the Tolnai wine region, the Celts and then the Romans were the ones who naturalized the vineyards. In the Árpádádák we can find the well-educated vineyards in each of the abbey, for which the Benedictine and Cystercitic monks have worked hard. The Turkish occupation in this wine region, too, has withdrawn the production of grapes. However, there has been a significant increase in area as a result of the start-up. The traders of Turkish age usually fill their bottles or barrels in Tolna, the wine centre of the countryside, and the wine can withstand transport. When sailing on the Danube, many people say that the beautiful hills show the most beautiful landscape of our country, \"all rosy grapes are decorated. In the 18th century, Germans settled in the county further developed local wine culture....",
+   "original": "A földrajzi terület részletei: Földrajzi környezet A Tolnai Borvidék Magyarország déli részén, nagyobb részben Tolna megyében kisebb részben Baranya és Fejér megyékben található. A tolnai szőlők többnyire enyhe lejtésű, kedvező, délies kitettségű, védett domboldalakon, lankákon létesültek. A borvidék legfontosabb és szinte egyeduralkodó felszíni képződménye és így leggyakoribb talajképző kőzete a lösz. A löszréteg vastagsága például Hőgyésznél eléri a 70 métert. A szőlőültetvények kisebb részben (pl. Pincehely, Hőgyész, Dúzs térségében) homokon települtek. A Tolnai-dombsághoz és Külső-Somogyhoz tartozó szőlőterületek uralkodó talajtípusai a barnaföldek (Ramann-féle barna erdőtalajok), az agyagbemosódásos barna erdőtalajok, de előfordulnak szőlőültetvények mészlepedékes csernozjom talajokon is. A Tolnai Borvidék dombos -hegyes területe a többnyire a mérsékelten meleg -mérsékelten nedves éghajlati típusba tartozik. Elmondható, hogy mind a napfénytartam, mind a napsugárzás havi és évi összege a Tolnai borvidék területén a szőlőtermesztés számára kifejezetten kedvező. Az évi nappali megvilágítás időtartama 4400 óra, a tényleges napsütéses időszak egész évben elérheti a 2060 órát. Magyarország szőlőtermő tájain a napfénytartam évi összege sokéves átlagban 1800-2070 óra. Ebből látszik, hogy a Tolnai borvidék nagyon gazdag napfényben. A másik fontos tényező a o hőmérséklet. A borvidéken az évi középhőmérséklet sokéves átlagban 11,8 C, o o vegetációs idő alatt viszont 15,8 C. Az ebből számított teljes hősszeg 3400 C, a o hatásos hősszeg pedig 1300 C. Legcsapadékosabb hónap a május és a június. Az uralkodó szélirány az északnyugati. A Tolnai borvidék területének domborzata, talajadottságai, éghajlata és vízrajza alapján a kiváló szőlő termesztő területek közé sorolható. Emberi tényező A Tolnai borvidéken először a kelták, majd a rómaiak honosították meg a szőlőtermesztést. Az Árpádkorban a szép számmal alapított apátságok mindegyikében megtalálhatjuk a jól művelt szőlőket, melyért sokat fáradoztak a bencés és cisztercita szerzetesek. A török megszállás ezen a borvidéken is visszavetette a szőlőtermesztést. Az újrakezdés nyomán viszont jelentős területnövekedés következett be. A törökkor kereskedői többnyire Tolnán, a vidék borkereskedelmi központjában töltik meg palackjaikat vagy hordóikat, s a bor jól kibírja a szállítást is. A Dunán elhajózva többen emlegetik, hogy a szépen művelt dombok hazánk legszebb táját mutatják „mind rózsaligetes szőlők díszlenek. A XVIII. században a megyébe települt németek tovább fejlesztették a helyi borkultúrát. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1353",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1353_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

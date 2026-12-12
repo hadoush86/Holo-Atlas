@@ -1,0 +1,174 @@
+{
+ "id": "ge-bolnisi",
+ "name": {
+  "local": "ბოლნისი",
+  "translit": "Bolnisi"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 976",
+  "status": "registered",
+  "year_created": {
+   "value": 2019,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wine.gov.ge/En/Wine/22",
+     "title": "National Wine Agency of Georgia: Bolnisi",
+     "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Georgian page: https://wine.gov.ge/Ge/Wine/22 (registration number taken from the Georgian page)"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by the agency: 04/03/2019."
+ },
+ "identity_sources": [
+  {
+   "url": "https://wine.gov.ge/En/Wine",
+   "title": "Protected Designations of Origin (PDO)",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "List of Georgian wine appellations of origin with Sakpatenti registration numbers."
+  },
+  {
+   "url": "https://wine.gov.ge/En/Wine/22",
+   "title": "National Wine Agency of Georgia: Bolnisi",
+   "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Georgian page: https://wine.gov.ge/Ge/Wine/22 (registration number taken from the Georgian page)"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "asuretuli-shavi",
+   "goruli-mtsvane",
+   "rkatsiteli",
+   "shavkapito",
+   "saperavi",
+   "tavkveri",
+   "chinuri"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "\"BOLNISI\" white and amber Wines shall be produced from only the following grape varieties, grown in the Bolnisi microzone: Rkatsiteli, Chinuri and Goruli Mtsvane (green) \"BOLNISI\" red shall be produced from only the following grape varieties, growns in the Bolnisi microzone: Saperavi, Tavkveri, Shavkapito, and Asuretuli Shavi (black). \"BOLNISI\" rose shall be produced from only the processed colored-grape varietes, grown in the Bolnisi microzone, either from white must fermented on red grapes squash, or from white and red wines mixes. No other vine varietes, except above listed, are allowed for",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "National Wine Agency of Georgia: product specification of Bolnisi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-bolnisi.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   44.5838,
+   41.43225
+  ],
+  "bbox": [
+   44.40572,
+   41.3393,
+   44.76707,
+   41.50996
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "National Wine Agency of Georgia: product specification of Bolnisi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Ratevani, Khatisopeli, Rachisubani, Savaneti, Talaveri, Kvemo Arkevani, Samtredo, Chapala, Zvareti, Bolnisi, Kveshi, Mushevani, Akaurta, Disveli, Kvemo Bolnisi, Samtsevrisi, Nakhiduri, Tsurtavi, Parizi, Vanati, Kianeti, Mamkhuti). Outline: hull of the 22 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 500,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "National Wine Agency of Georgia: product specification of Bolnisi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "red",
+   "rose",
+   "orange"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "rose",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "orange",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "Appellation of origin specification: Bolnisi",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
+ }
+}

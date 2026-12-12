@@ -1,0 +1,112 @@
+{
+ "id": "nl-flevoland",
+ "name": {
+  "local": "Flevoland"
+ },
+ "country": "NL",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-NL-A0380",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-NL-A0380 — Flevoland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5549"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nl/nl-flevoland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.47052,
+   52.53645
+  ],
+  "bbox": [
+   5.06043,
+   52.24963,
+   6.01369,
+   52.84365
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (NL23 Flevoland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-NL-A0380",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics: The wines have a minimum alcohol content of 6.5% Full of Organoleptic characteristics: The white wines are fresh fruity, fairly full of mainly green tones. The red wines are characterized by red fruit and are fairly full.",
+   "original": "Analytische kenmerken: De wijnen hebben een minimaal alcohol gehalte van 6,5% Vol Organoleptische kenmerken: De witte wijnen zijn fris fruitig, redelijk vol met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn redelijk vol.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0380",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Data on the geographical area: Flevoland exists vnl. from holocene sea clay on sand or peat Noordoostpolder idem, but placewise there is peat or keileum in the upper ground These polders were born in the twentieth century after the prohibition of parts of the IJsselmeer. The climate is characterised by: An average precipitation is 850 MM / year 1678 Sun hours (Lelystad) / year An average temperature of 9.8 C for one year, and in summer 16.7 C A difference between day and night temperature in September of 8.4 C Product data: The white wines are fresh fruity, fairly full of mainly green tones. The red wines are characterized by red fruit and are fairly full. Causal bandage: The climate makes it possible to achieve the stated yield, and a ripeness, which is reflected in a fresh full of fruity wine with green notes, and red fruit for red wine.",
+   "original": "Gegevens over het geografische gebied: Flevoland bestaat vnl. uit holocene zeeklei op zand of veen Noordoostpolder idem, maar pleksgewijs zit er veen of keileem in de bovengrond Deze polders zijn onstaan inde twintigste eeuw na drooglegging van delen van het IJsselmeer. Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag is 850 MM / jaar 1678 Zonne-uren (Lelystad) / jaar Een gemiddelde temperatuur van 9,8 C voor een jaar, en in de zomer 16,7 C Een verschil tussen de dag en nacht temperatuur in september van 8,4 C Gegevens van het product: De witte wijnen zijn fris fruitig, redelijk vol met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn redelijk vol. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse vol fruitige wijn met groene tonen, en rood fruit voor de rode wijn.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0380",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

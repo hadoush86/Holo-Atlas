@@ -1,0 +1,215 @@
+{
+ "id": "it-terre-lariane",
+ "name": {
+  "local": "Terre Lariane"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1069",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1069 — Terre Lariane",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5086"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignola-valtellinese",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "BONARDA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "SCHIAVA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1069",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1069_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-lariane.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.27728,
+   45.94394
+  ],
+  "bbox": [
+   8.89908,
+   45.6465,
+   9.5372,
+   46.23377
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC43 Lecco, ITC42 Como). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1069",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1069_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Short text description IGT Terre Lariane white wines are characterized by a common note of relevant and lasting soap and acidity. The flavor and smell are typical of the vines, quite intense, pleasant, which, due to climatic characteristics, are expressed in finesse and elegance more than in potency. Minimum total volume alcoholic strength: 10.5% vol; Minimum non-reducer extract: 15 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): TERRE LARIANE Verdese Bianco, Chardonnay, Riesling, Sauvignon, Trebbiano (from Trebbiano toscano) Short text description The white wines IGT Terre Lariane are characterized by a common note of flavor and acidity relevant and lasting. The flavor and smell are typical of the vines, quite intense, pleasant, which, due to climatic characteristics, are expressed in finesse and elegance more than in potency. Minimum total volume alcoholic strength: 10.5% vol; Minimum non-reducer extract: 15 g/l. ...",
+   "original": "TERRE LARIANE BIANCO Breve descrizione testuale I vini bianchi IGT Terre Lariane sono caratterizzati da una nota comune di sapidità ed acidità rilevante e duratura. Al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni, abbastanza intensi, piacevoli che , per caratteristiche climatiche si esprimono in finezza ed eleganza più che in potenza. Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 15 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): TERRE LARIANE Verdese Bianco, Chardonnay, Riesling, Sauvignon, Trebbiano (da Trebbiano toscano) Breve descrizione testuale I vini bianchi IGT Terre Lariane sono caratterizzati da una nota comune di sapidità ed acidità rilevante e duratura. Al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni, abbastanza intensi, piacevoli che , per caratteristiche climatiche si esprimono in finezza ed eleganza più che in potenza. Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 15 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1069",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1069_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "IGT Terre Lariane The natural factors relevant to the bond are: the presence of the lake, the altitude of the hilly belt of Brianza (Montevecchia) , the terrace. The hilly orography of the territory of production and the prevailing exposure of the vineyards contribute to determining a properly ventilated, luminous environment, favoring the completeness of all the vegeto-productive functions of the plant. In the choice of production areas, soils with good exposure are preferred for quality viticulture.",
+   "original": "IGT Terre Lariane I fattori naturali rilevanti per il legame sono : la presenza del lago, l’altitudine della fascia collinare della Brianza (Montevecchia) ,il terrazzamento. L’orografia collinare del territorio di produzione e l’esposizione prevalente dei vigneti concorrono a determinare un ambiente adeguatamente ventilato, luminoso, favorevole all’espletamente di tutte le funzioni vegeto-produttive della pianta. Nella scelta delle aree di produzione vengono privilegiati i terreni con buona esposizione adatti ad una viticoltura di qualità.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1069",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1069_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

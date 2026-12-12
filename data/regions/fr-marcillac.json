@@ -1,0 +1,218 @@
+{
+ "id": "fr-marcillac",
+ "name": {
+  "local": "Marcillac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0818",
+  "status": "registered",
+  "year_created": {
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3026",
+     "title": "Cahier des charges (PDO-FR-A0818, eAmbrosia attachment 3026)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 2 avril 1990 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0818 — Marcillac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2005"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-marcillac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.45964,
+   44.52454
+  ],
+  "bbox": [
+   2.35723,
+   44.39056,
+   2.56771,
+   44.5648
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "fer",
+   "merlot-noir",
+   "prunelard"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "fer": "Fer",
+   "merlot-noir": "Merlot",
+   "prunelard": "Prunelard"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Fer",
+      "id": "fer"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Prunelard",
+      "id": "prunelard"
+     }
+    ]
+   }
+  ],
+  "roles_version": null,
+  "proportion_rules": {
+   "text": "La proportion du cépage fer N est supérieure ou égale à 90 % de l'encépagement. La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. 1/13",
+   "lang": "fr"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3026",
+   "title": "Cahier des charges (PDO-FR-A0818, eAmbrosia attachment 3026)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3026",
+    "title": "Cahier des charges (PDO-FR-A0818, eAmbrosia attachment 3026)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical characteristics The wines are still red or rosé wines. The wines have a minimum natural alcoholic strength by volume of 10.5%. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. At the packaging stage, each batch of red wine has a malic acid content of less than or equal to 0.4 grams per litre. At the packaging stage, the wines have: - a fermentable sugar content (glucose + fructose) of 2 grams per litre or less for red wines and 4 grams per litre or less for rosé wines - a colouring intensity of between 0.5 and 2 (sum of optical densities of 420 and 520 nanometres) for rosé wines; -a carbon dioxide content not exceeding 1200 milligrams per litre for rosé wines. The levels of total acidity, volatile acidity, total sulphur dioxide are those laid down by Community legislation. Organoleptic characteristics The wines come from the only N iron grape variety or from an assembly in which the proportion of the N iron grape variety is greater than or equal to 80%, which gives them great originality. The red wines have an intense red colour with purple reflections. The nose is often dominated by aromas of red fruits and spicy notes. ...",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges ou rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Au stade du conditionnement, tout lot de vin rouge présente une teneur en acidité malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement les vins présentent : -une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre pour les vins rouges et inférieure ou égale à 4 grammes par litre, pour les vins rosés -une intensité colorante comprise entre 0,5 et 2 (somme des densités optiques à 420 et 520 nanomètres) pour les vins rosés ; -une teneur en dioxyde de carbone inférieure ou égale à 1200 milligrammes par litre pour les vins rosés. Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont issus du seul cépage fer N ou d’un assemblage dans lequel la proportion du cépage fer N est supérieure ou égale à 80%, ce qui leur confère une grande originalité. Les vins rouges présentent une couleur rouge intense avec des reflets violets. Le nez est souvent dominé par des arômes de fruits rouges et des notes épicées. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0818",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0818_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area of the appellation \"Marcillac\" extends over the territory of 11 communes in the department of Aveyron, west of Rodez, in the natural region of the \"Vallon de Marcillac\". This valley forms a depression, between the natural region of the \"Segalas\" to the south and to the west, whose acidic soils developed on primary metamorphic rocks limit agriculture essentially to cattle rearing, and the \"Causse Comtal\", in the east, vast limestone plateau of the secondary dedicated to pastures of the lacaune breed sheep, producing milk for the controlled label of origin \"Rochefort\". The geographical area is crossed to the north by the Dourdou river, which flows into the Lot. Its tributaries have dug their valleys in the \"causse\", deeply entangled, and updating the primary base consisting of permian sandstones, locally called \"Marcillac rougiers\", whose purple red colour is related to their richness in iron oxides. These sandstones were used as building material in the villages of the valley, giving them a special character. The precisely defined parcels for the harvest of grapes are installed on the most exposed flanks of these valleys, often steep. The other slopes are either covered with wasteland or wooded. The presence of wood particularly marks the landscape. The largest valley bottoms are for field crops, some orchards or meadows. Cattle and sheep farming dominates agriculture, with causations reserved for meadows and pastures. In the slopes of the hills follow the argilo-calcar soils developed on the limestone plateau, the collusions of limestone stones on \"rougiers\", more or less mixed, the soils more or less acidic developed on \"rougiers\". The valley and valley bottoms have poorly developed soils of collusive or even alluvial inputs. The three major climatic influences are present according to the seasons. The influence of the oceanic climate carried by the west and southwest winds is present in spring and autumn, with peak rainfall in May and October. The altitude reinforces the severity of winter but the valley is partly protected. In lowlands and talwegs, white frosts are common in spring and autumn. Summers are dry, warm and sunny, with average maximum temperatures of 25°C in July and August. ...",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation « Marcillac » s’étend sur le territoire de 11 communes du département de l’Aveyron, à l’ouest de Rodez, dans la région naturelle du « Vallon de Marcillac ». Ce vallon forme une dépression, entre la région naturelle des « Ségalas » au sud et à l’ouest, dont les sols acides développés sur roches métamorphiques primaires limitent l’agriculture essentiellement à l’élevage bovin, et le « Causse Comtal », à l’est, vaste plateau calcaire du secondaire voué aux pâturages des brebis de race lacaune, produisant du lait pour l’appellation d’origine contrôlée « Roquefort ». La zone géographique est traversée, au nord, par le Dourdou, rivière qui se jette dans le Lot. Ses affluents ont creusé leurs vallées dans le « causse », l’entaillant profondément, et mettant à jour le socle primaire constitué de grès permiens, dénommés localement « rougiers de Marcillac », dont la couleur rouge violacé est liée à leur richesse en oxydes de fer. Ces grès ont servi de matériau de construction aux villages du vallon, leur donnant un cachet particulier. Les parcelles précisément délimitées pour la récolte des raisins sont installées sur les flancs les mieux exposés de ces vallées, souvent abrupts. Les autres versants sont, soit couverts de friches, soit boisés. La présence de bois marque particulièrement le paysage. Les fonds de vallée les plus larges sont destinés aux grandes cultures, à quelques vergers ou à des prés. L’élevage bovin et ovin domine l’agriculture, les causses étant réservés aux prairies et aux parcours. Dans les pentes des coteaux se succèdent les sols argilo-calcaires développés sur le plateau calcaire, les colluvions de cailloutis calcaires sur « rougiers », plus ou moins mélangés, les sols plus ou moins acides développés sur « rougiers ». Les fonds de vallons et de vallées présentent des sols peu évolués d’apport colluvial, voire alluvial. Les trois grandes influences climatiques sont présentes au gré des saisons. L’influence du climat océanique porté par les vents d'ouest et du sud-ouest est présente au printemps et en automne, avec un pic de pluviométrie au mois de mai et au mois d’octobre. L’altitude renforce la rigueur de l’hiver mais le vallon est en partie protégé. Dans les bas-fonds et les talwegs, les gelées blanches sont fréquentes au printemps et en automne. Les étés sont secs, chauds et ensoleillés, avec des températures maximales moyennes de 25°C en juillet et en août. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0818",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0818_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

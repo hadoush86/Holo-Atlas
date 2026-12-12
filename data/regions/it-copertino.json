@@ -1,0 +1,163 @@
+{
+ "id": "it-copertino",
+ "name": {
+  "local": "Copertino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0547",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0547 — Copertino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5502"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-copertino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.08932,
+   40.25522
+  ],
+  "bbox": [
+   17.98408,
+   40.13716,
+   18.21524,
+   40.37357
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-nera-di-brindisi",
+   "montepulciano",
+   "negro-amaro",
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "montepulciano": "Montepulciano",
+   "negro-amaro": "Negro Amaro",
+   "sangiovese": "Sangiovese"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) DOP “COPERTINO” ROSSO Short text description Color: ruby red of various intensity with light orange tones if aged; Odore: persistent vinous; Flavour: dry with bitter aftertaste, velvety, savoury, generous total volume alcoholic strength: 12,00% vol. Minimum non-reducer extract: 24.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Wine (1) DOP “COPERTINO” ROSSO RESERVA Short text description Color: ruby red of various intensity with slight orange tones when aged; Odore: persistent vinous; Flavour: dry with bitter aftertaste, velvety, savoury, generous total volume alcoholic strength: 12,50% vol. Minimum non-reducer extract: 24.0 g/l. ...",
+   "original": "Vino (1) DOP “COPERTINO” ROSSO Breve descrizione testuale Colore: rosso rubino di varia intensità con lievi toni di arancione se invecchiato; Odore: vinoso persistente; Sapore: asciutto con retrogusto amarognolo, vellutato, sapido, generoso Titolo alcolometrico volumico totale minimo:12,00% vol. Estratto non riduttore minimo: 24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino (1) DOP “COPERTINO” ROSSO RISERVA Breve descrizione testuale Colore: rosso rubino di varia intensità con lievi toni di arancione se invecchiato; Odore: vinoso persistente; Sapore: asciutto con retrogusto amarognolo, vellutato, sapido, generoso Titolo alcolometrico volumico totale minimo:12,50% vol. Estratto non riduttore minimo: 24,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0547",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0547_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": " The soils are moderately to very deep, with moderate fertility, fragmented granulometric composition of dark red with intense biological activity. Viticulture is practised on deep soil to satisfy the scarcity of water and summer dryness. Mediterranean climate, temperatures with strong excursions, warm summers mild winters. Trades date back to 1600 and from local ports went to the markets of London, Berlin, St. Petersburg, Barcelona. The entire territory preserves finds from that era that document the excellent quality of wines obtained and scientific news on the production of wines date back to the \"Statistics of the Kingdom of Naples\" of 1811.",
+   "original": "VINO DOP COPERTINO ROSSO, COPERTINO ROSSO RISERVA, COPERTINO ROSATO. I suoli sono da moderatamente a molto profondi, con fertilità moderata, composizione granulometrica franco-argillosa di colore rosso scuro con attività biologica intensa. La viticoltura è praticata su suolo profondo per sopperire alla scarsità dell’acqua e l’aridità estiva.Clima mediterraneo, temperature con forti escursioni, estati calde inverni miti. Gli scambi commerciali risalgono al 1600 e dai porti locali andavano per i mercati di Londra, Berlino, S. Pietroburgo, Barcellona. L’intero territorio conserva reperti di quell’epoca che documentano l’eccellente qualità dei vini ottenuti e notizie scientifiche sulla produzione di vini risalgono alla “Statistica del Regno di Napoli” del 1811.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0547",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0547_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

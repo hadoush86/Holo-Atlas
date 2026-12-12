@@ -1,0 +1,153 @@
+{
+ "id": "ro-terasele-dunarii",
+ "name": {
+  "local": "Terasele Dunării"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-RO-A1077",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-RO-A1077 — Terasele Dunării",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6704"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sangiovese",
+   "pinot-blanc",
+   "dornfelder",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "syrah",
+   "riesling-weiss",
+   "welschriesling",
+   "crimposie",
+   "pinot-noir",
+   "negru-de-dragasani",
+   "rebo"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Babeasca Gri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malbec",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1077",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1077_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-terasele-dunarii.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   27.65749,
+   44.60416
+  ],
+  "bbox": [
+   24.60517,
+   43.62074,
+   28.99408,
+   45.4885
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (RO317 Teleorman, RO315 Ialomiţa, RO314 Giurgiu, RO223 Constanţa, RO221 Brăila). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1077",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1077_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: Wines with geographical indication \"Danube terraces\" shall have the following composition characteristics: -actual alcoholic strength: not less than 10,0% vol. -total acidity (tartaric acid): minimum 3,5 g / l -volatile acidity (acetic acid): maximum 1,08 g / l for white and rosé wines and 1,2 g / l for red wines. Excesses of these values shall be accepted if wines have undergone a maturation period in oak wood vessels of at least 2 years or have been produced according to special methods, provided that they do not adversely affect organoleptic characteristics. -total sulphur dioxide, maximum: -150 mg / l in red wines; -200 mg / l in white and pink wines; -total sulphur dioxide, for wines whose sugar content by the sum of glucose + fructose is equal to or greater than 5 g / l, maximum: -200 mg / l for red wines -250 mg / l for white and pink wines; -citric acid - not more than 1 g / l; -reducing sugars expressed as glucose and fructose - according to the type of wine obtained and provided for by the legislation in force. -non-reducing dry extract: minimum 15 g / l for white wines, 16 g / l for pink wines and 17 g / l for red wines....",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile cu indicaţie geografică “Terasele Dunării” trebuie să prezinte următoarele caracteristici de compoziţie: -tărie alcoolică dobândită: minimum 10,0 % vol. -aciditate totală (acid tartric): minimum 3,5 g/l -aciditate volatilă (acid acetic): maximum 1,08 g/l pentru vinurile albe şi rozé şi 1,2 g/l pentru vinurile roşii. Sunt acceptate depăşiri ale acestor valori dacă vinurile au fost supuse unei perioade de maturare în vase din lemn de stejar, de cel puţin 2 ani sau dacă au fost produse după metode speciale, cu condiţia să nu influenţeze negativ caracteristicile organoleptice. -dioxid de sulf total, maxim: -150 mg/l în vinurile roşii; -200 mg/l în vinurile albe şi roze; -dioxid de sulf total, pentru vinurile al căror conţinut de zaharuri exprimat prin suma glucoză + fructoză este egal cu sau mai mare de 5 g/l, maxim: -200 mg/l pentru vinurile roşii -250 mg/l pentru vinurile albe şi roze; -acidul citric – maximum 1 g/l; -zaharuri reducatoare exprimate ca glucoză şi fructoză -în conformitate cu tipul de vin obtinut şi prevăzut de legislaţia în vigoare. -extract sec nereducător: minim 15 g/l pentru vinurile albe, 16 g/l pentru vinurile rozé şi 17 g/l pentru cele roşii. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1077",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1077_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The link with the defined area Details of the geographical area: Danube terraces \"are located in the south of Romania, on the left side of the Danube River, starting from Zimnicea jud. Teleorman (the country's southernmost wine centre) and ending with Marinăței, Brăila County, located in the east of the Barăgan Plain. The quality of wines with Geographic Indication\" Danube Terraces \"is ensured by the geographical environment, with its natural and human factors, the natural conditions found here are among the most favourable to the cultivation of the vine. The wine-growing region of the\" Danube Terraces \"includes, two vineyards, Ostrov (Constanţa county) and Greaca (Giurgiu county), with 4 independent wine-growing centers: Giurgiu (Giurgiu county), Zimnicea (Teleorman county), Fetesti (Ialomita county) and Marinăței county (Brăila county). Ostrov vineyard also includes the wine centres Ostrov, Băneasa, Oltina and Aliman. All these vineyards and wine centres are characterised by somewhat similar features, determined by the geological structure and production directions. The literature consists mainly of looses and loessoid deposits of aluvio-pluvio-coluvial origin and secondary wind. The soils of the area belong to the cernosiomic diseases of the plateaus: castani cernosioma, cambic cernosioma, argyluvial cernosioma, levitated cernosioma, balan soils and ash soils, regosos, psamosos and anthropogenic soils. The physical and chemical properties of these types of soils recommend them to be very favourable to the vine culture. In some wine-growing centres (Giurgiu and Zimnicea) can also manifest the influence of the excess capillary groundwater, due to the small depth (2- 3m) at which is found the groundwater layer of the cernozyomes under the terraces of these centers. Generally, the state of supply of soils with potassium and assimilated phosphorus is very good, with the state of natural nitrogen fertility being medium. On some heavily eroded lands on slopes or terraces, due to the excessive prevalence of carbonates, creates the danger of developing ferro-calcium chlorosis, which is avoided by selecting medium and high tolerance portals in CACO such as Kober 5BB, 41B, SO4- 4. In general, however, the level 3 of chlorosis in the Danube Terraces region is low. The main form of relief is the terrace, and the passage to the next terrace is made by a versant with southern exhibition without erosion processes....",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Terasele Dunării” sunt situate în sud Romaniei, pe partea stângă a fluviului Dunărea, începând de la Zimnicea jud. Teleorman (cel mai sudic centru viticol al ţării) şi terminând cu Însurăţei, jud. Brăila, situat în estul Câmpiei Bărăganului. Calitatea vinurilor cu Indicaţie Geografică „Terasele Dunării” este asigurată de mediul geografic, cu factorii săi naturali şi umani, condiţiile naturale întâlnite aici fiind dintre cele mai favorabile cultivării viţei-de-vie. Regiunea viticolă a „Teraselor Dunării” include, două podgorii, Ostrov (jud. Constanţa) şi Greaca (jud. Giurgiu), la care se mai adaugă 4 centre viticole independente: Giurgiu (jud. Giurgiu), Zimnicea (jud. Teleorman), Feteşti (jud. Ialomiţa) şi Însurăţei (jud. Brăila). Podgoria Ostrov include la rândul său centrele viticole Ostrov, Băneasa, Oltina şi Aliman. Toate aceste podgorii şi centre viticole se caracterizeaza prin trăsături oarecum similare, determinate de structura geologica şi direcţiile de producţie. Litologia este alcătuită în principal din loess şi depozite loessoide cu origine aluvio-pluvio-coluvială şi secundar eoliană. Solurile zonei aparţin molisolurilor cernoziomice ale platourilor: cernoziomuri castanii, cernoziomuri cambice, cernoziomuri argiloiluviale, cernoziomuri levigate, soluri bălane şi cenuşii, regosoluri, psamosoluri şi soluri antropice. Însuşirile fizice şi chimice ale acestor tipuri de soluri le recomandă ca fiind foarte favorabile pentru cultura viţei-de-vie. În unele centre viticole (Giurgiu şi Zimnicea) se poate manifesta şi influenţa excesului de apă capilar freatică, datorat adâncimii mici (2-3 m) la care se găseşte stratul freatic din cernoziomurile de sub fruntea terasei din aceste centre. În general starea de aprovizionare a solurile cu potasiu şi fosfor asimilabil este foarte bună, starea de fertilitate azotică naturală fiind mijlocie. Pe unele terenuri puternic erodate de pe versanţi sau frunţi de terase, datorită preezenţei excesive a carbonaţilor, crează pericolul apariţiei clorozei fero-calcice, care este evitată prin selectarea unor portaltoi cu toleranţă mijlocie şi mare la CaCO precum Kober 5BB, 41-B, SO4-4. În general însă, nivelul de manifestare 3 a clorozei în regiunea “Terasele Dunării” este mic. Forma principală de relief este terasa, iar trecerea spre terasa următoare se face printr-un versant cu expoziţie sudică, fără procese de eroziune. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1077",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1077_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

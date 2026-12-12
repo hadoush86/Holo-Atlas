@@ -1,0 +1,235 @@
+{
+ "id": "it-bianco-di-pitigliano",
+ "name": {
+  "local": "Bianco di Pitigliano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1339",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1339 — Bianco di Pitigliano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6907"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bianco-di-pitigliano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.55329,
+   42.61974
+  ],
+  "bbox": [
+   11.19328,
+   42.4341,
+   11.81951,
+   42.80662
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "albarola",
+   "ansonica",
+   "biancone",
+   "bruni-54",
+   "chardonnay-blanc",
+   "clairette-blanche",
+   "durella",
+   "fiano",
+   "grechetto-bianco",
+   "greco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "marsanne",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nocchianello-peloso-a-spiga-di-granturco",
+   "orpicchio",
+   "pinot-blanc",
+   "riesling-weiss",
+   "rollo",
+   "roussanne",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "verdea",
+   "verdicchio-bianco",
+   "vermentino",
+   "vernaccia-di-san-gimignano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Canaiolo Bianco B",
+    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
+   },
+   {
+    "name": "Verdello B",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "ansonica": "Ansonica",
+   "biancone": "Biancone",
+   "chardonnay-blanc": "Chardonnay",
+   "clairette-blanche": "Clairette",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "bruni-54": "Incrocio Bruni 54",
+   "rollo": "Livornese Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 87.5,
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White Wine Short text description Color: straw yellow more or less intense. Odor: fine and delicate. Taste: dry, fresh, sometimes lively, with slightly bitter background, of medium body. Total minimum volume alcoholic strength (% vol)11,00; Non-reducer extract (g/l)16. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in mln equivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Vin Santo Short text description Color: from straw to amber to brown. Odor: ethereal, warm and characteristic. Taste: dry to sweet, harmonious and velvety. Minimum total volume alcoholic strength (% vol)16,00; Non-reducer extract (g/l)22. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acid 30,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Wine Sparkling Short text description Color: straw with greenish reflections, with fine and persistent foam. Odor: delicate. ...",
+   "original": "Vino Bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso. Odore: fine e delicato. Sapore: asciutto, fresco, talvolta vivace, con fondo leggermente amarognolo, di medio corpo. Titolo alcolometrico volumico totale minimo (% vol)11,00; Estratto non riduttore minimo (g/l)16. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vin Santo Breve descrizione testuale Colore: dal paglierino all’ambrato al bruno. Odore: etereo, caldo e caratteristico. Sapore: da secco a dolce, armonico e vellutato. Titolo alcolometrico volumico totale minimo (% vol)16,00; Estratto non riduttore minimo (g/l)22. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 30,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Spumante Breve descrizione testuale Colore: paglierino con riflessi verdolini, con spuma fine e persistente. Odore: delicato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1339",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "White Pitigliano Bianco also Vin Santo The territory is hilly and pedecollinary, with good rainfall and little summer rains; the soils are on formations consisting mainly of effusive and volcanic rocks, tufai, whose chemical and biological fertility is elevated. It is a historical wine area, dating back to the Etruscans, where the wines were kept in caves dug into the tuff. The vineyards had already had high plant density. The varieties present are the traditional varieties of the territory (Trebbiano toscano, Greco, Grechetto, Malvasia bianco Lunga) and other more modern ones (Chardonnay, Sauvignon, Viognier), which can express a strong characterization of the wines, fresh, tasteful and fragrant, of good structure. Spumante Wine The territory is hilly and pedecollinare, with good rainfall and little summer rain; the soils are on formations consisting mainly of effusive rocks and volcanoclastic, tufai, whose chemical and biological fertility is elevated. The traditional processing of sparkling wines is linked to the presence in the area of cellars naturally dug in the tuff, which allow the maintenance of optimal temperatures. The vineyards had already had high plant density. The varieties are the traditional ones of the territory (Tuscan, Greek, Greek, Long White Malvasia) and other more modern ones (Chardonnay, Sauvignon, Viognier), which characterize the wines, delicate, acidic and fresh.",
+   "original": "Bianco di Pitigliano Bianco anche Vin Santo Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. È una zona viticola storica, risalente agli Etruschi, dove i vini erano conservati in grotte scavate nel tufo. I vigneti già anticamente avevano elevate densità di impianto. Le varietà presenti sono le tradizionali del territorio (Trebbiano toscano, Greco, Grechetto, Malvasia bianca lunga) e altre più moderne (Chardonnay, Sauvignon, Viognier), che riescono a esprimere una forte caratterizzazione dei vini, freschi, sapidi e profumati, di buona struttura. Vino Spumante Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. La tradizionale elaborazione di vini spumanti è legata alla presenza in zona di cantine naturalmente scavate nel tufo, che consentono il mantenimento di temperature ottimali. I vigneti già anticamente avevano elevate densità di impianto. Le varietà sono quelle tradizionali del territorio (Trebbiano toscano, Greco, Grechetto, Malvasia bianca lunga) e altre più moderne (Chardonnay, Sauvignon, Viognier), che caratterizzano i vini, delicati, aciduli e freschi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1339",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

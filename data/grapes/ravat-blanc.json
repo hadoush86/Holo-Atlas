@@ -1,0 +1,99 @@
+{
+ "id": "ravat-blanc",
+ "prime_name": "RAVAT BLANC",
+ "display_name": "Ravat blanc",
+ "vivc": 9940,
+ "wikidata": "Q17118962",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS INTERSPECIFIC CROSSING",
+ "species_class": "interspecific",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "RAVAT 6",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAVAT CHARDONNAY 6",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAVAT CHARDONNAY B",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "FRANCE",
+  "parents": [
+   "SEIBEL 8724",
+   "PLANTET"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "SEIBEL 5474 X CHARDONNAY",
+  "breeder": "Ravat, J.F.",
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9940",
+    "title": "VIVC passport 9940 — RAVAT BLANC",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9940",
+   "title": "VIVC passport 9940 — RAVAT BLANC",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q17118962",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "fr-ardeche",
+  "fr-collines-rhodaniennes",
+  "fr-comtes-rhodaniens",
+  "fr-coteaux-d-enserune",
+  "fr-cotes-de-thau",
+  "fr-cotes-de-thongue",
+  "fr-cotes-du-lot",
+  "fr-haute-vienne",
+  "fr-mediterranee",
+  "fr-pays-d-herault",
+  "fr-vicomte-d-aumelas"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

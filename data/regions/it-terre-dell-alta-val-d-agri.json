@@ -1,0 +1,264 @@
+{
+ "id": "it-terre-dell-alta-val-d-agri",
+ "name": {
+  "local": "Terre dell'Alta Val d'Agri"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0530",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0530 — Terre dell'Alta Val d'Agri",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2488"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-dell-alta-val-d-agri.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.87888,
+   40.27808
+  ],
+  "bbox": [
+   15.78744,
+   40.14416,
+   15.9675,
+   40.41111
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "aglianicone",
+   "ansonica",
+   "barbera-nera",
+   "bellone",
+   "bombino-bianco",
+   "bombino-nero",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "castiglione",
+   "ciliegiolo",
+   "cortese",
+   "cot",
+   "fiano",
+   "freisa",
+   "garganega",
+   "grillo",
+   "guarnaccino",
+   "lagorthi",
+   "malvasia-bianca-di-basilicata",
+   "malvasia-dubrovacka",
+   "malvasia-nera-di-basilicata",
+   "manseng-petit-blanc",
+   "manzoni-bianco",
+   "merlot-noir",
+   "minutolo",
+   "montepulciano",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "negro-amaro",
+   "nero-buono-di-cori",
+   "pecorello",
+   "pecorino",
+   "pinot-blanc",
+   "pinot-noir",
+   "primitivo",
+   "ragusano",
+   "refosco-dal-peduncolo-rosso",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "teroldego",
+   "trebbiano-toscano",
+   "uva-di-troia",
+   "verdot-petit",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico Del Vulture",
+   "aglianicone": "Aglianicone",
+   "ansonica": "Ansonica",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "bellone": "Bellone",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "castiglione": "Castiglione",
+   "ciliegiolo": "Ciliegiolo",
+   "cortese": "Cortese",
+   "fiano": "Fiano",
+   "freisa": "Freisa",
+   "garganega": "Garganega",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca-di-basilicata": "Malvasia Bianca Di Basilicata",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "minutolo": "Minutolo",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "nebbiolo": "Nebbiolo",
+   "negro-amaro": "Negro Amaro",
+   "nero-buono-di-cori": "Nero Buono",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "lagorthi": "Verdeca",
+   "viognier": "Viognier",
+   "guarnaccino": "Guarnaccino",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "pecorello": "Pecorello"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Terre dell'Alta Val D'Agri\" Red and Red Reserve Short description textual color: ruby red tending to garnet; smell: pleasing, fruity; taste: harmonious, round, typical, characteristic; minimum volume alcoholic strength: 12,00% vol; extract not reducer minimum: 19,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): «Terre dell'Alta Val D'Agri» Rosato Short description of the total volume alcohol content minimum: 11,50 % vol; extract not reducer minimum 19,00 g/l; color: pink; smell: characteristic, pleasing; taste: typical, characteristic. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "«Terre dell'Alta Val D'Agri» Rosso e Rosso Riserva Breve descrizione testuale colore: rosso rubino tendente al granato; odore: gradevole, fruttato; sapore: armonico, rotondo, tipico, caratteristico; titolo alcolometrico volumico totale minimo: 12,00% vol; estratto non riduttore minimo: 19,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Terre dell'Alta Val D'Agri» Rosato Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50 % vol; estratto non riduttore minimo 19,00 g/l; colore: rosato; odore: caratteristico, gradevole; sapore: tipico, caratteristico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0530",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0530_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Terre dell'Alta Val d'Agri\" The production area is part of the area of the Alta Val d'Agri, an intrappennine valley dating back to the Pleistocene and of fluvio-lacustre origin, consisting of lake deposits of the same period, covered by recent floods that gave rise to soils of varying consistency and nature. In the production area, the vineyards are mainly located on the slopes of the hills that are degrading to the plain, where they occupy larger areas and find their greater production specialization.",
+   "original": "\"Terre dell'Alta Val d'Agri\" La zona di produzione fa parte del comprensorio dell’Alta Val d’Agri, una vallata intrappenninica risalente al Pleistocene e di origine fluvio-lacustre, costituita da depositi lacustri dello stesso periodo, ricoperta da alluvioni recenti che hanno dato origine a terreni di varia consistenza e natura. Nell’area di produzione i vigneti sono ubicati in maniera prevalente sulle pendici collinari degradanti verso la pianura, dove occupano superfici più ampie e trovano la loro maggiore specializzazione produttiva.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0530",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0530_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}
