@@ -1,7 +1,7 @@
 # Terroir Atlas: progress on the 12 December 2026 requests
 
 Kept current as work lands on `feature/phase5-app`. The full request list is `requests-2026-12-12.md` in the project
-folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-0`.
+folder (summarised here by its own numbering). Version deployed with this work: `ta-v8-1`.
 
 ## Blocked in the cloud workspace (needs the Claude Code session on Hadoush's machine)
 
