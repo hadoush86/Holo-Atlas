@@ -273,6 +273,8 @@ def main():
                                "year_created": {"value": None, "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."},
                                "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
                                "status_note": " ".join(note) or "Listed in the February 2026 list of production areas."}
+        if r["classification"]["register_id"] is None:
+            del r["classification"]["register_id"]  # the WO list carries no register numbers
         r["identity_sources"] = uk + [SRC] + [s for s in r.get("identity_sources", []) if "gov.uk" not in s["url"] and "wosa" not in s["url"]]
         if u["level"] == "gu" and u["en"] in PROVINCE and PROVINCE[u["en"]] in prov:
             g = prov[PROVINCE[u["en"]]]
