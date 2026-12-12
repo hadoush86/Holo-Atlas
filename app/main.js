@@ -29,7 +29,7 @@ function makeRenderer() {
 }
 function resize() {
   const w = canvas.clientWidth, h = canvas.clientHeight;
-  if (!w || !h) return;
+  if (!w || !h || !renderer) return;
   renderer.setSize(w, h, false);
   if (camera) { camera.aspect = w / h; frameVisible(); }
   state.dirty = true;
@@ -85,7 +85,7 @@ function loop(t) {
   if (scene === globe?.scene) globe.tick(camera);
   renderer.render(scene, camera);
   placeLabels();
-  placeCountryLabels();
+  placeRegionLabels(placeCountryLabels());
   // adaptive pixel ratio: if frames are slow while interacting, step resolution down (never below 1)
   const dt = t - last; last = t;
   if (dt < 200) { frames.push(dt); if (frames.length > 40) frames.shift(); }
@@ -115,6 +115,7 @@ function cancelAnim() { state.anim = null; }
 const ease = k => k < .5 ? 16 * k ** 5 : 1 - Math.pow(-2 * k + 2, 5) / 2; // easeInOutQuint: soft start, soft landing
 const easeS = k => k * k * (3 - 2 * k);
 function fly(toPos, toTarget, ms, plain = false) {
+  if (!controls) return Promise.resolve(); // no WebGL: nothing to move
   if (reducedMotion()) { camera.position.copy(toPos); controls.target.copy(toTarget); controls.update(); requestRender(); return Promise.resolve(); }
   const p0 = camera.position.clone(), t0 = controls.target.clone();
   const onGlobe = !plain && (state.level === 'globe' || state.level === 'country');
@@ -207,13 +208,14 @@ const grab = (() => {
 
 /** Drag sensitivity that follows altitude: near the surface one finger-width moves a few kilometres, not a continent. */
 function tuneGlobeSpeed() {
-  if (state.level === 'region') return;
+  if (state.level === 'region' || !controls) return;
   const d = camera.position.length();
   controls.rotateSpeed = THREE.MathUtils.clamp((d - 1) * 0.32, 0.035, 0.42);
   controls.zoomSpeed = THREE.MathUtils.clamp(0.35 + (d - 1) * 0.15, 0.35, 0.7);
 }
 
 function globeLimits() {
+  if (!controls) return;
   controls.enableRotate = false; // one-finger drag is handled by grab (point stays under the finger)
   controls.minDistance = 1.08; controls.maxDistance = 6; controls.enablePan = false;
   controls.zoomToCursor = false; controls.panSpeed = 1;
@@ -239,13 +241,9 @@ async function showGlobe() {
   endProfile();
   state.level = 'globe'; state.country = null; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-globe');
-  globe.setHighlight(null);
-  globeLimits(); controls.target.set(0, 0, 0);
+  globe?.setHighlight(null);
+  globeLimits(); controls?.target.set(0, 0, 0);
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
-  const dist = Math.max(camera.position.length(), 2.8);
-  const to = intro ? HOME.clone() : camera.position.clone().normalize().multiplyScalar(dist);
-  const introMs = intro ? 2600 : undefined; intro = false;
-  await fly(to, new THREE.Vector3(), introMs);
   const cs = await getJSON('data/web/countries.json');
   const wine = cs; // countries without current wine production are left out at build time
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
@@ -258,8 +256,12 @@ async function showGlobe() {
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} <span class="src">${esc(c.local)}</span></button>`).join('')}
     <p class="note">The United States, Spain, Australia and Israel are excluded by project rule.</p>`, 'Terroir Atlas');
-  setPins([]);
+  setPins(globe ? (await getJSON('data/web/countries.json')).map(c => ({ href: `#/c/${c.iso}`, label: c.name })) : []);
   crumbs([]);
+  const dist = Math.max(camera.position.length(), 2.8);
+  const to = intro ? HOME.clone() : camera.position.clone().normalize().multiplyScalar(dist);
+  const introMs = intro ? 2600 : undefined; intro = false;
+  await fly(to, new THREE.Vector3(), introMs);
 }
 
 async function showCountry(iso) {
@@ -267,16 +269,17 @@ async function showCountry(iso) {
   state.level = 'country'; state.country = iso; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-country');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
-  globeLimits(); globe.setHighlight(iso);
-  const bb = globe.countryBBox(iso);
+  globeLimits(); globe?.setHighlight(iso);
+  const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
+  setSheet(await countrySheet(iso), cname, ['c', iso, cname]);
+  const bb = globe?.countryBBox(iso);
   if (bb) {
     const lon = (bb[0] + bb[2]) / 2, lat = (bb[1] + bb[3]) / 2, span = Math.max(bb[2] - bb[0], bb[3] - bb[1]);
     // portrait phones see less width: back off so the whole wine area fits
     const d = THREE.MathUtils.clamp(1 + span / 38 / THREE.MathUtils.clamp(camera.aspect * 1.6, 0.6, 1), 1.18, 3.2);
     await fly(ll2v(lon, lat, d), new THREE.Vector3());
   }
-  const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
-  setSheet(await countrySheet(iso), cname, ['c', iso, cname]);
+  if (state.country !== iso) return;
   const regs = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy);
   setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${r.tr || r.local}, ${r.lvl}` })));
   crumbs([[iso, `#/c/${iso}`]]);
@@ -288,20 +291,20 @@ async function showRegion(id) {
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
   state.region = id; state.country = r.c;
-  globe.setHighlight(r.c);
-  if (!r.tile) {
+  globe?.setHighlight(r.c);
+  if (!r.tile || !renderer) {
     // no 3D tile yet: zoom the globe to the region point
     state.level = 'country';
     app.className = app.className.replace(/level-\w+/, 'level-country');
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
+    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local, ['r', id, r.tr || r.local]);
+    crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
     if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.12), new THREE.Vector3());
     else { // no mapped point yet: frame the country instead of leaving the globe where it was
       const bb = globe?.countryBBox(r.c);
       if (bb) await fly(ll2v((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, THREE.MathUtils.clamp(1 + Math.max(bb[2] - bb[0], bb[3] - bb[1]) / 38, 1.18, 3.2)), new THREE.Vector3());
     }
-    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local, ['r', id, r.tr || r.local]);
-    crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
     return;
   }
   // fly in on the globe first, then switch to the terrain scene
@@ -309,7 +312,7 @@ async function showRegion(id) {
   if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3());
   statusEl.textContent = 'Loading terrain…';
   let tile;
-  try { tile = await tiles.get(r.tile); } catch (e) { statusEl.textContent = 'Could not load terrain: ' + e.message; return; }
+  try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); showError('The 3D terrain did not load. Check your connection and try again.'); return; }
   statusEl.textContent = '';
   if (state.region !== id) return; // user navigated away meanwhile
   state.tile = tile;
@@ -439,10 +442,55 @@ function placeCountryLabels() {
     l.el.style.display = vis ? '' : 'none';
     if (vis) { l.el.style.transform = `translate(${x - l.w / 2}px, ${y - l.h / 2}px)`; l.el.classList.toggle('on', sel); }
   }
+  return placed;
+}
+// wine region names beside their markers: top-level official regions first, sub-appellations appear as you zoom
+// in (same level of detail as the markers), following the official parent/child hierarchy; a name that would
+// overlap a country name or a more senior region is left out until there is room
+let rOrder = null;
+const rEls = new Map();
+function placeRegionLabels(placed) {
+  const box = $('#rlabels');
+  if (!box || !globe?.dotRegions) return;
+  const d = camera.position.length();
+  if (state.level === 'region' || d > 2.45) { box.hidden = true; return; }
+  box.hidden = false;
+  const regs = globe.dotRegions, depth = globe.dotDepth;
+  if (!rOrder) rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0)
+    || (regs[b].kids?.length || 0) - (regs[a].kids?.length || 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+  const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3(), eye = camera.position.clone().normalize();
+  const max = W < 600 ? 14 : 28, shown = new Set();
+  // the overview of the whole globe stays clean: top-level names only once you are over a country
+  const minDepthOK = d > 1.9 ? 0 : 99;
+  for (const i of rOrder) {
+    if (shown.size >= max) break;
+    const r = regs[i];
+    if (globe.filterIds ? !globe.filterIds.has(r.id) : !globe.dotShown(i, d)) continue;
+    if (globe.filterIds && d > 1.9 && depth[i] > .5 && !state.country) continue;
+    if (depth[i] > minDepthOK) continue;
+    if (state.country && r.c !== state.country && d < 2.2) continue;
+    const p = ll2v(r.xy[0], r.xy[1], 1.003);
+    if (p.clone().normalize().dot(eye) < 0.4) continue;
+    v.copy(p).project(camera);
+    const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
+    let l = rEls.get(i);
+    if (!l) {
+      const el = document.createElement('div');
+      el.className = 'rlbl' + (depth[i] > .5 ? ' sub' : ''); el.textContent = r.tr || r.local; box.appendChild(el);
+      l = { el, w: el.offsetWidth, h: el.offsetHeight }; rEls.set(i, l);
+    }
+    // to the right of the marker, vertically centred on it
+    const rect = [x + 7, y - l.h / 2 - 1, x + 9 + l.w, y + l.h / 2 + 1];
+    if (rect[2] > W || rect[0] < 0 || rect[1] < 0 || rect[3] > H) continue;
+    if (placed.some(q => rect[0] < q[2] && rect[2] > q[0] && rect[1] < q[3] && rect[3] > q[1])) continue;
+    placed.push(rect); shown.add(i);
+    l.el.style.transform = `translate(${x + 8}px, ${y - l.h / 2}px)`;
+  }
+  for (const [i, l] of rEls) l.el.style.display = shown.has(i) ? '' : 'none';
 }
 
 function setPins(list) {
-  $('#pins').innerHTML = list.map(p => `<li><a href="#/r/${esc(p.id)}" aria-label="Map pin: ${esc(p.label)}">${esc(p.label)}</a></li>`).join('');
+  $('#pins').innerHTML = list.map(p => `<li><a href="${esc(p.href || '#/r/' + p.id)}" aria-label="Map pin: ${esc(p.label)}">${esc(p.label)}</a></li>`).join('');
 }
 
 // ---------------------------------------------------------------- layers
@@ -474,6 +522,7 @@ canvas.addEventListener('pointerup', e => {
   const rect = canvas.getBoundingClientRect();
   const ndc = new THREE.Vector2(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
   if (state.level === 'region') { if (state.tool === 'profile') profilePick(ndc); return; }
+  if (!globe) return;
   const hit = globe.pick(ndc, camera, 1);
   if (hit?.kind === 'region') location.hash = `#/r/${hit.id}`;
   else if (hit?.kind === 'country') location.hash = `#/c/${hit.id}`;
@@ -657,7 +706,7 @@ $('#btn-filter').addEventListener('click', () => { location.hash = location.hash
 
 /** Back from a 3D terrain to the globe without a flight (filter, compare and grape pages). */
 function leaveTerrain() {
-  if (state.level !== 'region') return;
+  if (state.level !== 'region' || !controls) return;
   state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits();
   controls.target.set(0, 0, 0); camera.position.copy(HOME);
@@ -666,8 +715,10 @@ function leaveTerrain() {
 }
 
 // ---------------------------------------------------------------- router
+let routeSeq = 0;
 async function route() {
-  const h = location.hash || '#/';
+  const h = location.hash || '#/', seq = ++routeSeq;
+  clearStatus();
   if (h !== '#/' && h !== '#') { if (intro) camera.position.copy(HOME); intro = false; }
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
@@ -701,7 +752,17 @@ async function route() {
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
       crumbs([['Grapes', '#/'], [g, h]]);
     } else await showGlobe();
-  } catch (e) { console.error(e); statusEl.textContent = 'Something went wrong: ' + e.message; }
+  } catch (e) {
+    console.error('Route failed', h, e);
+    if (seq === routeSeq) showError('Sorry, this page did not load. Check your connection and try again.');
+  }
+}
+function clearStatus() { statusEl.classList.remove('err'); statusEl.textContent = ''; }
+/** A plain message with a Retry button (details go to the console, not the screen). */
+function showError(msg) {
+  statusEl.classList.add('err');
+  statusEl.innerHTML = `<span>${esc(msg)}</span> <button type="button" class="chip sm" id="btn-retry">Retry</button>`;
+  statusEl.querySelector('#btn-retry').addEventListener('click', () => { clearStatus(); route(); });
 }
 window.addEventListener('hashchange', route);
 
@@ -710,8 +771,11 @@ window.addEventListener('hashchange', route);
   try {
     await initGlobe();
   } catch (e) {
-    statusEl.textContent = 'This device could not start WebGL. The region pages still work.';
-    console.warn(e);
+    console.warn('WebGL unavailable', e);
+    renderer = null; globe = null; controls = null;
+    app.classList.add('no-gl'); // 2D fallback: flat world map behind the sheet
+    statusEl.textContent = 'This device cannot show the 3D globe. Country and region pages still work.';
+    setTimeout(() => { if (!statusEl.classList.contains('err')) statusEl.textContent = ''; }, 6000);
   }
   requestAnimationFrame(loop);
   await route();

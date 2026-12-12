@@ -111,6 +111,26 @@ function memberBlocks(id, meta) {
   return climateBlock(m.climate) + terrainBlock(m.elevation_stats, meta) + soilBlock({ summary: m.soil_summary, legend: meta.soil.legend });
 }
 
+/** Beginner summary: what the wine is, from the record's own fields only (nothing inferred). */
+function glanceBlock(r, c, gn) {
+  const cl = r.classification, st = r.styles, g = r.grapes, sm = r.sommelier;
+  const rows = [];
+  rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
+  if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(esc).join(', ')}</dd>`);
+  if (st?.eu_categories?.length) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
+  const main = g?.principal?.length ? g.principal : null;
+  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.map(x => esc(gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
+  else if (g?.permitted?.length) rows.push(`<dt>Grapes</dt><dd>${g.permitted.length} permitted (list below)</dd>`);
+  return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${sm?.note ? `<h2>Sommelier's note</h2><p>${esc(sm.note.beginner)}</p>` : ''}`;
+}
+const STYLE_WORD = { 'Wine': 'Still wine', 'Sparkling wine': 'Sparkling wine', 'Quality sparkling wine': 'Quality sparkling wine', 'Liqueur wine': 'Fortified (liqueur) wine',
+  'Wine of overripe grapes': 'Wine from overripe grapes', 'Wine from raisined grapes': 'Wine from dried grapes', 'Semi-sparkling wine': 'Semi-sparkling wine' };
+/** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
+export function tierLabel(cl) {
+  if (cl.national_tier) return cl.national_tier + (cl.eu_type && cl.eu_type !== cl.national_tier ? ` (EU ${cl.eu_type})` : '');
+  return cl.level === 'PDO' || cl.level === 'PGI' ? `${cl.level === 'PDO' ? 'Protected designation of origin' : 'Protected geographical indication'} (${cl.level})` : cl.level;
+}
+
 let grapeNamesP = null;
 const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 
@@ -132,13 +152,15 @@ function grapeBlock(r, gn = {}) {
     ${srcList((g?.sources || []).concat(st?.sources || []))}`;
 }
 
-function contentBlocks(r) {
+function contentBlocks(r, opt = {}) {
   const out = [];
+  const off = opt.official !== false, somm = opt.somm !== false;
   const so = r.soil, cl = r.climate, tp = r.topography, hi = r.history, hl = r.highlights, sm = r.sommelier, ru = r.styles?.rules;
   const ot = r.official_texts;
-  if (ot?.wine) out.push(`<h2>The wine (official description)</h2>${officialText(ot.wine)}`);
-  if (ot?.link) out.push(`<h2>Link to the place: history and land (official)</h2>${officialText(ot.link)}`);
-  if (sm?.note) out.push(`<h2>Sommelier's note</h2><p class="beginner-only">${esc(sm.note.beginner)}</p><p class="expert-only">${esc(sm.note.expert)}</p>`);
+  if (off && ot?.wine) out.push(`<h2>The wine (official description)</h2>${officialText(ot.wine)}`);
+  if (off && ot?.link) out.push(`<h2>Link to the place: history and land (official)</h2>${officialText(ot.link)}`);
+  if (opt.only) return out.join('');
+  if (somm && sm?.note) out.push(`<h2>Sommelier's note</h2><p class="beginner-only">${esc(sm.note.beginner)}</p><p class="expert-only">${esc(sm.note.expert)}</p>`);
   if (so?.main) out.push(`<h2>Soils and geology</h2><ul class="list">${[...so.main, ...(so.secondary || [])].map(u =>
       `<li><b>${esc(u.plain)}</b>${u.geological_age ? ` · ${esc(u.geological_age)}` : ''}${u.origin ? `<span class="expert-only">${esc(u.origin)}</span>` : ''}</li>`).join('')}</ul>
       ${so.drainage_note ? `<p class="note">${esc(so.drainage_note)}</p>` : ''}${srcList(so.sources)}`);
@@ -185,7 +207,7 @@ function contentBlocks(r) {
   if (hi) out.push(`<h2>History</h2><p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}
       ${hi.expert_note ? `<p class="note expert-only">${esc(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
   if (hl) out.push(`<h2>Highlights</h2><p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${esc(hl.note)}</p>` : ''}`);
-  if (!out.length) return `<h2>The wine and the place</h2>${NO_TEXT}`;
+  if (!out.length) return opt.official === false && (ot?.wine || ot?.link) ? '' : `<h2>The wine and the place</h2>${NO_TEXT}`;
   const missing = r.completeness?.missing || [];
   if (r.completeness?.expert_reviewed) out.push(`<p class="note">Reviewed by the lead wine authority on ${esc(r.completeness.reviewed_on)}. Still to add: ${missing.map(esc).join('; ')}.</p>`);
   return out.join('');
@@ -209,10 +231,18 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
-    ${memberBlocks(id, meta)}
-    ${grapeBlock(r, gn)}
-
-    ${contentBlocks(r)}
+    <div class="beginner-only">
+      ${glanceBlock(r, c, gn)}
+      ${grapeBlock(r, gn)}
+      ${contentBlocks(r, { official: false, somm: false })}
+      ${meta ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
+      ${r.official_texts?.wine || r.official_texts?.link ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
+    </div>
+    <div class="expert-only">
+      ${memberBlocks(id, meta)}
+      ${grapeBlock(r, gn)}
+      ${contentBlocks(r)}
+    </div>
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
     ${meta ? srcList(meta.sources) : ''}
     <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;

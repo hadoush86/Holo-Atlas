@@ -1,7 +1,12 @@
 // Shared helpers: data loading (memoised), normalisation, UTM projection, HTML escaping.
 const cache = new Map();
 export function getJSON(url) {
-  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); }));
+  if (!cache.has(url)) {
+    const p = fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); });
+    // a failed fetch is forgotten, so the next call (e.g. Retry) fetches again instead of reusing the rejection
+    p.catch(() => { if (cache.get(url) === p) cache.delete(url); });
+    cache.set(url, p);
+  }
   return cache.get(url);
 }
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
