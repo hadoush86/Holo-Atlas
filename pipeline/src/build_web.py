@@ -89,6 +89,29 @@ def countries():
                     "oiv": c["oiv"], "sources": c["sources"]})
     (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("countries:", len(feats), "polygons; without NE polygon:", missing)
+    countries_q()
+
+
+def countries_q():
+    """countries.q.json: the same outlines as countries.geojson, as integer deltas in thousandths of a degree (the
+    geojson already rounds to 3 decimals, so this is exact). About 40 % smaller gzipped (audit item 12); the app
+    decodes it in globe.js (decodeCountries)."""
+    g = json.loads((WEB / "countries.geojson").read_text())
+
+    def enc(ring):
+        out, px, py = [], 0, 0
+        for x, y in ring:
+            ix, iy = round(x * 1000), round(y * 1000)
+            out += [ix - px, iy - py]
+            px, py = ix, iy
+        return out
+    feats = []
+    for f in g["features"]:
+        gm = f["geometry"]
+        polys = gm["coordinates"] if gm["type"] == "MultiPolygon" else [gm["coordinates"]]
+        feats.append({"p": f["properties"], "g": [[enc(r) for r in poly] for poly in polys]})
+    (WEB / "countries.q.json").write_text(json.dumps({"q": 1000, "f": feats, "attribution": g.get("attribution"),
+                                                      "no_polygon": g.get("no_polygon")}, separators=(",", ":"), ensure_ascii=False))
 
 
 def regions():

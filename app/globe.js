@@ -15,6 +15,17 @@ export function v2ll(v) {
 
 const STATUS_COL = { wine: 0xf2c862, wine_unverified: 0xd8b06a, historical_wine: 0x9aa7b4, viticulture_only: 0x7f8b97 };
 
+/** countries.q.json (build_web.countries_q): rings as integer deltas in 1/q degree. Returns GeoJSON-shaped features
+ *  with the same coordinates as countries.geojson (audit item 12: smaller first load, nothing lost). */
+export function decodeCountries(d) {
+  const q = d.q;
+  return d.f.map(f => ({ properties: f.p, geometry: { type: 'MultiPolygon', coordinates: f.g.map(poly => poly.map(r => {
+    const ring = []; let x = 0, y = 0;
+    for (let i = 0; i < r.length; i += 2) { x += r[i]; y += r[i + 1]; ring.push([x / q, y / q]); }
+    return ring;
+  })) } }));
+}
+
 export class Globe {
   constructor(renderer, onChange) {
     this.scene = new THREE.Scene();
@@ -60,8 +71,8 @@ export class Globe {
       fragmentShader: 'varying float b; void main(){ float d = length(gl_PointCoord-.5)*2.; gl_FragColor = vec4(vec3(.85,.9,1.), (1.-d*d)*(.35+.5*b)); }' }));
     this.scene.add(this.stars);
 
-    const [geo, regs] = await Promise.all([getJSON('data/web/countries.geojson'), getJSON('data/web/regions.json')]);
-    this.countries = geo.features;
+    const [geo, regs] = await Promise.all([getJSON('data/web/countries.q.json'), getJSON('data/web/regions.json')]);
+    this.countries = decodeCountries(geo);
     this.regions = regs;
     this.buildOutlines();
     this.buildDots();

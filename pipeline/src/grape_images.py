@@ -232,11 +232,37 @@ def main():
                 break
             skipped[k] = err
     MANIFEST.write_text(json.dumps(man, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
+    split_manifest()
     (RAW / "grape_images_skipped.json").write_text(json.dumps({**{k: "excluded: " + v for k, v in EXCLUDE.items()}, **{k: v for k, v in skipped.items() if k not in man}},
                                                               ensure_ascii=False, indent=1, sort_keys=True))
     from collections import Counter
     print("pictures:", len(man), "of", len(G), Counter(v["via"] for v in man.values()), Counter(v["kind"] for v in man.values()))
 
 
+def bucket(gid):
+    """Same rule as grapeBucket() in app/panel.js: first letter a-z, anything else '_'."""
+    c = gid[:1]
+    return c if "a" <= c <= "z" else "_"
+
+
+def split_manifest():
+    """The app loads one small file per first letter (data/web/grape_images/<letter>.json) instead of the whole
+    manifest for one picture (audit item 12). grape_images.json stays as the full manifest for the pipeline."""
+    man = json.loads(MANIFEST.read_text())
+    out = MANIFEST.parent / "grape_images"
+    out.mkdir(exist_ok=True)
+    for f in out.glob("*.json"):
+        f.unlink()
+    parts = {}
+    for k, v in man.items():
+        parts.setdefault(bucket(k), {})[k] = v
+    for b, d in parts.items():
+        (out / f"{b}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
+    print("grape picture files:", len(parts))
+
+
 if __name__ == "__main__":
-    main()
+    if "--split-only" in sys.argv:
+        split_manifest()
+    else:
+        main()

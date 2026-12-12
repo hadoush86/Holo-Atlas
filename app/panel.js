@@ -367,11 +367,14 @@ function grapePic(p, name, colour) {
       <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
 }
 
+// same rule as bucket() in pipeline/src/grape_images.py
+const grapeBucket = id => (/^[a-z]/.test(id) ? id[0] : '_');
+
 export async function grapeSheet(id) {
   const g = await getJSON(`data/grapes/${id}.json`);
   const o = g.origin;
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
-  const pics = await getJSON('data/web/grape_images.json').catch(() => ({}));
+  const pics = await getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})); // one small file per first letter (audit 12)
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
     ${grapePic(pics[id], g.display_name, g.berry_colour)}
     <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
