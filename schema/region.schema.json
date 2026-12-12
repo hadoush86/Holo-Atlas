@@ -28,6 +28,7 @@
         "national_tier": {"type": "string", "description": "National quality tier where the level alone hides it, e.g. Premier cru climat for a Burgundy DGC"},
         "tier_note": {"type": "string"},
         "national_tier_source": {"type": "object", "description": "Official list that gives the national tier"},
+        "label_term": {"type": "object", "required": ["term", "note", "sources"], "properties": {"term": {"type": "string"}, "note": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
         "climats": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "inao": {"type": "string"}, "region": {"type": "string"}}}},
         "climats_sources": {"$ref": "common.schema.json#/$defs/sources"},
         "name_check": {"type": "string"},

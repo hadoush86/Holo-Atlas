@@ -11,6 +11,7 @@ $PY pipeline/src/build_fr_boundaries.py    # France: official INAO parcel delimi
 $PY pipeline/src/fr_tiers.py              # France: premier/grand cru climat tier, Chablis climat list (INAO register)
 $PY pipeline/src/it_tiers.py              # Italy: DOCG / DOC tier (MASAF list of DOP wines)
 $PY pipeline/src/at_dac.py                # Austria: the 18 DAC areas (DAC regulations in force, RIS)
+$PY pipeline/src/cl_terms.py              # Chile: label terms Andes / Entre Cordilleras / Costa (Decreto 464 art. 5 bis)
 $PY pipeline/src/extract_specs.py          # sourced facts from product specifications (creation decree, spec version)
 $PY pipeline/src/build_grapes.py
 $PY pipeline/src/link_eu_grapes.py --verify  # permitted grapes + rules (homonyms checked in VIVC, curated names applied)
