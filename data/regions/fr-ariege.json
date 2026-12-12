@@ -38,5 +38,85 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "sauvignon-blanc",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "verdot-petit",
+   "pinot-gris",
+   "mauzac-blanc",
+   "tempranillo-tinto",
+   "tannat",
+   "arrufiac"
+  ],
+  "unresolved": [
+   {
+    "name": "Camaralet de Lasseube",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1109",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1109_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ariege.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.40709,
+   42.94626
+  ],
+  "bbox": [
+   0.82617,
+   42.57153,
+   2.176,
+   43.31456
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR621 Ariège). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1109",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1109_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

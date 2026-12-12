@@ -38,5 +38,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nl/nl-noord-brabant.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.03837,
+   51.52832
+  ],
+  "bbox": [
+   4.19232,
+   51.22084,
+   6.04006,
+   51.82943
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (NL41 Noord-Brabant). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-NL-A0964",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-NL-A0964_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

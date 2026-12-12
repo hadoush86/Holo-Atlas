@@ -49,5 +49,167 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "cabernet-dorsa",
+   "veltliner-gruen",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "elbling-rot",
+   "merlot-noir",
+   "ortega",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "siegerrebe",
+   "sauvignon-blanc",
+   "orion",
+   "malingre-precoce",
+   "dunkelfelder",
+   "saint-laurent",
+   "pinot-meunier",
+   "accent",
+   "allegro",
+   "bolero",
+   "cabernet-franc",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Schwarzriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Muskat Hamburg",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Färbertraube",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Traminer",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Früher Roter Malvasier",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1294",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-pfalzer-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.26565,
+   49.95425
+  ],
+  "bbox": [
+   6.11689,
+   48.96657,
+   8.50334,
+   50.93991
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEB Rheinland-Pfalz). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1294",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1294_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

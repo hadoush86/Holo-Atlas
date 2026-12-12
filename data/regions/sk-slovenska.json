@@ -42,5 +42,104 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-alba",
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "pinot-blanc",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "blaufraenkisch",
+   "welschriesling",
+   "veltliner-gruen",
+   "odesskii-chernyi",
+   "neuburger",
+   "neronet",
+   "muscat-ottonel",
+   "mopr",
+   "portugieser-blau",
+   "milia",
+   "irsai-oliver",
+   "feteasca-regala",
+   "dunaj",
+   "devin",
+   "chardonnay-blanc",
+   "bouvier",
+   "aurelius",
+   "andre",
+   "pinot-noir",
+   "pinot-gris",
+   "palava",
+   "noria",
+   "silvaner-gruen",
+   "sauvignon-blanc",
+   "veltliner-fruehrot",
+   "zweigeltrebe-blau",
+   "breslava",
+   "hron",
+   "hetera",
+   "rimava",
+   "rudava",
+   "rosa",
+   "torysa",
+   "vah"
+  ],
+  "unresolved": [
+   {
+    "name": "Tramín červený",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "republiky",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/sk/sk-slovenska.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.64968,
+   48.68035
+  ],
+  "bbox": [
+   16.8385,
+   47.73191,
+   22.56684,
+   49.61377
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (SK0 Slovensko). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

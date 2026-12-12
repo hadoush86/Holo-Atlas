@@ -49,5 +49,60 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "grasa-de-cotnari",
+   "sangiovese",
+   "pinot-blanc",
+   "verdot-petit",
+   "zweigeltrebe-blau",
+   "babeasca-neagra",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "muscat-a-petits-grains-rouges",
+   "syrah",
+   "riesling-weiss",
+   "welschriesling",
+   "crimposie",
+   "barbera-nera",
+   "pinot-noir",
+   "novac",
+   "negru-de-dragasani",
+   "negru-aromat",
+   "nebbiolo",
+   "viognier",
+   "trebbiano-nero",
+   "monastrell"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grenache Noir",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Oporto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1085",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1085_sd0.txt."
+   }
+  ]
  }
 }

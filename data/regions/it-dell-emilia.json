@@ -41,5 +41,88 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ancellotta",
+   "alionza",
+   "fortana-nera",
+   "chardonnay-blanc",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "lambrusco-viadanese",
+   "lambrusco-oliva",
+   "lambrusco-montericco",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "welschriesling",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignoletto"
+  ],
+  "unresolved": [
+   {
+    "name": "Cabernet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0509",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-dell-emilia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.81006,
+   44.6005
+  ],
+  "bbox": [
+   9.19791,
+   44.06226,
+   12.39811,
+   45.13913
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD56 Ferrara, ITD55 Bologna, ITD54 Modena, ITD53 Reggio nell'Emilia, ITD52 Parma, ITD51 Piacenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0509",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

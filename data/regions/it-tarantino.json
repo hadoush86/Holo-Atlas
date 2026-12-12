@@ -38,5 +38,127 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "ragusano",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "zlatarica-vrgorska",
+   "fiano",
+   "impigno",
+   "grillo",
+   "greco",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "riesling-weiss"
+  ],
+  "unresolved": [
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0603_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-tarantino.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.0895,
+   40.53452
+  ],
+  "bbox": [
+   16.70051,
+   40.29551,
+   17.79872,
+   40.79942
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF43 Taranto). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0603_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

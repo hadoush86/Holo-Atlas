@@ -38,5 +38,93 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bosco",
+   "barsaglina",
+   "barbera-bianca",
+   "alicante-42205",
+   "albarossa",
+   "albarola",
+   "albana-bianca",
+   "dolcetto",
+   "greco",
+   "ciliegiolo",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "lumassina",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossese-bianco",
+   "trebbiano-toscano",
+   "rollo",
+   "pollera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Bianchetta Genovese",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Scimicià",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colline-del-genovesato.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.03843,
+   44.43956
+  ],
+  "bbox": [
+   8.57618,
+   44.21668,
+   9.57224,
+   44.67537
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC33 Genova). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

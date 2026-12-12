@@ -38,5 +38,153 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "abbuoto",
+   "grechetto-bianco",
+   "fiano",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "capolongo",
+   "pecorino",
+   "passerina",
+   "pampanaro",
+   "sciascinoso",
+   "nero-buono-di-cori",
+   "mostosa",
+   "moscato-giallo",
+   "moscato-di-terracina",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "maturano-bianco",
+   "manzoni-bianco",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "tannat",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "friulano",
+   "tempranillo-tinto",
+   "welschriesling",
+   "riesling-weiss",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "VERDELLO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lecinaro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rosciola",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0767",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0767_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-cimini.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.95053,
+   42.49195
+  ],
+  "bbox": [
+   11.44978,
+   42.14576,
+   12.51961,
+   42.83874
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE41 Viterbo). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0767",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0767_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

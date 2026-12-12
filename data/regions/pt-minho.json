@@ -38,5 +38,136 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "borracal",
+   "pedral",
+   "viosinho",
+   "pinot-blanc",
+   "sercial",
+   "piquepoul-noir",
+   "pinot-noir",
+   "batoca",
+   "padeiro",
+   "vinhao",
+   "caino-blanco",
+   "malvasia-fina",
+   "syrah",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "rabo-de-ovelha",
+   "verdelho-tinto",
+   "rabo-de-anho",
+   "lameiro",
+   "folgasao",
+   "trincadeira",
+   "amaral",
+   "cascal",
+   "trajadura",
+   "alvarinho",
+   "fernao-pires",
+   "castelao",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "labrusco",
+   "chenin-blanc",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "alfrocheiro",
+   "loureiro-blanco",
+   "touriga-nacional",
+   "colombard",
+   "alvarelhao",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "jaen-tinto",
+   "gouveio",
+   "azal-branco",
+   "mueller-thurgau-weiss",
+   "avesso",
+   "baga",
+   "doce",
+   "docal-tinto",
+   "branco-escola",
+   "verdial-tinto",
+   "espadeiro-tinto",
+   "manseng-noir",
+   "esganoso",
+   "esganinho"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sousao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Semilao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1536",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-minho.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.47845,
+   41.69499
+  ],
+  "bbox": [
+   -8.88088,
+   41.23914,
+   -7.98177,
+   42.15442
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT113 Ave, PT112 Cávado, PT111 Minho-Lima). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1536",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1536_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

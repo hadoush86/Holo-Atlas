@@ -38,5 +38,90 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "viognier",
+   "chardonnay-blanc",
+   "chasan",
+   "chatus",
+   "aligote",
+   "chenin-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "arriloba",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "roussanne",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "marsanne",
+   "pinot-gris",
+   "mondeuse-noire",
+   "pinot-blanc",
+   "pineau-d-aunis",
+   "portan",
+   "portugieser-blau",
+   "corbeau",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Noir Fleurien",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-puy-de-dome.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.08372,
+   45.77218
+  ],
+  "bbox": [
+   2.38801,
+   45.28707,
+   3.98469,
+   46.25659
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR724 Puy-de-Dôme). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

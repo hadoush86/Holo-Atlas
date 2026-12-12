@@ -91,5 +91,39 @@
   ],
   "boundary_note": "Outline: municipalities the sheet names (IBGE). The sheet's area (379 km², given by its extreme points) includes the whole municipality of Farroupilha (about 360 km²) and a little land around it; the outline is the municipality. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 379 km²; this outline covers about 363 km².",
   "area_text": "A área geográfica contínua de 379,20 km2 que tem como pontos extremos as coordenadas 29º03’18”S e 51º24’10”WGR ao norte; 29º19’39”S e 51º20’04”WGR ao sul; 29º17’55”S e 51º15’10”WGR ao leste; e 29º14’17”S e 51º29’03”WGR a oeste, incluindo integralmente o Município de Farroupilha."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "moscato-giallo",
+   "muscat-of-alexandria",
+   "malvasia-bianca",
+   "muscat-hamburg"
+  ],
+  "unresolved": [
+   {
+    "name": "Moscato Branco",
+    "why": "Brazilian Moscato Branco is its own variety; not in the atlas grape list"
+   },
+   {
+    "name": "Malvasia de Candia (aromática)",
+    "why": "VIVC Malvasia di Candia aromatica is not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosado",
+    "why": "no single VIVC match"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/Farroupilha.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-farroupilha.txt (OCR for scanned files)."
+   }
+  ]
  }
 }

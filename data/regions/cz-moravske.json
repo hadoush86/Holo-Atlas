@@ -38,5 +38,177 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "vrboska",
+   "veritas",
+   "veltliner-gruen",
+   "malvasia-22968",
+   "gewuerztraminer",
+   "silvaner-gruen",
+   "saint-laurent",
+   "sevar",
+   "savilon",
+   "sauvignon-blanc",
+   "welschriesling",
+   "riesling-weiss",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-blanc",
+   "rubinet",
+   "rinot",
+   "palava",
+   "neuburger",
+   "neronet",
+   "nativa",
+   "muscat-ottonel",
+   "mopr",
+   "mueller-thurgau-weiss",
+   "portugieser-blau",
+   "merlot-noir",
+   "malverina",
+   "lena",
+   "laurot",
+   "kofranka",
+   "kerner",
+   "pinot-precoce-noir",
+   "irsai-oliver",
+   "hibernal",
+   "fratava",
+   "blaufraenkisch",
+   "florianka",
+   "erilon",
+   "dornfelder",
+   "domina",
+   "devin",
+   "chardonnay-blanc",
+   "cerason",
+   "cabernet-sauvignon",
+   "cabernet-moravia",
+   "cabernet-dorsa",
+   "blauburger",
+   "auxerrois",
+   "aurelius",
+   "ariana",
+   "andre",
+   "odesskii-chernyi",
+   "agni",
+   "acolon",
+   "bojanka-bela",
+   "hans",
+   "portugieser-grau",
+   "veltliner-fruehrot",
+   "savagnin-blanc",
+   "prachttraube"
+  ],
+  "unresolved": [
+   {
+    "name": "Veltlínské červené rané (syn. Malvasier",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tramín červený (syn. Tramín",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sylvánské zelené (syn. Sylvánské",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ryzlink rýnský (syn. Rheinriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Modrý Portugal (Blauer Portugieser",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Frankovka (syn. Lemberger",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bílý Portugal",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Damascenka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Modrava",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mladen",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ryzlink buketový",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rulenka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Veltlínské červenobílé",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tramín Cervený",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ranuše muškátová",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CZ-A0902",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CZ-A0902_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cz/cz-moravske.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.6383,
+   49.23942
+  ],
+  "bbox": [
+   14.89283,
+   48.61725,
+   18.41514,
+   49.86118
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (CZ072 Zlínský kraj, CZ064 Jihomoravský kraj, CZ063 Kraj Vysočina). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CZ-A0902",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CZ-A0902_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

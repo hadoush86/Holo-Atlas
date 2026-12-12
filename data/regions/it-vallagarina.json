@@ -38,5 +38,128 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lambrusco-a-foglia-frastagliata",
+   "lagrein",
+   "kerner",
+   "garganega",
+   "blaufraenkisch",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "goldtraminer",
+   "gosen",
+   "rossara",
+   "friulano",
+   "corvinone-veronese",
+   "forsellina",
+   "bianchetta-trevigiana",
+   "dindarella",
+   "lambrusco-del-casetta",
+   "sennen",
+   "durella",
+   "pavana",
+   "lagarino-bianco",
+   "maor",
+   "montagna",
+   "saint-laurent",
+   "erbamat",
+   "corbina",
+   "grapariol",
+   "marzemina-nera-bastarda",
+   "turchetta"
+  ],
+  "unresolved": [
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0756",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vallagarina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.99995,
+   45.79365
+  ],
+  "bbox": [
+   10.452,
+   45.0528,
+   11.96269,
+   46.53305
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD31 Verona, ITD20 Trento). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0756",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

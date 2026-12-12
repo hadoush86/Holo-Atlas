@@ -39,5 +39,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-trakiyska-nizina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   24.69276,
+   42.00736
+  ],
+  "bbox": [
+   22.36021,
+   41.23824,
+   26.58121,
+   42.79292
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BG425 Kardzhali, BG424 Smolyan, BG423 Pazardzhik, BG422 Haskovo, BG421 Plovdiv, BG415 Kyustendil, BG413 Blagoevgrad). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BG-A1552",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

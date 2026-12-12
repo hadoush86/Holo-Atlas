@@ -38,5 +38,137 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ansonica",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "freisa",
+   "fiano",
+   "grillo",
+   "greco-nero",
+   "cortese",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorino",
+   "pecorello",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-di-basilicata",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CABERNET SOUVIGNON",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Falanghina",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGROAMARO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-basilicata.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.12949,
+   40.53274
+  ],
+  "bbox": [
+   15.33502,
+   39.89736,
+   16.86726,
+   41.1399
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF52 Matera, ITF51 Potenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

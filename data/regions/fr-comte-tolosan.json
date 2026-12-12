@@ -38,5 +38,105 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "negrette",
+   "duras",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "len-de-l-el",
+   "gamay-noir",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "mauzac-blanc",
+   "tannat",
+   "corbeau",
+   "furmint",
+   "gamaret",
+   "negret-de-banhars",
+   "aspiran-blanc",
+   "aspiran-gris",
+   "aspiran-noir",
+   "plant-de-brunel",
+   "plant-de-couston",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "alvarinho"
+  ],
+  "unresolved": [
+   {
+    "name": "Mayorquin",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "fer servadou",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Durif",
+    "why": "ambiguous"
+   },
+   {
+    "name": "Picardan",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1231",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1231_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-comte-tolosan.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.04407,
+   44.03035
+  ],
+  "bbox": [
+   -1.78598,
+   42.57153,
+   3.44835,
+   45.48325
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR722 Cantal, FR628 Tarn-et-Garonne, FR627 Tarn, FR626 Hautes-Pyrénées, FR625 Lot, FR624 Gers, FR623 Haute-Garonne, FR622 Aveyron, FR621 Ariège, FR615 Pyrénées-Atlantiques, FR614 Lot-et-Garonne, FR613 Landes). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1231",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1231_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

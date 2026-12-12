@@ -38,5 +38,164 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "silvaner-gruen",
+   "pecsi-szagos",
+   "zeusz",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "vulcanus",
+   "viognier",
+   "cabernet-franc",
+   "silvaner-blau",
+   "pinot-precoce-noir",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "bacchus-weiss",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerjo",
+   "ezerfuertue",
+   "dornfelder",
+   "domina",
+   "veltliner-fruehrot",
+   "feteasca-regala",
+   "portugieser-blau",
+   "keknyelue",
+   "blaufraenkisch",
+   "bakator-kek",
+   "karat",
+   "kadarka-kek",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "csomorika",
+   "csoka-szoeloe",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "merlot-noir",
+   "medoc-noir",
+   "koevidinka",
+   "grasa-de-cotnari",
+   "tannat",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "sagrantino",
+   "rubintos",
+   "rozsakoe",
+   "rozala-bianca",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "bequignol-gris",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Zala gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Viktória gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet sauv",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Budai",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Alicante boushet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Leányka",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Korona",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pölöskei muskotály",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros veltelíni",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piros bakator",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-balatonmelleki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.25164,
+   46.71236
+  ],
+  "bbox": [
+   16.37079,
+   45.84784,
+   18.96591,
+   47.57707
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU232 Somogy, HU223 Zala, HU213 Veszprém, HU211 Fejér). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -38,5 +38,142 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbamat",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignola-valtellinese",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "BONARDA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "SCHIAVA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1041",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1041_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sebino.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.42488,
+   45.77489
+  ],
+  "bbox": [
+   9.83936,
+   45.20472,
+   10.84018,
+   46.3534
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC47 Brescia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1041",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1041_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

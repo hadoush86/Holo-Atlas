@@ -38,5 +38,125 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-of-alexandria",
+   "vermentino",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "albanello",
+   "aglianico",
+   "garganega",
+   "gaglioppo",
+   "frappato-di-vittoria",
+   "fiano",
+   "grillo",
+   "planta-fina",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "catanese-nero",
+   "carricante",
+   "carignan-noir",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-dubrovacka",
+   "malvasia-bianca",
+   "cot",
+   "tannat",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "glera",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "perricone"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Corinto Nero",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Minnella Bianca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0809",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0809_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-salina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.0261,
+   38.05873
+  ],
+  "bbox": [
+   14.18349,
+   37.79755,
+   15.62474,
+   38.81263
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG13 Messina). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0809",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0809_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

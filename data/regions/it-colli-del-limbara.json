@@ -38,5 +38,161 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-di-candia",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pascale-di-cagliari",
+   "nuragus",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "monica-nera",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "greco-nero",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "graciano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bovale",
+   "barbera-nera",
+   "arneis",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verduzzo-friulano",
+   "verdicchio-bianco",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "tourbat",
+   "giro-nero",
+   "nieddera",
+   "clairette-blanche",
+   "friulano",
+   "retagliado-bianco",
+   "forastera",
+   "nasco",
+   "arvesiniadu",
+   "biancolella",
+   "malvasia-22968",
+   "barbera-sarda",
+   "semidano",
+   "caddiu",
+   "bombino-nero",
+   "malvasia-dubrovacka",
+   "silvaner-gruen",
+   "cot",
+   "molinera",
+   "nieddu-mannu",
+   "albaranzeuli-bianco",
+   "alicante-henri-bouschet"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CALABRESE O NERO D'AVOLA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bovale Grande",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Caricagiola",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-del-limbara.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   8.92669,
+   40.77552
+  ],
+  "bbox": [
+   8.13824,
+   40.29981,
+   9.74937,
+   41.30815
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG29 Olbia-Tempio, ITG25 Sassari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2016)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

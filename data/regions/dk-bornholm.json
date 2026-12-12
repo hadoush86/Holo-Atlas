@@ -38,5 +38,107 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "zala-gyoengye",
+   "villaris",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "cabernet-cantor",
+   "bianca",
+   "baco-noir",
+   "acolon",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "ortega",
+   "orion",
+   "muscat-bleu",
+   "merzling",
+   "madeleine-sylvaner",
+   "leon-millot",
+   "souvignier-gris",
+   "solaris",
+   "siegerrebe",
+   "sibera",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "pinot-noir",
+   "pinot-meunier",
+   "phoenix"
+  ],
+  "unresolved": [
+   {
+    "name": "Frühburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lucie/Lucy Kuhlmann",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Spätburgunder",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Reform",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Précoce Noir",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pinot Auxerrois",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1249",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/dk/dk-bornholm.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.89457,
+   55.15719
+  ],
+  "bbox": [
+   14.68981,
+   54.99204,
+   15.1993,
+   55.32769
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DK014 Bornholm). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1249",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

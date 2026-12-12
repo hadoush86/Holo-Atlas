@@ -38,5 +38,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gb/gb-welsh-regional.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -3.60538,
+   52.36783
+  ],
+  "bbox": [
+   -5.35392,
+   51.38233,
+   -2.65021,
+   53.42831
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (UKL24 Powys, UKL23 Flintshire and Wrexham, UKL22 Cardiff and Vale of Glamorgan, UKL21 Monmouthshire and Newport, UKL18 Swansea, UKL17 Bridgend and Neath Port Talbot, UKL16 Gwent Valleys, UKL15 Central Valleys, UKL14 South West Wales, UKL13 Conwy and Denbighshire, UKL12 Gwynedd, UKL11 Isle of Anglesey). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GB-A1590",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GB-A1590_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

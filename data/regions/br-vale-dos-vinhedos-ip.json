@@ -94,5 +94,45 @@
   ],
   "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). The sheet's extreme coordinates are garbled (\"20º38’ e 29º15’ Oeste\"), so the municipalities are clipped to the box the DO sheet states (29°08'–29°15'S, 51°30'–51°39'W), widened by about 1 km; the IP (81 km²) is slightly larger than the DO (72 km²). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 81 km²; this outline covers about 254 km².",
   "area_text": "A região do Vale dos Vinhedos possui uma área total de 81,23 km², distribuída, em sua maior parte, no município de Bento Gonçalves, mas também nos municípios de Garibaldi e Monte Belo do Sul. Considerando-se as coordenadas extremas, o Vale dos Vinhedos localiza-se nos paralelos 20º38’ e 29º15’ Oeste de Greenwich. Possui a forma aproximada de um triangulo isósceles, cujos vértices localizam-se a nordeste da cidade de Bento Gonçalves, a leste da cidade de Monte Belo do Sul e ao norte da cidade de Garibaldi."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
+   "tannat",
+   "pinot-noir",
+   "gamay-noir",
+   "pinotage",
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "egiodola",
+   "chardonnay-blanc",
+   "welschriesling",
+   "sauvignon-blanc",
+   "semillon",
+   "trebbiano-toscano",
+   "pinot-blanc",
+   "gewuerztraminer",
+   "flora",
+   "glera"
+  ],
+  "unresolved": [
+   {
+    "name": "Moscatos e Malvasias",
+    "why": "generic: Muscats and Malvasias"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosIP.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-vale-dos-vinhedos-ip.txt (OCR for scanned files)."
+   }
+  ]
  }
 }

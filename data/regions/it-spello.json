@@ -38,5 +38,152 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-nera",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "VERDELLO",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "BIANCAME",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0856",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0856_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-spello.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.40252,
+   43.11043
+  ],
+  "bbox": [
+   11.91236,
+   42.59685,
+   13.26416,
+   43.61672
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE21 Perugia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0856",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0856_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

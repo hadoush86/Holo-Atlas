@@ -38,5 +38,131 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "verdot-petit",
+   "siria",
+   "pinot-noir",
+   "viognier",
+   "tamarez",
+   "manteudo",
+   "malvasia-fina",
+   "syrah",
+   "verdelho-branco",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "trincadeira",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "castelao",
+   "antao-vaz",
+   "trincadeira-das-pratas",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "terrantez",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "planta-fina",
+   "garnacha-tinta",
+   "alfrocheiro",
+   "caladoc",
+   "tinto-cao",
+   "cinsaut",
+   "touriga-franca",
+   "touriga-nacional",
+   "tinta-carvalha",
+   "parraleta",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "baga",
+   "monvedro",
+   "moreto",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Perrum",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pau Ferro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pexem",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negra Mole",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Galego Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1448",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-algarve.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.14726,
+   37.2563
+  ],
+  "bbox": [
+   -8.98761,
+   36.95961,
+   -7.40192,
+   37.52626
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT150 Algarve). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1448",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1448_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -38,5 +38,127 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "cabernet-dorsa",
+   "hibernal",
+   "veltliner-gruen",
+   "chasselas-blanc",
+   "scheurebe",
+   "helios",
+   "elbling-rot",
+   "merzling",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "kernling",
+   "kanzler",
+   "solaris",
+   "huxelrebe",
+   "andre",
+   "chardonnay-blanc",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "bacchus-weiss",
+   "zweigeltrebe-blau",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "zala-gyoengye",
+   "pinot-precoce-noir",
+   "siegerrebe",
+   "monarch",
+   "sauvignon-blanc",
+   "orion",
+   "dunkelfelder",
+   "saint-laurent",
+   "pinot-meunier",
+   "goldriesling",
+   "cabernet-franc"
+  ],
+  "unresolved": [
+   {
+    "name": "Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Schwarzriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Traminer",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1303",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1303_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-sachsischer-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.62849,
+   51.87063
+  ],
+  "bbox": [
+   10.56123,
+   50.17359,
+   15.03302,
+   53.55376
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEE Sachsen-Anhalt, DED Sachsen, DE4 Brandenburg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1303",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1303_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

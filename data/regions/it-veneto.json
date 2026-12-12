@@ -38,5 +38,165 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "wildbacher-blau",
+   "vespaiola",
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "boschera",
+   "bianchetta-trevigiana",
+   "barbera-nera",
+   "grapariol",
+   "gosen",
+   "goldtraminer",
+   "glera",
+   "recantina",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "forsellina",
+   "flavis",
+   "fertilia",
+   "lambrusco-a-foglia-frastagliata",
+   "durella",
+   "dindarella",
+   "kerner",
+   "italica",
+   "groppello-gentile",
+   "croatina",
+   "corvinone-veronese",
+   "corvina-veronese",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "lambrusco-del-casetta",
+   "carmenere",
+   "perera-gialla",
+   "pedevenda",
+   "pavana",
+   "oseleta",
+   "nosiola",
+   "nigra",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "molinara",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "lambrusco-maestri",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "silvaner-gruen",
+   "sennen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossignola",
+   "veltliner-gruen",
+   "turchetta",
+   "cavrara",
+   "corbina",
+   "corbeau",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "garnacha-tinta",
+   "friulano",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "prodest",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinella",
+   "verdot-petit",
+   "cortese",
+   "ancellotta"
+  ],
+  "unresolved": [
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Manzoni Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MALVASIA ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Trevisana Nera",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0521",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0521_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-veneto.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.09632,
+   45.73904
+  ],
+  "bbox": [
+   10.62334,
+   44.79445,
+   13.10111,
+   46.6812
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD37 Rovigo, ITD36 Padova, ITD35 Venezia, ITD34 Treviso, ITD33 Belluno, ITD32 Vicenza, ITD31 Verona). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0521",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0521_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

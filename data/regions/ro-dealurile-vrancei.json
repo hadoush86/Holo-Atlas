@@ -38,5 +38,101 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "plavaie",
+   "furmint",
+   "codana",
+   "francuse",
+   "galbena-de-odobesti",
+   "chardonnay-blanc",
+   "aromat-de-iasi",
+   "muscat-a-petits-grains-rouges",
+   "kadarka-kek",
+   "riesling-weiss",
+   "welschriesling",
+   "crimposie",
+   "crimposie-selectionata",
+   "pinot-noir",
+   "negru-aromat",
+   "mustoasa-de-maderat",
+   "sarba"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer aromat",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Traminer Roz",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Unirea",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Babeasca Gri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Miorita",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Oporto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1582",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1582_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealurile-vrancei.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.82738,
+   45.4731
+  ],
+  "bbox": [
+   26.07272,
+   44.73734,
+   27.55852,
+   46.2029
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (RO226 Vrancea, RO222 Buzău). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1582",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1582_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

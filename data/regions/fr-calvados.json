@@ -38,5 +38,103 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "mueller-thurgau-weiss",
+   "negrette",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chenin-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "chasselas-blanc",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sacy",
+   "gewuerztraminer",
+   "abouriou",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "savagnin-rose",
+   "savagnin-blanc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "melon",
+   "egiodola",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "auxerrois",
+   "poulsard-noir",
+   "portugieser-blau",
+   "gamaret",
+   "gamay-teinturier-de-chaudenay"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Orbois",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1222",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-calvados.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.23673,
+   49.09291
+  ],
+  "bbox": [
+   -1.15957,
+   48.75222,
+   0.44606,
+   49.42986
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR251 Calvados). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1222",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

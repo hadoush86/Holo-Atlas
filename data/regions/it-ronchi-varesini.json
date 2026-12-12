@@ -38,5 +38,81 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "verdese",
+   "bussanello",
+   "barbera-nera",
+   "garganega",
+   "erbaluce-bianca",
+   "kerner",
+   "invernenga",
+   "croatina",
+   "cortese",
+   "chardonnay-blanc",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "verdea",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "friulano",
+   "timorasso",
+   "welschriesling",
+   "riesling-weiss",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "unresolved": [],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1037",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1037_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-ronchi-varesini.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   8.75582,
+   45.84786
+  ],
+  "bbox": [
+   8.55561,
+   45.55832,
+   9.06428,
+   46.11922
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC41 Varese). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1037",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1037_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

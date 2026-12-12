@@ -91,5 +91,56 @@
   ],
   "boundary_note": "Outline: municipalities the sheet names (IBGE). The sheet places the area in Bento Gonçalves (7,418 ha) and Farroupilha (543 ha); the district of Pinto Bandeira became its own municipality in 2013, so the outline is that municipality. Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 80 km²; this outline covers about 105 km².",
   "area_text": "A área geográfica delimitada se situa na região nordeste do estado do Rio Grande do Sul, entre a Serra Geral e o Planalto dos Campos Gerais. A área geográfica delimitada totaliza 7.960,66 ha, sendo que, destes, 7.418 ha estão no Município de Bento Gonçalves e 543 ha estão no Município de Farroupilha."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinotage",
+   "sangiovese",
+   "tannat",
+   "pinot-noir",
+   "chardonnay-blanc",
+   "gewuerztraminer",
+   "malvasia-bianca",
+   "sauvignon-blanc",
+   "moscato-giallo",
+   "viognier",
+   "welschriesling",
+   "semillon",
+   "trebbiano-toscano",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia de Candia",
+    "why": "VIVC Malvasia di Candia aromatica is not in the atlas grape list"
+   },
+   {
+    "name": "Moscato Branco",
+    "why": "Brazilian Moscato Branco is its own variety; not in the atlas grape list"
+   },
+   {
+    "name": "Peverella",
+    "why": "VIVC Peverella is not in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Nazareno",
+    "why": "no VIVC match found"
+   }
+  ],
+  "note": "Authorised varieties, Art. 2º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/PintoBandeira.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 2º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-pinto-bandeira.txt (OCR for scanned files)."
+   }
+  ]
  }
 }

@@ -38,5 +38,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-vlaamse-landwijn.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.18765,
+   51.09465
+  ],
+  "bbox": [
+   2.54601,
+   50.69009,
+   5.90707,
+   51.50246
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BE2 Vlaams Gewest). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A1429",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A1429_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -38,5 +38,195 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "ribol",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "teoulier-noir",
+   "ravat-blanc",
+   "terret-blanc",
+   "terret-gris",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "tibouren",
+   "aramon-noir",
+   "jurancon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "clarin",
+   "gramon",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "aleatico",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "egiodola",
+   "verdot-petit",
+   "monerac",
+   "pinot-gris",
+   "mollard",
+   "pinot-blanc",
+   "brun-argente",
+   "pinot-meunier",
+   "caladoc",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "cardinal",
+   "garnacha-peluda",
+   "carignan-noir",
+   "portan",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Seyval",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Riminèse",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gros Vert",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gamay Freaux",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Plant Droit",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Lival",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Picardan",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1154",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1154_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-mediterranee.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.06977,
+   42.18998
+  ],
+  "bbox": [
+   8.5397,
+   41.36629,
+   9.55996,
+   43.01018
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR832 Haute-Corse, FR831 Corse-du-Sud). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1154",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1154_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

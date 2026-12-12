@@ -38,5 +38,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealurile-transilvaniei.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.82619,
+   46.43536
+  ],
+  "bbox": [
+   22.33958,
+   45.23913,
+   25.31468,
+   47.60587
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (RO423 Hunedoara, RO126 Sibiu, RO125 Mureş, RO121 Alba, RO113 Cluj, RO112 Bistriţa-Năsăud). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A0288",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A0288_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

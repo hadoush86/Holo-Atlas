@@ -38,5 +38,186 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "bourboulenc",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-petit",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "gringet",
+   "teoulier-noir",
+   "carmenere",
+   "terret-blanc",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "tibouren",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "gramon",
+   "genovese",
+   "savagnin-blanc",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "goldriesling",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "verdot-petit",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "brun-argente",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "garnacha-peluda",
+   "carignan-noir",
+   "manseng-noir",
+   "mancin",
+   "corbeau",
+   "plant-de-couston",
+   "gamaret",
+   "plant-de-brunel",
+   "aspiran-gris"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Brachet",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bouteillan",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Grassen",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mayorquin",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1115",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alpes-de-haute-provence.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.18025,
+   44.16553
+  ],
+  "bbox": [
+   5.49879,
+   43.66828,
+   6.96809,
+   44.66
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR821 Alpes-de-Haute-Provence). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1115",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

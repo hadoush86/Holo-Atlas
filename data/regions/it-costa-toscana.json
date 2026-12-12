@@ -38,5 +38,156 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino-nero",
+   "vermentino",
+   "verdicchio-bianco",
+   "canina-nera",
+   "canaiolo-nero",
+   "caloria",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bracciola-nera",
+   "bonamico",
+   "biancone",
+   "barsaglina",
+   "barbera-nera",
+   "ansonica",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "aleatico",
+   "albarola",
+   "albana-bianca",
+   "abrusco",
+   "grechetto-bianco",
+   "gamay-noir",
+   "foglia-tonda",
+   "fiano",
+   "durella",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "greco",
+   "colombana-nera",
+   "clairette-blanche",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "carmenere",
+   "carignan-noir",
+   "orpicchio",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "mondeuse-noire",
+   "merlot-noir",
+   "mazzese",
+   "marsanne",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-nera-di-brindisi",
+   "malvasia-22968",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "rollo",
+   "lambrusco-maestri",
+   "syrah",
+   "semillon",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "maiolica",
+   "sagrantino",
+   "verdea",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "pollera-nera",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Verdello",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Canaiolo Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roussane",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Rieslin renano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1434",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-costa-toscana.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.68951,
+   43.41807
+  ],
+  "bbox": [
+   9.6867,
+   42.23803,
+   11.81949,
+   44.47271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE1A Grosseto, ITE17 Pisa, ITE16 Livorno, ITE12 Lucca, ITE11 Massa-Carrara). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1434",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1434_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -38,5 +38,92 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "perdea",
+   "bouchales",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "manseng-gros-blanc",
+   "arriloba",
+   "segalin",
+   "jurancon-noir",
+   "gamay-noir",
+   "fer",
+   "abouriou",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "semebat",
+   "egiodola",
+   "mauzac-blanc",
+   "tannat",
+   "prunelard",
+   "liliorila"
+  ],
+  "unresolved": [
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-agenais.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.45396,
+   44.37069
+  ],
+  "bbox": [
+   -0.14069,
+   43.97435,
+   1.07821,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR614 Lot-et-Garonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

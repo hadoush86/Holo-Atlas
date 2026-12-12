@@ -38,5 +38,81 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabertin",
+   "cabernet-jura",
+   "bronner-17129",
+   "auxerrois",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "helios",
+   "chardonnay-blanc",
+   "mueller-thurgau-weiss",
+   "leon-millot",
+   "solaris",
+   "sirius",
+   "saint-laurent",
+   "rondo",
+   "regent",
+   "pinotin",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "phoenix"
+  ],
+  "unresolved": [
+   {
+    "name": "sieger",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-vin-de-pays-des-jardins-de-wallonie.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.401,
+   50.15486
+  ],
+  "bbox": [
+   2.84672,
+   49.49724,
+   6.40503,
+   50.81192
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BE3 Région wallonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

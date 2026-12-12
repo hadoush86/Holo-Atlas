@@ -38,5 +38,107 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "vermentino",
+   "monastrell",
+   "sangiovese",
+   "viognier",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "chenin-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "sauvignon-blanc",
+   "cudiverta",
+   "garnacha-blanca",
+   "cinsaut",
+   "genovese",
+   "trebbiano-toscano",
+   "roussanne",
+   "aleatico",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "barbaroux",
+   "marsanne",
+   "biancu-gentile",
+   "graciano",
+   "pinot-gris",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "parraleta",
+   "carignan-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Muresconu",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Riminèse",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Carcajolo Blanc",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1166",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1166_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ile-de-beaute.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.06977,
+   42.18998
+  ],
+  "bbox": [
+   8.5397,
+   41.36629,
+   9.55996,
+   43.01018
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR832 Haute-Corse, FR831 Corse-du-Sud). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1166",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1166_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

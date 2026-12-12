@@ -38,5 +38,156 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "viosinho",
+   "vital",
+   "pinot-blanc",
+   "sercial",
+   "siria",
+   "pinot-noir",
+   "semillon",
+   "cornifesto",
+   "vinhao",
+   "malvasia-parda",
+   "malvasia-preta",
+   "tamarez",
+   "malvasia-fina",
+   "marufo",
+   "syrah",
+   "cabernet-franc",
+   "verdelho-branco",
+   "cabernet-sauvignon",
+   "camarate-tinto",
+   "arinto",
+   "rabigato",
+   "merlot-noir",
+   "folgasao",
+   "trincadeira",
+   "gamay-noir",
+   "carrega-branco",
+   "carignan-noir",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "cercial",
+   "castelao",
+   "aramon-noir",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "codega-do-larinho",
+   "tinto-cao",
+   "chasselas-blanc",
+   "gouveio",
+   "gewuerztraminer",
+   "touriga-franca",
+   "touriga-nacional",
+   "alvarelhao",
+   "tinta-francisca",
+   "rufete",
+   "mouraton",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "jaen-tinto",
+   "mourisco-de-trevoes",
+   "donzelinho-tinto",
+   "donzelinho-branco",
+   "mourisco-de-semente",
+   "meslier-saint-francois",
+   "moscatel-galego-branco"
+  ],
+  "unresolved": [
+   {
+    "name": "Pinheira Branca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Branda",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Gouveio Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dorinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Dona Branca",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sousao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Donzelinho Roxo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscatel Galego Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1467",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-transmontano.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -6.96361,
+   41.59236
+  ],
+  "bbox": [
+   -8.11946,
+   41.19358,
+   -6.18935,
+   41.99253
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT118 Alto Trás-os-Montes). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1467",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

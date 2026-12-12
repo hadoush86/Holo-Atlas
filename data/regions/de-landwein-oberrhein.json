@@ -38,5 +38,128 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "cabernet-dorsa",
+   "chasselas-blanc",
+   "scheurebe",
+   "helios",
+   "bronner-17129",
+   "merlot-noir",
+   "merzling",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "muscat-ottonel",
+   "deckrot",
+   "prior",
+   "palas",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "auxerrois",
+   "dakapo",
+   "johanniter",
+   "bacchus-weiss",
+   "acolon",
+   "muscat-a-petits-grains-blancs",
+   "perle",
+   "nobling",
+   "freisamer",
+   "monarch",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "bouvier",
+   "pinot-meunier",
+   "gewuerztraminer",
+   "viognier",
+   "baron",
+   "cabernet-franc",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Schwarzriesling",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Muskateller",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Gutedel",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Roter Traminer",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-oberrhein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.07498,
+   48.66265
+  ],
+  "bbox": [
+   7.51386,
+   47.5325,
+   10.4884,
+   49.79148
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE1 Baden-Württemberg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

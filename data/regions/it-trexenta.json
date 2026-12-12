@@ -38,5 +38,157 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verduzzo-friulano",
+   "verdicchio-bianco",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "graciano",
+   "caddiu",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bovale",
+   "bombino-nero",
+   "biancolella",
+   "barbera-sarda",
+   "barbera-nera",
+   "arvesiniadu",
+   "arneis",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "aleatico",
+   "molinera",
+   "albaranzeuli-bianco",
+   "aglianico",
+   "giro-nero",
+   "garganega",
+   "gaglioppo",
+   "forastera",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "croatina",
+   "cortese",
+   "clairette-blanche",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "pascale-di-cagliari",
+   "nuragus",
+   "nieddu-mannu",
+   "nieddera",
+   "nebbiolo",
+   "nasco",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "monica-nera",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-22968",
+   "malvasia-istriana",
+   "malvasia-dubrovacka",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "syrah",
+   "silvaner-gruen",
+   "semidano",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "gewuerztraminer",
+   "tourbat",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "retagliado-bianco",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Vernaccia di S Gimignano",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "CALABRESE O NERO D'AVOLA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bovale Grande",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "ANSONICA O INZOLIA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "FALANGHINA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Caricagiola",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0815",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0815_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-trexenta.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.16799,
+   39.38798
+  ],
+  "bbox": [
+   8.60914,
+   38.86772,
+   9.65112,
+   39.9174
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG27 Cagliari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0815",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0815_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2016)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

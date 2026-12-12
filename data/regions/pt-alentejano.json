@@ -38,5 +38,132 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "encruzado",
+   "viosinho",
+   "pinot-gris",
+   "verdot-petit",
+   "sercial",
+   "bical",
+   "siria",
+   "pinot-noir",
+   "semillon",
+   "viognier",
+   "rayada-melonera",
+   "tamarez",
+   "manteudo",
+   "manteudo-preto",
+   "malvasia-fina",
+   "syrah",
+   "verdelho-branco",
+   "tannat",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "rabo-de-ovelha",
+   "trincadeira",
+   "carignan-noir",
+   "alvarinho",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "castelao",
+   "antao-vaz",
+   "lariao",
+   "trincadeira-das-pratas",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "planta-fina",
+   "carrega-tinto",
+   "garnacha-tinta",
+   "alfrocheiro",
+   "caladoc",
+   "tinto-cao",
+   "primitivo",
+   "chasselas-blanc",
+   "cinsaut",
+   "gouveio",
+   "gewuerztraminer",
+   "touriga-franca",
+   "touriga-nacional",
+   "tinta-carvalha",
+   "parraleta",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "graciano",
+   "baga",
+   "moreto",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [
+   {
+    "name": "Perrum",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Mourisco Branco",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1543",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-alentejano.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.02136,
+   38.4969
+  ],
+  "bbox": [
+   -8.88964,
+   37.3224,
+   -6.93174,
+   39.66281
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT184 Baixo Alentejo, PT183 Alentejo Central, PT182 Alto Alentejo, PT181 Alentejo Litoral). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1543",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

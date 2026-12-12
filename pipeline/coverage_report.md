@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-12 04:02 UTC by `pipeline/src/build_countries.py`.
+Generated 2026-12-12 05:10 UTC by `pipeline/src/build_countries.py`.
 
 ## Method
 
@@ -38,7 +38,7 @@ Generated 2026-12-12 04:02 UTC by `pipeline/src/build_countries.py`.
 | BE | Belgium | België / Belgique / Belgien | `wine` | 21 (2025) | 891 (2025) | yes | `official_loaded` |  |
 | BO | Bolivia | Bolivia | `wine` | 82 (2025) | 3,739 (2025) | yes | `pending` |  |
 | BA | Bosnia and Herzegovina | Босна и Херцеговина / Bosna i Hercegovina | `wine` | 67 (2024) | 3,419 (2025) | yes | `pending` |  |
-| BR | Brazil | Brasil | `wine` | 2,826 (2025) | 90,708 (2025) | yes | `official_loaded` | 13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from IBGE municipal and district limits; permitted varieties not parsed yet. |
+| BR | Brazil | Brasil | `wine` | 2,826 (2025) | 90,708 (2025) | yes | `official_loaded` | 13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from IBGE municipal and district limits; authorised varieties from each Caderno de Especificações Técnicas. |
 | BG | Bulgaria | България | `wine` | 639 (2025) | 57,660 (2025) | yes | `official_loaded` |  |
 | KH | Cambodia | កម្ពុជា | `wine_unverified` | — | — | yes | `pending` | Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4. |
 | CA | Canada | Canada | `wine` | 645 (2025) | 9,505 (2025) | yes | `official_partial` |  |

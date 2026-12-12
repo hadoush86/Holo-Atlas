@@ -41,5 +41,128 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "lambrusco-a-foglia-frastagliata",
+   "lagrein",
+   "kerner",
+   "chardonnay-blanc",
+   "carmenere",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "goldtraminer",
+   "corbeau",
+   "gosen",
+   "rossara",
+   "friulano",
+   "blaufraenkisch",
+   "tempranillo-tinto",
+   "bianchetta-trevigiana",
+   "lambrusco-del-casetta",
+   "portugieser-blau",
+   "sennen",
+   "tannat",
+   "pavana",
+   "groppello-di-revo",
+   "lagarino-bianco",
+   "maor",
+   "montagna",
+   "saint-laurent",
+   "erbamat",
+   "manseng-petit-blanc",
+   "marzemina-nera-bastarda",
+   "glera"
+  ],
+  "unresolved": [
+   {
+    "name": "NEGRARA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "MOSCATO ROSA",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Viogner",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Trevisana Nera",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0755",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0755_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vigneti-delle-dolomiti.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.5328,
+   46.38263
+  ],
+  "bbox": [
+   10.38241,
+   45.6733,
+   12.74929,
+   47.093
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD33 Belluno, ITD20 Trento, ITD10 Bolzano-Bozen). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0755",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0755_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

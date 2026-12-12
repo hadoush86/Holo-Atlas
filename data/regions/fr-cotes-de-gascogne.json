@@ -38,5 +38,101 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "perdea",
+   "courbu-noir",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "jurancon-noir",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "folle-blanche",
+   "gamay-teinturier-de-bouze",
+   "clairette-blanche",
+   "clairette-rose",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "marselan",
+   "egiodola",
+   "pinot-gris",
+   "mauzac-blanc",
+   "tannat",
+   "mauzac-rose",
+   "arrufiac",
+   "manseng-noir",
+   "raffiat-de-moncade"
+  ],
+  "unresolved": [
+   {
+    "name": "Listán",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1162",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-gascogne.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.29053,
+   44.03429
+  ],
+  "bbox": [
+   -1.52487,
+   43.31088,
+   1.20144,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR624 Gers, FR614 Lot-et-Garonne, FR613 Landes). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1162",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1162_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

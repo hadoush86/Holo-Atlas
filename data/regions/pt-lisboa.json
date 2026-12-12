@@ -38,5 +38,177 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "primitivo",
+   "vital",
+   "viosinho",
+   "viognier",
+   "verdelho-branco",
+   "camarate-tinto",
+   "caladoc",
+   "cabinda",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "boal-espinho",
+   "boal-branco",
+   "bical",
+   "baga",
+   "arinto",
+   "tempranillo-tinto",
+   "antao-vaz",
+   "amostrinha",
+   "alvarinho",
+   "alvadurao",
+   "almafra",
+   "planta-fina",
+   "alicante-henri-bouschet",
+   "alfrocheiro",
+   "grand-noir",
+   "gewuerztraminer",
+   "galego-dourado",
+   "fernao-pires-rosado",
+   "fernao-pires",
+   "encruzado",
+   "jampal",
+   "jaen-tinto",
+   "carrega-tinto",
+   "garnacha-tinta",
+   "cinsaut",
+   "chenin-blanc",
+   "chardonnay-blanc",
+   "cercial",
+   "cerceal-branco",
+   "castelao",
+   "carignan-noir",
+   "parreira-matias",
+   "muscat-of-alexandria",
+   "moreto",
+   "monvedro",
+   "merlot-noir",
+   "marquinhas",
+   "malvasia-fina",
+   "malvasia-22968",
+   "loureiro-blanco",
+   "tannat",
+   "tamarez",
+   "syrah",
+   "siria",
+   "sercial",
+   "semillon",
+   "seara-nova",
+   "sauvignon-blanc",
+   "rufete",
+   "valbom",
+   "trincadeira",
+   "trincadeira-das-pratas",
+   "trincadeira-branca",
+   "touriga-nacional",
+   "touriga-franca",
+   "tinto-cao",
+   "tintinha",
+   "tinta-pomar",
+   "graciano",
+   "tinta-carvalha",
+   "parraleta",
+   "tinta-barroca",
+   "riesling-weiss",
+   "ratinho",
+   "rabo-de-ovelha",
+   "preto-martinho",
+   "preto-cardana",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonvedro",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Bastardo",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Diagalves",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Negra Mole",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Molar",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Malvasia Rei",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Talia",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Sousao",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Tinta Lisboa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Ramisco Tinto",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1535",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-lisboa.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -9.16695,
+   39.23414
+  ],
+  "bbox": [
+   -9.52069,
+   38.67508,
+   -8.85057,
+   39.74142
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT171 Grande Lisboa, PT16B Oeste). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1535",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

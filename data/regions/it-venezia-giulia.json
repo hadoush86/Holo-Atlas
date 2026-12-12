@@ -38,5 +38,124 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ancellotta",
+   "glera",
+   "groppello-di-revo",
+   "cividin-bianco",
+   "lagarino-bianco",
+   "maor",
+   "montagna",
+   "saint-laurent",
+   "erbamat",
+   "garganega",
+   "gamay-noir",
+   "blaufraenkisch",
+   "forzarin",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "cot",
+   "lambrusco-maestri",
+   "tazzelenghe",
+   "silvaner-gruen",
+   "semillon",
+   "sciaglin",
+   "schioppettino",
+   "sauvignon-blanc",
+   "ucelut",
+   "gewuerztraminer",
+   "friulano",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "ribolla-gialla",
+   "refosco-nostrano",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo",
+   "picolit",
+   "piccola-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Vitouska",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cjanoire",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Moscato Rosa",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Piculit-Neri",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0977",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-venezia-giulia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.05753,
+   46.12445
+  ],
+  "bbox": [
+   12.32093,
+   45.58223,
+   13.91877,
+   46.6476
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD44 Trieste, ITD43 Gorizia, ITD42 Udine, ITD41 Pordenone). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0977",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
  }
 }

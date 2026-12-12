@@ -195,7 +195,7 @@ def main():
             rr = {"status": "official_loaded", "registers": ["INPI registered geographical indications (technical sheets) - "
                   "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas"],
                   "note": "13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from "
-                          "IBGE municipal and district limits; permitted varieties not parsed yet."}
+                          "IBGE municipal and district limits; authorised varieties from each Caderno de Especificações Técnicas."}
         elif iso == "MD":
             rr = {"status": "official_loaded", "registers": ["AGEPI national register of appellations of origin and geographical "
                   "indications - http://www.db.agepi.md/GeogrIndications/SearchGI.aspx"],

@@ -254,7 +254,7 @@ export async function grapeSheet(id) {
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(s.name)).join(', ')}</p>` : ''}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
     ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
-    <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022), Georgia's appellations (National Wine Agency) and Moldova's (AGEPI single documents); other countries as their registers are loaded.</p>
+    <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
     <h2>Growing and wine profile</h2>${PENDING}
     ${srcList(g.identity_sources)}`;
 }
