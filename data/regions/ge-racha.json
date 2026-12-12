@@ -128,5 +128,41 @@
    }
   ],
   "note": "Altitude range given in the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_by_variety": [
+    {
+     "variety": "Aleksandrouli",
+     "kg_ha": 10000
+    },
+    {
+     "variety": "Mujuretuli",
+     "kg_ha": 10000
+    }
+   ],
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "11.5%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/Ge/Wine/1033",
+    "title": "Appellation of origin specification: Racha",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Georgian-language specification (PDF on this page); read in Georgian."
+   }
+  ]
  }
 }

@@ -125,5 +125,47 @@
    }
   ],
   "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "orange"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "white",
+    "sweetness": "naturally semi-dry",
+    "sugar": "4–18 g/l"
+   },
+   {
+    "colour": "white",
+    "sweetness": "naturally semi-sweet",
+    "sugar": "18–45 g/l"
+   },
+   {
+    "colour": "orange",
+    "sweetness": "dry"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 8000,
+   "min_alcohol": "white dry 11%, amber 12%, semi-dry and semi-sweet 10.5%",
+   "method": "Amber wine is fermented on its skins and stems only in qvevri (clay jars) and stays on them until at least 1 February after the harvest."
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1023",
+    "title": "Appellation of origin specification: Akhmeta",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
  }
 }

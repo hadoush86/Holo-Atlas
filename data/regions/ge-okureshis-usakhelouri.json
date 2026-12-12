@@ -120,5 +120,42 @@
    }
   ],
   "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "naturally semi-dry",
+    "sugar": "4–18 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "naturally semi-sweet",
+    "sugar": "18–45 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "dry 13.5%, semi-dry and semi-sweet 11%"
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1028",
+    "title": "Appellation of origin specification: Okureshis Usakhelouri",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
  }
 }

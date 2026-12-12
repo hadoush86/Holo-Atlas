@@ -129,5 +129,48 @@
    }
   ],
   "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_by_variety": [
+    {
+     "variety": "Rkatsiteli",
+     "kg_ha": 10000
+    },
+    {
+     "variety": "Kakhuri Mtsvane",
+     "kg_ha": 8000
+    }
+   ],
+   "max_wine_l_per_t": 650
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/6",
+    "title": "Appellation of origin specification: Vazisubani",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/vazisubani-vazisubani",
+    "title": "ვაზისუბანი Vazisubani: UK protected wine name and product specification",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register); Open Government Licence v3.0",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Same specification as protected in the UK under the UK-Georgia agreement; PDF: https://assets.publishing.service.gov.uk/media/64146b11d3bf7f79d557e35e/Vazisubani_wine.pdf"
+   }
+  ]
  }
 }

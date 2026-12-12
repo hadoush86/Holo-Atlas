@@ -126,5 +126,49 @@
    }
   ],
   "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "red",
+   "rose",
+   "orange"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "rose",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "orange",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000,
+   "max_wine_l_per_t": 650
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/22",
+    "title": "Appellation of origin specification: Bolnisi",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
+  ]
  }
 }

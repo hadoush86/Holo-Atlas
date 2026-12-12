@@ -159,13 +159,17 @@ function glanceBlock(r, c, gn) {
   const cl = r.classification, st = r.styles, g = r.grapes, sm = r.sommelier;
   const rows = [];
   rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
-  if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(esc).join(', ')}</dd>`);
+  if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
+  if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);
   if (st?.eu_categories?.length) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
   if (main) rows.push(`<dt>Main grapes</dt><dd>${main.map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   else if (g?.permitted?.length) rows.push(`<dt>Grapes</dt><dd>${g.permitted.length} permitted (list below)</dd>`);
   return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${sm?.note ? `<h2>Sommelier's note</h2><p>${esc(sm.note.beginner)}</p>` : ''}`;
 }
+const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
+/** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
+const typeLabel = t => (COLOUR_WORD[t.colour] || t.colour || '') + (t.sweetness ? ', ' + t.sweetness : '');
 const STYLE_WORD = { 'Wine': 'Still wine', 'Sparkling wine': 'Sparkling wine', 'Quality sparkling wine': 'Quality sparkling wine', 'Liqueur wine': 'Fortified (liqueur) wine',
   'Wine of overripe grapes': 'Wine from overripe grapes', 'Wine from raisined grapes': 'Wine from dried grapes', 'Semi-sparkling wine': 'Semi-sparkling wine' };
 /** The level as shown: France's EU PDOs all read AOC/AOP (audit E1: one term, not two); a GI known only from the UK
@@ -205,6 +209,12 @@ function keyRules(r) {
       ${ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}</dd>`
         : ru.max_yield_kg_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_kg_ha.toLocaleString('en')} kg of grapes/ha</dd>` : ''}
       ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
+      ${ru.max_yield_by_variety?.length ? `<dt>Maximum yield</dt><dd>${ru.max_yield_by_variety.map(v => `${esc(v.variety)} ${v.kg_ha.toLocaleString('en')} kg/ha`).join('; ')}</dd>` : ''}
+      ${ru.max_wine_l_per_t != null ? `<dt>Maximum wine</dt><dd>${ru.max_wine_l_per_t} litres per tonne of grapes</dd>` : ''}
+      ${ru.max_wine_l_per_ha != null ? `<dt>Maximum wine</dt><dd>${ru.max_wine_l_per_ha.toLocaleString('en')} litres per hectare</dd>` : ''}
+      ${st?.types?.some(t => t.sugar) ? `<dt>Sugar in the wine</dt><dd>${st.types.filter(t => t.sugar).map(t => `${esc(typeLabel(t))}: ${esc(t.sugar)}`).join('; ')}</dd>` : ''}
+      ${typeof ru.min_alcohol === 'string' ? `<dt>Minimum alcohol</dt><dd>${esc(ru.min_alcohol)}</dd>` : ''}
+      ${ru.method ? `<dt>Winemaking</dt><dd>${esc(ru.method)}</dd>` : ''}
       ${ru.irrigation ? `<dt>Irrigation</dt><dd>${esc(irrigationText(ru.irrigation, r.country))}</dd>` : ''}`;
   return rows.trim() ? `<h2>Key rules</h2><dl>${rows}</dl>` : '';
 }

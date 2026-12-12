@@ -71,6 +71,7 @@
         "sparkling": {"type": "array", "items": {"enum": ["traditional", "tank", "ancestral", "transfer", "carbonation"]}},
         "fortified": {"type": "boolean"},
         "sweet": {"type": "array", "items": {"enum": ["botrytis", "passito", "icewine", "late_harvest", "fortified_sweet", "vin_de_paille", "other"]}},
+        "types": {"type": "array", "description": "Wine types as the national specification names them (colour plus sweetness or style), sugar in g/l as written", "items": {"type": "object", "required": ["colour"], "properties": {"colour": {"enum": ["red", "white", "rose", "orange"]}, "sweetness": {"type": "string"}, "sugar": {"type": "string"}}}},
         "rules": {
           "type": "object",
           "properties": {
@@ -78,7 +79,14 @@
             "max_yield_hl_ha": {"type": ["number", "null"]},
             "ageing": {"type": "array", "items": {"type": "object", "required": ["term", "rule"], "properties": {"term": {"type": "string"}, "rule": {"type": "string"}}}},
             "must_weight": {"type": "array", "items": {"type": "object", "required": ["term", "value", "unit"], "properties": {"term": {"type": "string"}, "value": {"type": "number"}, "unit": {"enum": ["Oechsle", "KMW", "Baume", "g/L sugar", "% potential alcohol"]}}}},
-            "harvest": {"type": "string"}
+            "harvest": {"type": "string"},
+            "max_yield_kg_ha": {"type": ["number", "null"]},
+            "max_yield_by_variety": {"type": "array", "items": {"type": "object", "required": ["variety", "kg_ha"], "properties": {"variety": {"type": "string"}, "kg_ha": {"type": "number"}}}},
+            "max_wine_l_per_t": {"type": "number"},
+            "max_wine_l_per_ha": {"type": "number"},
+            "min_alcohol": {"type": "string", "description": "Minimum alcohol as the specification states it, per type where it differs"},
+            "method": {"type": "string"},
+            "note": {"type": "string"}
           }
         },
         "sources": {"$ref": "common.schema.json#/$defs/sources"}
