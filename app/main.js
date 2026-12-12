@@ -9,6 +9,7 @@ import { getJSON, esc, makeUTM, reducedMotion } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
+import * as Fav from './favs.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -51,7 +52,9 @@ const requestRender = () => { state.dirty = true; };
 
 camera = new THREE.PerspectiveCamera(40, 1, 0.001, 100);
 const HOME = ll2v(10, 35, 3.0); // opening view over Europe / North Africa
-camera.position.copy(HOME);
+// opening: start far out over the Atlantic and sweep in to Europe on the first globe view
+let intro = !reducedMotion();
+camera.position.copy(intro ? ll2v(-55, 12, 5.8) : HOME);
 
 function setupControls() {
   controls?.dispose();
@@ -59,20 +62,27 @@ function setupControls() {
   controls.enableDamping = !reducedMotion();
   controls.dampingFactor = 0.065; // a little glide after a flick, but it settles quickly
   controls.addEventListener('change', () => { tuneGlobeSpeed(); requestRender(); });
-  controls.addEventListener('start', () => cancelAnim());
+  controls.addEventListener('start', () => { cancelAnim(); grab.stop(); });
 }
 
 // ---------------------------------------------------------------- render loop (on demand, paused when hidden)
-let frames = [], last = performance.now();
+let frames = [], last = performance.now(), ctlAcc = 0, ctlLast = performance.now();
 function loop(t) {
   requestAnimationFrame(loop);
   if (state.paused) return;
   if (state.anim) { state.anim(t); state.dirty = true; }
-  if (controls?.enableDamping && controls.update()) state.dirty = true;
+  if (grab.step(t)) state.dirty = true;
+  // OrbitControls damping is per frame; step it at a fixed 60 Hz so a flick glides the same distance on a 30, 60 or
+  // 120 Hz screen (phones vary their refresh rate, which made the motion feel inconsistent)
+  if (controls?.enableDamping) {
+    ctlAcc = Math.min(ctlAcc + (t - ctlLast), 100); ctlLast = t;
+    while (ctlAcc >= 16.67) { if (controls.update()) state.dirty = true; ctlAcc -= 16.67; }
+  }
   if (!state.dirty) { last = t; return; }
   state.dirty = false;
   const scene = state.level === 'region' && state.terrainScene ? state.terrainScene : globe?.scene;
   if (!scene) return;
+  if (scene === globe?.scene) globe.tick(camera);
   renderer.render(scene, camera);
   placeLabels();
   placeCountryLabels();
@@ -134,6 +144,67 @@ function fly(toPos, toTarget, ms, plain = false) {
   });
 }
 
+/** Globe drag: the point you touch stays under your finger at every zoom (as in Maps), instead of a fixed
+ *  degrees-per-pixel rate. Release glides on with a time-based decay (same feel at any frame rate). */
+const grab = (() => {
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), sphere = new THREE.Sphere(new THREE.Vector3(), 1);
+  let id = null, p0 = null, hist = [], vel = null, tPrev = 0;
+  const on = () => state.level !== 'region';
+  function surf(e) {
+    const r = canvas.getBoundingClientRect();
+    ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ndc, camera);
+    const hit = ray.ray.intersectSphere(sphere, new THREE.Vector3());
+    if (hit) return hit.normalize();
+    // off the globe: use the nearest point of the rim, so dragging past the edge still turns it
+    const c = ray.ray.closestPointToPoint(new THREE.Vector3(), new THREE.Vector3());
+    return c.lengthSq() ? c.normalize() : null;
+  }
+  function rotate(q) {
+    camera.position.applyQuaternion(q);
+    const lat = Math.asin(THREE.MathUtils.clamp(camera.position.y / camera.position.length(), -1, 1));
+    if (Math.abs(lat) > 1.45) { camera.position.applyQuaternion(q.invert()); return; } // stay off the poles
+    camera.lookAt(0, 0, 0); controls.update(); requestRender();
+  }
+  const pointers = new Set();
+  canvas.addEventListener('pointerdown', e => {
+    pointers.add(e.pointerId); vel = null;
+    if (!on() || pointers.size > 1) { id = null; return; }
+    cancelAnim(); id = e.pointerId; p0 = surf(e); hist = [];
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (e.pointerId !== id || !p0 || pointers.size > 1) return;
+    const p1 = surf(e); if (!p1) return;
+    // turning the camera by (p1 -> p0) brings the touched point back under the finger
+    const q = new THREE.Quaternion().setFromUnitVectors(p1, p0);
+    rotate(q);
+    hist.push([performance.now(), q.clone()]); if (hist.length > 6) hist.shift();
+    p0 = surf(e) || p0;
+  });
+  const up = e => {
+    pointers.delete(e.pointerId);
+    if (e.pointerId !== id) return; id = null;
+    const now = performance.now(), recent = hist.filter(h => now - h[0] < 90);
+    if (recent.length >= 2 && !reducedMotion()) {
+      const dt = (recent.at(-1)[0] - recent[0][0]) || 16;
+      const q = new THREE.Quaternion(); recent.forEach(h => q.premultiply(h[1]));
+      const ax = new THREE.Vector3(q.x, q.y, q.z), s = ax.length();
+      if (s > 1e-6) { const ang = 2 * Math.atan2(s, q.w); vel = { axis: ax.normalize(), w: Math.min(ang / dt, 0.006) }; tPrev = now; }
+    }
+  };
+  canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
+  return {
+    stop() { vel = null; },
+    step(t) {
+      if (!vel || !on()) { vel = null; return false; }
+      const dt = Math.min(t - tPrev, 50); tPrev = t;
+      vel.w *= Math.exp(-dt / 260); // glide time constant ~0.26 s
+      if (vel.w < 0.00002) { vel = null; return false; }
+      rotate(new THREE.Quaternion().setFromAxisAngle(vel.axis, vel.w * dt));
+      return true;
+    } };
+})();
+
 /** Drag sensitivity that follows altitude: near the surface one finger-width moves a few kilometres, not a continent. */
 function tuneGlobeSpeed() {
   if (state.level === 'region') return;
@@ -143,6 +214,7 @@ function tuneGlobeSpeed() {
 }
 
 function globeLimits() {
+  controls.enableRotate = false; // one-finger drag is handled by grab (point stays under the finger)
   controls.minDistance = 1.08; controls.maxDistance = 6; controls.enablePan = false;
   controls.zoomToCursor = false; controls.panSpeed = 1;
   tuneGlobeSpeed();
@@ -171,13 +243,16 @@ async function showGlobe() {
   globeLimits(); controls.target.set(0, 0, 0);
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
   const dist = Math.max(camera.position.length(), 2.8);
-  await fly(camera.position.clone().normalize().multiplyScalar(dist), new THREE.Vector3());
+  const to = intro ? HOME.clone() : camera.position.clone().normalize().multiplyScalar(dist);
+  const introMs = intro ? 2600 : undefined; intro = false;
+  await fly(to, new THREE.Vector3(), introMs);
   const cs = await getJSON('data/web/countries.json');
   const wine = cs; // countries without current wine production are left out at build time
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a dot on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
     Gold dots open in 3D: ${(globe?.regions || []).filter(r => r.tile).length} regions so far.</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
+    ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
     <h2>Start with a classic</h2>
     ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
@@ -196,10 +271,12 @@ async function showCountry(iso) {
   const bb = globe.countryBBox(iso);
   if (bb) {
     const lon = (bb[0] + bb[2]) / 2, lat = (bb[1] + bb[3]) / 2, span = Math.max(bb[2] - bb[0], bb[3] - bb[1]);
-    const d = THREE.MathUtils.clamp(1 + span / 38, 1.18, 3.2);
+    // portrait phones see less width: back off so the whole wine area fits
+    const d = THREE.MathUtils.clamp(1 + span / 38 / THREE.MathUtils.clamp(camera.aspect * 1.6, 0.6, 1), 1.18, 3.2);
     await fly(ll2v(lon, lat, d), new THREE.Vector3());
   }
-  setSheet(await countrySheet(iso), (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name);
+  const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
+  setSheet(await countrySheet(iso), cname, ['c', iso, cname]);
   const regs = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy);
   setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${r.tr || r.local}, ${r.lvl}` })));
   crumbs([[iso, `#/c/${iso}`]]);
@@ -223,7 +300,7 @@ async function showRegion(id) {
       const bb = globe?.countryBBox(r.c);
       if (bb) await fly(ll2v((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, THREE.MathUtils.clamp(1 + Math.max(bb[2] - bb[0], bb[3] - bb[1]) / 38, 1.18, 3.2)), new THREE.Vector3());
     }
-    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local);
+    setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local, ['r', id, r.tr || r.local]);
     crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
     return;
   }
@@ -246,7 +323,7 @@ async function showRegion(id) {
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
-  setSheet(compareBtn(id) + await regionSheet(id, tile.meta), r.tr || r.local);
+  setSheet(compareBtn(id) + await regionSheet(id, tile.meta), r.tr || r.local, ['r', id, r.tr || r.local]);
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
   crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
   setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
@@ -291,6 +368,7 @@ async function buildTerrainScene(tile, r, regs) {
   const span = Math.max(tile.W, tile.H) * tile.meta.grid.res_m;
   const zc = ((tile.meta.z_range_m[0] + tile.meta.z_range_m[1]) / 2) * tile.meta.exaggeration;
   camera.near = span / 2000; camera.far = span * 8; camera.updateProjectionMatrix();
+  controls.enableRotate = true; grab.stop();
   controls.minDistance = span * 0.03; controls.maxDistance = span * 2.2; controls.enablePan = true;
   controls.maxPolarAngle = Math.PI * 0.47; controls.screenSpacePanning = false;
   // calmer hand-feel on the terrain: slower orbit and pinch, zoom towards the finger or pointer
@@ -402,12 +480,32 @@ canvas.addEventListener('pointerup', e => {
 });
 
 // ---------------------------------------------------------------- sheet, mode, crumbs, about
-function setSheet(html, title) {
+function setSheet(html, title, fav) {
   sheetBody.innerHTML = html;
+  sheetBody.classList.remove('enter'); void sheetBody.offsetWidth; sheetBody.classList.add('enter'); // content eases in
+  // star in the page title: [kind, id, name]
+  if (fav) { const h = sheetBody.querySelector('h1'); if (h) { h.classList.add('with-star'); h.insertAdjacentHTML('beforeend', Fav.starButton(...fav)); } }
   sheetBody.scrollTop = 0;
   document.title = title && title !== 'Terroir Atlas' ? `${title} · Terroir Atlas` : 'Terroir Atlas';
 }
-sheetBody.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) location.hash = b.dataset.go; });
+sheetBody.addEventListener('click', e => {
+  const st = e.target.closest('[data-fav]');
+  if (st) {
+    e.stopPropagation();
+    const added = Fav.toggle(st.dataset.fav, st.dataset.favId, st.dataset.favName);
+    sheetBody.querySelectorAll(`[data-fav="${st.dataset.fav}"][data-fav-id="${CSS.escape(st.dataset.favId)}"]`).forEach(Fav.paintStar);
+    st.classList.remove('pop'); void st.offsetWidth; st.classList.add('pop');
+    navigator.vibrate?.(added ? 12 : 6);
+    statusEl.textContent = added ? 'Added to favourites' : 'Removed from favourites';
+    setTimeout(() => { if (statusEl.textContent.endsWith('favourites')) statusEl.textContent = ''; }, 1800);
+    if (location.hash === '#/fav' && !added) setSheet(Fav.favSheet(), 'Favourites');
+    return;
+  }
+  const b = e.target.closest('[data-go]'); if (b) location.hash = b.dataset.go;
+});
+const syncFavBadge = () => { $('#fav-badge').hidden = !Fav.list().length; };
+Fav.onChange(syncFavBadge); syncFavBadge();
+$('#btn-fav').addEventListener('click', () => { location.hash = location.hash === '#/fav' ? '#/' : '#/fav'; });
 const sheet = $('#sheet');
 new ResizeObserver(() => frameVisible()).observe(sheet);
 sheet.addEventListener('transitionend', frameVisible);
@@ -570,11 +668,18 @@ function leaveTerrain() {
 // ---------------------------------------------------------------- router
 async function route() {
   const h = location.hash || '#/';
+  if (h !== '#/' && h !== '#') { if (intro) camera.position.copy(HOME); intro = false; }
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
     if (h === '#/help') {
       endProfile(); leaveTerrain();
       setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]);
+      sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
+      return;
+    }
+    if (h === '#/fav') {
+      endProfile(); leaveTerrain();
+      setSheet(Fav.favSheet(), 'Favourites'); crumbs([['Favourites', h]]);
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
       return;
     }
@@ -591,7 +696,8 @@ async function route() {
     else if (kind === 'g') {
       leaveTerrain();
       const g = decodeURIComponent(id);
-      setSheet(await grapeSheet(g), g);
+      const gh = await grapeSheet(g);
+      setSheet(gh, g, ['g', g, (gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&')]);
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
       crumbs([['Grapes', '#/'], [g, h]]);
     } else await showGlobe();

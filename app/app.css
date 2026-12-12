@@ -224,3 +224,24 @@ table.cmp thead .link { display: block; font-size: 12px; font-weight: 400; color
 .profile .pstats { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
 .icon-btn.sm { min-width: 36px; min-height: 36px; font-size: 18px; position: absolute; right: 4px; top: 4px; }
 @media (max-width: 719px) { .profile { bottom: auto; top: calc(var(--top) + var(--safe-t) + 112px); } }
+
+/* favourites */
+h1.with-star { display: flex; align-items: flex-start; gap: 8px; }
+.fav-star { margin-left: auto; flex: none; width: var(--tap); height: var(--tap); border-radius: 50%; border: 0; background: transparent;
+  color: var(--muted); display: grid; place-items: center; cursor: pointer; transition: color .2s var(--ease), transform .2s var(--ease); }
+.fav-star.on { color: #f2b33d; }
+.fav-star:active { transform: scale(.88); }
+.fav-star.pop { animation: fav-pop .42s var(--ease); }
+@keyframes fav-pop { 0% { transform: scale(.7); } 55% { transform: scale(1.25); } 100% { transform: scale(1); } }
+.fav-row { display: flex; align-items: center; gap: 4px; }
+.fav-row .rowbtn { flex: 1; min-width: 0; }
+.empty-fav { text-align: center; color: var(--muted); padding: 24px 12px; }
+.empty-fav svg { width: 40px; height: 40px; opacity: .6; }
+@media (prefers-reduced-motion: reduce) { .fav-star.pop { animation: none; } }
+
+/* sheet content eases in on each new page: a short rise and fade, staggered by block */
+#sheet-body.enter > * { animation: sheet-in .38s var(--ease) both; }
+#sheet-body.enter > :nth-child(2) { animation-delay: .03s; } #sheet-body.enter > :nth-child(3) { animation-delay: .06s; }
+#sheet-body.enter > :nth-child(4) { animation-delay: .09s; } #sheet-body.enter > :nth-child(n+5) { animation-delay: .12s; }
+@keyframes sheet-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { #sheet-body.enter > * { animation: none; } }

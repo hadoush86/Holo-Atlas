@@ -16,7 +16,7 @@ function steps() {
         <b aria-hidden="true">${t ? '🤏' : '⚙️'}</b><span>${t ? 'Pinch' : 'Scroll'} to zoom. Turning slows down as you get closer, so you can aim.</span>
         <b aria-hidden="true">👆</b><span>${t ? 'Tap' : 'Click'} a country or a dot to fly there.</span></div>
         <p>Dots: <b style="color:var(--accent)">gold</b> regions have 3D terrain; <b style="color:var(--wine)">pink</b> are protected appellations
-        (EU PDO, New Zealand GI); <b style="color:var(--link)">blue</b> are other official regions.</p>` },
+        (EU PDO, New Zealand GI); <b style="color:var(--link)">blue</b> are other official regions. Sub-regions appear as you zoom in. Tap the ☆ on any page to keep it in your favourites.</p>` },
     { ill: '⛰️', title: 'Walk the terrain',
       body: `<div class="gest">
         <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'One finger' : 'Left-drag'} orbits around the vineyards.</span>
@@ -97,6 +97,9 @@ export function guideHTML() {
     <li><b style="color:var(--accent)">Gold dots</b>: regions with 3D terrain ready to open.</li>
     <li><b style="color:var(--wine)">Pink dots</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
     <li><b style="color:var(--link)">Blue dots</b>: other official regions and geographical indications.</li>
+    <li>From afar only the main regions show; their sub-regions and villages appear as you zoom in.</li>
+    <li>Drag the globe: the spot under your finger follows it. Flick to let it glide.</li>
+    <li><b>☆ Favourites</b>: tap the star on a country, region or grape page; the star button at the top lists them. They stay on this device.</li>
     <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only. The United States, Spain and Australia are not covered by project rule.</li>
   </ul>
 
