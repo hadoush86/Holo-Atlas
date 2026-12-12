@@ -271,6 +271,8 @@ def main():
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--skip-country", nargs="*", default=[])
     ap.add_argument("--skip-tile", nargs="*", default=[], help="leave these tile ids out (e.g. one too large to bake in one go)")
+    ap.add_argument("--max-extent-km", type=float, default=None, help="skip tiles wider than this (bake those with fewer workers: they need several GB of memory each)")
+    ap.add_argument("--min-extent-km", type=float, default=None, help="only tiles at least this wide")
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
     ap.add_argument("--skip-vineyards", action="store_true", help="bake without the OSM vineyard layer (marked for --refresh-vineyards)")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
@@ -312,6 +314,8 @@ def main():
         if a.only and t["id"] not in a.only:
             continue
         if t["id"] in a.skip_tile:
+            continue
+        if (a.max_extent_km and t["extent_km"] > a.max_extent_km) or (a.min_extent_km and t["extent_km"] < a.min_extent_km):
             continue
         if t["country"] in a.skip_country or (a.country and t["country"] not in a.country):
             continue
