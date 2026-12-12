@@ -76,3 +76,29 @@ the national legal sites (the network refuses those hosts). So these were not do
 - Grape roles for Bordeaux VIFA varieties and accessory grapes (E3): need the cahiers.
 - Decide whether to replace the Chianti Classico outline with the 8-municipality union (same communes as Vin Santo
   del Chianti Classico) or wait for the official delimitation.
+
+## More trusted sources (proposed 12 Dec, not yet used)
+
+Picked for open licences and official issuers. None is fetched yet: the cloud workspace's network does not reach
+these hosts unless they are allowed (or run from the Claude Code session on Hadoush's machine). Cite the source and
+access date on every page that uses them, as now.
+
+1. **EU Official Journal C series on EUR-Lex** (eur-lex.europa.eu). Publications of wine PDO/PGI registrations and
+   amendments, with the single document in English (example: C/2025/201, Entre-Deux-Mers amendment PDO-FR-A0406-AM04:
+   colour, sugar limits, varieties, yields per colour, area). Licence: CC BY 4.0 under Commission Decision 2011/833/EU
+   as amended. Fixes: official English text where the translation cache has none (pending translations), style and
+   sweetness (addition 3, with Regulation (EU) 2019/33 Annex III terms), yields per colour and conditions (E4,
+   addition 4).
+2. **INAO open data on data.gouv.fr** (Licence Ouverte / Open Licence 2.0). Datasets "Aires et produits AOC/AOP et
+   IGP", "Référentiel des produits sous SIQO" and "Aires géographiques des AOC/AOP" (communes by INSEE code), beside
+   the parcel delimitation already used. Fixes, to be confirmed against the files: French national tier and product
+   names (addition 1, E1), Burgundy premier cru and Chablis climat names (E2, addition 5, "Les Petis Monts" spelling),
+   commune lists to check municipal outlines. Rules with conditions still need the cahiers (Journal officiel).
+3. **UK GI register product specifications** (www.gov.uk, files on assets.publishing.service.gov.uk). English
+   specifications, including Georgia's PDOs filed by the National Wine Agency (Khvanchkara: red, naturally
+   semi-sweet, 30-45 g/l sugar, Aleksandrouli and Mujuretuli, 7 t/ha) and EU names such as Prosecco. Licence: Open
+   Government Licence v3.0. Fixes: Georgia style and sweetness (E7, addition 8). For EU names the UK copy may be older
+   than the current EU version, so use it only where EUR-Lex has nothing newer and show its date.
+
+Not proposed: VIVC (JKI copyright, no open licence; ask JKI for permission first). Italy's disciplinari are official
+acts and usable, but masaf.gov.it is blocked here; the Gazzetta Ufficiale texts are the fallback.
