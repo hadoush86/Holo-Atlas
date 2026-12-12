@@ -10,6 +10,7 @@ import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
 import * as Fav from './favs.js';
+import { startEntry, cancelEntry, stampCode, stampYear } from './entry.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -285,11 +286,25 @@ async function showCountry(iso) {
   crumbs([[iso, `#/c/${iso}`]]);
 }
 
+async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
 async function showRegion(id) {
   endProfile();
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
+  const cn = await countryName(r.c);
+  // wine-label entry effect while the camera flies in (needs the 3D view; off under reduced motion)
+  let fx = null;
+  if (renderer && r.xy) {
+    const cl = await getJSON(`data/regions/${id}.json`).then(d => d.classification).catch(() => null);
+    if (state.region !== id) return;
+    fx = startEntry($('#stage'), { id, name: r.tr || r.local, country: cn, code: stampCode(r.lvl, r.eu), year: stampYear(cl), reduced: reducedMotion() });
+  }
+  const flyIn = (to) => {
+    const ms = fx ? Math.round(fx.T * 0.45) : undefined;
+    const p = fly(to, new THREE.Vector3(), ms);
+    return fx ? Promise.race([p, fx.skipped.then(() => { cancelAnim(); camera.position.copy(to); controls.update(); requestRender(); })]) : p;
+  };
   state.region = id; state.country = r.c;
   globe?.setHighlight(r.c);
   if (!r.tile || !renderer) {
@@ -299,8 +314,8 @@ async function showRegion(id) {
     $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
     globeLimits();
     setSheet(compareBtn(id) + await regionSheet(id, null), r.tr || r.local, ['r', id, r.tr || r.local]);
-    crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
-    if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.12), new THREE.Vector3());
+    crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
+    if (r.xy) { await flyIn(ll2v(r.xy[0], r.xy[1], 1.12)); fx?.lift(); }
     else { // no mapped point yet: frame the country instead of leaving the globe where it was
       const bb = globe?.countryBBox(r.c);
       if (bb) await fly(ll2v((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, THREE.MathUtils.clamp(1 + Math.max(bb[2] - bb[0], bb[3] - bb[1]) / 38, 1.18, 3.2)), new THREE.Vector3());
@@ -309,26 +324,33 @@ async function showRegion(id) {
   }
   // fly in on the globe first, then switch to the terrain scene
   state.level = 'country';
-  if (r.xy) await fly(ll2v(r.xy[0], r.xy[1], 1.06), new THREE.Vector3());
-  statusEl.textContent = 'Loading terrain…';
+  const tileP = tiles.get(r.tile); // load while flying
+  tileP.catch(() => {});
+  if (r.xy) await flyIn(ll2v(r.xy[0], r.xy[1], 1.06));
+  if (state.region !== id) return;
+  if (!fx) statusEl.textContent = 'Loading terrain…';
   let tile;
-  try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); showError('The 3D terrain did not load. Check your connection and try again.'); return; }
+  try { tile = await tileP; } catch (e) { fx?.remove(); console.error('Terrain failed', r.tile, e); showError('The 3D terrain did not load. Check your connection and try again.'); return; }
   statusEl.textContent = '';
-  if (state.region !== id) return; // user navigated away meanwhile
+  if (state.region !== id) { fx?.remove(); return; } // user navigated away meanwhile
+  if (fx) await fx.ready(); // the terrain appears under the label as it lifts away
   state.tile = tile;
   const fade = !reducedMotion();
   if (fade) { canvas.classList.add('fade'); await new Promise(r => setTimeout(r, 200)); }
   await buildTerrainScene(tile, r, regs);
+  fx?.lift();
   if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
   $('#toolbar').hidden = false;
+  $('#btn-up').textContent = `‹ ${cn}`; $('#btn-up').setAttribute('aria-label', `Back to ${cn}`);
+  $('#btn-up').onclick = () => { location.hash = `#/c/${r.c}`; };
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
   setSheet(compareBtn(id) + await regionSheet(id, tile.meta), r.tr || r.local, ['r', id, r.tr || r.local]);
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
-  crumbs([[r.c, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
+  crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
   setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
 }
 
@@ -584,7 +606,16 @@ function crumbs(list) {
   $('#crumbs').innerHTML = [['World', '#/'], ...list].map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join(' › ');
   $('#btn-back').hidden = list.length === 0;
 }
+// each history entry is stamped with how deep into this visit it is, so Back only goes back inside the app
+function stampHistory() {
+  const st = history.state;
+  if (st && typeof st.taDepth === 'number') { navDepth = st.taDepth; return; }
+  navDepth = navStamped ? navDepth + 1 : 0; navStamped = true;
+  try { history.replaceState({ ...(st || {}), taDepth: navDepth }, ''); } catch {}
+}
+let navDepth = 0, navStamped = false;
 $('#btn-back').addEventListener('click', () => {
+  if (navDepth > 0) { history.back(); return; }
   if (state.level === 'region' || state.region) location.hash = state.country ? `#/c/${state.country}` : '#/';
   else location.hash = '#/';
 });
@@ -718,7 +749,7 @@ function leaveTerrain() {
 let routeSeq = 0;
 async function route() {
   const h = location.hash || '#/', seq = ++routeSeq;
-  clearStatus();
+  stampHistory(); clearStatus(); cancelEntry();
   if (h !== '#/' && h !== '#') { if (intro) camera.position.copy(HOME); intro = false; }
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
@@ -750,7 +781,7 @@ async function route() {
       const gh = await grapeSheet(g);
       setSheet(gh, g, ['g', g, (gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&')]);
       sheet.classList.add('expanded'); sheet.classList.remove('collapsed');
-      crumbs([['Grapes', '#/'], [g, h]]);
+      crumbs([['Grapes', '#/f'], [(gh.match(/<h1>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&'), h]]);
     } else await showGlobe();
   } catch (e) {
     console.error('Route failed', h, e);
