@@ -131,6 +131,17 @@ UK_FIX = {"puemo": "peumo", "san clamente": "san clemente", "maria pinto": "mari
           "valle de aconcagua": "valle del aconcagua", "valle de valle de san antonio": "valle de san antonio"}
 
 
+
+def year_created(by):
+    """Audit E7 CHECK: an amending decree's year is not the year a unit was created. Only units whose text is still
+    the 1994 original get 1994; for the rest the consolidated text does not show when the name first appeared."""
+    if by == "D.464/1994":
+        return {"value": 1994, "unit": "year", "sources": [SRC], "note": "Named in the original text of Decreto 464 of 1994."}
+    return {"value": None, "unit": "year", "sources": [SRC],
+            "note": f"The current text for this unit was set by {by.replace('D.', 'Decreto ').replace('/', ' of ')}. The consolidated "
+                    "text does not show whether the name was already in the 1994 decree, so the year it was first named is not "
+                    "sourced yet. The zoning system itself dates from Decreto 464 of 1994."}
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", unidecode(s).lower()).strip("-")
 
@@ -157,9 +168,7 @@ def cl_records(uk_rows=(), uk_meta=None):
                "classification": {"scheme": "Chile: Decreto 464 de 1994 (zonificación vitícola / denominación de origen)",
                                   "level": level, "eu_type": None, "register_id": f"D.464/1994 Art. {'3 bis' if level == DOE else '1'}",
                                   "status": "registered",
-                                  "year_created": {"value": int(by.split("/")[1]), "unit": "year", "sources": [SRC],
-                                                   "note": f"Year of the decree that set the current text for this unit ({by}); "
-                                                           "the zoning itself dates from Decreto 464 of 1994."},
+                                  "year_created": year_created(by),
                                   "governing_body": "Ministerio de Agricultura; Servicio Agrícola y Ganadero (SAG) controls use",
                                   "status_note": f"Legal limit: {limit}."},
                "identity_sources": [SRC],
