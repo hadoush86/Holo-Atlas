@@ -25,7 +25,7 @@
         "eu_protection_date": {"type": "string", "format": "date", "description": "Date of EU protection in eAmbrosia; NOT the national creation date"},
         "cross_border": {"type": "array", "items": {"type": "string"}},
         "status_note": {"type": "string"},
-        "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification"]},
+        "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification", "unregulated"], "description": "unregulated = wine-growing area or producer site in a country with no wine appellation law, named in secondary sources"},
         "year_created": {"$ref": "common.schema.json#/$defs/measured"},
         "spec_version": {"type": "object", "required": ["text", "sources"], "properties": {"text": {"type": "string"}, "year": {"type": "integer"}, "note": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
         "governing_body": {"type": ["string", "null"]},

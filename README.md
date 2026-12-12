@@ -3,7 +3,7 @@
 Mobile-first web app showing the world's wine-producing countries and regions on real 3D terrain
 (Sentinel-2 true colour over Copernicus DEM), with sourced data on grapes, soils, climate and wine law.
 
-**Excluded by project rule:** United States, Spain and Australia (all states, regions and territories). Grapes that
+**Excluded by project rule:** United States, Spain, Australia and Israel (all states, regions and territories). Grapes that
 originate there still appear in the grape encyclopedia with their true origin.
 
 ## Layout

@@ -3,12 +3,20 @@ import { getJSON, esc, fmt, srcList } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 
 const STATUS_TXT = {
-  wine: 'Wine-producing country (OIV records wine production).',
-  wine_unverified: 'Listed as wine-producing; OIV records no wine production. National source still to be attached.',
+  wine: 'Wine-producing country.',
+  wine_unverified: 'Listed as wine-producing; OIV records no wine production.',
   viticulture_only: 'OIV records vineyards (mainly table or drying grapes) but no wine production.',
   historical_wine: 'Historical wine culture; no current commercial wine production.',
 };
-const PENDING = '<p class="note">Not yet sourced. This section is filled from official specifications and reviewed by the lead wine authority in Phase 4.</p>';
+const NO_GRAPES = '<p class="note">No permitted-variety list for this area in the sources loaded so far.</p>';
+const NO_TEXT = '<p class="note">No official description of this area is available yet. Texts here come only from the official product specification (the EU single document) or from reviewed sources; nothing is written by hand.</p>';
+const LANG_EN = { de: 'German', it: 'Italian', fr: 'French', el: 'Greek', pt: 'Portuguese', ro: 'Romanian', hu: 'Hungarian', cs: 'Czech', sk: 'Slovak', sl: 'Slovenian', bg: 'Bulgarian', nl: 'Dutch', da: 'Danish', pl: 'Polish', es: 'Spanish', sv: 'Swedish', lt: 'Lithuanian', et: 'Estonian', lv: 'Latvian', hr: 'Croatian', en: 'English' };
+function officialText(t) {
+  const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
+  const lang = LANG_EN[t.lang] || t.lang;
+  return `${paras}${t.machine_translated ? `<p class="note">Machine translation (offline) of the official ${esc(lang)} text. Wording may be awkward; the original is authoritative.</p>
+    <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>` : ''}${srcList(t.sources)}`;
+}
 
 let regionsP = null;
 const regions = () => (regionsP ||= getJSON('data/web/regions.json'));
@@ -16,7 +24,7 @@ const countries = () => getJSON('data/web/countries.json');
 
 function regionButton(r, cname) {
   const n = r.tr || r.local;
-  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : ''}
+  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : r.en && r.en !== n ? ` <span class="src">${esc(r.en)}</span>` : ''}
     <span class="src"> · ${esc(r.lvl)}${r.st !== 'registered' ? ' (' + esc(r.st) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
 }
 
@@ -88,7 +96,7 @@ function soilBlock(soil) {
   const s = soil.summary, top = s.wrb_shares.filter(x => x.share_pct >= 1);
   return `<h2>Soil (modelled)</h2>
     <p class="beginner-only">Satellite-and-model soil map: mostly ${top.slice(0, 2).map(x => `<b>${esc(x.class)}</b>`).join(' and ')}.
-      Local vineyard soils (for example slate, schist or terraces) need the geological description, coming in Phase 4.</p>
+      Local vineyard soils (for example slate, schist or terraces) need a geological source, which is not loaded yet.</p>
     <dl class="expert-only">
       <dt>WRB groups</dt><dd>${top.map(x => `${esc(x.class)} ${x.share_pct}%`).join(', ')}</dd>
       ${['clay', 'sand', 'silt', 'phh2o', 'soc'].map(k => s[k]?.mean != null ? `<dt>${esc(s[k].label)}</dt><dd>${s[k].mean} ${esc(s[k].unit)} (p10–p90 ${s[k].p10}–${s[k].p90}), ${esc(s[k].depth)}</dd>` : '').join('')}
@@ -108,7 +116,7 @@ const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 
 function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
-  if (!g && !st) return `<h2>Grapes, styles and rules</h2>${PENDING}`;
+  if (!g && !st) return `<h2>Grapes, styles and rules</h2>${NO_GRAPES}`;
   const ru = st?.rules || {};
   return `${g ? `<h2>Permitted grapes${g.permitted ? ` (${g.permitted.length})` : ''}</h2>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, gn[x]?.[0] || x.replace(/-/g, ' ')]).sort((a, b) => a[1].localeCompare(b[1]))
@@ -127,6 +135,9 @@ function grapeBlock(r, gn = {}) {
 function contentBlocks(r) {
   const out = [];
   const so = r.soil, cl = r.climate, tp = r.topography, hi = r.history, hl = r.highlights, sm = r.sommelier, ru = r.styles?.rules;
+  const ot = r.official_texts;
+  if (ot?.wine) out.push(`<h2>The wine (official description)</h2>${officialText(ot.wine)}`);
+  if (ot?.link) out.push(`<h2>Link to the place: history and land (official)</h2>${officialText(ot.link)}`);
   if (sm?.note) out.push(`<h2>Sommelier's note</h2><p class="beginner-only">${esc(sm.note.beginner)}</p><p class="expert-only">${esc(sm.note.expert)}</p>`);
   if (so?.main) out.push(`<h2>Soils and geology</h2><ul class="list">${[...so.main, ...(so.secondary || [])].map(u =>
       `<li><b>${esc(u.plain)}</b>${u.geological_age ? ` · ${esc(u.geological_age)}` : ''}${u.origin ? `<span class="expert-only">${esc(u.origin)}</span>` : ''}</li>`).join('')}</ul>
@@ -174,7 +185,7 @@ function contentBlocks(r) {
   if (hi) out.push(`<h2>History</h2><p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}
       ${hi.expert_note ? `<p class="note expert-only">${esc(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
   if (hl) out.push(`<h2>Highlights</h2><p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${esc(hl.note)}</p>` : ''}`);
-  if (!out.length) return `<h2>History, highlights and food</h2>${PENDING}<h2>Sommelier</h2>${PENDING}`;
+  if (!out.length) return `<h2>The wine and the place</h2>${NO_TEXT}`;
   const missing = r.completeness?.missing || [];
   if (r.completeness?.expert_reviewed) out.push(`<p class="note">Reviewed by the lead wine authority on ${esc(r.completeness.reviewed_on)}. Still to add: ${missing.map(esc).join('; ')}.</p>`);
   return out.join('');
@@ -188,12 +199,13 @@ export async function regionSheet(id, meta) {
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? rs.find(x => x.id === r.parent) : null;
   const loc = r.location || {};
   return `<h1>${esc(name)}</h1>
-    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : ''}${esc(cl.level)} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
+    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : r.name.en && r.name.en !== name ? esc(r.name.en) + ' · ' : ''}${esc(cl.level)} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
-    <div class="tags"><span class="tag">${esc(cl.register_id)}</span><span class="tag">${esc(cl.status)}</span>
+    <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(cl.status)}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
     ${r.political_note ? `<p class="note">${esc(r.political_note)}</p>` : ''}
+    ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${esc(cl.status_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
@@ -255,7 +267,6 @@ export async function grapeSheet(id) {
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
     ${g.regions.length ? (await regionLinks(g.regions)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
-    <h2>Growing and wine profile</h2>${PENDING}
     ${srcList(g.identity_sources)}`;
 }
 
@@ -279,7 +290,7 @@ export function aboutHTML(themePref = 'system') {
   <div class="btn-row"><button class="btn" data-guide="tour">Show the quick tour</button><a class="btn" href="#/help" data-guide="full" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Full guide</a></div>
   <h2>About Terroir Atlas</h2>
   <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery. Every fact links to its source.
-  The United States, Spain and Australia are excluded by project rule; grapes that originate there still appear with their true origin.</p>
+  The United States, Spain, Australia and Israel are excluded by project rule; grapes that originate there still appear with their true origin.</p>
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
   <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data.</li>

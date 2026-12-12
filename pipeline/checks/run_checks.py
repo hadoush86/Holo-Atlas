@@ -2,7 +2,7 @@
 
 1. Schema: every JSON in data/ validates against its schema; every fact group has sources (enforced by schema).
 2. Coverage: data/countries.json contains every in-scope country (rebuilt by build_countries.py; it fails the build
-   itself if anything is missing) and no record anywhere has an excluded country (US, ES, AU or their territories).
+   itself if anything is missing) and no record anywhere has an excluded country (US, ES, AU, IL or their territories).
 3. Grape cross-links (region -> grape and grape -> region) once grapes/regions carry links.
 4. Boundary containment: every region inside its country; every child inside its parent (raster test).
 5. Web tiles (data/web/tiles): required keys and files, members are known regions, plausible climate and elevation.

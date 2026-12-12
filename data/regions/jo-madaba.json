@@ -1,0 +1,83 @@
+{
+ "id": "jo-madaba",
+ "name": {
+  "local": "مادبا",
+  "en": "Madaba"
+ },
+ "country": "JO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "No legal appellation system (wine-growing area named in secondary sources)",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Jordan has no wine appellation law. Vineyard area of the country's two commercial wineries, as named in secondary sources. Site of Zumot's first vineyard (1996), named after the Saint George church in Madaba.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Zumot_Winery",
+   "title": "Zumot Winery",
+   "publisher": "Wikipedia",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  },
+  {
+   "url": "https://www.timesofisrael.com/from-bible-to-revival-meet-jordans-desert-winemakers/",
+   "title": "From Bible to revival: Meet Jordan's desert winemakers",
+   "publisher": "The Times of Israel (AFP)",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "grapes",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   35.79392,
+   31.71599
+  ],
+  "bbox": [
+   35.69392,
+   31.61599,
+   35.89392,
+   31.81599
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zumot_Winery",
+    "title": "Zumot Winery",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.timesofisrael.com/from-bible-to-revival-meet-jordans-desert-winemakers/",
+    "title": "From Bible to revival: Meet Jordan's desert winemakers",
+    "publisher": "The Times of Israel (AFP)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/JO.zip",
+    "title": "GeoNames gazetteer (JO.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Mādabā, feature P.PPLA); no defined boundary exists."
+ }
+}

@@ -100,7 +100,7 @@ export function guideHTML() {
     <li>From afar only the main regions show; their sub-regions and villages appear as you zoom in.</li>
     <li>Drag the globe: the spot under your finger follows it. Flick to let it glide.</li>
     <li><b>☆ Favourites</b>: tap the star on a country, region or grape page; the star button at the top lists them. They stay on this device.</li>
-    <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only. The United States, Spain and Australia are not covered by project rule.</li>
+    <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only. The United States, Spain, Australia and Israel are not covered by project rule.</li>
   </ul>
 
   <h2>The 3D terrain</h2>

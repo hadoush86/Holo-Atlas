@@ -257,7 +257,7 @@ async function showGlobe() {
     ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} <span class="src">${esc(c.local)}</span></button>`).join('')}
-    <p class="note">The United States, Spain and Australia are excluded by project rule.</p>`, 'Terroir Atlas');
+    <p class="note">The United States, Spain, Australia and Israel are excluded by project rule.</p>`, 'Terroir Atlas');
   setPins([]);
   crumbs([]);
 }

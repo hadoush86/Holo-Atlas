@@ -1,7 +1,7 @@
 """Build data/countries.json and pipeline/coverage_report.md from OIV statistics + the project brief.
 
 Coverage target = every country with a positive OIV value for wine production or vineyard surface area
-(1995-2025), united with the brief's minimum list. Only the USA, Spain and Australia may be excluded.
+(1995-2025), united with the brief's minimum list. Only the USA, Spain, Australia and Israel may be excluded.
 Exit code 1 if any required country is missing (used by the build).
 """
 import json
@@ -157,6 +157,11 @@ def main():
         elif o["wine"]:
             status = "wine"
             note = None if recent_wine else f"OIV wine production last recorded {max(o['wine'])}"
+        elif iso in CFG.get("producer_evidence", {}):
+            ev = CFG["producer_evidence"][iso]
+            status = "wine"
+            note = ("OIV records no wine production. Grape wine is made today by named producers: " + ev["producers"]
+                    + ". Confirmed from news, tourism and producer pages (secondary sources); no official statistics.")
         elif iso in brief:
             status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
         else:
@@ -210,6 +215,8 @@ def main():
                           "102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the "
                           "official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were "
                           "reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate."}
+        elif iso in CFG.get("no_appellation_law", {}):
+            rr = {"status": "none_exists", "note": CFG["no_appellation_law"][iso]}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:
@@ -230,7 +237,10 @@ def main():
                     "vineyard_area_ha": latest(o["vine"], "ha")},
             "region_register": rr,
             "sources": [OIV_SRC, WD_SRC] + ([EAMB_SRC] if eamb_count.get(iso) else [])
-                       + ([dict(ov["source"], accessed=time.strftime("%Y-%m-%d"))] if ov else []),
+                       + ([dict(ov["source"], accessed=time.strftime("%Y-%m-%d"))] if ov else [])
+                       + [{"url": u, "title": f"Producer evidence: {CFG['producer_evidence'][iso]['producers']}", "publisher": pub,
+                           "accessed": "2026-12-12", "tier": "secondary"}
+                          for u, pub in (CFG.get("producer_evidence", {}).get(iso, {}).get("src") or [])],
         }
         if note:
             rec["status_note"] = note
@@ -264,7 +274,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
          f"- **OIV basis:** OIV Statistical Database, *Wine — Production* and *Vineyard — Surface Area*, all countries, 1995–2025, "
          f"exported {OIV_META['accessed']} from {OIV_META['source']} (Power BI *Export data*). A country is in scope if OIV records a "
          "positive value for either variable in any year.",
-         "- **Brief minimum list** (section 3) is added on top. **Only the USA, Spain and Australia (and their territories) may be excluded.** "
+         "- **Brief minimum list** (section 3) is added on top. **Only the USA, Spain, Australia and Israel (and their territories) may be excluded.** "
          "The build fails if any other in-scope country is missing, or if a US/ES/AU record exists.",
          "- OIV *vineyard surface area* includes table-grape and drying-grape vineyards. Countries with vineyard area but no wine "
          "production are kept as `viticulture_only`: listed and shown, without wine regions.",

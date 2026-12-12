@@ -2,7 +2,7 @@
 
 - globe/bmng-july-{4096,2048}.jpg  NASA Blue Marble Next Generation, true colour, July 2004 (public domain).
 - countries.geojson   in-scope countries only (simplified Natural Earth 10m), with status. Excluded countries
-                      (US, ES, AU) are not drawn or listed at all.
+                      (US, ES, AU, IL) are not drawn or listed at all.
 - regions.json        one record per region: id, names, country, level, centroid, bbox, tile flag.
 - search.json         countries, regions (local, translit, alt names) and grapes (display + searchable VIVC synonyms).
 - tiles/<id>/         web tiles: height.webp (lossless, RGB-packed uint16 dm, exact in browsers), image.webp, soil.png,
